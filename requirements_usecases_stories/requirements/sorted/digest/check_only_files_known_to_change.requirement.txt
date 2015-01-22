@@ -1,0 +1,44 @@
+{
+UUID => undef, 
+CREATORS => [],
+ORIGINS => [], 
+TYPE => 'requirement',
+
+CATEGORIES => [], 
+NAME => 'check_only_files_known_to _change',
+
+DESCRIPTION => '',
+
+LONG_DESCRIPTION => <<'EOD',
+files that checked in, and thus should be readonly, don\\\\\\\'t need to be checked.
+
+the files depending on them need to be checked though.
+
+In CC case, we need to be sure the view config is not changed
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [
+          'build_without_depending.requirement.txt',
+        ],
+
+SUB_REQUIREMENTS => [],
+
+IMPLEMENTATION_PRIORITY => undef,
+IMPLEMENTATION_STATE => undef,
+REVIEWED => 0,
+
+}
