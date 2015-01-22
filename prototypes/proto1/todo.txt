@@ -1,0 +1,143 @@
+#make the pbsfile autonomously runnable
+	filter could be an easy solution
+	
+have a die/info/warn handlers
+
+merge PBS2::Depend::Depend and PBS2::Depend
+
+split PBS2
+
+all functions should take named arguments
+
+See that all modules use $package
+
+# fix location in AddRule
+
+# Add aliasing function for REH
+
+!NamedDependencies should use Dependencies REH
+
+Names are node global. Named groups are additive, single names die if
+set to something different
+
+Give examples for the above.
+
+Need for local names should be handled
+through namespace, the namespacing does not need to be implemented in
+pbs but can be a rule of thumb: 'namespace_name instead' for 'name' only
+
+
+	AddRule
+		NAME => '1',
+		REGEX => '*.c' ;
+		
+		NAMED_DEPENDENCIES =>
+			[
+			group => ['a', 'b']
+			] ,
+			
+		BUILDER => "cmd %group" ;
+
+	AddRule
+		NAME => '2',
+		REGEX => '*.c' ;
+		
+		NAMED_DEPENDENCIES =>
+			[
+			group => ['c', 'd']
+			] ,
+			
+		BUILDER => "cmd %group" ;
+
+	Above builders would get qw( a b c d) for %group.
+	
+	if you want rule local groups:
+	
+	AddRule
+		NAME => '1',
+		REGEX => '*.c' ;
+		
+		NAMED_DEPENDENCIES =>
+			[
+			group => ['a', 'b'],
+			local_group_1 => ['a', 'b'],
+			] ,
+			
+		BUILDER => "cmd %local_group_1" ;
+
+	AddRule
+		NAME => '2',
+		REGEX => '*.c' ;
+		
+		NAMED_DEPENDENCIES =>
+			[
+			group => ['c', 'd']
+			local_group_2 => ['a', 'b'],
+			] ,
+			
+		BUILDER => "cmd %local_group_2" ;
+
+
+Add function to generate documentation for all REH; in pod. Should this
+be a cookbook? Should REH include their own tests ni cookbook form?
+
+# Conditional: check subREH have the same level as conditional or lower.
+	Generate an error at 'comple' time
+	        $reh_level = 1 ,
+	        %rehs = map {$reh_level++; $_, $reh_level} qw() ;
+
+	        die "can't use '$reh_name' in CONDITIONAL!\n" if $reh{$reh_name} < $reh{'CONDITIONAL'} ;
+
+
+Use Carp::POD  in RH ?
+
+**********************'
+C::H does setting a variable to a different value (in the namespace)
+generate a warning? Should it? Shall it be set
+By a flag?
+
+
+
+
+
+
+
+
+
+loading another package should also
+	give the package its own config
+	make that package inherit from the parent
+	pass the existing nodes
+	put all the node config in the node before the subpbs
+	
+check that no subpbs and normal rule run on the same node
+
+do we ever build in a subpbs?
+
+display some origin data
+
+is a node depended when a rule is run or when a reh decided so
+	setting up a config does not depend a node
+	
+before runing a pbsfile reh, the node must be setup
+	how doe the following work?
+		AddRule
+			PBSFILE => ...
+			CONDITIONAL => 
+				[
+				$win32
+				PBS_CONFIG =>
+				]
+				
+			
+	and this?
+		AddRule
+			CONDITIONAL => 
+				[
+				$win32
+				PBSFILE => ...
+				]
+				
+#it should be easy to run a reh from a reh
+
+

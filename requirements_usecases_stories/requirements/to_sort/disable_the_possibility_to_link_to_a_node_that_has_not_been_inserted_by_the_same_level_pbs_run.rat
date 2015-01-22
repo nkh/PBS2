@@ -1,0 +1,25 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'disable_the_possibility_to_link_to_a_node_that_has_not_been_inserted_by_the_same_level_pbs_run',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- no_external_link
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

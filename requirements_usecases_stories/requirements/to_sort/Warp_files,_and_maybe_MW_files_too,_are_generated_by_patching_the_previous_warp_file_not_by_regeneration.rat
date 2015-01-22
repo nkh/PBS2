@@ -1,0 +1,24 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'new_mw_req_found_while_reverse_engineering_pbs1_todo.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Warp_files,_and_maybe_MW_files_too,_are_generated_by_patching_the_previous_warp_file_not_by_regeneration',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

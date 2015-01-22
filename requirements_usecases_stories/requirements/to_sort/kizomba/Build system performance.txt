@@ -1,0 +1,68 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+ABSTRACTION_LEVEL => 'system',
+
+ORIGINS => ['Kizomba project'],
+CREATORS => ['qkolgri'],
+
+CATEGORIES => ['Metrics'],
+NAME => 'Build system performance',
+
+DESCRIPTION => 'The build system executes with user acceptable performance for a specific scope within a specific environment.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The basis for all performance requirements is what is perceived and expected by the user. This will vary with what functionality the build system executes - such as build an expected system or extract build related information on a current or expected system - as well as with the complexity and scale of the expected system and the specific environment.
+
+Performance requirements define how fast certain operations are performed under defined circumstances.
+
+N.B. Requirements providing means on how to achieve desired performance are related requirements rather than sub-requirements.
+
+High performance for the build system is expressed and measured in terms of:
+- Short response time for a given piece of work.
+- High throughput (rate of processing work).
+- Low utilization of computing resource(s).
+- High availability.
+
+Performance measurements for the build system consider the following components:
+- Configuration management tools.
+- Network performance.
+- Hardware and operating system.
+- File system performance and usage.
+- Build tool.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Faster builds speed up:
+- programming iterations.
+- preparation of integration and system tests.
+- building delivery packages.
+
+In addition to that, the user satisfaction is greatly reduced if the time to execute builds exceeds what's expected by the user.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 3, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>['Build system scalability'],
+
+SUB_REQUIREMENTS => 
+	[
+	'Build start-up time',
+	'Set-up time before build',
+	'Maximum build time',
+	'Rebuild time',
+	'Maximum unpack time',
+	'Maximum pack time',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

@@ -1,0 +1,29 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Catch_ctl-c_and_other_signal',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- display what was interrupted
+	- generate warp files
+	- save md5
+	- update watch server (this should be done at node build time)
+
+			
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

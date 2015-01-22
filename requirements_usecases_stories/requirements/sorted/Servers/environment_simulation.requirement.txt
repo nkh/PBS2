@@ -1,0 +1,54 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => "Environment simulation" ,
+
+DESCRIPTION => "Environment simulation",
+
+LONG_DESCRIPTION => <<"EOD",
+It shall be possible to simulate :
+	- the environment
+		installed tools
+		network environment
+		build computers
+		system to build
+		build files
+	- user options
+	- rules and REH
+	- triggers (FORCED should be mode to simulation)
+	- failures
+
+Simulation shall be possible without modifying the system source files.
+
+EOD
+
+RATIONALE => <<"EOD",
+Failures and unoptimal environment is needed to test the build tool.
+
+We can now simulate a build by doing a build where the builders do not act but
+always return success.
+
+This forces us to setup the environment before the build. Though practical, it
+would be better to simulate the system.
+
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => 3, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 4,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => 'nadim khemir',
+REVIEWED => 0,
+}

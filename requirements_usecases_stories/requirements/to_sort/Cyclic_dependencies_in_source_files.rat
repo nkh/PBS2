@@ -1,0 +1,26 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Cyclic_dependencies_in_source_files',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- should die by default instead for warning
+	- generalise the mechanism to accept or refuse a cyclic dependency so it can be handled through plugins
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

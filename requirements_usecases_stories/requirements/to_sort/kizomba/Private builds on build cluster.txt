@@ -1,0 +1,29 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'351, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'Private builds on build cluster',
+'DESCRIPTION' => 'Private builds are allowed on the official build cluster.',
+'LONG_DESCRIPTION' => 'Private builds are allowed on the official build cluster. 
+Steps needed only for official builds (generating web pages, release notes, etc.) are not needed for the build itself.
+',
+'RATIONALE' => 'Build system for private and official builds would be nearly the same.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

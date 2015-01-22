@@ -1,0 +1,35 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Call efficiency',
+
+DESCRIPTION => 'Call efficiency',
+
+LONG_DESCRIPTION => <<'EOD',
+
+REH should be called efficiently. Since the REH can be called at multiple time during 
+a rule run, it is important to reduce the amount of calls to REH to the strict minimum.
+This can be achieved by registrating a REH for specific event
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

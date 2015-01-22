@@ -1,0 +1,48 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Work very seriously on the repositories (is there still a repository in PBS2 when everything is distributed?)',
+
+DESCRIPTION => 'Work very seriously on the repositories (is there still a repository in PBS2 when everything is distributed?)',
+
+LONG_DESCRIPTION => <<'EOD',
+	when choosing a node from the repository, the first one might be invalid while
+		the second one, from an older build, might match the digest of the dependencies
+
+	if multiple files matching the node are found in the repository, their digest, if it exists, should be compared
+	to the expected digest and the one matching chosen
+	
+	if no digest is found in the repository, the file's signature is compared with the out_directory digest, if ot exists.
+	
+	complete information about what choice was made is given to the user
+	
+	log the information
+	
+	add the information to the digest
+		which digest? node, pbsfile_run, ...
+
+EOD
+
+RATIONALE => <<'EOD',
+Do not regenerate a node that already exists
+
+keep the user informed of the state of his artifacts
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

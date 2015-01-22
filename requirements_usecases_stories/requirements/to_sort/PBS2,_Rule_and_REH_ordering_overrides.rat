@@ -1,0 +1,33 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'PBS2,_Rule_and_REH_ordering_overrides',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	Although PBS defined way to apply rules and apply REH within rules is the standard which should be followed,
+	it is important to allow the user to override those orders in case of difficult to write rules, specially if
+	the user does not want to globally override those rules.
+
+	- Order override is local
+	- rule order override is for specific nodes within a pbs run
+	- REH order override is rule specific
+	- order override is heavily warned for, logged and added to the nodes digest
+	- to allow flexibility in the override, the whole rule database is passed to the user defined order override
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

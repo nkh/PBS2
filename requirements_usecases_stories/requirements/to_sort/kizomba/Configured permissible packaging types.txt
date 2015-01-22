@@ -1,0 +1,40 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['SDE.FR-72, 2/1056-LXA 119 387, System Requirements for SDE, Rev PB5'] ,
+CREATORS => ['qkolgri'],
+
+CATEGORIES => ['Build tool/System creation/Configuration/EMP'],
+NAME => 'Configured permissible packaging types',
+
+DESCRIPTION => 'Configured permissible packaging types.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+this allows for a more flexible and maintainable system.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+the build system implementation must be configurable for multiple usage patterns
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+Build the system and package one of each package type. Check that the content corresponds to the configuration.
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

@@ -1,0 +1,47 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ABSTRACTION_LEVEL' => 'system', # 'architecture', 'system', 'module', 'none'
+'ORIGINS' => [],
+
+'CREATORS' => ['nadim'],
+
+'CATEGORIES' => [ ],
+NAME => 'PBS_API',
+
+'DESCRIPTION' => '',
+'LONG_DESCRIPTION' => '
+Build can be sttarted, pause and stopped through an API while the build is running
+
+API can return information about the state of the build, configuration, ...
+
+API is accessible throguhg different input channels
+	- soap
+	- socket
+	- file
+	- command line
+	- direct function call (IDE takes over the front end)
+
+',
+'RATIONALE' => 'higher level applications can control the build system. eg: an IDE',
+'FIT_CRITERIA' => '',
+
+'SATISFACTION' => '4', # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+'DISSATISFACTION' => '2', # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+'DOCUMENTATION_LINKS' => 
+	[
+	],
+
+'RELATED_REQUIREMENTS' => 
+	[
+	],
+
+'SUB_REQUIREMENTS' => 
+	[
+	],
+
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

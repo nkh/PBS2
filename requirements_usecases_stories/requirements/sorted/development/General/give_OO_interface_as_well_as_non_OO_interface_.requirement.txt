@@ -1,0 +1,32 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'give OO interface as well as non OO interface:',
+
+DESCRIPTION => 'give OO interface as well as non OO interface:',
+
+LONG_DESCRIPTION => <<'EOD',
+	we should be able to start independent builds (OO interface) but let the builds use non OO interface in the pbsfiles.
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

@@ -1,0 +1,41 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'distributed PBS',
+
+DESCRIPTION => 'distributed PBS',
+
+LONG_DESCRIPTION => <<'EOD',
+Below, use "nodes" for dependency graph nodes and "PBS nodes" for distributed instances of PBS.
+
+{{pbs_distribution.png?300x300}}
+
+  * As shown in the diagram, not only the root PBS can distribute subpbses but any of the PBS nodes too.This should be done without first refering to the root. Find if a PBS node is available through a zeroconf service. When a local PBS node is done with its work, it sets itself back in the available PBS nodes list
+    * Does the PBS node adds itself to the PBS "swarm" when
+       * it has nothing to do
+       * it is waiting for results
+       * there is cpu to use
+    * how do we display the status of a distributed PBS when there is no centralized distribution?
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

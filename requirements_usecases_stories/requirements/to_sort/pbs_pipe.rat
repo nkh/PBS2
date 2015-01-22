@@ -1,0 +1,30 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'pbs_pipe',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- the different steps are implemented as separated commands
+	- the different steps generated data that can be piped in the next step
+		- pbs depend -... -... | pbs check ... | pbs build ...
+	- each step output can be checled in a SCM
+	- use case ?
+
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

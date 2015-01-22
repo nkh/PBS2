@@ -1,0 +1,44 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ABSTRACTION_LEVEL' => 'system',
+'ORIGINS' => [
+'220, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+'217, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+'Development & maintenance/Architecture'
+],
+'NAME' => 'Build system architecture',
+'DESCRIPTION' => 'The system is separated into a generic parts.',
+'LONG_DESCRIPTION' => 'The system is separated into a generic part, called [___], and platform specific adaptations called [___].
+The largest part of the build system functionality is placed in the generic part.
+',
+'RATIONALE' => 'Advantage:
+- Makes the build system easier to maintain and test.
+- Allows quick custom adaptations required for a release.
+- Enables controlled architectural evolution. Good adaptations can be put into the generic part.
+
+Potential drawbacks:
+- Complexity is moved to the platform
+- Developers (end users) creates the build system
+- Depends disciplined re-factoring so that the adaptations is not larger than the generic part (or the gain is somewhat lost)
+- Might impede support. Are problems related to the generic part or the platform adaptations?
+
+Design/Implementation Notes
+The whole build system is a "loader" and part of the platform. It constitutes a generic part and a process/platform specific part.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => ['Limit number of scripts and tools'],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

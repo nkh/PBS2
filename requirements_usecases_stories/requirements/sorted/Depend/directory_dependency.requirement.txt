@@ -1,0 +1,56 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'directory_dependency',
+
+DESCRIPTION => 'group all the files in a directory as a single dependency',
+
+LONG_DESCRIPTION => <<'EOD',
+it is tedious to list all the files under a directory, IE a tool,
+and someimes it is not obvious which files to list.
+
+it is easier to let the build system list all the files and depend on all the
+files. In case of a modifcation, the system should reinstall the tools.
+
+this is equivalent to the C depender but works on directories.
+
+some tools install in multiple directories or modify a registry/db. the same
+mechanism should be used.
+
+AddRule
+	Name => \\\\\\\'tool_a\\\\\\\',
+	Virtual,
+	Directory_contents => path,
+	Directory_contents => [path, path],
+	Registry_subtree => [key, keys],
+	DB_content => "some sql",
+	Install => &installer ; # install is a builder, it also creates a
+			cache the dependers can use.
+
+AddRule
+	Name => tool_a_checker
+	Regex => qr/.c
+,
+	Dependencies => tool_a ;
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

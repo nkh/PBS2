@@ -1,0 +1,38 @@
+{
+TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME => "Clearcase specific, The build tool is used to automatically setup view through the --sd switch" ,
+
+DESCRIPTION => "Clearcase specific, The build tool is used to automatically setup view through the --sd switch",
+
+LONG_DESCRIPTION => <<"EOD",
+	this could also be done in a rule or at the subpbs definition level
+	
+	a cache is needed to minimize the CM call overhead
+	
+EOD
+
+RATIONALE => <<"EOD",
+
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}
+

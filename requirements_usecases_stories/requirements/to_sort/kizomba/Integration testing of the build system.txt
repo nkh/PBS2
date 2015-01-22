@@ -1,0 +1,43 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => [] ,
+CREATORS => ['qkolgri'],
+
+CATEGORIES => [],
+NAME => 'Integration testing of the build system',
+
+DESCRIPTION => '',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+Integration testing of the build system:
+- Test in a controlled build environment.
+- Set up new versions of dependency applications (e.g.: CME, SDK Tool).
+- Test in any user environment without doing a specific setup.
+- Build system test (building a project, several variants, multiple OS platforms, ...).
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Verify functional, performance and reliability requirements placed on major design items.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 3, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 4,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

@@ -1,0 +1,38 @@
+{
+TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME => "Write use case and optimize for most common usage" ,
+
+DESCRIPTION => "Write use case and optimize for most common usage",
+
+LONG_DESCRIPTION => <<"EOD",
+	build + test the module under development many times, do integration build some times
+	how does modulat, componentand test driven development match the continuous
+		integration paradigm, find specilist names and work about continuous integration
+
+EOD
+
+RATIONALE => <<"EOD",
+
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}
+

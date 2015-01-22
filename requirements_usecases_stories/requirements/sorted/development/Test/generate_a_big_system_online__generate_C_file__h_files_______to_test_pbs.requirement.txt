@@ -1,0 +1,31 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'generate a big system online (generate C file, h files, ...) to test pbs',
+
+DESCRIPTION => 'generate a big system online (generate C file, h files, ...) to test pbs',
+
+LONG_DESCRIPTION => <<'EOD',
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

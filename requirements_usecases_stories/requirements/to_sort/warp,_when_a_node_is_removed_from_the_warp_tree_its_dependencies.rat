@@ -1,0 +1,26 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'warp,_when_a_node_is_removed_from_the_warp_tree_it\'s_dependencies',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- can be left dangling => extra checking in next runs, can become a false positive in next runs
+	- can be removed, recursively, by eliminating nodes that do not have a parent
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

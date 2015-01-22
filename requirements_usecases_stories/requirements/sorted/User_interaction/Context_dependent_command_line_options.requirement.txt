@@ -1,0 +1,53 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => "Context dependent command line options." ,
+
+DESCRIPTION => "It shall be possible to define user option at the sub depend level",
+
+LONG_DESCRIPTION => <<'EOD',
+The system can run the dependency stage in a hirachical manner by running sub
+depends in a specific contex but the user can only tune the application run at
+the global level. This is for any user option.
+
+Eg: we want to display the configuration used while running in a specific
+context, eg a specific pbsfile was loaded. The application allows us to turn
+on configuration display at the global level only.
+
+Configuring user option by context is difficult to do on the command line.
+There should be a mechanism for loading the options from a file.
+
+Eg:
+
+{
+CONTEXT => {PBSFILE => qr//, DEPTH => 5, ROOT_NODE => qr//, ...}
+OPTIONS => {any user option that can be passed to the sub system}
+}
+
+
+EOD
+
+RATIONALE => <<"EOD",
+Have more level granularity than the global level.
+Reduce the noise level on the output.
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => 5, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 2,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => 'nadim khemir',
+REVIEWED => 0,
+}

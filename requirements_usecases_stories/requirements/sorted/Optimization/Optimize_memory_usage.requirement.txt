@@ -1,0 +1,34 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Optimize memory usage',
+
+DESCRIPTION => 'Optimize memory usage',
+
+LONG_DESCRIPTION => <<'EOD',
+	=> no separate packages for each subpbs
+	=> no reload of rules
+	=> hashes are expensive (but so cool)
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

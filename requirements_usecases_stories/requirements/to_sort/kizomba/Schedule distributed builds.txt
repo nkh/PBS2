@@ -1,0 +1,41 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['IR 147271 - Inefficient Scheduling Algorithm in Build Cluster Environment'] ,
+CREATORS => ['QKOLGRI', 'ENADKHE'],
+
+CATEGORIES => [],
+NAME => 'Schedule distributed builds',
+
+DESCRIPTION => 'Distributed builds can be scheduled automatically',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The build system shall automatically optimize distributed builds in time as well as on available resources.
+
+Comment: There can be both manually and automatically scheduled builds.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+It is likely that the build system can plan current and forthcoming manually scheduled builds more efficiently than the user.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 5, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

@@ -1,0 +1,53 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+'ABSTRACTION_LEVEL' => 'system',
+ORIGINS => 
+	[
+	'365, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+	'64, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+	] ,
+	
+CREATORS => ['ejerrus'],
+
+CATEGORIES => ['Build tool/System creation/Build',],
+NAME => 'Generate incremental patch',
+
+DESCRIPTION => 'The build system allows incremental patching, which produces the difference between two labels in the SCM tool.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The build system allows incremental patching, which produces the difference between two labels in the SCM tool.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Huge amount of time to create patches for the customer. Changing one .c node can lead to the update of hundreds of dependent nodes.
+The lead time to turn a label into an official build is 3 days.
+
+There are often unexpected inquires from customer, which requires creation of new view, which takes time. Problem when changes impact several hundreds files. Patch labels as test object ar not used due to the need to quickly produce patches and test that it works before incorporating into official build later.
+
+SAGEM gets 3 types of packaging - do other customers need it too?
+ 
+Design/Implementation Notes
+- If we can have a diff for object files between two labels then patching it can be done faster.
+- I.E. DeltaTool
+
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+Minimal patches are generated.
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+RELATED_REQUIREMENTS => ['Any node present in the dependency graph can be built'],
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

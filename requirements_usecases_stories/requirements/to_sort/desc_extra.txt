@@ -1,0 +1,25 @@
+desc_extra
+	(grab some desc.extra for analysis)
+
+	- allow matching of full path to a node. thus allowing different overrides for nodes
+		with the same name
+		
+	- global requirement: allow different nodes to have the same name
+
+	- allow specification of a portion of the file name, thus allowing to override multiple
+		nodes simulteanously
+		
+	- force an override specification to match a single node. if more than a node matches,
+		an error is generated. This is the standard mode
+		
+	- a listing of all the overrides and the nodes it applied to are available in a report
+		or can be generated from the log/build
+		
+	- overrides fro a desc extra are clearly displayed in the system output. The developer
+		can specify some display attributes (verbosity, color, ...)
+	
+
+
+
+
+

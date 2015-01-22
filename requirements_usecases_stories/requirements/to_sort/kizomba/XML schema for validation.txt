@@ -1,0 +1,27 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'186, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'XML schema for validation',
+'DESCRIPTION' => 'XML schemas are used to validate the description files expressed in XML.',
+'LONG_DESCRIPTION' => 'XML schemas are used to validate the description files expressed in XML.
+',
+'RATIONALE' => 'XML schemas provide the possibility to semantically validate the input (beyond the basic syntax constraint imposed by XML itself).',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

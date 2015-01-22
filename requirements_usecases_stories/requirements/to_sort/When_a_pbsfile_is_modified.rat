@@ -1,0 +1,37 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'new_mw_req_found_while_reverse_engineering_pbs1_todo.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'When_a_pbsfile_is_modified',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- node triggering happens up and down
+	- the pbsfile is reloaded
+	- possible sub pbses are started
+		- these sub pbses may be triggered uselessly, ie change does not impact them
+		- the fact hat changes do not impact them can be verified by checking the MW
+		of the sub pbs
+			- this is close to check_dependencies_at_build time but for sub pbs
+			- if those sub pbs, and all sub sequent ones, are equivalent
+				- No need for \'depend\' the sub pbs (MW) nodes can be merged directly
+				- there is no need \'check\' either as we know nothing has changed
+				- there is no need for \'build\' unless some node in the subpbs has triggered too
+					- that is pbsfile triggering and node triggering must both be taken into account
+
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

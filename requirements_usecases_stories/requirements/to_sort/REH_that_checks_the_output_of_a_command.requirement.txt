@@ -1,0 +1,37 @@
+{
+TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME => "REH that checks the output of a command" ,
+
+DESCRIPTION => "REH that checks the output of a command",
+
+LONG_DESCRIPTION => <<"EOD",
+	eg: we want a version to be higher than some thing or a specific version
+	
+
+EOD
+
+RATIONALE => <<"EOD",
+
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}
+

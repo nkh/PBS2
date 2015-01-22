@@ -1,0 +1,29 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'308, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'Formal change process',
+'DESCRIPTION' => 'There is a formal process description for the Tools organization describing how changes are incorporated.',
+'LONG_DESCRIPTION' => 'There is a formal process description for the Tools organization describing how changes are incorporated.
+',
+'RATIONALE' => 'Overall, the current change process is ad-hoc, which cannot guarantee that the best business decisions are made.
+Even within the Tools department, there is a feeling that prioritized tool changes required by the organization are not made.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

@@ -1,0 +1,43 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Very_informative_error_message',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- context
+		- pbsfile
+			- which pbsfile
+			- error in context 
+		- target
+		- rule
+		- ...
+	- expected data
+		-eg: 
+			Invalid rule at  \'./pbsfile.pl:54\' Empty Regex definition
+			Error Running unique plugin sub \'AddRule\':
+
+			Doesn\'t say in what format the regex definition was expected
+
+	- example of usage
+		- use Carp::Diagnostic
+
+	- ie: XXX has been depended in pbsfile P
+		=> should also contain the rule index, name and line
+	
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

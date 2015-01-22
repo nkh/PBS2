@@ -1,0 +1,60 @@
+{
+TYPE => 'use case',
+ORIGINS => ['Kizomba project'],
+CREATORS => ['qkolgri'],
+
+ABSTRACTION_LEVEL => 'system',
+
+NAME => 'Continuous integration',
+DESCRIPTION => 'Build the expected system and test the current system when software is replaced or modified.',
+
+ACTORS_INTERESTS =>
+	{
+	'Developer' => 'Build and test modified software without manual intervention.',
+	'System Integration' => 'Build and test modified software without manual intervention.',
+	},
+
+PRECONDITIONS =>
+	[
+	],
+
+RELATED_REQUIREMENTS => undef,
+
+STEPS =>
+	ordered
+	(
+	'Schedule build of the modified expected system.' =>
+		ordered
+		(
+		'Request a deferred build, e.g. a nightly build.' => {},
+		'Set build priority.' => 
+			{
+			HANDLED_IN =>
+				{
+				'Set build priority' => {},
+				},
+			},
+		),
+		
+	'Configure the build system to use existing acceleration technology.' => {},
+	
+	'At the scheduled time, build the expected system.' =>
+		{
+		HANDLED_IN =>
+			{
+			'Build the expected system' => {},
+			}
+		},
+		
+	'Run automated tests.' => {},
+	'Generate a build report.' => {},
+	),
+	
+SATISFACTION => 4,
+DISSATISFACTION => 4,
+	
+SUB_REQUIREMENTS =>
+	[
+	'Agile software development of the build system',
+	],
+}

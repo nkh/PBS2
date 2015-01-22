@@ -1,0 +1,28 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'Kizomba project'
+],
+'CREATORS' => ['enadkhe'],
+'CATEGORIES' => [],
+'NAME' => 'Dynamic artifact cache',
+'DESCRIPTION' => '',
+'LONG_DESCRIPTION' => 'An artefact cache that is continuously update by
+builds. The builds may not be related
+
+This system may also be used to co-ordinate artefact creation between builds
+if the artefact is marked as "in the  cache" but "available later"',
+'RATIONALE' => 'Let the system find which artefact cache contains data instead
+for specifying what cache is to be used',
+'FIT_CRITERIA' => 'A build needing artefacts from two separate builds find
+cached artefacts',
+'SATISFACTION' => 4 ,
+'DISSATISFACTION' => 2,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

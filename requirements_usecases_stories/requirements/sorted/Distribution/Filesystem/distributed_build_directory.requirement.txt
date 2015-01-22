@@ -1,0 +1,37 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'distributed build directory',
+
+DESCRIPTION => 'distributed build directory',
+
+LONG_DESCRIPTION => <<'EOD',
+  * maybe we should start distributing the build directory too. if a node is remote, and it is build remotely, it makes sense to keep the build node, it\\\\\\\'s cache and dependencies remotely too. we must thus:
+    * have the build directory per node
+    * verify the node remotely
+    * have the possibility to have multiple out directoried remotely so multiple builds don\\\\\\\'t override each other
+    * this is a bit like CCache + binary source directory
+    * maybe a node should check itself if it was build with the nedeed config (remotely)
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

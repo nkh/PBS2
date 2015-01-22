@@ -1,0 +1,37 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Current_run_statistics_are_gathered',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '		- timing
+		- warp time
+		- build time and builders time
+		- pbs overhead
+		- cache hits
+		- watch server usage
+		- number of processed pbsfile
+		- maximum depth (where)
+		- number of rules ran
+		- nodes scheduled for build
+		- md5 cache
+		- distribution information	
+		- ...
+		
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

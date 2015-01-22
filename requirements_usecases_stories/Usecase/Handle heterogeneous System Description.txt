@@ -1,0 +1,86 @@
+{
+CREATORS=> ['ENADKHE', 'QKOLGRI'],
+
+TYPE => 'use case',
+ORIGINS => ['Kizomba project'] ,
+UUID => undef ,
+
+ABSTRACTION_LEVEL => 'system',
+
+NAME => 'Handle heterogeneous System Description',
+DESCRIPTION => 'The build system has multiple, simultaneously present, versions',
+
+ACTORS_INTERESTS =>
+	{
+	'Any user' => 'Not having to handle versions manually.',
+	},
+
+PRECONDITIONS => [],
+
+RELATED_REQUIREMENTS => undef,
+
+STEPS =>
+	ordered
+	(
+	COMMENT => 'This usecase should handle system description language versions but also different build system implementation versions and dependencies',
+	
+	'Start a build.' =>
+		ordered
+		(
+		HANDLED_IN => 
+			{
+			'Build the expected system' => {},
+			},
+			
+		EXCEPTIONS =>
+			{
+			'Mismatch between the installed version and the required version' =>
+				{
+				'Automatically update the build system to handle the version required by the system description' =>
+					ordered
+					(
+					Comment => 'One of the cases below',
+					
+					'Required version locally available' =>
+						{
+						'Setup specific version of the build system and components' =>
+							{
+							HANDLED_IN => 
+								{
+								'Setup specific version of the build system and components' => {},
+								},
+							}
+						},
+						
+					'Required version available on a release server' =>
+						ordered
+						(
+						'Download the new version' => {},
+						'Setup specific version of the build system and components' =>
+							{
+							HANDLED_IN => 
+								{
+								'Setup specific version of the build system and components' => {},
+								},
+							},
+						),
+						
+					'Required version not available' =>
+						ordered
+						(
+						'Display error message and provide guidance for manual update' => {},
+						),
+					),
+				}
+			},
+		),
+	),
+	
+SUB_REQUIREMENTS =>
+	[
+	'Revision control' ,
+	],
+
+
+REVIEWED => 0,
+}

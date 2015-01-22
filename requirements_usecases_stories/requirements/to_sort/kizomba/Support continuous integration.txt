@@ -1,0 +1,55 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['305, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'] ,
+CREATORS => ['ejerrus'],
+
+CATEGORIES => [],
+NAME => 'Support continuous integration',
+
+DESCRIPTION => 'The build system supports continuous integration and automated test of all platform variants.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The build system supports continuous integration and automated test of all platform variants:
+
+. --- Variant 1 test --------------------> 
+. --- Variant 2 test ------------> 
+. --- Variant 3 test ---> 
+. --- Variant 4 test ----> 
+
+. -------------- developers --------------> "release" --- integrator ---> Check all variant test OK -> customer release
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Improved quality. Today, we work like this, which postpones the problem identification:
+
+. --- developers ---> "release" --- integrator -----------------> customer release
+. --- Variant 1 test ---> 
+. --- Variant 2 test ---> 
+. --- Variant 3 test ---> 
+. --- Variant 4 test ---> 
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+shorted integration time and earlier failure discovery
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'MoseS build and test process automation',
+	'Quality assurance tool extensions',
+	'Target build and test process automation',
+	'Update test reports in CDM',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

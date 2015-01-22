@@ -1,0 +1,41 @@
+{
+TYPE => 'use case',
+ORIGINS => ['Kizomba project'],
+CREATORS => ['qkolgri'],
+
+NAME => 'Analyze successful build',
+DESCRIPTION => 'Analyze the current system in order to understand dependencies between different parts of the system.',
+
+ACTORS_INTERESTS =>
+	{
+	'Developer' => 'Analyze dependencies.',
+	'Architect' => 'Analyze system complexity.',
+	'Customer Project Office' => 'Analyze dependencies.',
+	},
+
+PRECONDITIONS =>
+	[
+	'A successful build has been performed.',
+	],
+
+RELATED_REQUIREMENTS => undef,
+
+STEPS =>
+	ordered
+	(
+	'Generate a dependency graph based on the current system' => {},
+
+	'Navigate in the dependency graph to understand how different parts of the current system depends on each other.' => {},
+		
+	'Generate statistics based on the current system' => {},
+	),
+
+SATISFACTION => 4,
+DISSATISFACTION => 5,
+	
+SUB_REQUIREMENTS =>
+	[
+	'Visualize the dependency graph',
+	'Generate user defined reports',
+	],
+}

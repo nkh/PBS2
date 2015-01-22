@@ -1,0 +1,38 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => "run time manipulation of REH" ,
+
+DESCRIPTION => "",
+
+LONG_DESCRIPTION => <<"EOD",
+It shall be possible to replace rules after manipulating their REH.
+
+it is now possible to remove and replace rules but not manipulate their REH.
+
+EOD
+
+RATIONALE => <<"EOD",
+Need to manipulate rule elements without redefining the rule framework
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => 4, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 2,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	'simulate environment',
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}

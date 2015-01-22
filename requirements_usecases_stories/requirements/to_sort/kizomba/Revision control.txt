@@ -1,0 +1,100 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+ABSTRACTION_LEVEL => 'system',
+
+'ORIGINS' => [
+'129, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+CATEGORIES => ['Build system roll-out/Versioning & compatibility'],
+'NAME' => 'Revision control',
+'DESCRIPTION' => 'The build system is released in different versions. Each version can be uniquely identified and retrieved.',
+
+LONG_DESCRIPTION => <<'END_OF_LONG_DESCRIPTION',
+The build system is released in different versions. Each version can be uniquely identified and retrieved.
+
+<pre>
+                                      .-----------.
+                                      | Project 1 |
+           .---------------------.    '-----------'
+           |                      \         |
+           |                       v        v
+           |                        .--------------.
+           |                   .----| Build system |------.
+           |                   |    '--------------'      |
+           |                   v                          v
+           |          .-----------------.        .-----------------.
+           |          | Configuration 1 |        | Configuration 2 |
+           |          '-----------------'        '-----------------'
+           |                   |                          |
+           |                   v                          v
+           |        .--------------------.     .--------------------.
+           |        | Tool set version 1 |<-.->| Tool set version 2 |
+           |        '--------------------'  |  '--------------------'
+           |                                |
+           |                                |
+           |                   ******************************
+           |                   * Multiple tool set versions *
+           |                   * for the same build system  *
+**********************         ******************************
+* Multiple installed *
+* build systems      *
+**********************                .-----------.
+           |                          | Project 2 |
+           '---------------------.    '-----------'
+                                  \         |
+                                   v        v
+                                    .--------------.
+                               .----| Build system |------.
+                               |    '--------------'      |
+                               v                          v
+                      .-----------------.        .-----------------.
+                      | Configuration 1 |        | Configuration 2 |
+                      '-----------------'        '-----------------'
+                               |                          |
+                               v                          v
+                    .--------------------.     .--------------------.
+                    | Tool set version 1 |     | Tool set version 2 |
+                    '--------------------'     '--------------------'
+</pre>
+END_OF_LONG_DESCRIPTION
+
+
+'RATIONALE' => 'The build system consists of several different components such as:
+	- The build engine
+	- Rule files
+	- Configuration files
+	- Idl files
+	- ESI files
+	- Compilers
+	.....
+	These components may evolve over time.
+	
+Multiple versions of the build system will be deployed in different sites and to different customers. Updates and bug fixes will have to be made to different versions in parallel to allow:
+
+	- We can build an old release at any time.
+	- We do not have to be compatible to old tool versions.
+	- New tool versions can be tested without destroying the existing work environment
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => 
+	[
+	'The build system provides version information in a parsable format',
+	'It is possible to list the versions locally available',
+	'Build tool backward compatibility',
+	'System Description file compatibility',
+	'Multiple versions of the build system can co-exist',
+	],
+	
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

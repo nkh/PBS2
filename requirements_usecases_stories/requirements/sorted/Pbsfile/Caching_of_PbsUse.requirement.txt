@@ -1,0 +1,33 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Caching of PbsUse',
+
+DESCRIPTION => 'Caching of PbsUse',
+
+LONG_DESCRIPTION => <<'EOD',
+	red pen analysis done. => Intricate, might be possible in PBS2
+	is it possible to get an eval reference?
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

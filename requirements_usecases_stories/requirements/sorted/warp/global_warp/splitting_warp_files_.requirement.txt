@@ -1,0 +1,35 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'splitting warp files:',
+
+DESCRIPTION => 'splitting warp files:',
+
+LONG_DESCRIPTION => <<'EOD',
+	this is related to microwarp but not the same.
+	Micro warp is a way to accelerate the generation of the warp cache when some
+	pbsfile has been modified. splitting the warp cache is a way to use less memory when
+	verifying the warp cache. it also allows us to verify the warp cache on multiple PBS nodes
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

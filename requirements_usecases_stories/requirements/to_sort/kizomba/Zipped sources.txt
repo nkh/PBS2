@@ -1,0 +1,41 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['291, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'] ,
+CREATORS => ['ejerrus'],
+
+CATEGORIES => [],
+NAME => 'Zipped sources',
+
+DESCRIPTION => 'Sources compressed into a single zip file is accepted as build input.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+Sources compressed into a single zip file is accepted as build input.
+
+It is allowed to have the zip file contain a product description upon which the build is dependent.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Third party code which needs specific build system not compatible with ours.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'Support path longer than 256 characters',
+	'Support files larger than 2 Gigabytes',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

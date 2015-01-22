@@ -1,0 +1,29 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+
+'ORIGINS' => [
+'57, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+'Build libraries/EMP specific libraries'
+],
+'NAME' => 'Audible or visible notification',
+'DESCRIPTION' => 'The build system can be configured to visually or audibly alert the user when a build has completed.',
+'LONG_DESCRIPTION' => '',
+'RATIONALE' => 'It\'s pretty boring to sit and watch the eclipse screen when building. In order to work with something else and not having to check the build in eclipse every now and then, I would like to be told when the build is finished.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

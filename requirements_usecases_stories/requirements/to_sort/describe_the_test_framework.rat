@@ -1,0 +1,41 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'describe_the_test_framework',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '		- what test functions are needed in the node, pbs,... objects
+			- the test functions should be in separate module
+			- visualisation functions can be used in testing and debugging
+			
+		- list use cases
+			- test REH
+			- test warp modes
+			- test command line options
+			- test build
+			- pbs run
+			- sub pbs run
+			- rule run
+			- node dependency
+			- ...
+
+		- REH tests and defintions should be in the same document/fs
+		  structure
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

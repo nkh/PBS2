@@ -1,0 +1,51 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Parallelize_and_distribute_the_depend_step',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '
+
+local multi core depend
+	- we know cores share the same filesystem
+	- communication/synchronisation is fast
+	- good test bed for distributed depend
+	- synchronisation
+		- Master slave, unique node list, possibly unique graph
+		- merge
+			- Continuous merge, merge node list at each node insertion
+			- batch merge, merge after a certain amount of nodes have been added to the local graph
+			- node configuration is checked on merge
+
+			- in case of conflict
+				- some nodes need to be un-done
+				- warn as nodes can be generated in different ways
+
+distributed depend
+	- try to keep as local as possible by using the local cores to depend local data
+	- depend nodes can fail before depend is done
+		
+	- share a depend cache, cache of MW
+		- if some data is found on another node, keep the data there and ask the 
+		node to become part of the build if necessary
+
+	MN as distribution unit?
+		
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

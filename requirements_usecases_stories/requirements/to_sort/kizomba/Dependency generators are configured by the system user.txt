@@ -1,0 +1,35 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['SDE.FR-68, 2/1056-LXA 119 387, System Requirements for SDE, Rev PB5'] ,
+CREATORS => ['qkolgri'],
+
+CATEGORIES => [],
+NAME => 'Dependency generators are configured by the system user',
+
+DESCRIPTION => 'Which and how to use dependency generators are configured by the system user.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+The user shall be able to customize the dependency generation since the needs will vary in different environments and applications.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 4,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+SUB_REQUIREMENTS =>[],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

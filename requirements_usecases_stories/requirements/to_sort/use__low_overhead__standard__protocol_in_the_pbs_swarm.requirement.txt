@@ -1,0 +1,39 @@
+{
+TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME => "use  low overhead, standard, protocol in the pbs swarm" ,
+
+DESCRIPTION => "use  low overhead, standard, protocol in the pbs swarm",
+
+LONG_DESCRIPTION => <<"EOD",
+	it is piossible to spy on the protocol with standard tools
+	the amount of information send between nodes should be adapted to the networl load odr user configuration
+	the network load varies with time, so doe the amount of data
+	data are kept local as much as possible and only send on requests
+	
+EOD
+
+RATIONALE => <<"EOD",
+
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}
+

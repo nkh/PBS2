@@ -1,0 +1,27 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'test_project_2_has_500_pbsfiles_but_"tree_-d_out_|_wc_-l"_gives_\'1009\'_as_result.',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	what is the use of the duplicate out/warp/ROOT directory?
+		=> ROOT is used for nodes that have a full path.
+		- document this
+	
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

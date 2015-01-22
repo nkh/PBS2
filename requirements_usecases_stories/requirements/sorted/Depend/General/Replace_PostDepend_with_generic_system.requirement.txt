@@ -1,0 +1,38 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Replace PostDepend with generic system',
+
+DESCRIPTION => 'Replace PostDepend with generic system',
+
+LONG_DESCRIPTION => <<'EOD',
+  * creator are dependers that are run first
+  * can multiple dependers be last
+  * can we have multiple creators
+  * do certain dependers want to verify when they are run (relative to other dependers)
+
+
+
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

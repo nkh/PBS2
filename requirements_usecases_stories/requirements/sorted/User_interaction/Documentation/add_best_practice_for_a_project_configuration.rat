@@ -1,0 +1,30 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => ['documentation'],
+  'NAME' => 'add_best_practice_for_a_project_configuration',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	
+	- how to best split configuration and rules
+	- where to place them
+	- how to include them
+	- see PBSLib Configs/ConfigureProject
+
+
+',
+  'RATIONALE' => 'help users by sharing knowledge',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

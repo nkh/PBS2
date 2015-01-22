@@ -1,0 +1,27 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => ['SDE.FR-85, 2/1056-LXA 119 387, System Requirements for SDE, Rev PB5'],
+'CREATORS' => ['qkolgri'],
+'CATEGORIES' => [],
+'NAME' => 'Get description of the expected system',
+
+'DESCRIPTION' => '',
+
+'LONG_DESCRIPTION' => '',
+
+'RATIONALE' => 'IDE plug-ins, e.g. Eclipse, need a description of the expected system to build project files.',
+
+'FIT_CRITERIA' => '',
+
+'SATISFACTION' => 'undef',
+'DISSATISFACTION' => 'undef',
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+
+'SUB_REQUIREMENTS' => [],
+
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

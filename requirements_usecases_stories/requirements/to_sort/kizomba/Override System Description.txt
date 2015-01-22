@@ -1,0 +1,43 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['SDE.FR-60 and SDE.FR-61, 2/1056-LXA 119 387, System Requirements for SDE, Rev PB5', '1/198 17-LXA 119 387, SDE User Guide, Rev PA12'] ,
+CREATORS => ['qkolgri'],
+
+CATEGORIES => [],
+NAME => 'Override System Description',
+
+DESCRIPTION => 'The build system can be instructed to override specified System Description files.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+- The user can influence the build from a centralized location that is specific to the user.
+- the overrides have the same format as a normal system description file
+- Any operation that is available in a normal system description file is available in the override file
+
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+This facilitates development and test without the need to check out or modify the official description files.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 3, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'Override build dependency',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

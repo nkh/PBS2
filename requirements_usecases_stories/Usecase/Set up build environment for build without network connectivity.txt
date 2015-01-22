@@ -1,0 +1,38 @@
+{
+TYPE => 'use case',
+ORIGINS => ['KZ-PM-20, 1029-FCP 101 6583, Kizomba Product Requirement Specification'],
+CREATORS => ['qkolgri'],
+
+NAME => 'Set up build environment for build without network connectivity',
+DESCRIPTION => 'Set up the build environment to be able to build without network connectivity.',
+
+ACTORS_INTERESTS =>
+	{
+	'Build initiator' => 'Prepare build environment.',
+	},
+
+PRECONDITIONS =>
+	[
+	'Built artefacts may be available, through a label or other means',
+	'Sources are available, through a label or other means',
+	],
+
+RELATED_REQUIREMENTS => undef,
+
+STEPS =>
+	ordered
+	(
+	'Set up a user controlled complete build environment on a local machine.' => {},
+	'Retrieve potential intermediate build artefacts.' => {},
+	'Retrieve source files.' => {},
+	'Disconnect the local machine.' => {},
+	),
+
+SATISFACTION => 4,
+DISSATISFACTION => 4,
+
+SUB_REQUIREMENTS =>
+	[
+	'Off-site building',
+	],
+}

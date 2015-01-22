@@ -1,0 +1,45 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => [] ,
+CREATORS => ['qkolgri'],
+
+CATEGORIES => [],
+NAME => 'Access rights of the build system',
+
+DESCRIPTION => 'Access rights of the build system to the environment.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The build system can be assigned different access rights to the environment. The default access rights are the same as the user's access rights.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Build system access rights can be used to restrict the damage a build can cause on the environment as well as to hide confidential material.
+
+Subsystems in the build system that may need access control when accessing the environment:
+- specific rule sets (libs).
+- access to source code.
+- build resources.
+- build servers.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 3, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 4,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>['Verify access credentials before build',],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

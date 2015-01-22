@@ -1,0 +1,30 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [],
+'CREATORS' => ['qkolgri'],
+'CATEGORIES' => [],
+'NAME' => 'EMP System Description files priority order',
+
+'DESCRIPTION' => '',
+
+'LONG_DESCRIPTION' => '
+EMP System Description files have the following priority order when parsing:
+- Private description files.
+- System description files.
+- Module description files.
+- Software target description files.
+',
+
+'RATIONALE' => '',
+
+'FIT_CRITERIA' => '',
+'SATISFACTION' => 'undef',
+'DISSATISFACTION' => 'undef',
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

@@ -1,0 +1,61 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Node_\'._a\':',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	# done 
+	- when the node name is long, \'#----\' is long too and wraps
+	- removing the second separator saves a line and cluters less
+	
+	- Node \'./b\':
+		Inserted at ./pbsfile.pl [PBS]:all.
+		dependencies:
+		rebuild because of:
+			__SELF (Doesn\'t 
+			
+	- Node \'./b\':
+		Inserted at ./pbsfile.pl [PBS]:all.
+		dependencies:
+		rebuild because of:
+			__SELF (Doesn\'t 	
+			
+	instead for
+	
+	#----------
+	Node \'./b\':
+	#----------
+		Inserted at ./pbsfile.pl [PBS]:all.
+		dependencies:
+		rebuild because of:
+			__SELF (Doesn\'t 
+			
+	#----------
+	Node \'./b\':
+	#----------
+		Inserted at ./pbsfile.pl [PBS]:all.
+		dependencies:
+		rebuild because of:
+			__SELF (Doesn\'t 	
+	
+-bni switch
+	- output "dependencies:"  should be "Dependencies: none" or not displayed at all
+	- move code to plugin
+	
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

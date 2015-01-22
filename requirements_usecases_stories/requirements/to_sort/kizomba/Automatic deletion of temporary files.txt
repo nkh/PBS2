@@ -1,0 +1,29 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'248, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+'Build libraries/EMP specific libraries'
+],
+'NAME' => 'Automatic deletion of temporary files',
+'DESCRIPTION' => 'Temporary files used by the build tool are automatically deleted when the build is done.',
+'LONG_DESCRIPTION' => 'Temporary files used by the build tool are automatically deleted when the build is done.
+',
+'RATIONALE' => 'Temporary files wastes space and if they are completely internal to the build system, not subject for humans, and not required for subsequent builds, the files shall be deleted.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => 5,
+'DISSATISFACTION' => 4,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

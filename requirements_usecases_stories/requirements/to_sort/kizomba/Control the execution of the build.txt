@@ -1,0 +1,48 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+ABSTRACTION_LEVEL => 'system',
+
+ORIGINS => ['Kizomba project'],
+CREATORS => ['qkolgri'],
+
+CATEGORIES => ['Interface/System interaction with user'],
+NAME => 'Control the execution of the build',
+
+'ABSTRACTION_LEVEL' => 'system',
+
+DESCRIPTION => 'The user interacts with the build system to start, control and view the build and the build system itself.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+The user needs access to the build system to control the build system configuration and to control and view the build of the expected system.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'Start the build process from other applications',
+	'Access information after the System Description is loaded and parsed',
+	'Set the build start time',
+	'Interrupt to cancel builds',
+	'Pause a build',
+	'Distributed builds user interface',
+	'Specification of the logging process',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

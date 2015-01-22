@@ -1,0 +1,33 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'when running -j and doing a lot of depending, forking occures',
+
+DESCRIPTION => 'when running -j and doing a lot of depending, forking occures',
+
+LONG_DESCRIPTION => <<'EOD',
+	when the master process is big thus generating a lot of swap and eventually errors
+	=> run the depend with one process, generate a warp file => stop and restart in -j mode
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

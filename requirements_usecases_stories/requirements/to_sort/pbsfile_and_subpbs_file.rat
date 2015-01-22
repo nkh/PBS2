@@ -1,0 +1,39 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'pbsfile_and_subpbs_file',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- have a node corresponding to them
+	- the nodes allow us to use normal rules to manipulate the pbsfiles
+		- configuration inheritance
+			- node inherits root node (package) configuration
+			- pbsfile inherits parent pbsfile configuration
+				- this may need to be done with the REH
+
+		- all other node depend on the pbsfile node
+		
+	- in the subpbs code, a package global $ROOT_NODE is set which points to the subpbs node
+		- $root node can be empty of configuration
+		- can be used to access the configuration without, apparent, object
+	- pbsfile_node name
+		-  is unique
+		- can be matched by rules that will not match non pbsfile node
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

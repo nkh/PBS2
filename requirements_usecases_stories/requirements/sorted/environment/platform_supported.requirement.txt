@@ -1,0 +1,51 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => "platform supported" ,
+
+DESCRIPTION => "The system should run on a minimal amount of OS/platforms",
+
+LONG_DESCRIPTION => <<"EOD",
+
+The goal is to have a platform independent software tested on as many
+platforms as possible.
+
+Minimal platforms are:
+	Windows:
+		Vista
+		XP
+		2000
+
+	Linux
+		multiple distributions TBD
+
+	BSD
+
+	Apple OsX
+EOD
+
+RATIONALE => <<"EOD",
+The system should be runnable on customer platforms.
+
+Customer platforms change, portability makes porting, if necessary, easier.
+EOD
+
+FIT_CRITERIA => <<"EOD",
+Run test suit on the different platforms.
+EOD
+
+SATISFACTION => 2, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => 'nadim khemir',
+REVIEWED => 0,
+}

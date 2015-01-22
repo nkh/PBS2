@@ -1,0 +1,79 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Architecture_overview_document',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- vocabulary
+	- \'.\' the root of everything
+	- decision
+		- rules 
+			- REH
+				- REH execution order
+			- no built in rules
+			- no inheritance
+	- hierarchical builds
+	- steps in a build
+	- configuration
+		- inheritance
+			- controlled by user defined template
+	- rules
+		- rule libraries
+		- rule life span and manipulations
+	- nodes
+		- types
+		- digest
+	- dependency graph
+	- interdependent dependency graphs
+	- repositories
+		- overrides
+			- files and pbsfiles 
+			- injection
+	- caching system
+	- build distribution
+	- environment
+		- source setup
+		- separating source and generated artifacts
+			- locking the source tree
+		- specialized file system
+		- heterogeneous setup
+		- heterogeneous OSes
+		- distributed build
+			- clustering
+			- third party distribution engines
+	- security
+	- auditing infrastructure
+		- post depend
+	- debugging infrastructure
+		- re-vivifying logs
+	- relationship with environment and third party tools
+	- wizards
+	- front end
+		- options
+			- verbosity
+		- logging
+		- re-entrency
+	- using the build system to understand what you build
+		- visualization
+	- best practices
+		- scm
+		- testing your build system
+		- documenting your build system
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

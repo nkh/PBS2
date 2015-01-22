@@ -1,0 +1,36 @@
+{
+TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME => "Patch tool: unchanged modules don't have to be part of the delta" ,
+
+DESCRIPTION => "Patch tool: unchanged modules don't have to be part of the delta",
+
+LONG_DESCRIPTION => <<"EOD",
+	=> no need to have the  modules in the dependency graph
+	
+EOD
+
+RATIONALE => <<"EOD",
+
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}
+

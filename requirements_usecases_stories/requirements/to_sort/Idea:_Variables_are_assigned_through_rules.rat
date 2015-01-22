@@ -1,0 +1,43 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Idea:_Variables_are_assigned_through_rules',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	AR
+		NAME => the_variable
+		VALUE => 42
+
+	- if multiple variables are set at the same time we have a
+	  configuration that are evaluated only when needed
+
+	- the variable is used as a normal dependency
+
+	AR
+		...
+		Dependencies => [the_value  d1 d2]
+		...
+
+	- variables do things target usualy don\'t
+		- verify priority
+		- keep history
+		- inherit from parent
+		- can be assigned multiple times, targets are build once
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

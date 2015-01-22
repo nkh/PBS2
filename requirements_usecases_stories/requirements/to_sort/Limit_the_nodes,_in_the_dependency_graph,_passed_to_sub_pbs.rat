@@ -1,0 +1,27 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'new_mw_req_found_while_reverse_engineering_pbs1_todo.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Limit_the_nodes,_in_the_dependency_graph,_passed_to_sub_pbs',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- to reduce and check coupling between "modules"
+	- limitation is done by limiting the visibility not reducing the graph
+		- auditing may still need to have access to all node
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

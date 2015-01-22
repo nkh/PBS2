@@ -1,0 +1,80 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Distribution:',
+
+DESCRIPTION => 'Distribution:',
+
+LONG_DESCRIPTION => <<'EOD',
+	dependency can be distributed
+	linking should be distributed
+	
+	Ideas discussed with anders few years ago, the build nodes must have access to the same source  and the same tools.
+	Control over the tools can be done with help of virtualization, thus running PBS in a controled virtual machine.
+	
+	source code synchronization can be done through a networked filesystem or synchronization handled by PBS.
+	
+	The pbs node controling the build is called \\\\\\\'the main node\\\\\\\'. the main node can start remote nodes in multiple ways
+		the main node starts a distributed pbs for each subpbs
+		the main node starts the same build on all the distributed nodes, decision about who does  what is handled on the fly
+		
+	PBS can choose to synchronize  the fs in multiple ways:
+		always keep the whole source tree synchronized on all the distributed nodes
+		synchronize only the parts needed by the distributed node, this can be done from the main node or initiated from the
+		distributed node. this could be achieved when checking the dependency graph. instead for just comparing the current
+		md5 and the expected md5, the checker verifies the current md5 at the main node, if the main node\\\\\\\'s md5 is different,
+		the file is synchronized first then compared with the expected md5.
+		
+		synchronization should use P2P. The main node knows what nodes have been modified since it controles the nodes md5 or
+		has control over the filesystem directly
+		
+		we need real good dependency listing. a dependency checking at the filesystem level might be necessary.
+		
+		Knowing what PBS node build a node and where it is located on the pbs node is a good idea even if synchronization
+		to the local filesystem is done automatically. note that it might be possible to keep the newly build nodes on the
+		pbs node. this would require a system to locate nodes on the build network. This is equivalent to the synchronization
+		done from the main node for source files except it is done from any node for generated nodes.
+		
+	if we can define our build environment properly, distributing builds should not require any work for the pbs part.
+	
+	it would be good if the buld nodes kept multiple builds of systems and to \\\\\\\'locate\\\\\\\' build node with the closest setup. also,
+	the same build node might already have a build setup that is close to the new build, local copy is cheaper than synchronization
+	even if it it is p2p based.
+	
+	distributing a node for build can be done in the following way:
+		given a node, and all it\\\\\\\'s dependencies (including it\\\\\\\'s pbsfile and the pbsused files) and the config used when generating the node,
+		it is possible to pack all these files and send them to a remote node for compilation. some of the dependencies might be fullpath
+		and need fiddling (like temporary chroot or using a vserver session) to work. it would be good to be able to isolate the runs done in the pbs nodes so we
+		don\\\\\\\'t change anything global (like a system header file).  isolating the build is a good thing but in other case, we might want to share
+		the chrooted session if we want to build more than a node (in multiple calls to the pbs node) on the same box
+		
+	small files should not be distributed as the network and distribution overhead makes it less profitable
+	
+	if local cpu is available, we should not distribute
+	
+	-J should be dynamic and set by PBS automatically
+	
+	Current distribution scheme is "first available-first used". We need something more controllable, user controlable
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

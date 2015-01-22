@@ -1,0 +1,38 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['69, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'] ,
+CREATORS => ['ejerrus'],
+
+CATEGORIES => ['Support/EMP'],
+NAME => 'Build and link to customer code',
+
+DESCRIPTION => 'Customer support (CPO) has access to customers code for building and linking.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+Customer support (CPO) has access to customers code for building and linking.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+When solving customer ER's the first approach is often to ask for a retest with prints built turned on in our own modules, if we could do this retest ourselves huge amount of time could be saved.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}
+

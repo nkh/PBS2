@@ -1,0 +1,33 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Cookbook_with_different_Pbsfiles_for_different_languages_and_automation_cases',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- generating a patch
+	- manual step
+	- distribution of result
+	- buying a component through the build system
+	- source vs binary distribution
+	- remote debugging
+	- system analysis
+	- auditing
+	- local configuration override
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

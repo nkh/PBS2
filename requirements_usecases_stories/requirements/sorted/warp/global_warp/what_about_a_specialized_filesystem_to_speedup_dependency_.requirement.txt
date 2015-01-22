@@ -1,0 +1,73 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'what about a specialized filesystem to speedup dependency?',
+
+DESCRIPTION => 'what about a specialized filesystem to speedup dependency?',
+
+LONG_DESCRIPTION => <<'EOD',
+	we "serialize" the dependency tree and let the filesystem do the triggering
+	this allows us to very fast know if a whole subtree has been modified or not
+	Problems to be fixed:
+		How do we serialize?
+			FUSE FAm nullfs overlayfs portalfs
+			
+			each warp has a unique signature, we can keep a list of dependent in a warp signed file
+			each file in a dependency file get a \\\\\\\'special\\\\\\\' file named: warp_sig +  filename (ie X) in the
+				directory where the file is. The fs checks that file (and all other special file with
+				other warp sig for file X). The trace file (the special file) for a given warp signature 
+				contains a list of all the dependent to file X and the location where to write the trace data
+				if file X was to be changed. It could also contain the original md5 of file X.
+				It would make sense to have the trace file to be a perl script that is evaled from the fs,
+				this would be effective if we embed a perl interpreter into the fs, this would free the fs
+				from the logic internals. All that need to be done is eval a file if it exists.
+				
+				If a perl evaluable trace file solution is choosen, this could be done:
+					- check the md5 before doing anything else
+					- write the list of dependent where the original warp file
+						warp3 would evaluate the file to removes the nodes that need rebuild
+					  alternatively we could link/move the signature file to avoid writting alltogether
+					- a background build can be started  
+
+				trace file should fire if the file is removed too
+				
+				? Could we remove the trace file? This would "trigger" a build just once.
+
+		Multiple users, project, configs. Sometimes a single project might have multiple configs
+			=> no problems with these says ALI
+			
+		?How do we detect if a files is fiddled with outside the fs control
+			we can\\\\\\\'t gurantee it  => md5
+			use warp1
+			disable access in normal fs
+			
+	@ since we follow warp signature, we can find the sytem that had the dependencies
+		the sytem needs to be rebuild when one of the dependencies is changed
+		this means that we can start a build when a dependency changes thus having an uptodate
+		system (for any of the builds on the fs)
+		
+		if no auto build is attempted, it is easy to write a tool that finds all the trace file that
+		have been moved to the warp file\\\\\\\'s location thus listing the projects that need rebuild
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

@@ -1,0 +1,38 @@
+
+
+
+#
+#
+# ENADKHE mailed the authors for clarification on October 2008
+#
+#
+
+
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'354, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+'aaupdate/build_2010/build'
+],
+'NAME' => 'Pre and post build approach',
+'DESCRIPTION' => 'The pre and post build approach/implementation in SDE is reused in the new build system.',
+'LONG_DESCRIPTION' => 'The pre and post build approach/implementation in SDE is reused in the new build system
+',
+'RATIONALE' => '',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

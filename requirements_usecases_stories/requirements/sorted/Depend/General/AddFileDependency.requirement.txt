@@ -1,0 +1,40 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'AddFileDependency',
+
+DESCRIPTION => 'AddFileDependency',
+
+LONG_DESCRIPTION => <<'EOD',
+can be replaced by a rule!
+
+AddRule \\\\\\\'\\\\\\\', [\\\'*.*\\\' => $file] ;
+
+IE: Pbsfile dependency can be inserted this way, this makes triggering of nodes, because of pbsfile, use the same mechanism as the rest of the system
+
+child pbsfiles depend on parent pbsfiles, find a way to add that dependency using the "normal" mechanism. 
+
+This is also works with pbs libraries. The pbsfiles and the pbs öudules should be pushed in a specific namespace so we can eliminate or localize them when generating graphs
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

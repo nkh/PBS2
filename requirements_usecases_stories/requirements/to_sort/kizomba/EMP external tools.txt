@@ -1,0 +1,44 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+ABSTRACTION_LEVEL => 'system',
+
+ORIGINS => ['Kizomba project'],
+CREATORS => ['qkolgri'],
+
+CATEGORIES => ['Environment/External tools/EMP'],
+NAME => 'EMP external tools',
+
+DESCRIPTION => 'EMP specific external commands invoke functionality outside the build tool.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Customize the build system deployment at EMP to use specific tools.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 3, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>['External tools'],
+
+SUB_REQUIREMENTS => 
+	[
+	'SDE.FR-32: The system shall be able to build from a ClearCase view',
+	'SDE.DI-1 - SDE.DI-9: Requirements on CME',
+	'Support Electric Commander',
+	'Support Electric Accelerator',
+	'IR 64825 "Incomplete makefiles". "Auto generated source-files..."',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

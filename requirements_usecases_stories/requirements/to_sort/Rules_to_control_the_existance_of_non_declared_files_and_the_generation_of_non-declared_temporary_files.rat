@@ -1,0 +1,44 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Rules_to_control_the_existance_of_non_declared_files_and_the_generation_of_non-declared_temporary_files',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	eg: validation of the build system used to generate software medical equipment
+		? all input files ?
+		? all output files ?
+		? temporary files ?
+
+		extra file named on a build command
+		AR S : Dep(A B C)
+			build S with Dep and D (D can be a file but also a service)
+
+
+	what do we do with generated files that are not part of the dependency  graph?
+		ignore
+		remove?
+		integrated
+
+		in dependency graph but tag it as side effect
+		node not integrate in dependency graph but associate a digest with it
+		...
+
+
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

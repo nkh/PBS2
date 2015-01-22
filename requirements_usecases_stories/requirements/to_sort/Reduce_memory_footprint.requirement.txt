@@ -1,0 +1,39 @@
+{
+TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME => "Reduce memory footprint" ,
+
+DESCRIPTION => "Reduce memory footprint",
+
+LONG_DESCRIPTION => <<"EOD",
+	Smaller nodes.
+	Use a node window instead for having all nodes in memory
+	keep only the current 'branch' od packages i memory
+	keep nodes and rules, etc in a db
+
+EOD
+
+RATIONALE => <<"EOD",
+
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}
+

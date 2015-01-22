@@ -1,0 +1,39 @@
+
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => [],
+CREATORS => ['qkolgri'],
+
+CATEGORIES => [],
+NAME => 'Control failure and warning behavior',
+
+DESCRIPTION => 'Failure and warning behavior can be configured as run-time options.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+The purpose of the build puts different needs on failure and warning behavior. A development build is likely to both be more forgiving not to hinder focus on specific parts of the system and require more analysis of the build.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 4,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+  'Number of allowed failures',
+  'Number of allowed warnings',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

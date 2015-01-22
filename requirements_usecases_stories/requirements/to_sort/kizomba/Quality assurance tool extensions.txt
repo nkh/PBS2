@@ -1,0 +1,30 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'283, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'Quality assurance tool extensions',
+'DESCRIPTION' => 'Quality assurance tools can be incorporated into the build.',
+'LONG_DESCRIPTION' => 'Quality assurance tools can be incorporated into the build.
+
+ENADKHE: make it a real integration not a variant (as done for lint)
+',
+'RATIONALE' => 'Use quality assurance (like find bugs) for Java files. All source files in platform should have some form of quality assurance tool. 
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

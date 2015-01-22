@@ -1,0 +1,38 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+
+'ORIGINS' => [],
+'CREATORS' => [
+'qkolgri'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'Common rules for building',
+
+'DESCRIPTION' => 'Common rules for building the expected system',
+
+'LONG_DESCRIPTION' => '',
+
+'RATIONALE' => 'Supply built-in rules for basic functionality the users expect to find in a build tool.',
+
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' =>
+	[
+	'Assembler compilation and preprocessor',
+	'C file compilation and preprocessor',
+	'C file dependency generator',
+	'IR 59353 "Minimize time for performing syntax checks"',
+	'Build java class',
+	'Build java ini code',
+	'Check blacklisted words in source files: Check blacklisted words in comments in source files',
+	],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

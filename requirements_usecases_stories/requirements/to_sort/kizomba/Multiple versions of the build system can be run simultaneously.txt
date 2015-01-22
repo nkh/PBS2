@@ -1,0 +1,49 @@
+{
+CREATORS=> ['ENADKHE', 'QKOLGRI'],
+
+TYPE => 'requirement',
+ORIGINS => ['Kizomba project'] ,
+UUID => undef ,
+NAME => 'Multiple versions of the build system can be run simultaneously' ,
+
+CATEGORIES => [],
+
+DESCRIPTION => 'The build system has multiple, simulteanously present, versions and uses the properversions for the current build',
+
+LONG_DESCRIPTION => <<"EOD",
+This functionality is needed to handle:
+	- multiple target platforms versions (the target platforms use different System Descriptioon versions)
+	- multiple versions needed in the same build (System Description is a hierarchy of sub system descriptions with heterogeneous versions)
+	- distributed build (Slave build node must match the version needed by the component they build)
+	
+If a System Description file is not understood by the currently invoked version of the build tool, the build tool can determine if an older version is required:
+- If the older version is available, the user is informed that it will be used and it will automatically be invoked.
+- If a newer version is required
+	- the build system will inform the user that a newer (unknown) version must be used. The build tool will then halt its operation.
+	- the build system will check for the availability of support for the new version, update (after informing the user) and continue the build
+
+The build system automatically updates itself to the versions required to handle the System Description.
+
+EOD
+
+RATIONALE => <<"EOD",
+No setup impact and flexible handling of the build system version. Completely support scalable meta-services.
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+IMPLEMENTATION_STATE => 0,
+
+DOCUMENTATION_LINKS =>
+	[
+	],
+
+SUB_REQUIREMENTS => [],
+
+REVIEWED => 0,
+IMPLEMENTATION_PRIORITY => X,
+}

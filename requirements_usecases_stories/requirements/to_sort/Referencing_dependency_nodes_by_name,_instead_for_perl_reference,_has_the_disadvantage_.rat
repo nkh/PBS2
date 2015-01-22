@@ -1,0 +1,29 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Referencing_dependency_nodes_by_name,_instead_for_perl_reference,_has_the_disadvantage_',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	of breaking Data::TreeDumper reference pointing, [H123 -> H17] doesn\'t work!
+	- it is possible to write write a filter that would mark the node as a link
+	- it is difficult to point where in the D::TD dump the linked-node is as 
+		$seen contains perl references not what address they were allocated
+
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

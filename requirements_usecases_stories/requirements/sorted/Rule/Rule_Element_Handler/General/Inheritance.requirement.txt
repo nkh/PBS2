@@ -1,0 +1,33 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Inheritance',
+
+DESCRIPTION => 'Inheritance',
+
+LONG_DESCRIPTION => <<'EOD',
+Rules are not inherited
+Rule element handlers are not inherited
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

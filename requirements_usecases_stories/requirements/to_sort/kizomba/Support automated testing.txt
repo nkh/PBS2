@@ -1,0 +1,42 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+ABSTRACTION_LEVEL => 'system',
+
+ORIGINS => ['360, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'] ,
+CREATORS => ['ejerrus'],
+
+CATEGORIES => ['Support'],
+NAME => 'Support automated testing',
+
+DESCRIPTION => 'The build system supports automated testing',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The build system can be used for automated testing. The test automation is fault tolerant and is able to recover from failures.
+
+The Build System implements a testing framework to be used to automatically test user defined rules.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Code quality would increase if the procedure to write and execute automated tests were facilitated
+
+Full automation may not be fully possible as manual intervention may be required when testing hangs or crashes.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 5, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 3,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

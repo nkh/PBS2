@@ -1,0 +1,44 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'155, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'MoseS build and test process automation',
+'DESCRIPTION' => 'MoseS build and test process automation.',
+'LONG_DESCRIPTION' => 'The build system shall support the task specified below and remedy the specified problems.
+== Actor
+Developer
+== Goal
+Build and regression test the build in MoseS.
+== Trigger
+The developer has made changes to the module and wants to test it.
+== Precondition
+Sources available.
+== Success flow
+1. The user starts the build of a test application.
+2. The user starts the test application. PROBLEM: The test application must be started manually
+3. The user configures MoseS. PROBLEM: The configuration must be made manually.
+4. The user tells MoseS to start simulation. PROBLEM: The configuration must be made manually.
+5. The user tells MoseS to start the test. PROBLEM: The configuration must be made manually.
+6. MoseS generates test logs. PROBLEM: The test logs are voluminous and there is more information than required for the individual developer. Specific information is of interest and should be possible to extract automatically.
+',
+'RATIONALE' => 'For all regression tests preparations and starting the test suites are manual steps. This takes a lot of the developers time when they could use to more productive tasks as Study, Develop, solving ER\'s, Customer Support etc.
+There may be a way to tell MoseS to automate the configuration steps, but often the configuration must be changed which requires manual intervention. External configuration for the current build would therefore be of help in order to automate the process.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

@@ -1,0 +1,33 @@
+{
+TYPE => 'use case',
+ORIGINS => ['Kizomba project'],
+CREATORS => ['qkolgri'],
+
+ABSTRACTION_LEVEL => 'system',
+
+NAME => 'Integration of external customer platform with supplier platform',
+DESCRIPTION => 'Steps, and help provided by the build system, to integrate customer project with the supplier platform.',
+
+ACTORS_INTERESTS =>
+	{
+	'Customer Project Office' => 'Less support needed by customer.',
+	'External customer' => 'Quick and efficient integration allowing for faster time to market.',
+	},
+
+PRECONDITIONS => undef,
+
+RELATED_REQUIREMENTS => undef,
+
+STEPS =>
+	ordered
+	(
+	'Waiting for customer input' => {},
+	),
+	
+SATISFACTION => 3,
+DISSATISFACTION => 5,
+	
+SUB_REQUIREMENTS =>
+	[
+	],
+}

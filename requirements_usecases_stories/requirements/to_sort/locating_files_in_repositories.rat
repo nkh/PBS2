@@ -1,0 +1,28 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'locating_files_in_repositories',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- can display information about the files, repositories and which one matches
+	- display difference between the matched file and other that could have matched in other repositories
+	- locating code can be replaced by user supplied code
+	- explain why file in build directory is taken first even if build directory is not listed in the repositories
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

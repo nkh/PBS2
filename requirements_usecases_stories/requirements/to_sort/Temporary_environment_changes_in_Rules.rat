@@ -1,0 +1,48 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Temporary_environment_changes_in_Rules',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '
+	GLOBAL_ENV => {} ;
+
+	AR
+		NAME => \'\',
+		OTHER_REH => ...,
+		ENV => {xxx => 1, yyy => get_config()}
+
+
+	AR
+		NAME => \'\',
+		SCOPED_ENV =>
+			{
+			ENV => {},
+			OTER_REH => ...
+			},
+
+
+	AR
+		NAME => \'\',
+		DUMP_ENV => {log = 1, ...},
+
+
+	- Is the change done for all the REHs or only when building?
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

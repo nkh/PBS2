@@ -1,0 +1,30 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'keep_the_build_commands_buffer',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- on by default
+	- kept if an error occured
+	- all build buffers are kept in a run specific directory
+	- remote build buffers can be copied locally automatically
+		- default in case of error
+	- build buffer are named so it is easy to know which node it corresponds to
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

@@ -1,0 +1,63 @@
+{
+TYPE => 'use case',
+ORIGINS => ['Kizomba project'],
+CREATORS => ['qkolgri'],
+ABSTRACTION_LEVEL => 'system',
+
+NAME => 'Internal build and delivery',
+DESCRIPTION => 'Build the expected system and deliver within the organization.',
+
+ACTORS_INTERESTS =>
+	{
+	'Developer' => 'Build the developer\'s subsystem.',
+	'System Integration' => 'Build modified software with the Total Code Base.',
+	'Customer Project Office' => 'Build the customized system.',
+	},
+
+PRECONDITIONS => undef,
+
+RELATED_REQUIREMENTS => undef,
+
+STEPS =>
+	ordered
+	(
+	'Modify source and the System Description. Build the expected system.' =>
+		{
+		HANDLED_IN => 
+			{
+			'Developer build' => {},
+			},
+		} ,
+	'Build and merge the expected system with implemented features.' =>
+		{
+		HANDLED_IN => 
+			{
+			'Integration build' => {},
+			},
+		},
+	'Build the expected system and merge to official branches.' =>
+		{
+		HANDLED_IN => 
+			{
+			'Checkpoint build' => {},
+			},
+		},
+	'Package the expected system for developers.' =>
+		{
+		HANDLED_IN => 
+			{
+			'Package artefacts' => {},
+			},
+		},
+	),
+
+
+SATISFACTION => 4,
+DISSATISFACTION => 5,
+
+SUB_REQUIREMENTS =>
+	[
+	'Build system environment',
+	'Verify build system input data',
+	],
+}

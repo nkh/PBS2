@@ -1,0 +1,33 @@
+context: a component build is complex because of
+	- dependency to many configuration variables
+	- many rules involved
+	- complex rules even if they are a few
+
+process handling in a pbsfile:
+	- perl code 
+		- conditionals
+		- access to configuration variables
+	- rule registration
+
+what pbs does:
+	- can display a complexity index for the pbsfile
+		- code complexity
+		- run time complexity
+		- configuration variable usage
+		- rules
+			- amount
+			- complexity
+			- usage
+		- recommend lowering the complexity
+		- check the amount of documentation
+
+		- all above could be run via perl best practices framework
+
+what pbs does not, but you should:
+	- document the perl code in the pbsfile
+	- understand what the process is about, and explain it to the user
+	- inform the user of the complexity, the input and the result of the perl code
+	- inform the user in a way that is simple to follow, not a statistical display
+	- log information about the complex process
+	- insert code in the log to process the logged data so it is presented in a simple to follow way
+

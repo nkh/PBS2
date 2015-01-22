@@ -1,0 +1,35 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'when modifying a very big project, we may just want to override some file and pbsfiles. The part that is not modified',
+
+DESCRIPTION => 'when modifying a very big project, we may just want to override some file and pbsfiles. The part that is not modified',
+
+LONG_DESCRIPTION => <<'EOD',
+	is stilled checked and cache is regenerated for it. adding a --source_directory for the changed elements has an impact 
+	on the whole project. still the whole project has to be verified as we can add and remove files at any time wothout
+	pbs knowledge. with micro warp and watch servers, this could be very fast anyhow. Anythin we can do to speedup thing?
+
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

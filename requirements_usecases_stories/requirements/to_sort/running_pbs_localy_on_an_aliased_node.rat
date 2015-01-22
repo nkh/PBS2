@@ -1,0 +1,30 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'running_pbs_localy_on_an_aliased_node',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	when running from a higher level, a node in a subpbs can be name aliased,
+	if the subpbs is run locally there is no possibility to alias the top node
+		- it is possible to write a very short pbsfile to do the aliasing
+		- templatize node names to allow the pbsfile to describe a generic system
+		where not only the top node can be aliased
+	
+	
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

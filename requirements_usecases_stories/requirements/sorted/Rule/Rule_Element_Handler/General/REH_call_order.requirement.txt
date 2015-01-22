@@ -1,0 +1,34 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'REH call order',
+
+DESCRIPTION => 'REH call order',
+
+LONG_DESCRIPTION => <<'EOD',
+Condition elements must be run before other elements as they might stop the rule from further processing
+
+the fact that a rule is stopped in its run should be kept and displayed (on demand) to help debug the system
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

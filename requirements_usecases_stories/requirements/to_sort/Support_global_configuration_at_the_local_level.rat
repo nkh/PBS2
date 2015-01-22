@@ -1,0 +1,44 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Support_global_configuration_at_the_local_level',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- often a module configuration depends on parent module at higher levels but
+		this has the disadvantage of forcing the build to verify the whole system
+		when the developers only want to work at the current level
+			- specific feature with a complex configuration setup done in upper level
+				- development
+				- debugging
+
+
+	
+	- configuration can be saved at all level of pbs
+		- possibility to limit the configuration saving to specific pbs runs
+	- configuration file  name can be specified
+		- whole name
+		- name prefix
+		- for specific module
+	- save the configuration file in the output directory
+	- different runs can give different configuration
+		- the configuration file name is unique and previous configuration is kept
+		- the configuration contains information about who/when/where it was created
+			- extra information can be added by the user
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

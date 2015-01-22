@@ -1,0 +1,32 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'REH_META_RULE',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- meta rules can let the other rules run and take over after the depend step
+
+	AR C2O ...
+	AR S2O ...
+
+	AR meta  REH_META_RULE => \\&filter
+		filter matches after the other rules and can manipulate their result before the 
+		dependencies are handled by pbs
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

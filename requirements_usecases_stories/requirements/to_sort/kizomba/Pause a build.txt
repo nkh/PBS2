@@ -1,0 +1,26 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'51, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'Pause a build',
+'DESCRIPTION' => 'It should be possible to pause a build. A paused build can be resumed upon request.',
+'LONG_DESCRIPTION' => 'It should be possible to pause a build. A paused build can be resumed upon request.
+If a build with top priority is started in parallel, it must get all the available CPU time',
+'RATIONALE' => 'Builds can take a lot of resources, and can slow down other builds.',
+'FIT_CRITERIA' => '',
+'SATISFACTION' => 3,
+'DISSATISFACTION' => 3,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

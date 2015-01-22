@@ -1,0 +1,39 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Build buffer',
+
+DESCRIPTION => 'keep build buffers in the output directory',
+
+LONG_DESCRIPTION => <<'EOD',
+build buffer are kept in a PBS_BUILD_BUFFERS directory an named after the node\\\\\\\'s md5.
+
+this makes it very difficult to find the buffer after the original build (which displays the node\\\\\\\'s md5)
+
+the build buffers should be distributed in the build directory as the dependency files are.
+
+if multiple build buffers are generated, they should override each other except if a command line switch
+is given to keep the output in different buffers. the switch should define a string to append to the build buffers name.
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

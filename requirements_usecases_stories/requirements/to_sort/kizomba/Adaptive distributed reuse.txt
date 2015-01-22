@@ -1,0 +1,32 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'300, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'Adaptive distributed reuse',
+'DESCRIPTION' => 'To optimize resource usage for builds that are started independently of each other.',
+'LONG_DESCRIPTION' => 'To optimize resource usage for builds that are started independently of each other, each build can synchronize with other builds to determine:
+1. What parts are already built. If another part is built, it can be reused.
+2. What parts are currently being built. If another build is creating the same output, the build waits for the result to be ready
+3. What parts are going to be built, in which case the part is built once and reused by others (handled on graph node level or on dependency graph level)
+',
+'RATIONALE' => 'The current implementation of the build system does not support parallel job execution (for instance parallel compilation of a single target-variant) combination). This is a huge drawback and limiting factor in compile speed as modern PCs utilize multi-core CPUs or even multiple CPUs.
+
+The user shall be able to decide how many jobs to be run in parallel. The build system or its front end shall not be locked when a build has been started.',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

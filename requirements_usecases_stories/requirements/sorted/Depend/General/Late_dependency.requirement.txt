@@ -1,0 +1,32 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Late dependency',
+
+DESCRIPTION => 'Late dependency',
+
+LONG_DESCRIPTION => <<'EOD',
+  * DONE. Distributed building definitely needs the possibility to add a dependency without knowing how to build it. The building being defined somewhere else and eventually found automatically just in time (JIT)
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

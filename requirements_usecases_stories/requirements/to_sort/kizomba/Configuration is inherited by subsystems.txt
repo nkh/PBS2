@@ -1,0 +1,41 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => [] ,
+CREATORS => ['qkolgri'],
+
+CATEGORIES => [],
+NAME => 'Configuration is inherited by subsystems',
+
+DESCRIPTION => 'Configuration is inherited by subsystems.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Higher level configurations are used as common, or default, definitions for lower levels.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+Set a configuration in a parent system only. The configuration is available in the sub-system.
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 3, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 4,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'A subsystem can override a parent configuration',
+	'Define what configuration should be inherited by sub-systems',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

@@ -1,0 +1,4 @@
+light weight internet protocols
+	some sites have very bad connections < 1 MB/mn
+		use only lightweight protocols and avaoid communication altogether
+		late delivery can fix some problems for them

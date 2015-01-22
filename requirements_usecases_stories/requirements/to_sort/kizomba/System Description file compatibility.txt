@@ -1,0 +1,48 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+ORIGINS => ['136, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'],
+CREATORS => ['ejerrus'],
+
+CATEGORIES => [],
+NAME => 'System Description file compatibility',
+
+DESCRIPTION => 'New released versions of the build tool are not necessarily capable of interpreting older System Description files.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+New released versions of the build tool (Kizomba) are not necessarily capable of interpreting older System Description files (another version of Kizomba). Thus, each System Description file depends on specific versions of the build engine.
+
+This is not a compatibility layer between Kizomba and other build tool System Descriptions.
+
+Each version of the build engine can (by itself) determine, if the System Description file is understood based on the contents in the System Description file.
+
+Design note:
+- No build tool version number is explicitly stated in the System Description file.
+- System Description version and build tool version are different entities.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Backward compatibility is architecturally very contra-productive. Re-factoring, new design, etcetera, can thus continuously be allowed, without obstructing the end user or the customer. 
+
+Backward compatibility can be simulated and it is possible to determine the common version of the build tool required by different sites to build different parts of a product.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+a system description with multiple format version builds.
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'Multiple versions of the build system can be run simultaneously',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

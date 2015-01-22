@@ -1,0 +1,61 @@
+{
+TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME => "output filters" ,
+
+DESCRIPTION => "output filters",
+
+LONG_DESCRIPTION => <<"EOD",
+	It is possible to define output filter per node type or build command
+	
+	Use case : output from tool is parsable by the IDE and allows opening of 
+		erroneous files in the IDE
+	
+	- multiple filters can be chained
+	- the filterng chain can be dumped for debugging purpose
+	- the effect of the filter can be visualized
+		eg: keep unfiltered output
+	- filter is forced into strict mode if it is written in perl
+	- no BEGIN or other exotic constructs for Perl filters
+	- filters can be written as an external tool
+	- filtering can done 
+		- after the 'build' command is run
+		- instead for the build command (proxy)
+	- nodes with multiple 'build' commands are handled 
+	- 'buil node information' mode shows if a 'build command' is filtered
+		 eg: 'F' should be added to matching rule: #0[BO] 'o_cs_meta'
+	-distribute the most common filters with the build system
+	- creation of the filter should be associated with a tool module, the filter
+		should be distributed with it
+		
+	- (eclipse integration?) filters can be globaly disabled to get unfiltered input
+	
+
+	
+	
+EOD
+
+RATIONALE => <<"EOD",
+
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}
+

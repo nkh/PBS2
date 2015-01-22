@@ -1,0 +1,33 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'134, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'Specification of required command version',
+'DESCRIPTION' => 'The choice and version of external commands and parameters to the external commands that are used in a build can be defined on a source file level.',
+'LONG_DESCRIPTION' => 'The choice and version of external commands and parameters to the external commands that are used in a build can be defined on a source file level.
+The default command version to use for a certain source file extension must be specified. The specified default command version is sufficient for choosing compiler. However, the build system allows specification of which files that shall be processed with a certain command version.
+If the default command version is overridden (see requirements on overriding), a warning shall be issued to the user.
+When the default command version is used for processing a file (i.e., no specification is made of which compiler version to use for a specific file), a warning shall be issued to the user. This warning shall only be issued once for each build run and source file extension (i.e., not repeatedly for each source file of a specific extension).
+',
+'RATIONALE' => 'Different version of a compilers may be required to build on target. For example, one version of an IDL compiler may be used for a certain set of IDL files and another version may be used for another set of IDL files. Furthermore, different compilers versions may be used for different target environments.
+Another example is XML files, which may have very different purposes, but often have the same extension.
+Today, SDE only allows one compiler for each extension (in the [MakeActions] section. This is insufficient.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

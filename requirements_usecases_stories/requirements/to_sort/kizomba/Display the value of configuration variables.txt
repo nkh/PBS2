@@ -1,0 +1,42 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['306, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'] ,
+CREATORS => ['ejerrus'],
+
+CATEGORIES => [],
+NAME => 'Display the value of configuration variables',
+
+DESCRIPTION => 'The system can display the value that variables are assigned.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The system can display the value that variables are assigned. The list can be filtered on
+- variables undefined (NB: this is a value)
+- variables set to a specified value
+- module level
+- product level
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Supports the developer to correctly set configuration variables.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+set a value, the value displayed should match
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

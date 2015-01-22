@@ -1,0 +1,56 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Additive builders:',
+
+DESCRIPTION => 'Additive builders:',
+
+LONG_DESCRIPTION => <<'EOD',
+	we sometimes build nodes with multiple commands
+	
+	AddRule  X => a, b, c
+		BUILDER =>
+			[
+			builder xxx a, b
+			builder xxy, c
+			builder xxz
+			] ;
+		
+	One of the problems we have is that DEPENDENCY-FILES contains all the dependencies but we need
+	specific dependencies for each builder. One solution is named dependencies. the other is to allow the
+	builder to be defined in multiple rules, IE:
+	
+	AddRule  X => a, b
+		ADDITIVE_BUILDER => builder xxx a, b
+	
+	AddRule  X => c
+		ADDITIVE_BUILDER => builder xxy, c
+	
+	AddRule  X => 
+		ADDITIVE_BUILDER => builder xxz
+	
+	ADDITIVE_BUILDER and BUILDER are not compatible
+	
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

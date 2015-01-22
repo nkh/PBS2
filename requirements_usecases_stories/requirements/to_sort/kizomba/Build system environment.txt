@@ -1,0 +1,50 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ABSTRACTION_LEVEL' => 'system',
+'ORIGINS' => [
+'251, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+'Environment',
+],
+'NAME' => 'Build system environment',
+'DESCRIPTION' => 'The build tool shall have the interfaces as shown in the context diagram.',
+'LONG_DESCRIPTION' => 'The build tool shall have the interfaces as shown in the context diagram
+http://cdmweb.ericsson.se/WEBLINK/ViewDocs?DocumentName=251%2F10565-FCP1038434&Latest=true
+
+Interfaced system include:
+	- Configuration management systems
+	- IDE, particularly Eclipse
+	- other process automation systems
+	- Acceleration technology systems
+	- external tool and services (e.g., compiler, linker, document generators, mail service, ...)
+	
+',
+'RATIONALE' => 'A common understanding of what to be built is extremely useful. Making and updating the diagram reveals differences in the understanding of what the system to be produced really comprises.
+- The context diagram gives an over-view of the interfaces and servers as a high-level checklist of what to develop.
+- The ordering side can readily understand the diagram, spot missing interfaces and discuss what to be produced and what to leave out.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' =>
+	[
+	'Use a controlled build environment for each build',
+	'External tools',
+	'CM integration',
+	'Distribute builds',
+	'Types of build environment usage',
+	'Build system environment tests',
+	'Persistent configurations of build environment',
+	],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

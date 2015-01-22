@@ -1,0 +1,41 @@
+
+{
+UUID => undef ,
+TYPE => 'requirement',
+ORIGINS => [] ,
+CREATORS => ['qkolgri'],
+
+CATEGORIES => ['Build tool/Output/Expected system'],
+NAME => 'Generate virtual output of the expected system',
+
+DESCRIPTION => 'The build system generates virtual output of the expected system.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The build system generates virtual output based on the theoretical model of the expected system. This output may be completely invisible to the user, indirect or informative.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+A build system is expected to output different kinds of output:
+- physical (computer file) artifacts.
+- information about the system.
+- actions where the result is irrelevant or not available.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS =>
+	[
+	'A virtual node has no physical representation as a computer file',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

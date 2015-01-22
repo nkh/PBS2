@@ -1,0 +1,40 @@
+{
+TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME => "External events could trigger pre-emptive actions from pbs" ,
+
+DESCRIPTION => "External events could trigger pre-emptive actions from pbs",
+
+LONG_DESCRIPTION => <<"EOD",
+	new boxes => automatically extend the swarm and synchronize
+	new project for a team => prepare builds for developers and fill their local caches
+	new checkin
+	new config => update configuration graphs
+	new targets nodes => cache dependency graphs
+	
+EOD
+
+RATIONALE => <<"EOD",
+
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}
+

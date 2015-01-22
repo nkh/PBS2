@@ -1,0 +1,50 @@
+{
+TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME => "Install a la java" ,
+
+DESCRIPTION => "Install a la java",
+
+LONG_DESCRIPTION => <<"EOD",
+	I Java 7 kommer med stor sannolikhet två förslag på sätt att hantera dependencies och moduler;
+	
+	JSR 277: Java Module System [1]
+	JSR 294: Improved Modularity Support in the Java Programming Language [2]
+	
+	En presentation av JSR 277 och 294 kan ses på [3]. Presentatörernas engelska lämnar lite i övrigt att önska. "Advanced Topics in Programming Languages Series" [4] har för övrigt en del mycket sevärda talks om massa andra saker också.
+	
+	En presentation av JSR 294 med syntax-exempel kan hittas på [5]. All is not well in java-land dock, för JSR 277 och 294 hamnar lite i konflikt med JSR 291, OSGi (vilket i sig kan vara värt att titta på, då det löser i princip samma saker), vilket man kan läsa lite om i [6] och [7].
+	
+	http://jcp.org/en/jsr/detail?id=294
+	http://jcp.org/en/jsr/detail?id=277
+	http://video.google.com/videoplay?docid=-8224544168880829029
+	http://video.google.com/videosearch?q=%22Advanced+Topics+in+Programming+Languages+Series%22
+	http://developers.sun.com/learning/javaoneonline/2007/pdf/TS-2401.pdf
+	http://www.osgi.org/blog/2007/11/jsr-294-superpackages.html
+	http://www.infoq.com/news/2006/11/jsr77_jsr294_qa
+EOD
+
+RATIONALE => <<"EOD",
+
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}
+

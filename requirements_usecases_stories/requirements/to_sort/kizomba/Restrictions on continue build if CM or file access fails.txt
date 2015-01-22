@@ -1,0 +1,41 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['319, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'] ,
+CREATORS => ['ejerrus'],
+
+CATEGORIES => [],
+NAME => 'Restrictions on continue build if CM or file access fails',
+
+DESCRIPTION => 'If file access to the targets to build is unavailable, the build will fail after a number of retries.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+If file access to the targets to build is unavailable, the build may fail to force investigation or correction.
+A number of retries should be attempted over a delay interval before the build fails.
+build2010 id 319 - Build failure when views cannot be created.
+Requirement if very similar to - Restrictions on continue build if network access fails
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+The build cannot continue if access to the files is unavailable.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+Introduce file access errors to the sources or files to build, i.e If ClearCase then disable local service.
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 3, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 3,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

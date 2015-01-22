@@ -1,0 +1,7 @@
+user shell
+	It is possible to query the system for information about its contents:
+	- during the build
+	- after a build is done
+	- when an error occures
+	
+	The information displayed shall be complete (dependencies, rules, ...)

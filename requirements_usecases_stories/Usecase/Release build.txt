@@ -1,0 +1,62 @@
+{
+TYPE => 'use case',
+ORIGINS => ['Use scenario: Release build, 1050-FCP 105 9167, Build Service Use Case Scenarios, PA2'],
+CREATORS => ['qkolgri'],
+
+NAME => 'Release build',
+DESCRIPTION => 'Build the expected system as an official build.',
+
+ACTORS_INTERESTS =>
+	{
+	'System Integration' => 'Build software together with the Total Code Base.',
+	'Customer Project Office' => 'Build software on customization branches together with the Total Code Base.'
+	},
+
+PRECONDITIONS =>
+	[
+	'Sources are available as labeled entities on appropriate branches (R-State or Mod).',
+	],
+
+RELATED_REQUIREMENTS => undef,
+
+STEPS =>
+	ordered
+	(
+	'Do an initial official build.' =>
+		ordered
+		(
+		'Remove the build artifacts' => {},
+		'Official build' =>
+			{
+			HANDLED_IN => 
+				{
+				'Official build' => {},
+				},
+			EXCEPTIONS =>
+				{
+				'The build failed' =>
+					ordered
+					(
+					'Automatic build retry' => 
+						{
+						HANDLED_IN => 'Automatic build retry', 
+						},
+						
+					'Manually analyze the build failure' =>
+						{
+						EXPECTED_RESULT =>
+							{
+							'Build failed due to erroneous sources - erroneous integration process.' => {},
+							'Build failed due to the build system or the build environment.' => {},
+							},
+						},
+					),
+				},
+			},
+		),
+	), 
+
+SUB_REQUIREMENTS =>
+	[
+	],
+}

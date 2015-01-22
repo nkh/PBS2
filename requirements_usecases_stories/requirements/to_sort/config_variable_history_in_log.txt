@@ -1,0 +1,33 @@
+{
+TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME =>  "configuration history in log" ,
+
+DESCRIPTION => "",
+
+LONG_DESCRIPTION => <<"EOD",
+EOD
+
+RATIONALE => <<"EOD",
+configuration changes are an important component in build problems
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => nkh,
+REVIEWED => 0,
+}

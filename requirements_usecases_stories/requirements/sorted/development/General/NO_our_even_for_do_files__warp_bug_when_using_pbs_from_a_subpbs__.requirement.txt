@@ -1,0 +1,31 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'NO our even for do files (warp bug when using pbs from a subpbs!)',
+
+DESCRIPTION => 'NO our even for do files (warp bug when using pbs from a subpbs!)',
+
+LONG_DESCRIPTION => <<'EOD',
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

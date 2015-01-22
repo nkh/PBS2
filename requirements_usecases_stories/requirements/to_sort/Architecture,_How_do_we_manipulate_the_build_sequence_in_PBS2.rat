@@ -1,0 +1,30 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Architecture,_How_do_we_manipulate_the_build_sequence_in_PBS2',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- eg: build sequence miner, which compiled files simultaneously with armcc
+	- if the pbs steps where to be nodes, we could apply rules to them
+		- the build sequence can definitely be a node
+		- how do we apply rules after the dependency step
+			- different types of rules
+				- depend, check, build, ...
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

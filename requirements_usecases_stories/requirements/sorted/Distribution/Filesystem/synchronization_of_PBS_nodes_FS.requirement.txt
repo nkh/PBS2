@@ -1,0 +1,46 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'synchronization of PBS nodes FS',
+
+DESCRIPTION => 'synchronization of PBS nodes FS',
+
+LONG_DESCRIPTION => <<'EOD',
+  * There are many FS synch possibilities
+    * all the PBS node are synchronized
+      * disadvantage: the time needed for the first synchronization
+      * the Disk size (100 10^6 lines on all boxes)
+         * the first synch can be done physically from HD to HD if necessary
+         * we need a synch that doesn\\\\\\\'t use a file as its base unit but a chunk (rsynch like)
+    * some nodes are specialy setup to build a subsystem
+      * disadvantage: those wouldn\\\\\\\'t be active if something else is build
+
+    * Only synchronize the part needed for next build
+      * the synchronization //engine// needs to know what is going to be build
+        * through the  use a master slaves distribution
+        * another bright idea to be inserted here!
+      * no single node will ever be fully synchronized
+         * we need to separate the **source** from the synched source needed for the current build
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

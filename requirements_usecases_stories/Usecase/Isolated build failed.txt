@@ -1,0 +1,45 @@
+{
+TYPE => 'use case',
+ORIGINS => ['Use scenario: ISO-build, 1050-FCP 105 9167, Build Service Use Case Scenarios, PA2'],
+CREATORS => ['qkolgri'],
+
+NAME => 'Isolated build failed',
+DESCRIPTION => 'Take manual actions when an isolated build fails.',
+
+ACTORS_INTERESTS =>
+	{
+	'System Integration' => 'Take actions to be able to continue with the isolated build.'
+	},
+
+PRECONDITIONS =>
+	[
+	'An isolated build failed due to erroneous sources.',
+	],
+
+RELATED_REQUIREMENTS => undef,
+
+STEPS =>
+	ordered
+	(
+	'Exclude one or more incident reports - use another ISO label.' => {},
+	'Submit a new initial official build.' =>
+		ordered
+		(
+		'Remove the build artifacts' => {},
+		'Official build' =>
+			{
+			HANDLED_IN => 
+				{
+				'Official build' => {},
+				},
+			},
+		),
+	),
+
+SATISFACTION => 3,
+DISSATISFACTION => 5,
+
+SUB_REQUIREMENTS =>
+	[
+	],
+}

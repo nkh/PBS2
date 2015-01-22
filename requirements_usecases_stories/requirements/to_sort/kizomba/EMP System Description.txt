@@ -1,0 +1,55 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => [] ,
+CREATORS => ['ENADKHE'],
+
+CATEGORIES => ['Interface/Input/Expected System Description/EMP'],
+NAME => 'EMP System Description',
+
+DESCRIPTION => '',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The terminology used in the System Description files corresponds to the terminology EMP uses to describe a product and its sources
+
+e.g.:
+
+AddVariant
+	HELP_MESSAGE => 
+	CONFIGURATION => []
+	IS_CORE => !
+	...
+	
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 5, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'IR 26401 "SDE Official Build does not keep all Win32 object files for some variants"',
+	'IR 56854 "To be allowed to prioritize which variants that shall be built first"',
+	'IR 60528 "Ignore conditionals within Variants/Targets"',
+	'IR 85195, 85742 "Shall a reference to a product include one or all variants?"',
+	'IR 122128 "Create working sets from variant configuration."',
+	'IR 150309 "SDE build scripts questions"',
+	'SDE.FR-14 The system shall be able to build a specific variant for a specific target',
+	'SDE.FR-102 "It shall be possible to use a section in the 1551 for specifying Core variant-targets combinations"',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

@@ -1,0 +1,27 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'315, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'Delays in build flag availability',
+'DESCRIPTION' => 'It takes too long time to get build flags into the product descriptions.',
+'LONG_DESCRIPTION' => 'It takes too long time to get build flags into the product descriptions.
+',
+'RATIONALE' => 'OPA says that a certain set of flags shall be available. Developers cannot change the product descriptions - it is done by SI.
+',
+'FIT_CRITERIA' => '',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

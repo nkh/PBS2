@@ -1,0 +1,32 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Allow_FORCE_TRIGGER_for_virtual_nodes_only,_non_virtual_nodes_can_be_physically_removed',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	
+	- it is difficult to remove nodes that are on remote repositories
+	- we not want to remove the node from the remote repository as it used by other builds
+	
+	
+	- REH_FORCE_TRIGGER could be used in a rule that is only used by rules to trigger
+		- injection of FORCE_TRIGGER_RULE ala desc extra
+
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

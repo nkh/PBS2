@@ -1,0 +1,21 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => ['IR 155737, 255 character limit in Official Build Target ZIP-file location'],
+'CREATORS' => ['enadkhe'],
+'CATEGORIES' => [],
+'NAME' => 'Support path longer than 256 characters',
+'DESCRIPTION' => '',
+'LONG_DESCRIPTION' => '',
+'RATIONALE' => 'not all OSes support longer path or provide utilities that
+support longer path ',
+'FIT_CRITERIA' => '',
+'SATISFACTION' => 'undef',
+'DISSATISFACTION' => 'undef',
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef,
+};

@@ -1,0 +1,32 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'merge_the_notion_of_log_file_and_warp_file',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- it should be possible to recreate a build from the log
+		- keep the nodes somewhere
+			- backup files
+			- use git repository
+			-ndling of */* ...
+		- the build sequence can be re-run in the same order (on the same machines if possible)
+			- and it can be stepped through and stopped with extra breakpoints
+			- this means that we have to "inject" a build sequence
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

@@ -1,0 +1,33 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'AddXXXDependency',
+
+DESCRIPTION => 'AddXXXDependency',
+
+LONG_DESCRIPTION => <<'EOD',
+Also replace the other AddXXXDependency functions with a single function that takes a sub ref and arguments. The construct should be serialisable (eliminate the TODO we\\\\\\\'ve had in 2 years now)
+
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

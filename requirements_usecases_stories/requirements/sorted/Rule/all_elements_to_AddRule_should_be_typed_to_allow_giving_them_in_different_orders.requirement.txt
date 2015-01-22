@@ -1,0 +1,33 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'all elements to AddRule should be typed to allow giving them in different orders',
+
+DESCRIPTION => 'all elements to AddRule should be typed to allow giving them in different orders',
+
+LONG_DESCRIPTION => <<'EOD',
+	use named arguments for all subs. And rules ?
+
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

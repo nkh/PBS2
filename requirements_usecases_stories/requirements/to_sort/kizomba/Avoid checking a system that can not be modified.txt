@@ -1,0 +1,42 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+
+'ORIGINS' => ['IR 131534, SDE.FR-76 - SDE.FR-82, SDE.FR-83, SDE.FR-86 - SDE.FR-87'],
+'CREATORS' => ['ENADKHE'],
+
+'CATEGORIES' => [],
+'NAME' => 'Avoid checking a system that can not be modified',
+
+'DESCRIPTION' => 'Avoid checking a system that can not be modified',
+
+'LONG_DESCRIPTION' => <<EOT,
+When part of the system are immutable, the build system doesn't need to check them. The build system flags them as up-to-date without checking them.
+
+Two possible handling:
+	No digest generated for immutable elements
+	digests generated for immutable elements
+	
+In case of immutable elements change, a digest would allow to verify, post build the error
+
+Use platform specific mechanisms to speed up checking (watches)
+
+EOT
+
+'RATIONALE' => 'There is no need to verify an immutable element',
+
+'FIT_CRITERIA' => 'set few element types to immutable and verify that the system does not check them',
+
+'SATISFACTION' => 5,
+'DISSATISFACTION' => 2,
+
+'DOCUMENTATION_LINKS' => [],
+
+'RELATED_REQUIREMENTS' => [],
+
+'SUB_REQUIREMENTS' => [],
+
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

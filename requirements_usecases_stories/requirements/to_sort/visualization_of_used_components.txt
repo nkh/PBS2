@@ -1,0 +1,11 @@
+The build system allows to add, modify, remove plugins, rules, debugging hooks. We need
+	a system to log and visualize all the user modifications
+	 
+	eg: plugins
+
+
+	eg: rules
+		it is possible to display what rules are used and a diff between the parent rules 
+		and the current rules. a diff between rules used for the same componenet in different variants is also wished for
+		
+	eg debug hooks

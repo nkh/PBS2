@@ -1,0 +1,62 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ABSTRACTION_LEVEL' => 'system', # 'architecture', 'system', 'module', 'none'
+'ORIGINS' => [],
+
+'CREATORS' => ['nadim'],
+
+'CATEGORIES' => [ ],
+NAME => 'Controll_end_user_defined_pbsfiles',
+
+'ACTORS' => [ ],
+'DESCRIPTION' => '',
+
+'LONG_DESCRIPTION' => <<'EOD',
+
+
+non end user pbsfiles are in a separate directory
+	- possibly not in a directory but served on demand
+	- non user pbsfiles in a read only directory
+
+when the end user (not the build system maintainer, modifies a pbsfile
+	- we know it is not the maintainer's pbsfile
+	- we can warn and keep statistic 
+	- we can let the maintainer know
+	- allow the ad hoc, non sanctionned solution for a certain time only
+	- we can compute pbsfile complexity metrics
+		- static
+			- code complexity
+			- new API
+			- usage of standard API
+			- new rules
+			- configuration usage and complexity
+		- dynamic
+			- rules matching
+			- size of generqted dependency grqph
+			- subpbs calls
+	
+EOD
+
+'RATIONALE' => 'Very important, please fill',
+'FIT_CRITERIA' => '',
+
+'SATISFACTION' => 'undef', # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+'DISSATISFACTION' => 'undef', # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+'DOCUMENTATION_LINKS' => 
+	[
+	],
+
+'RELATED_REQUIREMENTS' => 
+	[
+	],
+
+'SUB_REQUIREMENTS' => 
+	[
+	],
+
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

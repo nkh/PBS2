@@ -1,0 +1,30 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'276, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'Verify build system configuration variables',
+'DESCRIPTION' => 'Make rules can be generated based on configuration variables.',
+'LONG_DESCRIPTION' => 'Make rules can be generated based on:
+- files
+- build variables
+- [___]
+',
+'RATIONALE' => 'Today, the make rules are only dependent on files.
+',
+'FIT_CRITERIA' => '',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

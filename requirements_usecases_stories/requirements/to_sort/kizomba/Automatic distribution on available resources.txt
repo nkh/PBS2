@@ -1,0 +1,43 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['IR 61142 - Increase maximum number of simultaneous jobs on a build server'],
+CREATORS => ['qkolgri'],
+
+CATEGORIES => [],
+NAME => 'Automatic distribution on available resources',
+
+DESCRIPTION => 'The Build System shall be able to automatically distribute builds on available resources.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+By letting the build system automatically distribute build tasks, an efficient use of all available resources can be achieved which will speed up the system build. E.g. use computer's idle time.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+Allow at least two computers to be available for distribution. Start a build and observe:
+- processes running on the two computers.
+- check in the log that more than one computer have participated in the build.
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 4,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'<SDE.FR-23> It is possible to configure multiple computers that execute a coordinated build',
+	'<SDE.FR-25> Builds that cannot be executed immediately are queued'
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

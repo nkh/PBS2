@@ -1,0 +1,54 @@
+{
+TYPE => 'use case',
+ORIGINS => ['Kizomba project'],
+CREATORS => ['qkolgri'],
+
+NAME => 'Build the expected system',
+DESCRIPTION => 'Create needed artifacts based on a system description.',
+
+ACTORS_INTERESTS =>
+	{
+	'Build initiator' => 'Create needed artifacts.',
+	},
+
+PRECONDITIONS =>
+	[
+	'The scope of the expected system is defined and the components to build are chosen',
+	],
+
+RELATED_REQUIREMENTS => undef,
+
+STEPS =>
+	ordered
+	(
+	'Start build' =>
+		ordered
+		(
+		Comment => 'One of the following',
+		
+		HANDLED_IN => 
+			{
+			'Private build' => {},
+			'Official build' => {},
+			},
+		),
+		
+	'Optionally set build priority' => 
+		{
+		HANDLED_IN => 
+			{
+			'Set build priority' => {},
+			},
+		},
+		
+	'Update build system element usage database' => {},
+	'Update build system results database' => {},
+	),
+	
+SATISFACTION => 3,
+DISSATISFACTION => 5,
+	
+SUB_REQUIREMENTS =>
+	[
+	],
+}

@@ -1,0 +1,32 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+
+'ORIGINS' => [],
+'CREATORS' => [
+'qkolgri'
+],
+'CATEGORIES' => ['Build system roll-out/EMP'
+],
+'NAME' => 'EMP rules for roll-out',
+
+'DESCRIPTION' => 'EMP rules for roll-out of the build system.',
+
+'LONG_DESCRIPTION' => '',
+
+'RATIONALE' => '',
+
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' =>
+	[
+	'Set-up test of the build system',
+	],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

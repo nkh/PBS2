@@ -1,0 +1,27 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => ['IR 147271 - Inefficient Scheduling Algorithm in Build Cluster Environment'],
+'CREATORS' => [],
+'CATEGORIES' => ['Build tool/Plug-ins',],
+
+'NAME' => 'Plug-in for build scheduling',
+
+'DESCRIPTION' => 'The build scheduling algorithms can be changed by the use of one or several plug-ins.',
+
+'LONG_DESCRIPTION' => 'The user can supply their own scheduling plug-ins, which are services that can schedule builds within a controlled environment.',
+
+'RATIONALE' => 'The most efficient scheduling may well be one that is adapted to the user\'s specific environment and conditions.',
+
+'FIT_CRITERIA' => '',
+'SATISFACTION' => 4,
+'DISSATISFACTION' => 2,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+
+'SUB_REQUIREMENTS' => [],
+
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

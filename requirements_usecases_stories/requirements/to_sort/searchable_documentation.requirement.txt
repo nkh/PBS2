@@ -1,0 +1,42 @@
+{
+TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME => "searchable documentation" ,
+
+DESCRIPTION => "searchable documentation",
+
+LONG_DESCRIPTION => <<"EOD",
+	all documentation must be searchable from a command line 
+	or from the build system directly (or any UI on top of the build system)
+	
+	All documentation include:
+		FAQ,
+		rules
+		pbsfile
+		...
+EOD
+
+RATIONALE => <<"EOD",
+
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}
+

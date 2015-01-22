@@ -1,0 +1,33 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'pbsfile cache',
+
+DESCRIPTION => 'pbsfile cache',
+
+LONG_DESCRIPTION => <<'EOD',
+  if nothing changes use subpbs graph directly
+   check if linked nodes exist in the graph (can come later)
+   
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

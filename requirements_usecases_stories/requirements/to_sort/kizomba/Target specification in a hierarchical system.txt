@@ -1,0 +1,21 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => ['kizomba project'],
+'CREATORS' => ['enadkhe'],
+'CATEGORIES' => [],
+'NAME' => 'Target specification in a hierarchical system',
+'DESCRIPTION' => 'The way a node, to build, is specified in a hierarchical build',
+'LONG_DESCRIPTION' => '',
+'RATIONALE' => 'the user may choose to build only a sub set of an expected
+system',
+'FIT_CRITERIA' => '',
+'SATISFACTION' => 5,
+'DISSATISFACTION' => 4,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

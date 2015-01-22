@@ -1,0 +1,43 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Copy rule element handler',
+
+DESCRIPTION => 'Copy rule element handler',
+
+LONG_DESCRIPTION => <<'EOD',
+The copy rule element handler copies build result [DEF] to a specified destination. The handler provides the following:
+- Copy build result to a destination:
+	- Parameter: Destination
+	- Parameter: Use source folder hierarchy on destination, on/off
+	- Parameter: username
+	  Optional depending on Destination parameter
+	- Parameter: password
+	  Optional depending on Destination parameter
+- Compress before copying
+	- Parameter: on/off specifies if the build result is compressed or not
+	- Parameter: File name of the resulting compressed file
+EOD
+
+RATIONALE => <<'EOD',
+Copying is made so often so that a standardized way to copy files.
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [
+          'CONS & SCONS has it'
+        ],
+
+REVIEWED => 1,
+
+}

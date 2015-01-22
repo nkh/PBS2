@@ -1,0 +1,37 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'how can the following be optimized?',
+
+DESCRIPTION => 'how can the following be optimized?',
+
+LONG_DESCRIPTION => <<'EOD',
+	a => b; b => c; c => d; d => e;
+	\\\\\\\'pbs a\\\\\\\' would run 20 rules while the minimum is 4
+	
+	=> it is possible to scope rules
+	=> the scoping could be made automatically
+	
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

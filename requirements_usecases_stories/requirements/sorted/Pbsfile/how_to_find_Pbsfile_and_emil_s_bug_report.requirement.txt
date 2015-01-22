@@ -1,0 +1,31 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'how to find Pbsfile and emil\'s bug report',
+
+DESCRIPTION => 'how to find Pbsfile and emil\'s bug report',
+
+LONG_DESCRIPTION => <<'EOD',
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

@@ -1,0 +1,44 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => "adjustable node build schedule" ,
+
+DESCRIPTION => "",
+
+LONG_DESCRIPTION => <<"EOD",
+the user can give a higher priority to a node. wether the build is done in
+parralel or sequential, the selected node should be build as soon as possible
+
+Warn about the priority boost when applied
+log the change
+warn when the node is being build
+generate list of node priorities after build
+	name of a file containing them 
+	
+priority boost is visualized in graphs
+
+EOD
+
+RATIONALE => <<"EOD",
+the user wants rapid feedback for a specific node or sub system
+EOD
+
+FIT_CRITERIA => <<"EOD",
+the node is placed higher up in the build sequence
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => 'NKH',
+REVIEWED => 0,
+}

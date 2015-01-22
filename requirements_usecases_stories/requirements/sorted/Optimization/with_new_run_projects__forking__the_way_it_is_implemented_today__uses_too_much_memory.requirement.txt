@@ -1,0 +1,33 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'with new run projects, forking, the way it is implemented today, uses too much memory',
+
+DESCRIPTION => 'with new run projects, forking, the way it is implemented today, uses too much memory',
+
+LONG_DESCRIPTION => <<'EOD',
+	=> we could generate a warp tree and restart in warp after the depend step
+
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

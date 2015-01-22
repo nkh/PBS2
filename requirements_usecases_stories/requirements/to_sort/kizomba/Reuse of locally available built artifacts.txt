@@ -1,0 +1,28 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'114, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [],
+'NAME' => 'Reuse of locally available built artifacts',
+'DESCRIPTION' => 'Already built artifacts, for a certain piece of software of a certain version, are reused by the build system. The reuse means that built artifacts are not rebuilt.',
+'LONG_DESCRIPTION' => 'Already built artifacts, for a certain piece of software of a certain version, are reused by the build system. The reuse means that built artifacts are not rebuilt.
+',
+'RATIONALE' => 'Save build-time. 
+Often the same version of a certain piece of software is built hundreds of times each day. A developer works only with his small part of the platform while the rest of the platform remains the same. This part that remains the same and is stable should not be re-built during development but just re-used from previous builds.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => 3,
+'DISSATISFACTION' => 3,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => ['Reuse automatically generated files between targets', 'Reuse of remotely available built artifacts', 'Reuse of locally available sources',],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

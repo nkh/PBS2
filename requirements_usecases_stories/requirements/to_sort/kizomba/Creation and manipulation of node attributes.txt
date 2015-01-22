@@ -1,0 +1,55 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => [] ,
+CREATORS => ['qkolgri'],
+
+CATEGORIES => [],
+NAME => 'Creation and manipulation of node attributes',
+
+DESCRIPTION => 'Creation and manipulation of node attributes.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+Node attributes are used to store information that is specific for a particular node.
+
+Nodes can also have a node specific configuration. The difference between mode configuration and node attribute is how they are handled by the underlying build mechanisms.
+E.g.: configuration is inherited while attributes are not.
+
+As for configuration we need to handle:
+	- enabling/disabling all attributes
+	- enabling/disabling specific attributes
+	- access control to attributes
+	- value verification
+	- default value
+	
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+The user needs to query handle the physical, and possibly the virtual, artifacts in a customer specific way. This can be facilitated by assigning attributes to nodes.
+	- node is a variant root
+	- node is a executable to be downloaded to a HW platform
+	...
+
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 3, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 4,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'Node attributes that can be accessed by the user'
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

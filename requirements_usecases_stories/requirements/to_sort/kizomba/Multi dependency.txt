@@ -1,0 +1,31 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'285, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'Multi dependency',
+'DESCRIPTION' => 'Dependencies between files are supported.',
+'LONG_DESCRIPTION' => 'The following dependencies between files are supported:
+- 1-to-1
+- 1-to-many
+- many-to-1
+- many-to-many
+',
+'RATIONALE' => 'Code compilation and generation may result in intermediate results made up of several files. The dependency checker must understand this. For example, one java file with internal classes generates many class files. All class files together generate one jsr-classes.jar file.
+',
+'FIT_CRITERIA' => '',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

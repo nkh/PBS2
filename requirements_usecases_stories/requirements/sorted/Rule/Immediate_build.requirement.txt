@@ -1,0 +1,33 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Immediate build',
+
+DESCRIPTION => 'Immediate build',
+
+LONG_DESCRIPTION => <<'EOD',
+Nodes can be marked so that they are built during the generation of the dependency tree.
+EOD
+
+RATIONALE => <<'EOD',
+Other nodes may be dependent on the node to be built or on other files in the dependency tree for the node to be built. Make encapsualtion of rule sets possible.
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [
+          'Creator_mechanism'
+        ],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 1,
+
+}

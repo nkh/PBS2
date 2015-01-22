@@ -1,0 +1,41 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Warp 2:',
+
+DESCRIPTION => 'Warp 2:',
+
+LONG_DESCRIPTION => <<'EOD',
+	warp 1.8 + build sequence = no pbs running if no pbsfiles were modified.
+	it would still be acceptable to run perl code and even PBS code parts as long as this is a light mechanism. running PBS
+	code parts might be necessary for advanced features, variable, dependencies, etc ...
+	
+	as multiple nodes might trigger we must find a way to merge their build sequence and parallelize the result.
+	
+	some files need to be redepended when modified, IE: header and C files. 
+	
+	**** Maybe part of building a C file is to update	its dependencies?
+	
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

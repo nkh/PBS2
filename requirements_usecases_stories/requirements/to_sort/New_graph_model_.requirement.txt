@@ -1,0 +1,40 @@
+{
+TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME => "New graph model:" ,
+
+DESCRIPTION => "New graph model:",
+
+LONG_DESCRIPTION => <<"EOD",
+	extension dependencies, showing the rules matching or 'click to show'
+	see makepp for other type of visualization
+	eg: node type => shape or color
+	eg: all nodes matching a specific rule => color
+	...
+	
+EOD
+
+RATIONALE => <<"EOD",
+
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}
+

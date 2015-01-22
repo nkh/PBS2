@@ -1,0 +1,33 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'while_handling_a_node\'s_dependency,_between_the_dependency_node_is_inserted_and_the_dependency_node_is_depended,',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	other dependency nodes may have been depended, IE A => B, C. B will be depended before C. But the process 
+	of depending B, possibly in subpbs, may also depend C. 
+	- Warn the user of nodes inserted locally but depended non locally
+		- display what local rules would have matched, even if none would match
+	- this is because we firqt insert the nodes then depend them. Each node was inserted and then directly inserted
+	the problem would be different and at the next node insertion, a linking to node message would be displayed
+		- But that would be a bad decision as we are interested in where the node is first inserted too, not only
+		where it is depended
+
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

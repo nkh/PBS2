@@ -1,0 +1,39 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['Jeremy Russell'] ,
+CREATORS => ['ejerrus'],
+
+CATEGORIES => [],
+
+NAME => 'File system performance and usage',
+
+DESCRIPTION => 'It shall be possible to monitor the file system performance and usage of the build system',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+It shall be possible to monitor the file system performance and usage of the build system in order to identify potential build system problems.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+By monitoring the file system performance and usage, it is possible to identify storage related problems before they occur. (i.e. disk space availability)
+Administrators can be automatically notified before problems occur.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

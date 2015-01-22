@@ -1,0 +1,36 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Virtualisation',
+
+DESCRIPTION => 'Virtualisation',
+
+LONG_DESCRIPTION => <<'EOD',
+  * Can it help distribute PBS safely on build nodes (specially Win32)
+  * how do we start VM automatically
+  * how do we guaranty the VM is not accessible to non admins
+  * Can we control the ressource usage of the VM
+  * Can we check the status of the VM and apps within the VM
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

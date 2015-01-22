@@ -1,0 +1,109 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'IMMEDIATE_BUILD, creator and an interresting use case:',
+
+DESCRIPTION => 'IMMEDIATE_BUILD, creator and an interresting use case:',
+
+LONG_DESCRIPTION => <<'EOD',
+	very serious work should be invested in creator and immediate builds as well looking into
+	dependending dependencies as they get added not after all the rules are run
+	
+	say we have a C file which includes "a.trace" and "a.trace" is generated from the C file itself. This is a cyclic dependency
+	but one of interrest. here is an example of what the trace could do.
+	
+	in the c file:
+		trace("xxxx", yyyy, "zzz") ;
+		
+	if trace is defined as a macro, this would allow us to define it (in a.trace) as:
+	
+	ifdef something
+		#define trace(x) some_function(x) // ie, somefunction is directly inlined
+	else
+		# define trace(x) other_function(mangled_value) // replacing the argument with something else
+	endif
+	
+	when generating a.trace, the mangled value is generated and stored somewhere.
+	
+	
+	IMMEDIATE_BUILD: once all depending rules are run, build before we depend the rest of the graph. in this
+		case, we have a full dependency graph for the node. note that all rules are run.
+		
+	creator: during a rule run, create the node if it doesn\\\\\\\'t exist. this is orthogonal to IMMEDIATE_BUILD
+
+	we may have these rules for the C file described above:
+	
+		AddRule *.c => C_depender
+		AddRule *.c => a.trace
+		AddRule a.trace => creator
+		
+		the above wouldn\\\\\\\'t work as the C depender is run before the creator
+		
+		AddRule *.c => a.trace
+		AddRule a.trace => creator
+		AddRule *.c => C_depender
+		
+		the above wouldn\\\\\\\'t work as the all C dependers is run before any rule matches  a.trace thus creating it
+		
+	what we need is to run the inserted dependencies rules before we run more rule on the node:
+		c => trace
+		trace => creator
+		c => a b
+		
+	instead for:
+		c => trace
+		c => a b
+		trace creator 
+		
+	The above solution does not fix the cyclic dependency problem just the creation problem. Since the trace is included
+	by the c file, the include path to the generated trace must also be added to the c node.
+	
+	here is how a solution could look like in PBS2:
+	
+	
+	PbsUse \\\\\\\'Rules/C\\\\\\\' ;
+
+	AddRule
+		TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME               => \\\\\\\'c depends on trace\\\\\\\',
+		REGEX              => \\\\\\\'*.c\\\\\\\',
+		BEFORE_RULE        => \\\\\\\'C_DEPENDER\\\\\\\',
+		DEPENDENCY         => \\\\\\\'world.trace\\\\\\\',
+		IMMEDIATE_DEPEND   => 1,
+		Config_Add         => \\\\\\\'CFLAGS_INCLUDE => \\\\\\\'%DEPENDENCY_BUILD_DIRECTORIES\\\\\\\' ;
+
+	AddRule 
+		TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME        => \\\\\\\'trace depends on c\\\\\\\', 
+		REGEX       => \\\\\\\'*/world.trace\\\\\\\',
+		DEPENDENCY  => \\\\\\\'\\\\\\\'*.c\\\\\\\'\\\\\\\',
+		CREATORS     => "echo \\\\\\\'#define true 1\\\\\\\' > %FILE_TO_BUILD",
+		BREAK_CYCLE => 1 ;
+
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

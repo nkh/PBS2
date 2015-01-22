@@ -1,0 +1,44 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['204, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'] ,
+CREATORS => ['ejerrus'],
+
+CATEGORIES => [],
+NAME => 'Partially automated installation',
+
+DESCRIPTION => 'The build system supports partially automated installation',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The installation procedure accepts the following configuration options:
+	- All the configuration options can be listed, with a default value, in a configuration file passed as argument to the installation procedure.
+	- If a configuration option is missing, the installation procedure prompts the user.
+	- If a configuration option is invalid, the installation procedure fails.
+	
+The installation procedure verifies all the configuration options before performing the installation.
+
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Make it easy to configure the installation procedure while keeping a fine granularity control.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+An installation should proceed automatically with only the needed user input. configuration manually input are taken into consideration for the rest of the automated procedure.
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 5, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 2,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

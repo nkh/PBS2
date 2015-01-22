@@ -1,0 +1,53 @@
+
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => [] ,
+CREATORS => [qkolgri],
+
+CATEGORIES => [],
+NAME => 'Build log read and write access',
+
+DESCRIPTION => '',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+Generic build tool components:
+- Always read and write access.
+
+Customized build tool components:
+- Configure read and write access.
+
+User rules:
+- Read and write access according to user executing the build tool.
+
+Code within the System Description files:
+- Read and write access according to user executing the build tool.
+
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Essential log information origins from different internal and external
+sources. The log content can be of interest both for users to analyze builds
+and for tools for programmatic analyzes of the structured content.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 3, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>['User access rights to the build system'],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

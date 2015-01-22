@@ -1,0 +1,34 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+
+'ORIGINS' => [],
+'CREATORS' => [
+'qkolgri'
+],
+'CATEGORIES' => [
+'Build libraries/EMP specific libraries/Development'
+],
+'NAME' => 'EMP rules for CM access',
+
+'DESCRIPTION' => '',
+
+'LONG_DESCRIPTION' => '
+',
+
+'RATIONALE' => '',
+
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' =>
+	[
+	'EMP check-in rules',
+	],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

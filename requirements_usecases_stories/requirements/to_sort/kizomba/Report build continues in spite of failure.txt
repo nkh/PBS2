@@ -1,0 +1,43 @@
+
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => [] ,
+CREATORS => ['qkolgri'],
+
+CATEGORIES => [],
+NAME => 'Report build continues in spite of failure',
+
+DESCRIPTION => 'If a build continues in spite of failure, information about the event is reported.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+When a target fails the following shall be executed before the build continues:
+- the failure is reported as it would if the build was interrupted.
+- the number of failures so far in the build is reported.
+- the build continues is reported.
+
+Note that "reported" refers to the output interfaces and depends on how they are configured.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+To continue a build in spite of failure is a deviation from what many considers to be the normal expected behavior. Whether or not all other build events are logged, this one should be compulsory.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

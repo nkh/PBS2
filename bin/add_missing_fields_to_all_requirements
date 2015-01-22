@@ -1,0 +1,18 @@
+#!/bin/bash
+
+#~ - CREATOR = non standard requirement field 
+#~ - DISATISFACTION = non standard requirement field 
+#~ - LINKS = non standard requirement field 
+#~ - RELATED_TO = non standard requirement field 
+
+#~ - missing_keys 
+#~ - CATEGORIES = 1 
+ #~ CREATORS = 1 
+#~ - DISSATISFACTION = 1 
+#~ - IMPLEMENTATION_PRIORITY = 1 
+#~ - IMPLEMENTATION_STATE = 1 
+#~ - ORIGINS = 1 
+#~ - SUB_REQUIREMENTS = 1 
+#~ - UUID = 1 
+
+find -type f | xargs grep -s -L TYPE | xargs perl -pi -e 's{NAME}{TYPE => "requirement",\nNAME} ;'

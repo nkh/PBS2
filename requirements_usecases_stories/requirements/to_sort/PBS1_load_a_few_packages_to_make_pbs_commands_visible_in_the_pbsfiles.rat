@@ -1,0 +1,31 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'PBS1_load_a_few_packages_to_make_pbs_commands_visible_in_the_pbsfiles',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- load the minimum to allow add_rule and basic configuration manipulation
+	- other advanced modules have to be \'used\' but the user
+	- replace PbsUse with perl\'s use
+		- let REH load the modules they need
+			- we still need to keep track of the used modules for the digest generation
+			- set @INC accordingly, then unset
+	- REH_LIB_PATH
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

@@ -1,0 +1,42 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['131, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'] ,
+CREATORS => ['ejerrus'],
+
+CATEGORIES => [],
+NAME => 'Build tool backward compatibility',
+
+DESCRIPTION => 'A new release of the build tool is able to do at least what the previous version was able to do.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+A new release of the build tool is able to do at least what the previous version was able to do.
+
+If a major architectural revision must be made or other major changes in functionality, it is managed as a new tool.
+
+Test suites, defined together with the build process owners, are used for verifying backward compatibility.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+A whole build system (see definition) is shipped to customers and we must ensure that customers do not need to change their environment or process.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+build a previous version with the new build tool
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 3, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

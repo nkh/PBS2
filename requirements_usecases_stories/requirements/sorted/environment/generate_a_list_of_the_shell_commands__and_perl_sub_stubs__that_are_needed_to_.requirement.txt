@@ -1,0 +1,43 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'generate a list of the shell commands (and perl sub stubs) that are needed to:',
+
+DESCRIPTION => 'generate a list of the shell commands (and perl sub stubs) that are needed to:',
+
+LONG_DESCRIPTION => <<'EOD',
+	# Add __BUILD_COMMANDS
+	generate the whole build as if it didn\\\\\\\'t exists
+	generate the missing part of the build
+	
+	This is warp 2! We need to rebuild the dependency tree when one of the node to be rebuild
+	has a perl sub dependency. If no perl sub dependency exists, re-running the shell comands
+	should be trivial and no require any dependency tree rebuild. even if part of the nodes
+	are build by perl subs, we could run the rules on those nodes only not all the nodes.
+	===>>> in fact we don\\\\\\\'t need to run the rule on the node as we know which rule is to 
+			build the node, we could simply set the builder from the rule list if there is no
+			builder argument. Running the rule to set the builder is in any case cheap.
+	should warp2 regenerate the warp tree? ie when an error occures next run in W2 doesn\\\\\\\'t have the fields set????
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

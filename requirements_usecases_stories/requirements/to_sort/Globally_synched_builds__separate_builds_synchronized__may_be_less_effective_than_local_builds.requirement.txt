@@ -1,0 +1,42 @@
+{
+TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME => "Globally synched builds (separate builds synchronized) may be less effective than local builds" ,
+
+DESCRIPTION => "Globally synched builds (separate builds synchronized) may be less effective than local builds",
+
+LONG_DESCRIPTION => <<"EOD",
+	use case: a single file needs to be build locally but exists in the global build.
+		1/ the global build optimization overhead > local build
+		2/ node is already queud for build but time to build > local build
+		
+	for [2] the node could be build locally and made available for the global build. this means the
+	global build sequence is dynamic not a queuing system.
+	
+
+EOD
+
+RATIONALE => <<"EOD",
+
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}
+

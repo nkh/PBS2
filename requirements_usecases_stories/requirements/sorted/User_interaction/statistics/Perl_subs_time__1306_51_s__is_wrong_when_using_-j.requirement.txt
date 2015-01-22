@@ -1,0 +1,31 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Perl subs time: 1306.51 s. is wrong when using -j',
+
+DESCRIPTION => 'Perl subs time: 1306.51 s. is wrong when using -j',
+
+LONG_DESCRIPTION => <<'EOD',
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

@@ -1,0 +1,41 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Cookbooks_best_practices',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- pbsfiles
+		- documenting pbsfiles
+		- pbs libs
+		- configurating a project
+		- multiple languages
+			- C
+			-Java
+		- .objects (if we want to sell that idea)
+		- generating documentation
+		- testing
+		- builder in perl
+		- using pbs from other languages
+	- pbs
+		- debugging
+		- warp modes
+
+
+	
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

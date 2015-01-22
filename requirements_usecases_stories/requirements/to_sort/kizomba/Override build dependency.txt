@@ -1,0 +1,33 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'96, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'Override build dependency',
+'DESCRIPTION' => 'Build dependencies can be overridden.',
+'LONG_DESCRIPTION' => 'Build dependencies can be overridden
+Consider having a product comprising module A and B, between which there is a build dependency. I.e., when files in module A are changed, both A and B must be rebuilt. 
+If the developer knows that the current changes in A will not have any affect on B, s/he can tell the build system to skip the recompilation of B.
+(In usual Unix programming environment there is a tool called touch to achieve the similar goal.)
+
+ENADKHE: I have left this requirement because there might be other systems to achieve the (now hidden) goal. Otherwise this is about the worst that one can do.
+',
+'RATIONALE' => 'If the developer knows that no changes in A will cause problem in B, s/he has the power to overwrite the build system\'s behavior. 
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

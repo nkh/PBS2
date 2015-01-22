@@ -1,0 +1,24 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'IR 79403, Files are lost in Official build zip file. No Error message was
+given',
+],
+'CREATORS' => ['enadkhe'],
+'CATEGORIES' => [],
+'NAME' => 'Support files larger than 2 Gigabytes',
+'DESCRIPTION' => '',
+'LONG_DESCRIPTION' => '
+',
+'RATIONALE' => 'The system created is packaged in files larger than 2 GB',
+'FIT_CRITERIA' => '',
+'SATISFACTION' => 'undef',
+'DISSATISFACTION' => 'undef',
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

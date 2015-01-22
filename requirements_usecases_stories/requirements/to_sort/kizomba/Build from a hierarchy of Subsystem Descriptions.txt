@@ -1,0 +1,52 @@
+{
+UUID => undef,
+TYPE => 'requirement',
+
+ORIGINS => 
+	[
+	'SDE.FR-51, 2/1056-LXA 119 387, System Requirements for SDE, Rev PB5',
+	'54, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+	'288, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+	'IR 168653 from Fido 2008-06-09'
+	] ,
+CREATORS => ['qkolgri'],
+
+CATEGORIES => [],
+NAME => 'Build from a hierarchy of Subsystem Descriptions',
+
+DESCRIPTION => 'The complete System Description is generated from a hierarchy of Subsystem Descriptions',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The complete System Description is generated from a hierarchy of Subsystem Descriptions. The hierarchy is based on one Subsystem Description, which can reference other Subsystem Descriptions, which in turn can reference further Subsystem Descriptions. The minimal hierarchy consists of one Subsystem Description which then equals the System Description.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+By dividing the complete System Description in a hierarchy of Subsystem Descriptions:
+- the System Description becomes more maintainable since the user can work on smaller parts.
+- sub-hierarchies can be reused in other complete System Descriptions.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+Write two hierarchies of System Descriptions describing the same System Description, one with only one Subsystem Description and the other with at least two Subsystem Descriptions. Build the two System Descriptions and compare:
+- the generated dependency graphs shall be equal.
+- the output directory trees shall have equal content.
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 3, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 4,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'A System Description have the same generic meaning on all hierarchy levels',
+	'A Subsystem Description can be built separately - each subsystem is described separately',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

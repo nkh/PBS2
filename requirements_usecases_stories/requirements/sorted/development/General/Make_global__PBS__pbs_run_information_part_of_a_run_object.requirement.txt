@@ -1,0 +1,50 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Make global $PBS::pbs_run_information part of a run object',
+
+DESCRIPTION => 'Make global $PBS::pbs_run_information part of a run object',
+
+LONG_DESCRIPTION => <<'EOD',
+	=> which should also contain the global caches we use
+	=> think about threaded/forked context
+	Keep stats:
+		timing
+			#warp 1.5
+			warp 1.7
+			build time and builders time
+			pbs overhead
+			#cache verification
+			#watch server
+			parallel builder
+			number of processed pbsfile
+			maximum depth (where)
+			number of rules ran
+			nodes scheduled for build
+			md5 cache
+			later, distributioninformation
+			...
+	=> where do we keep the stats, how do we differenciate them (name them)
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

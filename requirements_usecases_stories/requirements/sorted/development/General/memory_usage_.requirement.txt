@@ -1,0 +1,38 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'memory usage:',
+
+DESCRIPTION => 'memory usage:',
+
+LONG_DESCRIPTION => <<'EOD',
+	to reduce memory usage, we could run subpses instead for the whole PBS
+	we just need to pass the right config. This might also be a good ways to distribute PBS.
+	we could start a remote build and just tell the node what has been build already
+	a config and a target; in this case we would have to synchronize the subpbs buildings \\\\\\\'manually\\\\\\\'
+	
+	on multicore cpus (even on single core) distribution should be done with a share memory graph that
+	we synchronize manually
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

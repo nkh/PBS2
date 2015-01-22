@@ -1,0 +1,30 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'121, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'Allowed CPU power usage',
+'DESCRIPTION' => 'The default CPU power that each compilation node allows the main compilation nodes to use, is specified in the build environment.',
+'LONG_DESCRIPTION' => 'The default CPU power that each compilation node allows the main compilation nodes to use, is specified in the build environment.
+The default allowed CPU power for a compilation node can be overridden by the compilation node owner.
+The default allowed CPU power for a specific compilation node group node can be overridden by the compilation node group owner.
+',
+'RATIONALE' => 'Nodes must be possible to exclude from the distribution "cluster".
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

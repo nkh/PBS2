@@ -1,0 +1,31 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'it_is_possible_to_query_a_build_',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- to know if a tool has been run
+		- should return a boolean or a list with all the nodes the tool was run on
+	- to know if a node would be build with a specific config
+	- to know if a tool would be run with a specific conf
+	- all tools run with a specific config
+		- possible to diff the lists to know what the different configs have for impact on the tools run
+	- a configuration ws set
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

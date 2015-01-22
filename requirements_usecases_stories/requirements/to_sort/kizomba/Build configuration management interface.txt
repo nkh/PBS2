@@ -1,0 +1,36 @@
+#
+# Merge with parent (qkolgri, ejerrus)
+#
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'42, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'Build configuration management interface',
+'DESCRIPTION' => 'An interactive build configuration interface provides a way to visualize and modify the components that are and shall be part of a build.',
+'LONG_DESCRIPTION' => 'An interactive build configuration interface provides a way to visualize and modify the components that are and shall be part of a build.
+The build configurations can be updated without the need to manually edit the configuration files.
+',
+'RATIONALE' => 'EJOSKIN: For each build the developer sets up he has to manually go through the same several configuration settings over and over again same goes for signing. Wasting a lot of time and easy to make small mistakes that takes hours to correct.
+ENONMIN: 
+I am developing a test application (for DrmWm). I have been working here for 7-8 months and came directly from the university so there have been much to learn about how everything works in the build environment. One of my challenges has been to understand all the flags that were required in the DescrExtra to activate the components that I was supposed to test. I spent two weeks debugging and finding errors before another developer was able to tell me that a flag was missing. The same situation was repeated when I had to debug in MoseS, as it required special flags to simulate USB.
+Thus, it would be of interest if there were some way to get a better overview of all the flags, maybe with the possibility to tick a check box for all the components one needs to activate.
+Generally, it was difficult to keep track of all the configurations required in the configuration files to be able to build at all. It has taken about a month just to get an environment up and running that enables me to code and build appropriately. Today I understand much better how it all works and I know where to find certain flags, but I still have the feeling that I am highly dependent on that other developers remember which flags that must be set. I understand that developers must create certain flags themselves to get around specific problems and that it is not a trivial thing to keep track of them all. Personally, I have currently no major problems, but considering the employee turnover, it is becoming increasingly difficult to find a good answer, as those that have the knowledge are fewer and fewer.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

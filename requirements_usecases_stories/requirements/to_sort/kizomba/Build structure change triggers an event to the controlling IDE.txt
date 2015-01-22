@@ -1,0 +1,29 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'Kizomba project'
+],
+'CREATORS' => ['enadkhe',],
+'CATEGORIES' => [],
+'NAME' => 'Build structure change triggers an event to the controlling IDE',
+'DESCRIPTION' => '',
+'LONG_DESCRIPTION' => <<EOD,
+The information needed to create "projects" in the IDE
+are based on the expected system description. Changes to the expected system
+description are detected by the build system but not the IDE. The Build system sends
+an event to the IDE so it can update it's projects
+EOD
+
+'RATIONALE' => 'Information displayed to the user via the IDE is kept up to date',
+'FIT_CRITERIA' => 'change the system description and verify the IDE gets
+automatically updated',
+'SATISFACTION' => 5,
+'DISSATISFACTION' => 2,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

@@ -1,0 +1,33 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Keep_statistics',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- to compare something done on one site but not on the other
+	- list artifacts fetched from another site
+	- number of accesses to the build system
+		- access to a specific type of file system
+			-eg: mounted cif shares
+
+	- bandwidth used
+		- by distribution process
+	- os resources
+	- ...
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

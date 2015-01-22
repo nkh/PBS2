@@ -1,0 +1,36 @@
+{
+TYPE => 'requirement',
+ORIGINS => ['nadim'],
+CREATORS => ['qkolgri'],
+
+UUID => undef,
+NAME => 'automatically analyze build error',
+
+DESCRIPTION => 'Automatically analyze the build errors and suggest solutions.',
+
+LONG_DESCRIPTION => EOD,
+
+Often errors can be categorized and the type of error matches an entry in the FAQ or trouble shooter
+
+The analysis tool is registered in form of a REH
+	- node specific REH
+	- pbsfile node REH
+
+
+analysis tools
+	- query information from the build system
+	- analyse build artifact
+	- analyse pbs artifacts
+
+EOD
+
+SATISFACTION => 4,
+DISSATISFACTION => 5,
+	
+SUB_REQUIREMENTS =>
+	[
+	'Build log visualization',
+	'Build logs',
+	'Structured output data',
+	],
+}

@@ -1,0 +1,30 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Need_for_LOCAL_files',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- make it easy to keep sub graph remote/distributed if only part of the sub graph is needed locally
+	- if sub graph is kept in scm, the scm synchronizing mechanism could be use
+		- pbs should not do any synchronization just provide the sub graph and its location
+			- a pbs \'third\' party module is available to sychronize
+			- git is a good candidate as it also maked sha1 available
+		- this also means that there is a step during the build where the scm should be called
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

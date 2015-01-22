@@ -1,0 +1,31 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Warp3. Look at the warp tree like a build sequence instead for like a dependency tree. The build sequence becoming PBS',
+
+DESCRIPTION => 'Warp3. Look at the warp tree like a build sequence instead for like a dependency tree. The build sequence becoming PBS',
+
+LONG_DESCRIPTION => <<'EOD',
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

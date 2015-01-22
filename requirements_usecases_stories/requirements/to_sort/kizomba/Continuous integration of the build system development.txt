@@ -1,0 +1,58 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => [] ,
+CREATORS => ['qkolgri'],
+
+CATEGORIES => [],
+NAME => 'Continuous integration of the build system development',
+
+DESCRIPTION => 'Continuous integration of the build system development.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+Continuous integration describes a set of software engineering practices that strive to integrate new and rewritten software more or less immediately:
+- Maintain a single source repository.
+- Make your build self-testing.
+- Everyone commits every day he or she has worked on any part of the build system.
+- Every commit shall build on at least one target platform environment.
+- Test integration shall run on all target platform environments.
+- Make it easy for anyone to get the latest executable.
+- Everyone can see the state of the build system and the changes that have been made to it.
+- Automate deployment into environments required to run miscellaneous tests.
+- ...
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Speed up the delivery of the build system by decreasing integration times:
+- When unit tests fail, or a bug is discovered, developers might revert the code-base back to a bug-free state, without wasting time debugging.
+- Integration problems are detected and fixed continuously - no last minute hiatus before release dates.
+- Early warning of broken/incompatible code.
+- Early warning of conflicting changes.
+- Immediate unit or function testing of all changes.
+- Constant availability of a "current" build for testing, demo, or release purposes.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'Automated testing during build system development',
+	'Version management of the build system',
+	'Verification of the build system - have we built the software right',
+	'Validation of the build system - have we built the right software',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

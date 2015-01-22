@@ -1,0 +1,55 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Micro warp:',
+
+DESCRIPTION => 'Micro warp:',
+
+LONG_DESCRIPTION => <<'EOD',
+	micro warp caches should be kept even if it\\\\\\\'s parent triggers it (micro warp depends on the parent as it might not exists
+	anymore if the parent is changed) it is likely that a triggering parent will still have the same dependency and config.
+	if the modified parent would use the same micro warp, we can reuse it instead for regenerating it. This means the 
+	subpbs/micro warp must keep the configs md5. best would be to name the microwarp after the config md5, the subpbs target
+	and the subpbsfile md5. if none of those has changed, the Micro warp is still valid. in case a new micro wwarp is needed,
+	we can still keep the old invalid microwarp as it might become valid again. This typical of a debug build followed by a release build.
+	
+	micro warp files should be saved as soon as possible. they should be updated while nodes are being build.
+	
+	if a pbsfile is modified, all the nodes that have been added to the graph, because of it, must be removed. as they might not be part 
+	of the graph anymore. after running the pbsfile, we reuse the microwarp files that are still valid.
+
+	microwarp does not need to be distributed in multiple files but this helps reuse between PBS runs
+
+	we can use a mechanism similar to the one used in Warp 1.8. a list of md5 at the top level, the nodes with different
+	md5 have a file containing all the dependents (including pbsfiles and MW), if a mw is part of the dependent list,
+	load the list of nodes to invalidate from the MW dependent list
+	
+	when a node within a c dependency file is modified, we re-depend and remerge. this is how micro warp should work too.
+	we may be able to have a generic mechanism for both
+	
+	can we make micro warp and warp mode orthogonal?
+	
+	if pbs runs are nodes, their builder could generate the microwarp cache
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

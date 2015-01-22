@@ -1,0 +1,32 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'background activities',
+
+DESCRIPTION => 'background activities',
+
+LONG_DESCRIPTION => <<'EOD',
+it should be possible to start parallelize activities that are not part of the build. ex start generating documentation, prelinking, etc... the result of these activities should be usable in future builds (IE digest generation etc...)
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

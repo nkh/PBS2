@@ -1,0 +1,33 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'when compiling error occurs open build buffer in editor',
+
+DESCRIPTION => 'when compiling error occurs open build buffer in editor',
+
+LONG_DESCRIPTION => <<'EOD',
+	=> What about listing the file names somewhere where a post pbs or a script could take over?
+	=> this assumes the build buffers are kept
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

@@ -1,0 +1,31 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'210, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'Description file definitions provided to CDT',
+'DESCRIPTION' => 'Macro definitions ("flags") specified in the description files are available in a format readable by Eclipse.',
+'LONG_DESCRIPTION' => 'Macro definitions ("flags") specified in the description files are available in a format readable by the Eclipse C/C++ Development Tooling IDE (http://www.eclipse.org/cdt/).
+',
+'RATIONALE' => 'The Eclipse C editor CDT (http://www.eclipse.org/cdt/) can use syntax highlighting to show/dim #ifdef-#endif sections based on whether the checked constant/macro is defined or not. This can save a lot of time by helping (new) developers to:
+1. avoid focusing on/reading/debugging pieces of code that are not run.
+2. avoid the time-consuming debugging of break-points that are not reach because they are set on code that is not run.
+Macros can be and are defined manually in the sources (with #define) but many are defined through the description files (aka 1551 files) and are provided to the compiler through a pre-processor directives flag (D). Today, this can only be done by SDE, making the definitions unavailable to the developer and to the C editor. As a consequence, the highlighting feature cannot be used as intended.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

@@ -1,0 +1,50 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => [] ,
+CREATORS => ['Qkolgri'],
+
+CATEGORIES => [],
+NAME => 'Build log information written by the build tool',
+
+DESCRIPTION => '',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The build tool writes the following information to the build log:
+* Build progress:
+  - Build operations.
+  - Warnings.
+  - Errors.
+  - <IR 101470> Percentage of source files copied in official builds
+  - <IR 171928> <start date>, <start time>, <user>, <cxc-product>, <crh-product-label>, <variant> and <target>
+* Configuration.
+* Dependency graph.
+* Build environment:
+  - <IR 83377> Free disk space
+  - <IR 135113> list of used module versions
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+The build tool is the main provider of build information, which shall describe the build to provide progress information during the build and enable analyzes both during and after the build.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 3, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

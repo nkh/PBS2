@@ -1,0 +1,82 @@
+{
+TYPE => 'use case',
+ORIGINS => ['Kizomba project'],
+CREATORS => ['qkolgri'],
+
+ABSTRACTION_LEVEL => 'system',
+
+NAME => 'Build components of the expected system',
+DESCRIPTION => 'Build one or many component of the whole expected system.',
+
+ACTORS_INTERESTS =>
+	{
+	'Developer' => 'Compile a single file.',
+	'Customer Project Office' => 'Build a subsystem or module within the expected system.',
+	'System integration' => 'Build multiple subsystems simultaneously.',
+	},
+
+PRECONDITIONS => undef,
+
+RELATED_REQUIREMENTS => undef,
+
+STEPS =>
+	ordered
+	(
+	'Comment: one of the following' => {},
+	
+	'Single file build' =>
+		ordered
+		(
+		'Select a single file to compile.' =>
+			{
+			'Instruct the build system about what target to build' => {},
+			},
+		'Compile the file.' => 
+			{
+			HANDLED_IN =>
+				{
+				'Build the expected system' => {},
+				},
+			},
+		),
+		
+	'Subsystem build'  =>
+		ordered
+		(
+		'Select a subsystem.' => 
+			{
+			'Instruct the build system about what target to build' => {},
+			},
+		'Build the subsystem' =>
+			{
+			HANDLED_IN =>
+				{
+				'Build the expected system' => {},
+				},
+			},
+		),
+		
+	'Build multiple subsystems simultaneously '=>
+		{
+		'Select multiple subsystem.' => 
+			{
+			'Instruct the build system about what targets to build' => {},
+			},
+		'Build the subsystem' =>
+			{
+			HANDLED_IN =>
+				{
+				'Build the expected system' => {},
+				},
+			},
+		}
+	),
+
+SATISFACTION => 4,
+DISSATISFACTION => 5,
+
+SUB_REQUIREMENTS =>
+	[
+	'Build the expected system',
+	],
+}

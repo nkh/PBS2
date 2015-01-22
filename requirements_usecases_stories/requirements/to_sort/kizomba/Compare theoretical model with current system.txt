@@ -1,0 +1,40 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ABSTRACTION_LEVEL' => 'system',
+
+'ORIGINS' => ['Kizomba project'],
+'CREATORS' => ['QKOLGRI'],
+
+'CATEGORIES' => ['Build tool/System creation/Verification'],
+'NAME' => 'Compare theoretical model with current system',
+
+'DESCRIPTION' => 'Compare the theoretical model with the current system to trigger a rebuild if necessary.',
+
+'LONG_DESCRIPTION' => <<EOT,
+EOT
+
+'RATIONALE' => <<"END_OF_RATIONAL",
+Compare the theoretical model with current system to rebuild as little as possible.
+END_OF_RATIONAL
+
+'FIT_CRITERIA' => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+'SATISFACTION' => 4,
+'DISSATISFACTION' => 4,
+
+'DOCUMENTATION_LINKS' => [],
+
+'RELATED_REQUIREMENTS' => [],
+
+'SUB_REQUIREMENTS' =>
+	[
+	'Avoid checking a system that can not be modified',
+	'Locate nodes on the physical system',
+	],
+
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

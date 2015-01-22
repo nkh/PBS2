@@ -1,0 +1,32 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'check should use watcher data',
+
+DESCRIPTION => 'check should use watcher data',
+
+LONG_DESCRIPTION => <<'EOD',
+	ask the node to check itself or tell it is has positively or negatively checked
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

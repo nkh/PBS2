@@ -1,0 +1,40 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+'ABSTRACTION_LEVEL' => 'system',
+ORIGINS => 
+	[
+	'IR 81142, IR 81145: Multiple variants together or separate',
+	] ,
+	
+CREATORS => ['ejerrus'],
+
+CATEGORIES => [],
+NAME => 'Create multiple packages',
+
+DESCRIPTION => 'The build system allows the creation of multiple packages.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The build system allows the creation of multiple packages.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+RELATED_REQUIREMENTS => [],
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

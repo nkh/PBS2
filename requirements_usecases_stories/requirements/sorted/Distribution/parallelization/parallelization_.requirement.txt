@@ -1,0 +1,44 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'parallelization:',
+
+DESCRIPTION => 'parallelization:',
+
+LONG_DESCRIPTION => <<'EOD',
+	it is possible to start building nodes before the dependency is finished.
+	this might interfer with the current parallelization mechanism we use today. we may need to keep the 
+	build/parallelization status within the node
+
+	given a config, subpbs can be run in parallel. nodes to be linked have rules applied on them. if rule match locally
+	and at the parents level, check and merge. if no rules match a node, it will be marked as late dependency and we can 
+	link when the subpbs returns to the parent.
+	
+	late dependency may also allow us to run subpbs without passing $inserted_nodes. this is very usefull when distributing PBS
+	runs. the subpbs could be run remotely and return a graph that is merges in the main pbs node dependency graph. this is similar
+	to what a linker does.
+
+	md5 check can probabli be parallelized as only few % cpu is used and little disk I/O occures. 
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

@@ -1,0 +1,40 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => "scalability tests:" ,
+
+DESCRIPTION => "scalability tests:",
+
+LONG_DESCRIPTION => <<"EOD",
+	efficiently handle up to 500_000 nodes and 25_000 pbsfile
+	handle up to 500 running pbs
+	handle 2500 queued nodes in slave mode per core
+	handle 5 building nodes per core
+	handle 100  connections to slaves/master pbs nodes
+
+EOD
+
+RATIONALE => <<"EOD",
+
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}
+

@@ -1,0 +1,42 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+ABSTRACTION_LEVEL => 'system',
+
+ORIGINS => ['Kizomba project'],
+CREATORS => ['qkolgri'],
+
+CATEGORIES => ['Build system roll-out/Migration/EMP'],
+NAME => 'Execute a build in conjunction with SDE',
+
+DESCRIPTION => '',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+A build started with SDE can spawn a build based on System Description files.
+
+A build can spawn a build with SDE based on SDE Product Description files.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+The migration from a description of the expected system based on the SDE 1551 product description files to the new System Description format, will be facilitated if it can be carried out in small steps. In practice this means there will be a need to build with only parts of the product description files converted.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 4,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

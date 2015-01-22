@@ -1,0 +1,43 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Rule Matching metrics',
+
+DESCRIPTION => 'Rule Matching metrics',
+
+LONG_DESCRIPTION => <<'EOD',
+Rule matching metrics are collected during generation of the dependency tree. These metrics are collected per package [DEF].
+
+The metrics collected are:
+- How many times each rule has been matched.
+- Files that have been created by creator rules.
+EOD
+
+RATIONALE => <<'EOD',
+Makes it possible to audit rule sets and thereby remove unused rules and monitor excessive use of rules.
+
+From the metrics, statistics can be generated and displayed. E.g.:
+- The rules that have been matched.
+- The rules that have not been matched.
+- The number of rules that have been matched.
+- How many times each rules have been matched.
+- The number of rules that have not been matched.
+- Percentage of rules that have been matched in relation to all rules.
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 1,
+
+}

@@ -1,0 +1,47 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['33, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+						'234, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+] ,
+CREATORS => ['ejerrus'],
+
+CATEGORIES => ['Support/EMP'],
+NAME => 'Verification of System Description upon check-in',
+
+DESCRIPTION => 'When a System Description is checked in into the SCM it is automatically verified.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+When a System Description is checked in into the SCM tool (e.g., ClearCase), it is automatically verified. If verification fails, the System Description cannot be checked in.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Verification ensures that the description files are written correctly (correctly written, etc.).
+
+Descriptions files must follow a certain format. Users will work more efficiently if they can get help from the system when a description file is not written correctly.
+
+Today, the description files (some known as 1551 files) are very complex and constructs are easily misused or erroneously used.
+
+A user should never be able to check in faulty description files
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+checking in a faulty description file fails
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

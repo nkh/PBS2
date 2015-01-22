@@ -1,0 +1,53 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+ABSTRACTION_LEVEL => 'system',
+
+ORIGINS => [
+'331, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+'219, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'],
+CREATORS => ['qkolgri'],
+
+CATEGORIES => ['Interface/Input/Expected System Description'],
+NAME => 'System Description is the build system input data',
+
+DESCRIPTION => 'The complete System Description is the build system input data.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The complete System Description is the build system input data, which in turn identifies sources, and may originate from:
+- One or more System Description files.
+- Command line arguments.
+
+Note: The build system is not backward compatible with the SDE product description file syntax.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+The user shall be able to describe the system to build:
+- In a way that enables a predictable build result.
+- Accommodated to complex systems.
+- With great flexibility.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 4,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'System Description in UTF-8 format',
+	'Separate CM and build system related data',
+	'EMP System Description',
+	'Description file format XML',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

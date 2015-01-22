@@ -1,0 +1,41 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'libraries should be deliverable as source code ///',
+
+DESCRIPTION => 'libraries should be deliverable as source code ///',
+
+LONG_DESCRIPTION => <<'EOD',
+  * this is already simple to implement in PBS but we culd have some build in support
+     * locate node(s) in a dependency graph
+     * Get all the dependencies to a node (including sub dependencies)
+     * merge dependencies for multiple nodes
+  * this should be possible in in a post pbs and in a rule
+  * we might need the list to be available for a shell command
+    * "tar a %ALL_DEPENDENCIES"
+  * it should be possible to query PBS for a dependency list from the command line
+
+
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

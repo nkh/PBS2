@@ -1,0 +1,40 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['SDE.FR-62, SDE.FR-65, SDE.FR-70, SDE.FR-75, 2/1056-LXA 119 387, System Requirements for SDE, Rev PB5'] ,
+CREATORS => ['qkolgri'],
+
+CATEGORIES => [],
+NAME => 'Dependencies can be added manually',
+
+DESCRIPTION => 'Dependencies can be added manually in a rule in the System Description.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+Dependencies can be added manually in a rule in the System Description by referring to them by a complete file name or a regular expression.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+If dependents are known in advance, a means is needed to enter them before the build is started.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 4,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'Rules match node names using regular expressions',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

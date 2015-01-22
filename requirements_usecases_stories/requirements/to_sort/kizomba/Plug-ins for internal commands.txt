@@ -1,0 +1,27 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [],
+'CREATORS' => [],
+'CATEGORIES' => ['Build tool/Plug-ins',],
+
+'NAME' => 'Plug-ins for internal commands',
+
+'DESCRIPTION' => 'Internal command implementations can be plugged in into a specific directory, listed in a file or passed as argument to the build tool.',
+
+'LONG_DESCRIPTION' => '',
+
+'RATIONALE' => 'Provides flexibility to extend the build system for the user specific environment and needs.',
+
+'FIT_CRITERIA' => '',
+'SATISFACTION' => 4,
+'DISSATISFACTION' => 2,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+
+'SUB_REQUIREMENTS' => [],
+
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

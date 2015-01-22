@@ -1,0 +1,51 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ABSTRACTION_LEVEL' => 'system', # 'architecture', 'system', 'module', 'none'
+'ORIGINS' => [],
+
+'CREATORS' => ['nadim'],
+
+'CATEGORIES' => [ ],
+NAME => 'Silence_warnings',
+
+'DESCRIPTION' => '',
+'LONG_DESCRIPTION' => '
+
+REH_SILENCE_WARNINGS
+	per node regex
+	silencing can be turned off on the command line
+	REH can define what warning categories are silenced
+	REH has no effect on loging
+	if node out put is generated, a discret mark to show warnings are being silenced, is added to the output
+
+REH_to silence warnings can be loaded on the command line to silence PBS warnings
+	pbs libe switch not set, ...
+
+	this mechanism should exist for all types of REH
+
+
+
+',
+'RATIONALE' => 'silence chatty warnings',
+'FIT_CRITERIA' => '',
+
+'SATISFACTION' => 'undef', # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+'DISSATISFACTION' => 'undef', # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+'DOCUMENTATION_LINKS' => 
+	[
+	],
+
+'RELATED_REQUIREMENTS' => 
+	[
+	],
+
+'SUB_REQUIREMENTS' => 
+	[
+	],
+
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

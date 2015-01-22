@@ -1,0 +1,35 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'better documentation for the internals',
+
+DESCRIPTION => 'better documentation for the internals',
+
+LONG_DESCRIPTION => <<'EOD',
+	all caches
+	warp trees
+	cache synchronisation (how it is done)
+	watch server and synch
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

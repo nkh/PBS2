@@ -1,0 +1,36 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'It_is_possible_to_use_multiple_processes_even_if_the_number_of_terminal_nodes_is_fewer',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	then the number of available processes
+	
+	- do all the boiler plate actions for nodes waiting to be synched with children
+		and wait for the children to be ready
+		- create digest file
+		- verify post build triggering for sub nodes already build
+
+	- it may be possible to build parts of the node
+		eg: .objects is a concatenation of the all the children .objects
+			as soon as one of the children is ready, it\'s content can
+			be concatenated
+
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

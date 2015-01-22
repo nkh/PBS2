@@ -1,0 +1,50 @@
+{
+TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME => "when an error occures, PBS generates a PBS breakpoint or a perl breakpoint" ,
+
+DESCRIPTION => "when an error occures, PBS generates a PBS breakpoint or a perl breakpoint",
+
+LONG_DESCRIPTION => <<"EOD",
+	that can be used in the next run. we also probably want to build only
+	the node that generated the error.
+
+	- this should run with sequential and parallel builds sequences
+	- this should work with internal modules and external programs
+	possibly programs not written in perl
+	- some functions are called recursively or at multiple places so
+	a call stack will probably not be enough information to set a
+	breakpoint
+
+	use case:
+	when running the build system, an error occures in module X line xxx
+	or it occures in external_command.pl at line xxx. we want to re-run
+	the build but stop before we get on that line
+
+
+EOD
+
+RATIONALE => <<"EOD",
+
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}
+

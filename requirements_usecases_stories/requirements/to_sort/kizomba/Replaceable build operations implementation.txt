@@ -1,0 +1,22 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => ['327, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1 - supported make utilities',
+'Build Time Reduction Project, 1/0363-FCP 101 7775,Uen,PA5,3',
+],
+'CREATORS' => ['enadkhe'],
+'CATEGORIES' => [],
+'NAME' => 'Replaceable build operations implementation',
+'DESCRIPTION' => '',
+'LONG_DESCRIPTION' => '',
+'RATIONALE' => '',
+'FIT_CRITERIA' => '',
+'SATISFACTION' => 'undef',
+'DISSATISFACTION' => 'undef',
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

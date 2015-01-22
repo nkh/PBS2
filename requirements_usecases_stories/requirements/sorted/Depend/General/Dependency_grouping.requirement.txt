@@ -1,0 +1,32 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Dependency grouping',
+
+DESCRIPTION => 'Dependency grouping',
+
+LONG_DESCRIPTION => <<'EOD',
+Dependencies should be grouped so we can easilly manipulate them in PBS and as %elements
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

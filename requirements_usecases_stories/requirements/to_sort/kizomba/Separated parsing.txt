@@ -1,0 +1,30 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'235, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'Separated parsing',
+'DESCRIPTION' => 'The parsing of the description files is a component of the build system that can be used separately.',
+'LONG_DESCRIPTION' => 'The parsing of the description files is a component of the build system that can be used separately (i.e., without the rest of the build system). The parsing component can provide the following information:
+',
+'RATIONALE' => 'The parsing of 1551 files is today part of (a specific version) SDE. The parsing is used by other systems, which makes the system using the parsing mechanism completely dependent on a very specific version of the whole SDE tool. The current build system based on SDE, CME and PPZ have to use SDE to parse the 1551s.
+
+If the Kizomba build tool comprises packaging and CM information and build information is separated, this requirement may be obsolete.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

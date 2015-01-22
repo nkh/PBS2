@@ -1,0 +1,33 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'add test for pbs calls from pbs',
+
+DESCRIPTION => 'add test for pbs calls from pbs',
+
+LONG_DESCRIPTION => <<'EOD',
+
+NO our even for do files (warp bug when using pbs from a subpbs!)
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

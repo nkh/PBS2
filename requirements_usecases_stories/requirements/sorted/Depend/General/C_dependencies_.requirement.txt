@@ -1,0 +1,49 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'C dependencies:',
+
+DESCRIPTION => 'C dependencies:',
+
+LONG_DESCRIPTION => <<'EOD',
+	We may even not need to merge them at all. this also fixes the problem with false dependencies when we merge the H files.		
+	
+	it should be possible to create them as a side effect to the build. thus the first run would be build without complete dependency graph
+	
+	C depender shall not display a the located path for a full path node as it is the same.
+	
+	C dependencies need merging when one of the dependencies is generated
+	
+	Time how much time is spend merging nodes and how much time is spend in OneAndOnlyOne sub
+	
+	if we don\\\\\\\'t merge the nodes, we should verify the digest directly and trigger if necessary
+
+	if we are going to build and depend simulteanously, it would be good to have a generic mechanism that can be used
+	for other types of nodes
+	
+	In version <30x unsynchronized caches were named specifically after the pbs run. this was changed to something more simple
+	and reusable. why it was done the other way (which looks more strict and intelligent) is forgotten. Think about this, specially
+	in the case where we build debug and release code.
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

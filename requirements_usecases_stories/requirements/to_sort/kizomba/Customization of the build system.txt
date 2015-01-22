@@ -1,0 +1,40 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ABSTRACTION_LEVEL' => 'system',
+'ORIGINS' => [
+'223, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+'279, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+'352, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+'274, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => ['Support',],
+
+'NAME' => 'Customization of the build system',
+
+'DESCRIPTION' => 'End-users can adapt the build system so it meets their defined build process and specific environment.',
+
+'LONG_DESCRIPTION' => 'End-users can adapt the build system so that it meets conditions of their specific build process and environment. An automated mechanism will allow visualization and validation of user customizations.
+',
+'RATIONALE' => 'Provides flexibility. Avoids the need to "hard-code" every piece and aspect of the build processes. Freedom to the end-user minimizes turn-around time and allows end-users to do things quickly that is not available out-of-the-box.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => 
+	[
+	'Extensions for new compilers',
+	'Plug-in for build scheduling',
+	'Plug-ins for internal commands',
+	'External rule libraries customize the build system',
+	],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

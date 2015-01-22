@@ -1,0 +1,46 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => [] ,
+CREATORS => ['qkolgri'],
+
+CATEGORIES => [],
+NAME => 'A selected part of the configuration can be visualized',
+
+DESCRIPTION => 'The user can select a part of the configuration to be visualized.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The user select part of the system to be visualized (regexp, target, ...) from a starting point in the system description. 
+The system visualized 
+	- the configuration
+	- the inheritance between modules
+	- overrides
+	- ...
+	
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+The complete configuration can be quite complex and therefore cumbersome to work with.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+Generate a visualization of part of the system configuration. Inspect the png file in a PNG viewer or a web browser.
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 3, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 4,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

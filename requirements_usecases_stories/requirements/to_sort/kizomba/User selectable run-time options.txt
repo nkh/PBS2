@@ -1,0 +1,41 @@
+
+{
+UUID => undef ,
+TYPE => 'requirement',
+ABSTRACTION_LEVEL => 'system',
+
+ORIGINS => ['Kizomba project'],
+CREATORS => ['qkolgri'],
+
+CATEGORIES => ['Build tool/Run-time build options'],
+NAME => 'User selectable run-time options',
+
+DESCRIPTION => 'The user can select command line options at run-time for both the build tool and the expected system.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The user can select command line options at run-time for both the build tool and the expected system. Options will not affect an ongoing build.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Run-time options offer a quick and easy way for the user to control the build and the expected system.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 4,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+  'User selectable run-time build options',
+  'User selectable run-time options for the expected system',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

@@ -1,0 +1,35 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'mini warp and unified digest:',
+
+DESCRIPTION => 'mini warp and unified digest:',
+
+LONG_DESCRIPTION => <<'EOD',
+	miniwarp are a construct to merge a bunch of nodes instead for applying rules to add them to the
+	dependency graph. When checking the graph, digests are verified. one per node.
+	we could group the digests so we load less files and do less checks.
+	This may be related to how the micro warps check themthelves
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

@@ -1,0 +1,32 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'MultiNodeBuilder should accept a list of commands and shell commands',
+
+DESCRIPTION => 'MultiNodeBuilder should accept a list of commands and shell commands',
+
+LONG_DESCRIPTION => <<'EOD',
+	maybe the builders should be "multi builders" but we should have multipe rules instead for a single rule matching multiple nodes
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

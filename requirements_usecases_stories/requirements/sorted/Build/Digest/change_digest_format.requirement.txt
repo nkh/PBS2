@@ -1,0 +1,45 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'change digest format',
+
+DESCRIPTION => 'change digest format',
+
+LONG_DESCRIPTION => <<'EOD',
+ digest = 
+	{
+	variables =
+		{
+		}
+	dependencies = 
+		{
+		# checking this could be skipped if nothing in the watched file triggered nodes
+		}
+	pbsfiles =
+		{
+		}
+	...
+	}
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

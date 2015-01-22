@@ -1,0 +1,35 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'depend and check unification',
+
+DESCRIPTION => 'depend and check unification',
+
+LONG_DESCRIPTION => <<'EOD',
+  * Depend and check should be unified to a single step making it easier to get a "swarm\\\\\\\' in a centralized dependency graph
+    * the Build sequence generation should still be a separate step
+      * can it be integrated?
+      * can it be done distributed then merged
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

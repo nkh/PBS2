@@ -1,0 +1,33 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ABSTRACTION_LEVEL' => 'system',
+'ORIGINS' => [
+'245, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+'Interface/Input/Input channels/Programmatic interface',
+'Interface/Input/Input channels/UI',
+],
+'NAME' => 'Command line interface',
+'DESCRIPTION' => 'The build tool is fully operable from a command line interface.',
+'LONG_DESCRIPTION' => 'The build tool is fully operable from a command line interface.
+',
+'RATIONALE' => 'Most efficient and flexible for developers. 
+Will simplify scripting (automated tasks and activities). Scripting is still an essential part during SW builds. It is hard to execute and control graphical user interfaces in a cluster environment.
+',
+'FIT_CRITERIA' => '',
+'SATISFACTION' => 4,
+'DISSATISFACTION' => 5,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' =>
+	[
+	],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

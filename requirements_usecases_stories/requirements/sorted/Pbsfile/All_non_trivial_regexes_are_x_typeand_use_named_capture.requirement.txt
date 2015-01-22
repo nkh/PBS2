@@ -1,0 +1,44 @@
+{
+UUID => undef,
+TYPE => 'requirement',
+
+CREATORS => ['nadim'],
+ORIGINS => [],
+CATEGORIES => [],
+NAME => "All non trivial regexes are x type and use named capture" ,
+
+DESCRIPTION => "All non trivial regexes are x type and use named capture",
+
+LONG_DESCRIPTION => <<"EOD",
+
+To insure easy maintainability regex are checkedd for /x option, the complexity of the regex is also checked and 
+the system fails if the complexity is too high
+
+EOD
+
+RATIONALE => <<"EOD",
+make regexes easier to understand and maintain 
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => 5, 
+DISSATISFACTION => 3,
+
+SUB_REQUIREMENTS => [],
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+
+IMPLEMENTATION_PRIORITY => undef,
+IMPLEMENTATION_STATE => undef,
+
+REVIEWED => 0,
+}
+

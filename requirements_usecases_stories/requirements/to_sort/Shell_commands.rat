@@ -1,0 +1,41 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Shell_commands',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- Verify that shell commands do not use commands that are not defined in the
+	configuration to help with portability
+	- Provide a set of internal commands to replace shell specific commands
+	- List all possible commands for the user to review
+	- scope the commands the pbsfiles
+
+.object files are lists of path to files to use in upper levels
+	- make them relative to the source directory to allow the source to be
+	moved around
+	- they were created to remove the need to create libs at each level;
+	there might be a need to create both libs (or other artifact) and
+	.objects
+	- .objects are not distributed which makes them heavy to handle near
+	  the top level due to their size
+	- the .objects format may be changed to optimize its handling; maybe
+	  multiple parallel formats are needed. The current format allows for
+	  easy debugging, that should not be lost
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

@@ -1,0 +1,54 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ABSTRACTION_LEVEL' => 'system', # 'architecture', 'system', 'module', 'none'
+'ORIGINS' => [],
+
+'CREATORS' => ['nadim'],
+
+'CATEGORIES' => [ ],
+NAME => 'configuration_variables_can_be_complex_data_structures',
+
+'ACTORS' => [ ],
+'DESCRIPTION' => '',
+
+'LONG_DESCRIPTION' => '
+
+the configuration variables can be of arbitrary complexity
+
+best practice should define how complex the structure can be without enforcing it
+
+. can configuration variable be objects
+	- how can we serialize/deserialize them
+	- how do we pass the variables to another process/machine/site
+	- can the configuration variable be part of
+		- log
+		- terminal output
+		- warm file/MW
+		- ...
+
+
+' ,
+
+'RATIONALE' => 'not limit the user to simple scalars',
+'FIT_CRITERIA' => '',
+
+'SATISFACTION' => 'undef', # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+'DISSATISFACTION' => 'undef', # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+'DOCUMENTATION_LINKS' => 
+	[
+	],
+
+'RELATED_REQUIREMENTS' => 
+	[
+	],
+
+'SUB_REQUIREMENTS' => 
+	[
+	],
+
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

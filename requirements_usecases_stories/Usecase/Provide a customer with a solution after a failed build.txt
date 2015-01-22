@@ -1,0 +1,64 @@
+{
+TYPE => 'use case',
+ORIGINS => ['Kizomba project'],
+CREATORS => ['qkolgri'],
+ABSTRACTION_LEVEL => 'system',
+
+NAME => 'Provide a customer with a solution after a failed build',
+DESCRIPTION => 'Analyze the current system in order to track build errors and provide a customer with a solution.',
+
+ACTORS_INTERESTS =>
+	{
+	'Customer Project Office' => 'Analyze build errors and provide a customer with a solution.',
+	},
+
+PRECONDITIONS =>
+	[
+	'A customer build has failed.',
+	],
+
+RELATED_REQUIREMENTS => undef,
+
+STEPS =>
+	ordered
+	(
+	'Customer reports a build error.' => {},
+	'Analyze the build error.' =>
+		{
+		HANDLED_IN =>
+			{
+			'Analyze build error' => {},
+			}
+		},
+	'Correct the build error.' => {},
+	'Send solution to customer' =>
+		{
+		HANDLED_IN =>
+			{
+			'Packaging and delivery to customer' => {},
+			},
+		},
+
+	'Check that the solution received has not been tempered with' => {},
+	
+	'Unpack and apply the solution' =>
+		{
+		EXCEPTION => 'The new solution can not be applied cleanly (conflict found)',
+		}, 
+		
+	'Re-build the expected system' =>
+		{
+		HANDLED_IN =>
+			{
+			'Build the expected system' => {},
+			}
+		},
+	),
+
+SATISFACTION => 4,
+DISSATISFACTION => 5,
+	
+SUB_REQUIREMENTS =>
+	[
+	],
+}

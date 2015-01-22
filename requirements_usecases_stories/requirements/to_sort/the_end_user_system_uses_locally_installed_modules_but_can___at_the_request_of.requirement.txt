@@ -1,0 +1,38 @@
+{
+TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME => "the end user system uses locally installed modules but can , at the request of" ,
+
+DESCRIPTION => "the end user system uses locally installed modules but can , at the request of",
+
+LONG_DESCRIPTION => <<"EOD",
+	the maintainers, use one or more modules located at the maintainer location.
+	a delta between the user's system and the maintainer's system is
+	automatically computed
+
+EOD
+
+RATIONALE => <<"EOD",
+
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}
+

@@ -1,0 +1,35 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Information_about_the_build',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- available post build
+	- available during the build
+		- mechanism to interrupt the build and give control to the user
+		- display the information 
+			- it is possible to filter the amount of information displayed
+				- which node information is displayed for
+				- what information is displayed for each node
+	- information is made available for third party process during the build
+	- information is in a parseable format
+	- information is, primarly, displayed on a terminal
+		- it is possible to interrupt the build, change display setting and continue
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

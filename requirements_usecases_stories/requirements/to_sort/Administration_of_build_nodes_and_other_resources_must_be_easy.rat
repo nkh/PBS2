@@ -1,0 +1,34 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Administration_of_build_nodes_and_other_resources_must_be_easy',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '
+	- set of tool to handle them
+	- monitoring
+	- debugging manual for the resources
+	- automated testing of the infrastructure
+	- always keep audit data
+		- comparing new versions of a project
+		- testing new cluster
+		- changes in the build configuration
+		- ...
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

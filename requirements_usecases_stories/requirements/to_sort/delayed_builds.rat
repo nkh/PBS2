@@ -1,0 +1,32 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'delayed_builds',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- it is simple to find out which nodes have been delay built
+	- it is simple to find what nodes are being delay built and to which build they belong
+	- it is simple to stop some or all delayed build nodes build
+	- next build must synchronise with previous build delayed nodes
+		- if the delayed build are the same, do nothing
+		- if they are different, we must chose between
+			- stop the delayed nodes build and enqueue new ones
+			- let old ones be build and enqueue new ones
+			
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

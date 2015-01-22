@@ -1,0 +1,1721 @@
+
+check ubuntu ensemble
+
+pbs build can be fully or partially distributed to a cloud solution
+	- some or all of the pbs components are running in a virtual machine
+	- does pbs have to manage the virtual machines or is the service provided externally 
+
+need for a local cloud repository
+	- if virtual machines are used, we can't copy stuff around all the time to the newly created 
+	virtual machines, some of them must be persistent and they must be HW local
+
+In some CI systems, tests are run as soon as a changed is proposed but before the change is accepted
+	- if the change is also integrated at a higher level, new tests will be run. The probability of the 
+	test being the same or overlapping is great, There must be a system to avoid running the test again
+
+test avoidance
+	- test should generate an artifact and digest so it is not run again
+
+	=>>> this is why VIRTUAL nodes MUST have a digest!
+	given:
+		rule all => a
+		rule test => a (should be all but this is for simplification sake)
+
+	- we build 'all', a digest for 'a' is created
+	- we build 'test', nothing is run as virtual nodes trigger only if one of their dependencies
+	has triggered and 'a' is up-to-date
+	- we make test a 'forced' node
+		- now 'test' is always run even if 'a' hasn't changed
+
+	One design error is to not generate a 'test' artifact, like a report. But we wanted it to be virtual!
+
+	The other error is not remember the dependencies digest at 'test' time, IE not have a digest 
+	for virtual node 'test'
+
+Build directory sub directory
+	- sometimes we want nodes to be generated in a specific directory but still under the build directory
+		- REH_OUT_SUB_DIR
+		- %BUILD_DIRECTORY
+	- running in a chrooted tree guaranties nothing fall outside the build directory
+
+Build system can display all the concurrent builds
+	- find if some build take all the resources 
+
+Build can be interrupted
+	- save all pbs artifacts in a state that can be re-used
+	- display a shell
+
+variants of a build can be generated simultaneously 
+	- common artifacts and variant specific artifacts are generated in different output directories
+		- directories are properly named to find in which directory went which variant
+
+all pbs input is verified for consistency and rightfulness before build
+	- eg: do not allow un-existing paths to --source_directory
+
+Source files should not be found in the build directory
+	- warn or die
+
+configuration object can deliver a copy of the configuration
+	- warn or die if this happens as it is the sign that something fishy is happening
+	- disable the API
+
+display rules with reh in definition order and execution order, possibly by adding the index to the rules definition
+
+REH PBSFILE checks that no other REH are given or they are given in the right order and only compatible ones
+	- configuration REH should be allowed
+	- when do other REH get executed? REH_PBSFILE is REH_TRIGGER level!!!
+
+Rule registration checking
+	- a mechanism should check the RegisterRule arguments before it is called
+	- can be done by a PRE_/POST_RULE_REGISTRATION REH with the right REH level
+
+delayed builds
+	- it is simple to find out which nodes have been delay built
+	- it is simple to find what nodes are being delay built and to which build they belong
+	- it is simple to stop some or all delayed build nodes build
+	- next build must synchronise with previous build delayed nodes
+		- if the delayed build are the same, do nothing
+		- if they are different, we must chose between
+			- stop the delayed nodes build and enqueue new ones
+			- let old ones be build and enqueue new ones
+			
+build system allows different part of the build to be done by different versions of the build system
+	- build system can update it self
+	- build system can load old versions of the build system
+
+making a diff between the system before the pbs run and after
+	- we need a snapshot before and after the build
+	- snapshot can be saved in git
+		- only digests are saved in git, no binaries as they can be reconstructed
+			- digests shall not contain timestamps if we want to use diff
+
+A global persistent db containing build times is kept to allow auditing of the build system
+	and the built system evolution
+
+pbs pipe
+	- the different steps are implemented as separated commands
+	- the different steps generated data that can be piped in the next step
+		- pbs depend -... -... | pbs check ... | pbs build ...
+	- each step output can be checled in a SCM
+	- use case ?
+
+
+Virtual code, for big projects where the user works only on a subset of the source code and artifacts
+	- the source code the user works on is made available
+	- the generated artifact the project needs to link with the code the user works on is provided
+	- a md5 db for the source not needed is provided
+		- it needs to connect with the watch server
+	- a warp file is provided
+	- MW
+	=> as long as the user doesn't make a change that impacts the code that she is not working with
+		- the build will work as necessary
+
+	=> if the code she is not working on needs rebuild
+		- possibility to have the build fail
+			- might be of interest for the user who may chose to backtrack
+		- pbs builds other code
+			- locally after downloading it
+				- build can still be distributed
+			- remotely and just brings the pieces needed for the user to continue
+
+	- pbs creates the md5 object, locator, ...
+	- pbs can handle local source continuously
+		- start with little code locally 
+		- download code on "pbs" demand
+		- user can ask for a source to be local
+			- via pbs
+			- via vcs
+	- how does that relate to patch or new version delivery to the customer
+		- including debugging use case
+
+Development environment setup via build system
+	- should go into the best practices section
+	- load the build tool
+	- run target development_environment
+		- all needed tools are installed
+		- environment is checked
+		- source code
+			- is checkedout / copied ...
+			- is virtually present, see "virtual code"
+
+
+locators can checkout 
+	- files for vcs
+	- sub pjoject vcs
+
+pbsfile and subpbs file
+	- have a node corresponding to them
+	- the nodes allow us to use normal rules to manipulate the pbsfiles
+		- configuration inheritance
+			- node inherits root node (package) configuration
+			- pbsfile inherits parent pbsfile configuration
+				- this may need to be done with the REH
+
+		- all other node depend on the pbsfile node
+		
+	- in the subpbs code, a package global $ROOT_NODE is set which points to the subpbs node
+		- $root node can be empty of configuration
+		- can be used to access the configuration without, apparent, object
+	- pbsfile_node name
+		-  is unique
+		- can be matched by rules that will not match non pbsfile node
+
+REH_REGEX can match nodes base
+	- name, via regex or sub
+	- on attribute, via sub
+		- define constant macros to handle pbsfiles
+		
+
+
+
+verify that subpbs configuration variable names are valid
+
+REH_REGEX can accept
+	- one or more of
+		- regex
+		- sub
+		- intermixed
+
+REH_SUBPBS
+	- takes configuration	
+		- nothing
+		- user defined configuration
+		- parent node configuration
+		- warn if the config is not the defautl config
+	- takes pbs configuration
+		- warn about different pbs configuration
+
+PBS configuration and normal configuration are kept in the same configuration object
+	- difference through naming
+
+graph visualises
+	- pbs configuration
+	- inheritance of configuration
+	- node configuration	
+
+pbsfile needs configuration to be set before its contents is run
+	=> create pbsfilenode in parent pbsfile
+
+Pbs generates a warning if a node is inserted in a pbsfile but depended in another pbsfile
+	- warning is not displayed if node matches a subpbs rule
+
+node, not depended, can
+	- match multiple local rules
+	- a single subpbs rule
+	- can't match local rules and subpbs rule
+
+node, depended but not in current pbsfile, can
+	- not match local rules
+		- it should be linked
+		- but check local rules anyway
+	- not match subpbs rule
+		- see above
+
+generate a warning when linking to an not-yet-depended  node
+
+generate a warning when depending a node that was inserted in another pbsfile
+	- list all nodes that linked to the not-yet-depended node 
+
+subpbs rule checks if the node to be depended was depended in the subpbs
+	- generate a warning if not depended
+	- generates a warning if not depended in the subpbs but sub subpbs
+
+watch server is used even if not using warp (unlike pbs1)
+
+use case remote debugging help
+	- owner of a system can see the remote users build system and act on it 
+		- what's the difference with an ss session?
+
+build nodes
+	- instantaneous install
+		- specific distribution
+	- runs on multiple types of hardware
+		- checks if it is compatible with current hardware
+	- are redundant
+	- cluster usage and setup information are kept
+	
+
+it is possible to query a build 
+	- to know if a tool has been run
+		- should return a boolean or a list with all the nodes the tool was run on
+	- to know if a node would be build with a specific config
+	- to know if a tool would be run with a specific conf
+	- all tools run with a specific config
+		- possible to diff the lists to know what the different configs have for impact on the tools run
+	- a configuration ws set
+
+Name builders
+	- allows to query the system for places where a builder is used
+	- give better messages to the user
+
+distributed build supports this case
+	- a system is delivered to a user
+	- the user modifies it 
+		- the fact that the user modifies the build should be clear
+			- eg: user not allowed to modify certain parts or maintenance is not assured
+	- the user adds modules to the system
+		- the modules are private to the user
+			- source code or build must be done on user site
+			- pbs assures that the code on the user site can't be downloaded locally 
+				- both the local part and remote part work to this end
+				- use the operating system access management mechanism to insure no file is inapropriatelly accessed
+			
+	- #1 the system doesn't work anymore and it is necessary to know where in the original system the error comes from
+	- #2 a fix is created
+	- getting both ends to work is andled at the tool level, little user interaction is needed
+
+Setting up a build and source for soöething build by PBS should be ery easy
+	- pack everything together
+	- unpacking is handled by the tool without user interaction 
+
+Keep statistics
+	- to compare something done on one site but not on the other
+	- list artifacts fetched from another site
+	- number of accesses to the build system
+		- access to a specific type of file system
+			-eg: mounted cif shares
+
+write a documentation structure
+	 - check  Docs::US_DOD::STD2167A - search.cpan.org
+
+Always keep run statistic in the out_ directory
+	- keep the data in perl and DTD format
+	- prefix the file name with a date and options stamp
+
+KEEP_BUILD_BUUFERS
+	- always (even -j 0)
+	- only for a certain type of node
+
+handle ctl-C
+	- save warp file
+
+After running a build, always generate some information by running a postpbs part of the distribution
+	- how much was build
+	- where to find help for the error (IE: build logs)
+	- data about the pbs run
+		- size of the dependency graph
+		- ...
+	- ...
+
+Allow multiple postpbs
+
+Add dependency to already depended node
+	- find use cases to support this feature
+	- let's a node be depended in multiple pbsfile (pbs already applies
+		multiple rules to nodes)
+	- it is already possible to split a pbsfile and pbsuse it if reducing the 
+		size of the pbsfile is the goal, subpbs also allows some flexibility
+	- today, depended nodes are LINKED, we can either accept them or refuse them
+
+
+C depender must be run last
+	- is there a possibility to remove the time (run last) dependency
+
+Display dependency depth even within the same pbsfile
+	- within the same pbsfile, dependency depth is not visualized,
+		subpbs dependency are indented and the dependency depth [PBS/0]
+		is displayed. Also when information about dependencies, which were
+		added in the current pbsfile but depended elsewhere, is displaed, the
+		information is difficult to grasp is there is no visual cue is given
+
+	- the dependency depth can be visualized by indenting the dependencies or by 
+		including the full dependency path
+
+	- the dependency path is passed to the subpbs for display
+
+	- current pbs version
+		** Depending [PBS/0] **  
+		=> Creating dependency tree for ... [PBS/0]
+		   [0] './all' [ __VIRTUAL ] has dependencies [./1 ./2 ./3], rule 1:all:
+		   [0] './1' has dependencies [./A.project], rule 2:patch_project:            
+ 
+	- PBS2 display
+		** Depending [PBS/0] **  
+		=> Creating dependency tree for ... [PBS/0]
+		   [0] './all' [ __VIRTUAL ] has dependencies [./1 ./2 ./3], rule 1:all:
+		   	[0] './1' has dependencies [./A.project], rule 2:patch_project:            
+
+ 
+All software, including "build servers" can be installed locally to allow debugging or to 
+	run jobs without network
+
+Check  guides for ideas
+	- build meister
+	- electric commander
+	- Xmake
+	- ...
+
+pbsfile injection
+	- the injection is done in memory, eg: the pbsfile is not modified
+	- the injection is noted in the log and in the digest of the nodes build
+
+Out directory contains links to nodes in a DB 
+	- the nodes are indexed after their digest
+	- in the directories the names are human redeable
+
+
+Keep build information in digest
+	- build time (Can be used to better parallelize builds)
+	- build shell
+	- build machine
+
+REH_DISTRIBUTE_TO
+	- chose where the node is to be build
+	- multiple choice are possible
+
+REH_ON_ERROR
+	- runs plugins
+	- run ON_ERROR post mortem
+		=> possibility to find all the error builds in the log
+		and run the ON_ERROR plugins
+
+Deliver complexity statistics
+	- configuration
+	- pbsfiles length/rule numbers
+	- subpbsfiles
+	- ...
+
+Decide if .c or .o files have dependencies on .h files
+	- if source files are build
+	- how to make .h files dependencies configuration dependent
+		=> how to have multiple dependencies to the same .h file but with different
+		configurations
+
+Possibility to stopp a build and access a shell
+	- ON_XXX_PBS_SHELL
+		-XX: depend, check, distribute, build, ...
+	- the PBS shell allows the user to query the node. It also allows access to the OS shell.
+	- PBS_SHELL is available when the build is local or on a remote machine	
+
+
+PBS2 - continuous integration
+	centralized vs distributed CI tool (tool example: hudson)
+	- centralized: central maintenance group handles scripts and the tool
+	- distributed: the user has it's own tools but could use the global toolas a
+		build resource and an information gathering tool
+
+Very informative error message
+	- context
+		- pbsfile
+			- which pbsfile
+			- error in context 
+		- target
+		- rule
+		- ...
+	- expected data
+		-eg: 
+			Invalid rule at  './pbsfile.pl:54' Empty Regex definition
+			Error Running unique plugin sub 'AddRule':
+
+			Doesn't say in what format the regex definition was expected
+
+	- example of usage
+		- use Carp::Diagnostic
+
+	- ie: XXX has been depended in pbsfile P
+		=> should also contain the rule index, name and line
+	
+All visualisation switches should be implemented in plugins
+	- how does this relate to debug point? Can both be implemented by the same code?
+
+Check that requirements for access control exist
+	- who can build/what/where
+	- cached results should have the same access verification as the
+	  source
+	  	? at the time of the cache creation or the current time
+
+how can we cleanly depend on the contents of a repository without having to
+list all dependencies?
+	- a rule that triggers on the directory content could generate a dynamic
+	pbsfile
+
+many to one dependency in a single rule
+	example
+		AR 
+			UUID => undef,
+ORIGINS => [],
+NAME => ...
+			REGEX => A
+			REGEX => B
+			REGEX => C
+
+	- there should be a single rule body not a rule body per regex
+	- this doesn't mean that all dependents should be build simulteanously
+	  but that they all have the same dependencies
+	
+	
+
+Control sub process (shell command or system)
+	- allow only sub processes that are defined in the configuration
+	- verify common installed commands (sed, gcc, ...) are not used 
+		eg: can't use the gcc command as the build may need a specific
+		gcc version or a cross compiling gcc
+	- sub process environment wiped out and replaced with configuration
+	  from the build system
+		eg: if the sub process accesses %ENV, it should be the one
+		defined in the build system
+		- can we cache re-usable environments
+		- can chroot environements be used?
+
+GUI to define dependencies
+	- drag-drop from a file system view
+	- round trip editing
+	- insertion of virtual nodes
+	- configuration manipulation per pacakage/node
+	- PBS rules library can be choosen and attached to the pbsfiles
+		- list of libraries as icon list
+	- directly show the build status
+	- pick the builder from a list
+	- rules/reh, that need a complex setup, pop up a wizard
+	- user settable detail level per pbsfile/node/group
+
+Light weight node configuration object when the node only uses the package configuration set
+	- rational: most nodes sue the packager configuration. the
+	  configuration memory usage (per node) should not be higher than the
+	  rest of the nodes memory usage.
+
+Cookbook entry: 
+	- a file (any artifact, even one that is not in the file system)
+	contains elements needed for the definition of rules and thus is a also
+	dependency to the build.
+	
+	- what if multiple files containing elements needed for the defintion
+	  of rules exist?
+	  	- what if those files are interdependent?
+
+Define the protocole and transport layer used for the communication between
+	- PBS nodes
+	- the watch server
+	- ...
+
+Merge in the requirements
+	- kizomba reqs that came from PBS project
+	- TheBigO todos
+	- PBS1 todos
+	- PBS2 prototype todos
+
+Standardize error/warning/... messages
+	- header
+	- function where it is generated
+	- syntax (use of '!' or not, ...)
+	- format of file:line (ie some use [file:line])
+	- display diagnostic or not
+	- usage of colors
+
+name ananymous subs
+
+Document that a node
+	- can be depended with rules defined in multiple file through PbsUse
+	- can't be depended in multiple pbsfiles
+	- can be aliased to an existing node or have an alias
+	
+warn if the graph contains nodes without parents
+	- only targets can exist without parents
+
+REH_END replaces the final semi-column
+
+REH PERL
+	- normal rule that run after a regex matches
+	- can create perl variables that are local to the rule
+		- whats the difference with DEBUG_NORMAL reh?
+	
+REH ALIAS_To and TRIGGER
+	- fact: TRIGGER only starts a subpbs
+	- fact: ALIAS_TO connects the current node to another node
+	- should TRIGGER have an obligatory ALIAS_TO field?
+	- ALIAS_TO doe not force the aliased node to exist
+	- if TRIGGER and ALIASED_TO are used together but the ALIASED_TO node
+	does not exist, should we fail! (as should a ALIAS_TO field in TRIGGER)
+	- the problem exists between other REH combinations as the 'depemded'
+	  state is only reached after all the REH in a rule are run
+
+REH to verify that all the dependency names are 'legal'
+
+describe the test framework
+		- what test functions are needed in the node, pbs,... objects
+			- the test functions should be in separate module
+			- visualisation functions can be used in testing and debugging
+			
+		- list use cases
+			- test REH
+			- test warp modes
+			- test command line options
+			- test build
+			- pbs run
+			- sub pbs run
+			- rule run
+			- node dependency
+			- ...
+
+		- REH tests and defintions should be in the same document/fs
+		  structure
+
+REH test must be specified in the REH
+	- REH without tests are not accepted
+	- REH can run their own tests
+	- REH test are not normally loaded
+		
+running pbs localy on an aliased node
+	when running from a higher level, a node in a subpbs can be name aliased,
+	if the subpbs is run locally there is no possibility to alias the top node
+		- it is possible to write a very short pbsfile to do the aliasing
+		- templatize node names to allow the pbsfile to describe a generic system
+		where not only the top node can be aliased
+	
+	
+Possibility to remove or override a rule
+
+use local results for distributed build
+	- copy the results (so far) localy if the build fail
+	- verify the local results and check with the remote system
+	
+warp information for remotely build system is copied localy even if the artifacts are not.
+	- check should be able to access the remote system (PBS not the filesystem)
+	
+debuging distributed systems where the artifacts are still distributed
+	- visualisation
+	- build boxes not available
+	- re-creating a build in the same order
+	- randomizing the build sequence for testing purpose
+	
+Cookbook with different Pbsfiles for different languages and automation cases
+	- generating a patch
+	- manual step
+	- distribution of result
+	- buying a component through the build system
+	- source vs binary distribution
+	- remote debugging
+	- system analysis
+	- auditing
+	- local configuration override
+
+Current run statistics are gathered
+		- timing
+		- warp time
+		- build time and builders time
+		- pbs overhead
+		- cache hits
+		- watch server usage
+		- number of processed pbsfile
+		- maximum depth (where)
+		- number of rules ran
+		- nodes scheduled for build
+		- md5 cache
+		- distribution information	
+		- ...
+		
+It is possible to display a package config before and after the Pbsfiles is run.
+        - optionaly displaying a delta only to generate less clutter
+	- Controling the configuration dump is possible
+
+when a node doe not use it's package configuration a warning and delta are
+	displayed
+
+Package the build system and all its dependencies for shipping
+
+Add the concept of 'component/module' (in a generic user definable way)so queries can be made
+	at the component level instead for the node level
+
+	- with this config =>
+		- how many components do I have ?
+		- how many components need to be rebuild?
+		- ....
+
+Warp
+	- do dry nodes have to be in memory?
+	- do we need to keep them separate
+	- dry nodes do not need to be verified, etc ...
+
+
+lint/statistic  mode (might be possible to do in a post pbs)
+        - display which pbsused modules didn't have a matching rule
+	- modules without rules defined
+	- modules with too many rules defined
+	- modules that override configs
+	- modules that do not used rules package X
+	- ...
+
+different parts of a build can use different warp types including type 0
+
+how do immediate build, parallel build, parallel depend, distributed build
+system mix together?
+
+development: configuration corresponding to command line option have the same
+name
+
+
+Idea: Variables are assigned through rules
+	AR
+		UUID => undef,
+ORIGINS => [],
+NAME => the_variable
+		VALUE => 42
+
+	- if multiple variables are set at the same time we have a
+	  configuration that are evaluated only when needed
+
+	- the variable is used as a normal dependency
+
+	AR
+		...
+		Dependencies => [the_value  d1 d2]
+		...
+
+	- variables do things target usualy don't
+		- verify priority
+		- keep history
+		- inherit from parent
+		- can be assigned multiple times, targets are build once
+
+tree merging and diff
+	- accept more than two trees
+	- tree diff is useful for delivering patches
+	- it is possible to extract a tree from merged trees if merged tree is
+	  just a reference/alias game
+
+lazy evaluation
+	- builders do not have to be compiled beforehand
+	- configuration does not need to be inherited/merged beforehand
+
+
+rule templates
+	- it is possible to define a rule template that all rules have to match
+		- user wants to force all rules to have a help field
+		- some rules must always be used
+		- ...
+
+REH 'Conditional'  declares dependencies if the test is on objects
+	AR
+		Condition => object
+			=> ...
+
+Idea: configuration variables are objects to be able to track their usage
+	
+Multi dimensional tree is related to tree merging and tree diff
+	- use common, generic, implementation
+
+
+
+a reference to a REH is inlined when used
+	REH
+		UUID => undef,
+ORIGINS => [],
+NAME => the_name_that_references_the_reh
+		something => ...
+		something_else => ...
+
+
+	AR
+		Regex => ...
+		reh => ...
+		reh_ref => the_name_that_references_the_reh
+
+
+	- what's the difference with a list?
+		are REH executed differently in an AR?
+
+
+Limit configuration variable access per node
+
+REH
+	T =>
+		AT_BUILD => sub{},
+		AT_DEPEND =>
+		AT_ANYTIME =>
+		HELP =>
+		INFORMATION =>
+		USER_HELP => # when -hu is used
+
+
+option to display all the rules defined in the top level pbsfile
+	- with or without the rules defined in the include rule files?
+	- dynamic or static rules?
+		- if a rule is conditionaliy added, do we always display it
+		or only in the case the configuration would make it active?
+		- static display would mean we need to parse the pbsfile
+		  ourselves
+
+Is it possible, through B, to know if a condition was evaluated before the
+call to AddRule
+
+lower case and camel case interface
+	eg: AddRule and add_rule
+	- shall it be enforced ?
+
+Display help if the user gives a target that doesn't exist or no target at all
+
+PBS config variables (the ones influencing the PBS application) can be local to not influence the sub levels
+	- setting the local variables is done from
+		- the debugger
+		- a special setup file
+		- on the command line
+	- only debugging (?) options can be made local
+	- localised variables are logged
+	
+
+Look at Makepp features and documentation
+
+Flag "untolerable" build times
+
+statistic about reuse
+	- how many pbsuse per pbsfile, depth, ...
+	- how many time a pbsfile is pbsused 
+	- coupling between pbs libraries
+
+Simultaneous build of variants
+	- help user find which source files have variability
+	- digest includes information to help the user to understand the
+	  variant that is built
+
+Recognize libraries used  in -L options to compiler/linker
+
+Shell commands
+	- Verify that shell commands do not use commands that are not defined in the
+	configuration to help with portability
+	- Provide a set of internal commands to replace shell specific commands
+	- List all possible commands for the user to review
+	- scope the commands the pbsfiles
+
+.object files are lists of path to files to use in upper levels
+	- make them relative to the source directory to allow the source to be
+	moved around
+	- they were created to remove the need to create libs at each level;
+	there might be a need to create both libs (or other artifact) and
+	.objects
+	- .objects are not distributed which makes them heavy to handle near
+	  the top level due to their size
+	- the .objects format may be changed to optimize its handling; maybe
+	  multiple parallel formats are needed. The current format allows for
+	  easy debugging, that should not be lost
+
+De-Triggering when the generated artifact is not changed should be default
+	- if the node that is re-generated belongs in multiple build graphs
+	  and the re-generated node is generated differently but the new
+	  generated node exists in another build graph, Is it possible to
+	  merge the other build graph in the current one? is this any
+	  different from having multiple binary repositories or a build cache?
+
+	- If merging is possible, finding it out should involve little
+	  computation (not having to re-create all the other possible build
+	  graphs). merging (from the regenerated node upwards) should merge
+	  the whole up-tree in one action not involve the same checks again
+	  and again for the zhole up-tree
+
+extract requirements that are in the test's TODOs
+
+Objects that are depended can be immediately checked and build while depending the rest
+	of the sytem
+	
+find a name to augment the chance of a direct hit in search engines
+	kitopila => goal in vulkan
+
+in warp mode, most commands are disabled thus forcing a run with no_warp
+	- when building a big project this might entails long wait times. A
+	solution is to run heterogen mode where the modules to be debugged are
+	run without warp and the rest of the system run in warp
+
+	- this also means that multiple warp modes can be mixed
+
+	=> debugging the modules in a sand box with just the project config as
+	input is another solution
+
+
+.objects generation is too lengthy for big projects
+	- distribute the generation and keep sub levels .obects MD5 as well as
+	current level files MD5
+
+warp 1.8 is regenerated even when there is nothing to rebuild!!!
+	that could be avoided or, if a rebuild is necessary,
+	the regeneration could be faster
+
+rechecking md5 for files after depend is not necessary if the depend was
+started after a warp check (which already does the md5 check)
+	- why is the rechecking slower?
+
+micro warp should be reusable across all warp modes
+
+possible to query the warp file for information directely
+	- number of nodes matching a regex
+	- status of a node
+	- ...
+
+	- small wrapper to bless the warp information in a query class
+
+curses based app, to go through log or through -tt output, with folding
+
+-pp (display user help) switch should display a message if no help is available
+	change --pbsfile_pod to a more user friendly name
+
+Cpp switches should be moved to the Cpp module
+	- use the same mechanism as the one used by plugins (is Cpp a plugin?)
+	- check that Cpp is not a special case in PBS code
+
+Projected build time can be added to a node to make it possible to use PBS as
+a project scheduler
+	- allows the comparison of different scheduling algorithms
+
+Build time is kept for post processing
+	in log or/and digest
+
+Allow for interuption, manual "building", and re-start of the build
+	- manual build must generate a digest for PBS to know it is now OK to
+	  continue
+
+Create mechanism to handle the /// IDL files
+	- IMMEDIATE_BUILD may be sufficient
+	- can we automatically find what has to be generated first?
+	- can we add a rules that would take an IDL file and tag it as
+	  IMMEDIATE_BUILD
+	- is the IMMEDIATE_BUILD output clear enough for the user. see "user
+	  controlled output"
+
+User controlled output
+	- PBS does not generate output directly but data that is displayed by
+	  a plug-in(s?) that is user configurable
+
+Simplified rule definition is replaced by an API
+	- no need for PBS to detect the type of definition
+	- clearer to maintainer
+	- no specific implementation
+	- easier for user to define and replace the rule definition "parser"
+	- pbs keeps a log of what API is used to support debugging
+	- API can be implemented in another language
+		=> how do we run the API calls
+
+Micro warp can be distributed in multiple directories or different computers
+
+Locating nodes supports multiple schemes
+	- local fs
+	- database or databases
+	- https
+	- generator ?!!
+	- ...
+
+Parallel scheduler is a plugin
+
+Fake successfull build
+	build nothing just pretend
+
+
+Temporary environment changes in Rules
+
+	GLOBAL_ENV => {} ;
+
+	AR
+		UUID => undef,
+ORIGINS => [],
+NAME => '',
+		OTHER_REH => ...,
+		ENV => {xxx => 1, yyy => get_config()}
+
+
+	AR
+		UUID => undef,
+ORIGINS => [],
+NAME => '',
+		SCOPED_ENV =>
+			{
+			ENV => {},
+			OTER_REH => ...
+			},
+
+
+	AR
+		UUID => undef,
+ORIGINS => [],
+NAME => '',
+		DUMP_ENV => {log = 1, ...},
+
+
+	- Is the change done for all the REHs or only when building?
+
+Formatting
+	- Remove the need to call AddRule
+		AR
+			UUID => undef,
+ORIGINS => [],
+NAME => '',
+			REH => {...},
+			...
+
+
+		becomes:
+		
+		UUID => undef,
+ORIGINS => [],
+NAME => '',
+		REH => {...},
+		...
+	
+	- First argument to AR is the name as in PBS1
+		AR 'name' =>
+			REH =>{...},
+			...
+
+	- AR take a list or a hash ref (to make it easy to not forget the semi
+	  colon)
+		AR
+			REH ...
+			REH ...
+
+		or:
+
+		AR	{
+			REH ...
+			REH ...
+			} ;
+
+
+Node matching process
+	the current process uses a regular expression to match parts of the
+	file name (most often the extesion of the file name). this works fine
+	for the nodes described in the Pbsfiles as they are 'virtual'.
+
+	real nodes (files or other artifacts)
+
+
+nodes can be more than files
+	Nodes are just 'named' in  the Pbs files. nodes are matched to 'real'
+	files or vitual 'targets'.
+
+	- targets can be services
+	- targets can be manual asteps that are continued in an automatic way
+	- matching the nodes is done on file name but matching may be based on
+	'content type'
+
+Debug targeting system
+	- debug queries are, optionaly, given targeting information that allows
+	the user to precisely define what information is to be displayed
+	(remember we want all the information logged)
+
+	- a simpler mechanism exists in PBS1 that allows sorting on file. that
+	mechanism is too simple as we may want all the files for a module or a
+	specific information for a specific file, ...
+
+global rule override
+	- to allow the user to debug his system without having to change a
+	pbsfile
+
+	package::package::rule_name::condition => new rule
+
+	- how are we warned of such a change?
+	- can't we just use the --pbs_lib
+
+command line option to query the FAQ
+	- may be integrated with the --documentation functionality
+	- user can add FAQ/documentation entries easilly
+	- should the wizard be part of the FAQ/Documentation?
+
+mark the c dependency files with digest to allow their reuse
+	- this is the same system as we use with warp, keeping multiple warp
+	files in the system
+
+	- a mechanism to remove old caches is needed to limit storage shortage
+
+Artifact removal
+	- remove the artifact to be build if it already exists
+		- remove only if the artifact is generated 
+		- remove only if the artifact is not a source
+		- moving the artifact to a global cache is an alternative
+
+	- remove artifact from other builds, artifacts present in the build
+	  directory but that are not part of the current build are remove or
+	  moved
+	- removal is logged to allow the generation of a patch that removes
+	    files
+
+Digest generation
+	- the user can add data to the digest
+		- the data can be information or digest data
+		- verification of user specified digest data is done by user
+		supplied  functionality
+		- the digest can be completed, before verification, by a user
+		  supplied function. This is needed when data is embedded
+		  within the artefacts but needs to be verified by the build
+		  system. Another way to verify the embedded data is to have a
+		  multi layer digest verification
+		  - ? does the user complete the digest verification or take
+		    over ?
+	- the user can query data from the digest
+		- if the user can add digest layers, the layers are dependent
+		  on the build system run thus the query must be done through
+		  the build system as it is the only instance that knows about
+		  the digest layers. if no user defined digest layer exists,
+		  the query could be handled by an external tool that parses
+		  the digests
+		- the query source can be specified with a regexp that allows
+		  the selection of
+		  	- nodes
+			- sub dependency graph
+		- the output is structured
+
+Eclipse/other IDE integration
+
+HTML front end to building
+	- local computer
+		- possible builds synchronized from common server
+		- user defined builds and front ends
+			- synchronize user build definition to common server
+	- cluster
+
+
+Visualization of build status and build output
+	show the build status directely in a graph or in a birds view of the graph (maybe coloring it)
+	the build information should also be accessible directely from the
+	nodes
+	this should be integrated in the IDE
+
+Rules of thumbs (or code) for integration of PBS base build system with other build systems
+	- make based system
+	- integrated the other system in a PBS based system
+	- integrate PBS based systems in other systems
+
+For systems that can be delivered as source code and/or object deliverables
+	- have a mechanism that allows the system description files to be
+	identical when delivered:
+		- handle privacy problems like file names that can give away
+		  information
+
+	- have a mechanism that allows the user to choose if source or binary
+	  will be used
+	  	- setting per module, file, ...
+
+SingleRunBuilder aka multiple dependent rules (a la Emil)
+	- Document the current solution
+		make sure the singleton is only locally accessible
+	- How are multiple, separated, groups of nodes define a SingleRunBuilder
+	for each group?
+
+
+File locators can be defined by end user in an override file
+	- Allow the user to pinpoint what file should match a node of the
+	dependency graph
+
+Remember, if possible, what a builder generates for output
+	- This is not a list of the targets (target in plural because the
+	builder can be run multiple time and also as a SingleRunBuilder) but a
+	list of files physically created on the file system
+
+	- watch server mechanism can also be used
+
+Build in virtual machines
+	- declare a subpbs to be run a in VM and let PBS start it
+		eg: compile windows specific artifact in a win32 environment 
+
+Guaranty files from previous build are gone from the output directory
+	- use a unique output directory for each run. link the output directory,
+	to previously generate output directory artefacts, as necessary
+
+	- use a specialized file system for the output directory (way too
+	  overkill and non portable)
+
+Fail if dependency listed in a rule is not defined
+	- the order of definition is probably wrong
+	- is there another system to handle this problema?
+
+Given a single node, the system can generate a minimal subset of the build
+system to allow easier debugging
+	a document listing the build sequence and other relevant information
+	is generated to help the developer
+
+Accept failures during the build (slightly related to defered build)
+	nodes (most probably virtual) can have dependencies that fail their build but still continue as if the dependencies succeeded
+	
+	It is unclear if the failable dependencies are dependencies or another type of element
+	
+	* this means that a build failure must be handled differently in PBS2. In PBS the failing node triggesr a build-failed exception. We need to move the checkin+fail to the parent as it is the element that can accept or refuse a failure; this allows nodes that are allowed to fail to still have dependencies that they don't allow to fail.
+		
+	a possible syntax would be 
+		AR
+			REGEX => qr/./,
+			COMMENT => 'default behavior'
+			ALLOW_DEPENDENCIES_FAILURES_BEFORE_BUILD => {qr/*/ => \&must_succeed_build}, 
+			
+		AR
+			REGEX => qr/special_node_with_weird_dependencies_that_die_but_its_ok/,
+			COMMENT => 'override default behavior'
+			ALLOW_DEPENDENCIES_FAILURES_BEFORE_BUILD =>
+				{
+				qr/*/ => \&must_succeed_build,
+				dependency_name_1 => ALLOW_FAILURE,
+				dependency_name_2 => ALLOW_FAILURE,
+				}
+
+How can  rule element handlers be overridden?
+	- single instance can exist
+	- instances are run one after the other
+	- instances override each other
+	- A rule be based on another rule
+		- Inheriting rule can force a failure if parent rule changes
+		  forcing a manual action
+
+		AR
+			INHERIT => 'rule_name', FIXED_PARENT
+			OVERRIDE => ...
+			OVERRIDE => ...
+
+
+	? what kind of warning/error/logging should be done ?
+	
+	
+Build priority
+	- should be given to the node that has the most dependents
+	- is a factor or of previous build "cpu time" (time + type of cpu + network overhead, ...)
+	- user can give build priority to a node, all dependencys should have their priority boosted
+
+It is possible to get the rules definition to 
+	- control their contents
+	- audit their contents
+	- it is possible to get them per package or pbsfile
+
+The system provides a diagnostic for all errors
+
+The rules provide a diagnostic if they fail
+	the diagnostic can be a reference to a QA section on a web server
+
+#--------------------------------------------------------------------------------
+
+Rules to control the existance of non declared files and the generation of non-declared temporary files
+	eg: validation of the build system used to generate software medical equipment
+		? all input files ?
+		? all output files ?
+		? temporary files ?
+
+		extra file named on a build command
+		AR S : Dep(A B C)
+			build S with Dep and D (D can be a file but also a service)
+
+
+	what do we do with generated files that are not part of the dependency  graph?
+		ignore
+		remove?
+		integrated
+
+		in dependency graph but tag it as side effect
+		node not integrate in dependency graph but associate a digest with it
+		...
+
+
+#--------------------------------------------------------------------------------
+
+multiple physical files for a dual-headed node (compilers generating more than one input, see discussion with Emil)
+
+Visualisation
+	this should also include:
+		analysis
+		statistics
+		profiling
+		comparison between build
+
+Look at what profilers and debuggers provide
+	Arm profiler
+	ddd
+	...
+
+Eclipse integration?
+
+The log represents a timeline. 
+	- it is possible to move backward and forward in the build.
+		- the output state is set accordingly
+		- it is possible to continue building from the specified point
+		- it is possible to branch the build from a certain point
+
+build branches 
+	- this is ususally implemented by a build cache. the problem is that
+	the build cache looses branching information.
+	- reuse the nodes that are common between branches
+	branches can be visualized
+
+Randomization of the build sequence to help find badly written rules
+	- keep the build sequence in the log
+	- it is possible to force a build sequence in a re-run
+
+block the access to
+	- $ENV and report where accessing it is done
+	- shell, system, ... provide equivalent commands
+		- log where the commands are used
+
+documents:
+	- a rule of thumb document
+	- a build system maintenance 
+	- debugging
+	- ...
+
+auto generated documents, after builds, that can be useful
+	- configuration statistics
+		- number of locks
+		- number of forces
+		- number of parent overrides
+		- number of configuration variable accessed
+		- ...
+	- number of files
+	- number of pbsfiles
+	- size of the system
+	- used resources (time, build node, ...)
+	- ...
+
+REH that checks the output of a command
+	eg: we want a compiler version to be higher than a specific version
+	- cache the results if possible
+
+continuous integration is continuous delivery
+	- the end user must receive the latest version of the build system and if he wants
+	- use the version, be able to report problems and revert to another version
+	- including all the changes he's done in the new version
+	
+sandboxing a build:
+	can be achieved through --output-directory or use of a VM
+	
+
+support continuous integration of project_s_:
+	- allow the integration of the modules that build OK even if modules
+	  not building exist
+
+when Continuous Integration is performed, it is not possible to get non-building code tree without
+	forcing the system to do so.
+
+we need a mechanism to kill delayed builds
+	as delayed builds are distributed, we need to find them somewhere
+	
+virtual fs that reduces the risk for too long path
+
+User overrides
+	- done by manipulating a whole Pbsfile not nodes
+	- the user override is a normal pbsfile
+
+	- the user override can be run before or after the main pbsfile
+
+	- it is possible to give a directory to pbs where pbsfiles are searched for
+		the files are listed in a 'flat' structure by integrating the pbsfile path
+		in its name. eg: path_path_pbsfile. this allows to give pbsfiles without
+		having to generate the corresponding directories
+		
+	- the overriding pbsfile can load the overriden pbsfile with pbsuse
+		the overriden pbsfile must be made available by pbs
+
+	- which pbsfile is overriden is given via a regular expression
+
+	- a warning is displayed when an override is done
+
+	- example of overrides
+		- override a file location
+		- change a file type configuration
+			- change locally and globally
+		- change a specific file configuration
+		- change rules
+
+		
+	- 'pbsuse' is given a comment that is logged to help see that the pbsfile is overriden
+		add this to the best practices
+		
+	- the override-overriden name tuple should be used by pbs for the config history, etc ...
+	
+	- (NKH bad idea) it is possible to write a single file that contains multiple overrides
+		path/path/pbsfil1
+			content of pbsfile1 inline
+			
+		path/2/path2/path3/pbsfile
+			content of pbsfile2 inline
+	
+	- PBS can generate a textual representation of the overridden pbsfile for review
+
+	- The internal datastructure is tagged to reflect the origin of the 
+		pbsfile (used when running under the debugger)
+
+	- The pbsfile location and override should be implemented in a plugin to allow Build systems 
+		authors to do whatever they want, if the information returned by the
+		plugin differs from the standard information, a log entry is generated
+		as well as an information notice
+
+
+Low level depender is defined in a global variable (bad NKH bad)
+	use a configuration variable instead for $PreprocessorDepend
+	
+Remove files to be build except for files Excluded from digest generation
+	problem when a rule does generate an output but the output is already exstant in the build directory
+		warn the user 
+			- running the command did not generate artifact
+			- artifact already exists (most do!!)
+
+Write tests where a LOCAL variable is define then modified by a non local variable
+	- do we generate warning
+	- is it allowed
+	- what happends in the opposit case?
+
+Display a warning if the build directory is not relative to the parent pbsfile or the top pbs build directory
+
+check why -pp (user help) doesn't work
+
+implement load_config
+	- utility to list the configs and the history
+	- how do we point to the config?
+	- do we allow configs to be generated by tools other than PBS, or
+	  manually modified
+
+
+implement a mechanism to diff build graphs and build configuration
+	- usefull to diff builds or check what is (will be) build if a
+	configuration is changed or if the environment is changed
+
+
+Forbid access to files tht are not defined in the build system
+	- force a complete definition of dependencies
+		the tools should _help_  the user to define the dependencies
+		incrementaly
+
+How do we handle a C file that is generated?
+
+                                       .-------------.
+                                  .----| Object file |
+                                  |    '-------------'
+                                  |
+                                  v
+                        .------------------.
+               .--------| Generated C file |---------.
+               |        '------------------'         |
+               |                                     |
+               v                                     v
+        .-------------.                    .-------------------.
+        | source file |                    | H file dependency |
+        '-------------'                    '-------------------'
+	
+	- how do we trigger the object file when the H file is modified WITHOUT regenerating the C file
+
+Make the macros used by the compiler dependencies to a build
+	- We looked at the output that can be generated by gcc with Ian
+
+Parent can specify what config is inheritable and children can specify what they whant to inherit
+	NKH doesn't like this much but there might be applications
+	
+	- when is the control done? when changing config or before pbs is run
+
+	- specifiying what children get is already possible through the subpbs
+	  description only in a non user friendly way (which may be good)
+
+	- subpbs already have the possibility to check the configuration they
+	  get before adding rules. There are no ways to remove a configuration
+	  variable though. LOCAL should also be applicable to temporarely override
+	  configuration variables
+
+Before running a pbs level, we can compare its config and rules and config with previous runs
+	- how can this information be used?
+	- is it interresting to make statistics about the changes? how do we
+	  keep the data?
+	
+Separate the pbs run config (and stats) from the pbs config wich should be static and read only
+	- pbs config should be handled through the config module instead for direct access in a hash
+	
+There is a "path virtualization" requirement done to reduce the risk of OS errors if path is too long
+	- can that be handled automatically instead for manually?
+	
+All display switches (ie --dislpay_config) are moved to plugins that are overwritable.
+	the plugins receive enough information to allow selective display (user controlled in the plugin)
+		(eg: what we are running: pbsfile, package, node, depth, ...)
+	
+Keep all the timing raw data and let the display plugins extract the information
+	- can also help integration in an ide
+	
+display plugins can run in a different process
+	- the processes can register which events they want to be called for
+
+when micro warp is working
+	the dependency tree is known
+		=> warp 2 no need to reload pbsfiles
+		=> older warps can load the pbsfiles on demand
+
+PBS depend step knows about C depending
+	- remove specific C depender info 
+	- use a plugin sytem to make it general
+	
+refactor display code
+	** Depending [PBS/0] **
+	Depending './virtual' .
+	   ** Depending [some_package/1] **                                                                 
+	
+		=> ** Depending './virtual' [some_package/1] **                                                                 
+			=> would be to verbose!
+		
+		=> PrintInfo("=> Depending ...) should be moved to PBS::Depend::CreateDependencyTree
+			from DefaultBuild
+
+Triggered due to subdependency or self
+	- be more precise
+
+#----------
+Node './a':
+#----------
+	# done 
+	- when the node name is long, '#----' is long too and wraps
+	- removing the second separator saves a line and cluters less
+	
+	- Node './b':
+		Inserted at ./pbsfile.pl [PBS]:all.
+		dependencies:
+		rebuild because of:
+			__SELF (Doesn't 
+			
+	- Node './b':
+		Inserted at ./pbsfile.pl [PBS]:all.
+		dependencies:
+		rebuild because of:
+			__SELF (Doesn't 	
+			
+	instead for
+	
+	#----------
+	Node './b':
+	#----------
+		Inserted at ./pbsfile.pl [PBS]:all.
+		dependencies:
+		rebuild because of:
+			__SELF (Doesn't 
+			
+	#----------
+	Node './b':
+	#----------
+		Inserted at ./pbsfile.pl [PBS]:all.
+		dependencies:
+		rebuild because of:
+			__SELF (Doesn't 	
+	
+-bni switch
+	- output "dependencies:"  should be "Dependencies: none" or not displayed at all
+	- move code to plugin
+	
+microwarps can be loaded from cluster (distributed)
+
+non-coherent cache
+	split and crypt object files to be kept in cluster
+	only boxes with right permission can put it together
+	
+		=> easier to use crypted files and public keys over a secure connection
+		
+secure connections
+
+Virtual node digest is needed when:
+
+	1 - a virtual node dependency is removed
+	2 - a node (already existing in the DG) is added
+	3 - pbsfile has been modified (and node has no dependencies)
+	
+	
+
+Transition rule
+        .---.
+    .---|   |---.
+    |   '---'   |   Allow user *rule* to be applied on transition
+    v           v
+  .---.       .---.
+  |   |       |   |
+  '---'       '---'
+
+Parallel C files denpending
+	- if compile time dependency is used, we get it automatically parallel
+
+not yet depended C files (or other file types that need to be depended):
+	- can be build directly and the dependency information can be extracted _after_ the build
+	=> problem being that we build with an incomplete dependency tree
+
+micro warp is a must in graphs with more than a few 1000s nodes 
+	- would it be an overhead in smaller builds
+	- keep information about which micro warp nodes are comming from
+	- keep information about which MW is rebuild
+	- keep discarded MW in cache for possible reuse
+
+Builder origin (file, line, config) must be kept:
+	- in Warp 2 builders can be extracted from the warp file without
+	reloading the pbsfiles
+	- multiple warp types can be mixed (local build)
+	- build system may be run distributed and warp type different
+
+Auto -j
+	use box load level instead
+	
+** depending [level] **
+	- !should display what is depended by default
+	- should show how many nodes/pbsfiles have aleready been handled
+	
+distributed build system
+	- check first if the system or some of its componenents is already built
+	- check if the system is _being_ build
+	- share the build load with other builds at run time
+	- build distributed
+	- build in parallel
+	
+some statistics
+	test project with 25K nodes
+		*depend* 10 mn + 600 MB
+		boost to 800 MB when doing *check/warp generation*
+		
+		reload 24 s 540s
+		
+Error: Too many open files
+	happends when *building* the nodes
+		hit OS limit => close unneeded files!
+		
+	Can't redirect <main::STDERR> - Inappropriate ioctl for device at /usr/lib64/perl5/site_perl/5.8.8/IO/CaptureOutput.pm line 39
+	
+		
+Show how many nodes left to build in the progressbar
+
+Warp 1.8 regeneration is too long even on failure
+
+Warp 1.8 tree size vs warp generation
+	- tree is 8000 nodes
+	- rebuild tree size 500 nodes
+	- warp 1.8 generates 8000 nodes! should be 500.
+	
+Error: rebuilding with warp 1.8 from warp 1.5 does rebuild nodes
+
+Auto warp mode selection depending on the graph topography
+
+.objects get extremely big when the DG is big
+	- distribute the .object
+	- .object content has a lot in common with warp files
+	  keep information in DB 
+		=> share the information between .objects
+	- are .objects needed altogether?
+		- can't we use the data in PBS
+		- what happends when we want to verify a system? is the warp
+		  data enough?
+		- what happends when we want to reuse part of the system in another build
+
+.objects contain full path information
+	this will not allow reuse of .objects
+	
+Running Pbs in warp mode should display which mode is used.
+	- display information after build
+
+It is possible to use multiple processes even if the number of terminal nodes is fewer
+	then the number of available processes
+	
+	- do all the boiler plate actions for nodes waiting to be synched with children
+		and wait for the children to be ready
+		- create digest file
+		- verify post build triggering for sub nodes already build
+
+	- it may be possible to build parts of the node
+		eg: .objects is a concatenation of the all the children .objects
+			as soon as one of the children is ready, it's content can
+			be concatenated
+
+
+Sould the 'code' that pbs run before/after a node is build be defined as a REH?
+
+When building a modular system, some sub system is consisdered read-only
+	(NKH, what was the goal with this requirement?)
+	
+	it is easy, in the sub system rules to defined the sub system as source or
+		as componenet to be build
+	 
+	 
+	AR A => B(in subpbs)
+	
+	AR B
+		IS(read_only)
+			=> is_source
+			=> normal rule
+	
+	Note that we still need to veryfy if the read-only B is compatible with the 
+		rest of the system
+
+Partial node/file loading
+	To reduce the memory footprint of PBS, it is possible to load up to a maximum
+		size of nodes/files. It the amount of nodes is over the limit, node swapping
+		is performed.
+		
+warp 1.8 load time is lower than warp 1.5
+	W1.8 only contains md5, this could be applied to a two step W1.5 load
+	=> we only need to regenerate the nodes that are going to be rebuild
+		we need the ~tree~ to be up side down to not regenerate all
+		nodes
+		is node regeneration random as of PBS 1?
+
+#Error: -hs warp is not handled properly
+
+#Warp modes: display which modes are available and what the difference betweeen them is
+	! we removed that to allow tests to be generic
+	=> added to --display_warp_file_name
+	
+Switch that directs PBS to display what plugins, hooks, ... could be added to
+a pbs run
+	- instead for reading the documentation, show the user (in color) where
+	he could have modified PBS through plugins
+
+
+	$> pbs .... -display_plugin_calls
+
+	doing this 
+	*using plugin '...' for 'doing that'*
+	doing that
+		*Undefined plugin for 'sub_level_start'*
+		sub level
+		doing this
+
+Plugins can be defined for a specific level, node, config, ...
+	- is it defined through PBS or the plugin
+	- use case for this kind of intricate use are needed
+
+Display hooks that can be overriden by the user to display the information in a personalized way
+	- this can also be used to have normal vs debug view
+	- can also be useful when pbs is used in an IDE
+	? isn't this a plugin problem
+	
+#keep number of pbsfiles in the warp and display it
+
+Add the build address to node digests
+	eg: nodes_xx@root_node or better node_xx@config and keep the config somewhere in the warp directory
+	
+Build addresses
+	- allow multiple build addresses
+		=> limitation as no reasons to be
+	- Can we help the user discover a build address?
+	
+Complete --save_config --load_config
+
+test project 2 has 500 pbsfiles but "tree -d out | wc -l" gives '1009' as result.
+	what is the use of the duplicate out/warp/ROOT directory?
+		=> ROOT is used for nodes that have a full path.
+		- document this
+	
+Warp, C_depender, ... must support moving components around
+
+
+Error?: after moving a project, the dependencies are regenerated (which we should avoid)
+		building should not recompile object files if --check_dependencies_at_build_time is given
+			=> could be the C cache that has full path dependencies
+		
+display_cyclic_tree is not implemented anymore
+
+#remove close(DUMP) in warp.pm
+
+replace Term::ProgressBar
+	%done[============  *            ] time left
+	100% [===================]D done time
+	
+
+Only display "warp file doesn't exist" if asked to
+
+On the fly warp file generation instead for at the end of the run
+	- easy when using a db
+	- can be done in parallel
+	- can be done by a REH
+	
+in example hello2, after build and warp generation (in windows)
+	it is possible to remove world.o.pbs.md5 and world.c.depend without
+		rebuilding
+		
+	where is worl.c.depend comming from?
+	why can we remove it and not rebuild
+		=> when using warp, the c.depend file is integrated in the
+		warp (thorugh the dg). We don't need the c dependencies file!
+		- document this 
+
+	- document why removing digests is not a problem when using warpr
+		=> because warp is a gigantic digest
+
+As soon as a branch is depended, it's micro warp can be constructed
+
+
+
+

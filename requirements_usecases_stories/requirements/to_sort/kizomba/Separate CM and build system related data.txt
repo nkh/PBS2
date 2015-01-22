@@ -1,0 +1,46 @@
+{
+UUID => undef,
+TYPE => 'requirement',
+ABSTRACTION_LEVEL => 'system',
+
+ORIGINS => [
+'IR 60217, IR 78811, FIDO, 2008-06-09',
+'331, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+'219, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'],
+CREATORS => ['qkolgri'],
+
+CATEGORIES => [],
+NAME => 'Separate CM and build system related data',
+
+DESCRIPTION => 'Separate configuration management related data and build system related data.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+Configuration management related data and build system related data is kept as two separate data structures. Whatever physical data container is used to hold these data entities:
+- they can be clearly distinguished from each other by a human reader.
+- they can be clearly distinguished by software in the sense that they can be processed separately.
+- they can be clearly distinguished by software in the sense that they can be processed by different software.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+A complete build procedure includes both setting up the input and executing the actual build, hence some build input data is on the borderline between CM and build system. However, to keep the CM system and build system as independent of each other as possible to enforce readability and clarity, either write the System Description such that it is completely clear which system is referred to by the data, or have CM data and build data in separate files.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 3, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 3,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

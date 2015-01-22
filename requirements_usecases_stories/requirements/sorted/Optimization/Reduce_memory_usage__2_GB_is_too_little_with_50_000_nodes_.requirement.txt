@@ -1,0 +1,39 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Reduce memory usage (2 GB is too little with 50_000 nodes)',
+
+DESCRIPTION => 'Reduce memory usage (2 GB is too little with 50_000 nodes)',
+
+LONG_DESCRIPTION => <<'EOD',
+	=> reduce amount of data
+	=> "Dry" parts of the graph during run time
+		=> we need to remove cyclic dependencies, wouldn4t that remove the possibility to 
+		dump the dependency tree with data tree dumper?
+		=> use DB?
+		=> keep all data (unlike warp) as some options need the data
+		=> builder subs can stay in memory
+			=> stop generating them before hand
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

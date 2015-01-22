@@ -1,0 +1,30 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ABSTRACTION_LEVEL' => 'system',
+'ORIGINS' => [
+'303, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+'User documentation/Build System',
+],
+'NAME' => 'Build domain terminology',
+'DESCRIPTION' => 'All concepts used within the build system domain are defined.',
+'LONG_DESCRIPTION' => 'All concepts used within the build system domain are defined, described and made available to everyone involved in software development for mobile equipment.
+',
+'RATIONALE' => 'A common, shared vocabulary is essential to improve process and tool understanding.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

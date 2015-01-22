@@ -1,0 +1,74 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+ABSTRACTION_LEVEL => 'system',
+
+ORIGINS => [
+'79, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+'344, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+],
+CREATORS => ['qkolgri'],
+
+CATEGORIES => ['Build tool/System creation/Distribution'],
+NAME => 'Distribute builds',
+
+DESCRIPTION => 'The Build System shall be able to distribute builds on several computers.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+By default, compilation is distributed to available computers, called "compilation nodes", in the network.  The distribution is transparent to the user; how the distribution is made is automatically handled through the build environment.
+
+The computer starting the compilation acts as the main compilation node. The main compilation node delegates the compilation to computers with low CPU load, based on information provided by all computers in the group (e.g. using UDP packets).
+
+It is possible for several computers to start a compilation at the same time and all nodes (within a compilation node group) must be able to differentiate compilation tasks (this is possible when using session identifiers, e.g. as done in EMP).
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+By distributing a system build on several computers, several build tasks can be computed in parallel. The main goal is to make build time shorter and increase fault tolerance.
+
+Make build time shorter. Since a system consists of many source files it is possible to delegate compilation to other computers in the network. The idea is to utilize existing computers that for the most part are using little CPU power. Much time can be saved by utilizing all available CPU-resources ; time that can be used to improve software quality and to reduce the time to market, since the programmer does not need to wait so long for each compilation. There exist many activities for a software developer that does not require much CPU power, e.g. reading/writing code/E-mail/documentation. If one delegates compilation tasks to computers in such situations one can reduce compilation time without affecting the users using the computers. By delegating small compilation tasks to a large number of idling computers the build time
+can potentially be very short. One can see this as a compilation cluster. This technology already exists. For example, distcc (http://distcc.samba.org) is a distributed compiler used in Linux. One should however extend the functionalities to include additional features that is tailored to the needs of the organization.
+
+This technology is better than having a large build server, which is a centralized solution. The distributed compiler is more of a P2P solution, since all computers can act as the main compilation node.
+The implementation may be costly, but in the long run one would greatly benefit from these ideas. The idea has already been tested in practice and found very effective (e.g. distcc in Gentoo Linux environments).
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 5, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'Administration of distributed build computers',
+	'Platform independent distribution',
+	'Single point of entry installation for all the needed software',
+	'LiveCD installation',
+	'Software does not contain company specific information',
+	'Software can be update remotely',
+	'Software runs on off-the-shelf hardware',
+	'Automatic distribution on available resources',
+	'Distribution on geographically distant locations',
+	'Schedule distributed builds',
+	'Heterogenous build',
+	'Distributed builds user interface',
+	'Distributed builds programmatic interface',
+	'Distributed build computers',
+	'Force partial distribution',
+	'Local build clusters',
+	'Adaptive distributed reuse',
+	'Allowed CPU power usage',
+	'Specify the priority of the build',
+	'Dynamically re-prioritized build distribution', 
+	'Access control to and from the build system',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

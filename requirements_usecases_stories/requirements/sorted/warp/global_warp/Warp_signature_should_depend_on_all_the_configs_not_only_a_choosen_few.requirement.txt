@@ -1,0 +1,42 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Warp signature should depend on all the configs not only a choosen few',
+
+DESCRIPTION => 'Warp signature should depend on all the configs not only a choosen few',
+
+LONG_DESCRIPTION => <<'EOD',
+	problem with PBS setting data in config after warp checked the config
+		=> PBS shouldn\\\\\\\'t do that and should require the config to be set properly befor pbs() is called
+		=> we could separate setup data from run time data and generate signature from setup only
+	if the config is set properly to start with, the warp signature computation always returns the same value
+		=> cache the warp signature => cache the filename directely
+	shouldn\\\\\\\'t we be dependent ont prfs content instead for its name
+		we shouldn\\\\\\\'t use it at all but use the config instead after it has included the prf contents
+	... warp file must md5 itself to avoid warp file corruption
+		put this in a separate file
+		? isn\\\'t this overkill ? who is going to change a warp file?
+	#=> move $number_nodes_in_DT to the end and check for defined or not
+      
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

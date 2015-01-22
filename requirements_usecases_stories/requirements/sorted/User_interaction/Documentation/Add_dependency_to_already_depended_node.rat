@@ -1,0 +1,81 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Add_dependency_to_already_depended_node',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => <<'EOLD' ,
+  
+  
+  ** REJECTED **
+  
+  Explaination:
+	allowing this would let a non directly related node (one that is part of the same 
+	sub system) modify a node, change it's configuration, etc... totally braking the 
+	hierarchical system
+		
+	the essence of the original requirement can be met with PbsUse, layering the rules
+	that are used to depend a node
+	
+	
+  new requirement
+	still there might be a need for making it clear that node should have been handled in a pbsfile but was linked to instead
+	
+	there is most probably due to a configuration problem where the common configuration should be pushed up the 
+	hierarchy but has not.
+	
+	multiple solutions exists to help the user with this particular case:
+	
+	- REH_ON_LINK => \&error
+	- REH_POST_PBSRUN
+		which can be run on the pbsfile node or on any node
+	- REH_NODE_MUST_BE_LOCALLY_DEPENDED
+	- post pbs analysis
+	- debug brakpoints
+	- ...
+	
+	
+	
+new requirement	
+	
+	How do we create pbsfiles just to handle common/ iherarchical configuration without introducing spurious nodes
+	in the dependency graph and without cluttering the top pbsfile
+		
+		Add to the best practices document
+	
+		simplest solution is to have a separate pbsfile that can be Pbsused from the common
+		
+		
+		
+		
+  
+  old requirement
+	Must find use cases to support this feature
+	
+	- lets a node be depended in multiple pbsfile 
+		- pbs already applies multiple rules to nodes but withing the same pbsfile run
+		
+	- it is already possible to split a pbsfile and pbsuse it if reducing the 
+		size of the pbsfile is the goal, subpbs also allows some flexibility
+		
+	- today, depended nodes are LINKED, we can either accept them or refuse them
+		but not add anything into them
+
+EOLD
+
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

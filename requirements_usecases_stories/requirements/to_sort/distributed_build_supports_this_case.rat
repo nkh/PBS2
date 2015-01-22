@@ -1,0 +1,38 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'distributed_build_supports_this_case',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- a system is delivered to a user
+	- the user modifies it 
+		- the fact that the user modifies the build should be clear
+			- eg: user not allowed to modify certain parts or maintenance is not assured
+	- the user adds modules to the system
+		- the modules are private to the user
+			- source code or build must be done on user site
+			- pbs assures that the code on the user site can\'t be downloaded locally 
+				- both the local part and remote part work to this end
+				- use the operating system access management mechanism to insure no file is inapropriatelly accessed
+			
+	- #1 the system doesn\'t work anymore and it is necessary to know where in the original system the error comes from
+	- #2 a fix is created
+	- getting both ends to work is andled at the tool level, little user interaction is needed
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

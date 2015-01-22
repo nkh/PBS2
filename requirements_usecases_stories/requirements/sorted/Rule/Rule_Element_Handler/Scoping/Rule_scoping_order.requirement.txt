@@ -1,0 +1,59 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Rule scoping order',
+
+DESCRIPTION => 'Rule scoping order',
+
+LONG_DESCRIPTION => <<'EOD',
+even if only one rule scoping is allowed, the order of rule runs is important
+
+ex 1:
+	Rule 1
+		match
+		
+	Rule 2
+		scope => [ rule A B C (no rule 1 in the list)]
+		
+	Both rules would match
+	
+ex 1:
+	Rule 2
+		scope => [ rule A B C (no rule 1 in the list)]
+		
+	Rule 1
+		match
+		
+		
+	only rule 2 would match
+
+Write use cases for rule elements
+	scoped rules that include rules that also have scope
+	those rules have in their turn rules with scope ...
+
+Should scoped rules run in their own package where the other rules are not present at all
+
+Is rule scoping for the current node or for the nodes dependencies
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

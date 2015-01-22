@@ -1,0 +1,44 @@
+{
+CREATORS=> ['ENADKHE', 'QKOLGRI'],
+
+TYPE => 'use case',
+ORIGINS => ['Kizomba project'] ,
+UUID => undef ,
+
+NAME => 'Setup specific version of the build system and components',
+DESCRIPTION => 'Install multiple, simultaneously present, versions',
+
+ACTORS_INTERESTS =>
+	{
+	'Any user' => 'Not having to handle versions manually.',
+	},
+
+PRECONDITIONS => [],
+
+RELATED_REQUIREMENTS => undef,
+
+STEPS =>
+	ordered
+	(
+	'Setup specific version of the build system and components' => 
+		ordered
+		(
+		Comment => 'Multiple versions are kept in parallel in the current installation',
+		
+		'Install the new build sytem version' => {},
+		'Install the new build system version dependencies' =>
+			ordered
+			(
+			'Install libraries needed for the specified version' => {},
+			'Install external tools needed for the specified version' => {},
+			)
+		),
+	),
+	
+SUB_REQUIREMENTS =>
+	[
+	],
+
+
+REVIEWED => 0,
+}

@@ -1,0 +1,35 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Parent_can_specify_what_config_is_inheritable_and_children_can_specify_what_they_whant_to_inherit',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	NKH doesn\'t like this much but there might be applications
+	
+	- when is the control done? when changing config or before pbs is run
+
+	- specifiying what children get is already possible through the subpbs
+	  description only in a non user friendly way (which may be good)
+
+	- subpbs already have the possibility to check the configuration they
+	  get before adding rules. There are no ways to remove a configuration
+	  variable though. LOCAL should also be applicable to temporarely override
+	  configuration variables
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

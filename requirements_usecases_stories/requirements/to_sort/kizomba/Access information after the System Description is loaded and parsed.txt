@@ -1,0 +1,41 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+
+'ORIGINS' => ['SDE.EI-2, 2/1056-LXA 119 387, System Requirements for SDE, Rev PB5'],
+'CREATORS' => ['enadkhe', 'qkolgri'],
+'CATEGORIES' => [],
+
+'NAME' => 'Access information after the System Description is loaded and parsed',
+
+'DESCRIPTION' => 'The system exposes information parsed from the System Description files',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The system exposes information parsed from the System Description files:
+	- a UI with information for users
+	- an API for programmatic interfaces
+	
+Both of the above cases need use-case.
+May be related to the requirements under the 'Visualization' category.
+
+IMPORTANT!
+many interfaces are listed under 'SDE.EI-2, 2/1056-LXA 119 387, System Requirements for SDE, Rev PB5', check them when analyzing this requirement
+
+END_OF_LONG_DESCRIPTION
+
+'RATIONALE' => 'System Descriptions can be overwhelming. Support the user in hers understanding and analysis of the system',
+
+'FIT_CRITERIA' => '',
+
+'SATISFACTION' => 5,
+'DISSATISFACTION' => 2,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => 
+	[
+	],
+
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

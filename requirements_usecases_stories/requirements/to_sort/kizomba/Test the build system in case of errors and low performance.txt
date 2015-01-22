@@ -1,0 +1,39 @@
+
+{
+TYPE => 'requirement', # or 'use_case'
+ORIGINS => [] ,
+UUID => undef ,
+NAME => 'Test the build system in case of errors and low performance' ,
+
+CATEGORIES => [],
+
+DESCRIPTION => 'Test the build system in case of errors and low performance.',
+
+LONG_DESCRIPTION => <<"EOD",
+generate report for all the build system components including hardware, network status and external
+software application (clearcase for example)
+EOD
+
+RATIONALE => <<"EOD",
+every time  the performance of the build system is low, data must be extracted from the system to find out
+which element or elements are at fault, automating the extraction of the data allows a faster resolution
+of the problem.
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+IMPLEMENTATION_STATE => 0,
+
+DOCUMENTATION_LINKS => [],
+
+SUB_REQUIREMENTS => [],
+
+CREATORS => ['ENADKHE'],
+REVIEWED => 0,
+
+IMPLEMENTATION_PRIORITY => X,
+}

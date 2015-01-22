@@ -1,0 +1,39 @@
+{
+TYPE => 'use case',
+ORIGINS => ['Official Builds, 1050-FCP 105 9167, Build Service Use Case Scenarios, PA2'],
+CREATORS => ['qkolgri'],
+
+NAME => 'Official build',
+DESCRIPTION => 'Build the expected system based on original sources, in a formally defined and controlled environment.',
+
+ACTORS_INTERESTS =>
+	{
+	'Build initiator' => 'Build the expected system.'
+	},
+
+PRECONDITIONS =>
+	[
+	'Built artefacts for parts of the system may be available as labeled entities',
+	'Sources are available as a labeled entities',
+	],
+
+RELATED_REQUIREMENTS => undef,
+
+STEPS =>
+	ordered
+	(
+	'Set up a formally defined build environment.' => {},
+	'Optionally retrieve intermediate build artefacts based on labels and environment if available.' => {},
+	'Retrieve source files based on labels.' => {},
+	'Parse System Description files.' => {},
+	'Build required nodes in the expected system.' => {}, 
+	),
+
+SUB_REQUIREMENTS =>
+	[
+	'Build the expected system',
+	'Compare theoretical model with current system',
+	'External tools',
+	'System Description is the build system input data',
+	],
+}

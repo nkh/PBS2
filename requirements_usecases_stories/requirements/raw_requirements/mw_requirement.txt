@@ -1,0 +1,91 @@
+Linkage information is part of the MW
+	- information must include
+		- the linked node configuration
+			- to allow us to link to an equivalent note
+		-  if the linked node has been depended or not
+			- to allow us to link to an equivalent node
+		- where/when/why the linked node was depended
+
+	- note that all that information is present in the node
+		- node information is included in the warp file or can be reconstructred
+		- if MW is checked from within warp, the linked node information need not be duplicated
+			- this doesn't work if the MW is reused in another build where we need the 
+				information to decide if the MWcan be merged in the warp or not
+
+Merge vs apply rules to merge the MW
+	- when applying rules, information about matching node, dependencies, ... is displayed. that
+		information is lost if nodes are merged
+
+MW contains only dependency information
+	- it can be created at the depend step
+	- if extra build-time information of interest is embedded in the MW, re-create the MW
+
+Warp info can be partially generated at the depend step
+	- the information should also be saved
+
+bug?, warp 1.8 it seems that more single-file warp are generated than necessary
+
+Catch build failures, ctl C, ... and generate partial warp if possible
+	split warp in small parts that are linked together
+
+
+Explicitely explain in the design document what the similarities and differences are between warp and MW
+	- can MW replace warp information
+
+use cases, modification of the dependency graph
+	- remove node
+	- add node
+	- move node
+	- modify node attribute
+
+MW contains start/end configuration
+	- we could also just contain the signature of the configuration
+		
+MW triggering must trigger dependencies and dependents
+	- dependents, ?
+	- dependencies, inherit configuration
+		- see  "no configuration inheritance" reauirement
+
+MW depend on the pbsfiles it uses (part of its configuration)
+
+if a MW is invalidated (triggered)
+	- keep it, it may be useful at another time
+		- this is valid for other pbs artifacts
+			- use a common caching system
+
+Warp, node regeneration is only needed for nodes that are dependencies to node being rebuild
+
+Regenerate warp file by patching them not creating them from scratch
+
+Warp file check and MW, does warp keep the whole graph or just mw pointers
+	- yes, all MW must be loaded and merged
+	- no, verification is 'faster but warp is difficult to distribute
+
+MW linkage info must verify if all the linked nodes still exist in the  dependency graph
+
+PBS, it is possible to limit the dependency graph that is passe to sub pbs
+	- limiting what node is visible in the sub pbs and subsequent sub pbses is done 
+	by masking the nodes not by physically altering the dependency graph
+
+definition, MW is a PBS::Depend cache
+	- MW are self veifying, eg: they are data and objects with memeber functions
+
+Do MW have dependent MW or do they depend on MW or do they only depend on nodes and nodes have dependencies to MW
+
+Config, Do not automatically pass configuration to sub pbs
+	- REH_INHERIT_CONFIGURATION => [ qr, qr, ...]
+	- passed config is warned for and logged
+
+config, make to project config read only
+
+delete MW, except in debug mode, as soon as it is used.
+
+Configuration should be as local as possible
+	- post pbs can analyze the configuration variables usage pattern and recommend localisation
+
+sub pbs can declare what variables it is going to use
+	- optionaly die or warn if variables that are not declared are used
+	- post analysis can warn for unused variables
+
+	
+		

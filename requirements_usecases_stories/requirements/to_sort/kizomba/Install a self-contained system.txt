@@ -1,0 +1,36 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => ['Kizomba project', 'IR 65023, FIDO, 2008-06-09', '327, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',],
+'CREATORS' => ['enadkhe'],
+'CATEGORIES' => [],
+'NAME' => 'Install a self-contained system',
+'DESCRIPTION' => '',
+'LONG_DESCRIPTION' => '
+- The installed system either:
+	- has no dependencies as all the dependencies are packaged in the
+	  installation
+	- has explicitly stated dependencies that are verified when the system is
+	  installed an/or run
+		- a mechanism to automatically install the  stated dependencies
+
+- try to minimize licensing problems
+
+Notes:
+Reducing the amount of external tools that need to be installed will facilitate self containment. Some external tool functionality can easily be replaced by a build tool library.
+',
+'RATIONALE' => '
+- Guaranty that the system is complete.
+- Help with the installation and verification of external dependencies.
+',
+
+'FIT_CRITERIA' => 'installation on a blank computer. installation where the dependencies have the wrong versions',
+'SATISFACTION' => 5,
+'DISSATISFACTION' => 3,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

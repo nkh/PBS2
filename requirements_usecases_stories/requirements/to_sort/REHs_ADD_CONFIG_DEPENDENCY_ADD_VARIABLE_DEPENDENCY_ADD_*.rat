@@ -1,0 +1,46 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'REHs_ADD_CONFIG_DEPENDENCY_ADD_VARIABLE_DEPENDENCY_ADD_*',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	AddConfigDependencies
+	AddConfigDependentRule
+	AddConfigVariableDependencies
+	AddConfigVariableDependency
+	AddEnvironementDependencies
+	AddEnvironmentDependencies
+	AddFileDependencies
+	AdditionalDependencies
+	AddNodeConfigVariableDependencies
+	AddNodeConfigVariableDependency
+	AddNodeEnvironmentDependencies
+	AddNodeFileDependencies
+	AddNodeSwitchDependencies
+	AddNodeVariableDependencies
+	AddNodeVariableDependency
+	AddPbsLibDependencies
+	AddPbsUseDependencies
+	AddSwitchDependencies
+	AddVariableDependencies
+	AddVariableDependency
+
+
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

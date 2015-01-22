@@ -1,0 +1,77 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'conditional rule elements:',
+
+DESCRIPTION => 'conditional rule elements:',
+
+LONG_DESCRIPTION => <<'EOD',
+	in certain cases, some attributes should be set on a node or not dependeing on, ex, a config variable. Except for that attribute,
+	the rule would be the same.
+	
+	in pbs <0.5
+		if(X)
+			{
+			AddRule 
+				Attribute => 1
+				Rest => ...
+			}
+		else
+			{
+			AddRule 
+				Attribute => 2
+				Rest => ...
+			}
+			
+	with Conditional rule triggering
+	
+		AddRule 
+			Condition => X
+			Attribute => 1
+			Rest => ...
+			
+		AddRule 
+			Condition => !X
+			Attribute => 2
+			Rest => ...
+		
+	with rule element conditions
+		AddRule 
+			Condition(X,	Attribute => 1)
+			Condition(!X,	Attribute => 2)
+			Rest => ...
+	
+
+		AddRule 
+			if(X) => {Attribute => 1}
+			if(!X) => {Attribute => 2}
+			Rest => ...
+
+		AddRule 
+			{Attribute => 1} if(X) 
+			{Attribute => 2} if(!X) 
+			Rest => ...
+			
+			
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

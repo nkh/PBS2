@@ -1,0 +1,33 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Nodes being source or not',
+
+DESCRIPTION => 'Nodes being source or not',
+
+LONG_DESCRIPTION => <<'EOD',
+Some distribution are souce, object/lib or a mix. We would like to keep the same rules and definitions in the build system in all the cases.
+
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

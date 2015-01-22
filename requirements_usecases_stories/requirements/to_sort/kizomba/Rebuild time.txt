@@ -1,0 +1,27 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'92, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [],
+'NAME' => 'Rebuild time',
+'DESCRIPTION' => 'Reduce build time, especially when only a single file has been changed.',
+'LONG_DESCRIPTION' => 'When a full build of [___] has been done, a rebuild after changing a single C-file takes no more than [___] seconds to complete.
+',
+'RATIONALE' => 'Development often involves frequent rebuilds to check that the ongoing work has not introduced any build errors or warnings.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => 3,
+'DISSATISFACTION' => 3,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

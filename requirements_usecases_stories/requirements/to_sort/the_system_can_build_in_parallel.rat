@@ -1,0 +1,36 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'the_system_can_build_in_parallel',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- using the computer resources
+	- using network resources
+	- can parallelize on it\'s own
+	- can use third party tools to parallelize the build
+	- can run in an heterogeneous OS system
+	- verifies the compatibility of the network nodes used
+	- handles build nodes failure transparently
+	- information about the parallelization is logged
+	- all features working in un-parallelized build also work in parallelized builds
+		- debugging
+		- information logging
+		- ...
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

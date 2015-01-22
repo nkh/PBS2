@@ -1,0 +1,32 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'C file was removed when it couldn\'t be depended !!!!!',
+
+DESCRIPTION => '^C file was removed when it couldn\'t be depended !!!!!',
+
+LONG_DESCRIPTION => <<'EOD',
+	made an error in the include path, forgot -I
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

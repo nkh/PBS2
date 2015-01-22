@@ -1,0 +1,39 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'distributing other steps',
+
+DESCRIPTION => 'distributing other steps',
+
+LONG_DESCRIPTION => <<'EOD',
+  * Distribution encompases more than build, which is done today through PBS or distcc. These can be distributed:
+    * Depend
+    * Check
+    * warp files
+    * pbs_digests (which are micro warp files)
+      * pbs digest shouldhave the same format as warp and use the same code
+    * watch servers
+    * C dependencies caches
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

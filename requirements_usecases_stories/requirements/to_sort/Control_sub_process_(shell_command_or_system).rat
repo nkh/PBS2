@@ -1,0 +1,34 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Control_sub_process_(shell_command_or_system)',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- allow only sub processes that are defined in the configuration
+	- verify common installed commands (sed, gcc, ...) are not used 
+		eg: can\'t use the gcc command as the build may need a specific
+		gcc version or a cross compiling gcc
+	- sub process environment wiped out and replaced with configuration
+	  from the build system
+		eg: if the sub process accesses %ENV, it should be the one
+		defined in the build system
+		- can we cache re-usable environments
+		- can chroot environements be used?
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

@@ -1,0 +1,73 @@
+{
+TYPE => 'use case',
+ORIGINS => ['Kizomba project'],
+CREATORS => ['qkolgri'],
+ABSTRACTION_LEVEL => 'system',
+
+NAME => 'Setup and update of the build system',
+DESCRIPTION => 'Set up the or update an existing build system.',
+
+ACTORS_INTERESTS =>
+	{
+	'Build initiator' => 'Install and update the build system environment',
+	'Build system maintainer' => 'Automatically update an installation',
+	},
+
+PRECONDITIONS => undef, 
+RELATED_REQUIREMENTS => undef,
+
+STEPS=>
+	ordered
+	(
+	'Install the build system' =>
+		ordered
+		(
+		Comment => 'One of the following',
+		'Automatically install the build system' => {}, 
+		'Manually install the build system' => {}, 
+		),
+	'Set up the build environment.' =>
+		ordered
+		(
+		Comment =>  'One of the following',
+		
+		'Environment with network connectivity' => {},
+		
+		'Environment without network connectivity' =>
+			{
+			HANDLED_IN => 
+				{
+				'Set up build environment for build without network connectivity' => {},
+				},
+			},
+			
+		),
+		
+	'Verify the current installation including versions of installed components.' => {},
+	
+	'Update the build system.' =>
+		ordered
+		(
+		Comment =>  'One of the following',
+		'Automatically update the build system' => {},
+		'Manually update the build system' => {},
+		),
+		
+	'Uninstall the build system.' =>
+		ordered
+		(
+		Comment =>  'One of the following',
+		'Automatically uninstall the build system' => {},
+		'Manually uninstall the build system' => {},
+		),
+	),
+
+SATISFACTION => 4,
+DISSATISFACTION => 5,
+
+SUB_REQUIREMENTS =>
+	[
+	'Install the build system',
+	'Build system environment tests',
+	],
+}

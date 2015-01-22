@@ -1,0 +1,51 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => [] ,
+CREATORS => ['qkolgri'],
+
+CATEGORIES => [],
+NAME => 'Dynamic testing of the build system',
+
+DESCRIPTION => 'Test the build system during the execution of software and dynamically check its behavior.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+Dynamic testing of the build system is testing performed during the execution of software and dynamically checking its behavior.
+
+Test in a controlled build environment.
+
+Build system software code:
+- Use function testing to achieve 100% code coverage (see also CME3: SR158).
+- Unit testing.
+- Integration testing.
+
+Build system common rules:
+- Rule sets must have tests and rule coverage is 100%.
+- Untested rules generate a warning.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Dynamic testing is one aspect of verification, which increases the build system quality and is one of several required ways to achieve satisfied users.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 3, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 4,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'Integration testing of the build system',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

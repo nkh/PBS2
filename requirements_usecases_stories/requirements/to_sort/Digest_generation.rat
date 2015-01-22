@@ -1,0 +1,47 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Digest_generation',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- the user can add data to the digest
+		- the data can be information or digest data
+		- verification of user specified digest data is done by user
+		supplied  functionality
+		- the digest can be completed, before verification, by a user
+		  supplied function. This is needed when data is embedded
+		  within the artefacts but needs to be verified by the build
+		  system. Another way to verify the embedded data is to have a
+		  multi layer digest verification
+		  - ? does the user complete the digest verification or take
+		    over ?
+	- the user can query data from the digest
+		- if the user can add digest layers, the layers are dependent
+		  on the build system run thus the query must be done through
+		  the build system as it is the only instance that knows about
+		  the digest layers. if no user defined digest layer exists,
+		  the query could be handled by an external tool that parses
+		  the digests
+		- the query source can be specified with a regexp that allows
+		  the selection of
+		  	- nodes
+			- sub dependency graph
+		- the output is structured
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

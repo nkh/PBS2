@@ -1,0 +1,64 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ABSTRACTION_LEVEL' => 'system', # 'architecture', 'system', 'module', 'none'
+'ORIGINS' => [],
+
+'CREATORS' => ['nadim'],
+
+'CATEGORIES' => [ ],
+NAME => 'Alway_generate_a_manifest',
+
+'ACTORS' => [ ],
+'DESCRIPTION' => '',
+
+'LONG_DESCRIPTION' => '
+
+use case:
+	a library is generated but we do not know how or from which input
+
+
+Alaways generate a manifest for all the running processes which lists
+	- input
+		- dependencies
+			- a tree diagram 
+				- optionaly more than a lvel of dependencies
+		- build information
+			- rule, builder, ...
+		- configuration
+			- used configuration
+		- output
+
+The manifest can be embedded as a comment in the node digest
+
+how do we make the manifest available/obvious
+	- specially when nodes are installed somewhere else
+	- 
+
+
+should source have digest to listits depndents?
+
+' ,
+
+'RATIONALE' => 'Find out where the artifacts are coming from',
+'FIT_CRITERIA' => '',
+
+'SATISFACTION' => 'undef', # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+'DISSATISFACTION' => 'undef', # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+'DOCUMENTATION_LINKS' => 
+	[
+	],
+
+'RELATED_REQUIREMENTS' => 
+	[
+	],
+
+'SUB_REQUIREMENTS' => 
+	[
+	],
+
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

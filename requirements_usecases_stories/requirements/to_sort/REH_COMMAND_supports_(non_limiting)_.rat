@@ -1,0 +1,36 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'REH_COMMAND_supports_(non_limiting)_',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- BUILD_DIRECTORY
+	- FILE_TO_BUILD_PATH
+	- FILE_TO_BUILD_NAME
+	- FILE_TO_BUILD_BASENAME
+	- FILE_TO_BUILD_NO_EXT
+	- FILE_TO_BUILD
+	- DEPENDENCY_LIST_RELATIVE_BUILD_DIRECTORY
+	- TRIGGERED_DEPENDENCY_LIST
+	- DEPENDENCY_LIST 
+
+	- standard REH_COMMAN should be a plugin that is overrideable by user
+
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

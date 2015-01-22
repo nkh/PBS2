@@ -1,0 +1,61 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['313, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'] ,
+CREATORS => ['ejerrus'],
+
+CATEGORIES => [],
+NAME => 'Configuration impact visualization',
+
+DESCRIPTION => 'The configuration specified in a product description can be presented in color to show which parts have impact in the current build and which have not. ',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The configuration specified in a product description can be presented in color to show which parts have impact in the current build and which have not. 
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Makes it easier and quicker to debug a product configuration.
+ 
+Design/Implementation Notes
+Green for things that have impact. Red for things that have no impact.
+
+Another example showing arrows in the configuration for variant xxx: a=1, b=2, ....
+-> if a
+-> if a == 1
+if b == 3
+something
+else
+-> something
+
+if a == 2
+something
+
+-> if b
+if b == 1
+something
+
+-> if b == 2
+
+-> if a && b
+something
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+this is not different from controlling that conditional generate the right configuration and can be tested accordingly.
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

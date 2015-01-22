@@ -1,0 +1,44 @@
+
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => [] ,
+CREATORS => [qkolgri],
+
+CATEGORIES => [],
+NAME => 'Build System API Reference Manual',
+
+DESCRIPTION => 'The Build System API is documented in a Reference Manual',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The API documentation shall explain:
+- the flow of the build system (what is done first, what impact it has, ...).
+- what build system specific data is generated (temporary work data used by the build system).
+- difference between CM statements and build system statements in the description files.
+- ...
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+To be able to use the build system API the user needs a detailed description of the API.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>['Generate Documentation'],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

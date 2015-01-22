@@ -1,0 +1,34 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Rule Element Handlers',
+
+DESCRIPTION => 'Elements used to define a rule',
+
+LONG_DESCRIPTION => <<'EOD',
+A PBS rule definition is composed of elements (REH).
+
+A rule definition list what REH it uses and what arguments are given to the REH.
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

@@ -1,0 +1,65 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['137, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'] ,
+CREATORS => ['ejerrus'],
+
+CATEGORIES => [],
+NAME => 'Verification of System Description upon build',
+
+DESCRIPTION => 'Verification of System Description upon build.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+Verification of System Description files upon build.
+
+== Actor
+Developer/Integrator
+
+== Trigger
+Files have changed which requires a (re)build
+
+== Preconditions
+Build files available, System Description files available
+
+== Success flow: 
+1. Actor invokes the build
+2. The build system check which System Description files have not been verified
+3. The build system verifies the System Description files that have not been verified before.
+4. The System Description files have passed verification and the build continues
+== Alternate flows:
+4a. The verification of a System Description file has failed and the build system stops execution. The reason for the fail is presented to the user and logged.
+4b. The verification of the System Description files has resulted in one or more warnings, which are presented to the user and logged. The build continues.
+
+== Performance target:
+Step 2: < 1 second.
+Step 3: Average: 2 seconds, Max: 10 seconds
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Verification ensures that the System Description files are written correctly (correctly written, etc.).
+
+System Description files must follow a certain format. Users will work more efficiently if they can get help from the system when a System Description file is not written correctly.
+
+Today, the System Description files (some known as 1551 files) are very complex and constructs are easily misused or erroneously used.
+
+A user should never be able to check in faulty System Description files.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

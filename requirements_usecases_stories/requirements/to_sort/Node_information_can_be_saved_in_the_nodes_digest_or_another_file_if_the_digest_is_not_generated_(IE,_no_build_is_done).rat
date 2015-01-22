@@ -1,0 +1,30 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Node_information_can_be_saved_in_the_nodes_digest_or_another_file_if_the_digest_is_not_generated_(IE,_no_build_is_done)',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- the user can add text in the node information
+		- to be saved to a file
+		- to be displayed on the terminal
+			add_rule ....
+				AT_DEPEND => sub { PrintDebug "..."}
+				ADD_TO_NODE_INFORMATION => sub { return "text ..." }
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

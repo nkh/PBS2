@@ -1,0 +1,54 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => [] ,
+CREATORS => ['QKOLGRI', 'ENADKHE'],
+
+CATEGORIES => [],
+NAME => 'Distributed builds user interface',
+
+DESCRIPTION => 'User interface to control and query the distributed builds',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The distributed builds user interface is:
+- available through HTTP.
+- available through Eclipse.
+- programmatically available.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Users need to start distributed builds
+Users need to get distributed build status.
+Users need to cancel builds
+Administrators need to administrate distributed builds and manage resources
+builds need to be scheduled
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 2, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>
+	[
+	'HTTP web interface',
+	'Eclipse interface',
+	'Command line interface',
+	'HTTP programmatic interface',
+],
+
+SUB_REQUIREMENTS => 
+	[
+	'Distributed builds HTTP user interface',
+	'Distributed builds Eclipse user interface',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

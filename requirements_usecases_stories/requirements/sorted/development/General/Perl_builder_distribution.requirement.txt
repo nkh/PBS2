@@ -1,0 +1,42 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Perl builder distribution',
+
+DESCRIPTION => 'Perl builder distribution',
+
+LONG_DESCRIPTION => <<'EOD',
+Perl code can\\\\\\\'t be distributed as it can refer to local variables.
+
+  * try new serialization model (again)
+  * Transmit the definition of the builder instead for the builder\\\\\\\'s code
+  * if the Builder only generates a shell command, we cuold run it locally then transmit the command
+
+Is it possible to check B code to guaranty code doesn\\\\\\\'t refer to local variables?
+
+
+
+
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

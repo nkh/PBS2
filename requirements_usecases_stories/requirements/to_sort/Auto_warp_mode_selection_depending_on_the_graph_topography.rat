@@ -1,0 +1,38 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Auto_warp_mode_selection_depending_on_the_graph_topography',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '
+.objects get extremely big when the DG is big
+	- distribute the .object
+	- .object content has a lot in common with warp files
+	  keep information in DB 
+		=> share the information between .objects
+	- are .objects needed altogether?
+		- can\'t we use the data in PBS
+		- what happends when we want to verify a system? is the warp
+		  data enough?
+		- what happends when we want to reuse part of the system in another build
+
+.objects contain full path information
+	this will not allow reuse of .objects
+	
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

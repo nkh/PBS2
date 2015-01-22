@@ -1,0 +1,39 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'REH_insertion',
+
+DESCRIPTION => 'allow REH to no be part of a rule',
+
+LONG_DESCRIPTION => <<'EOD',
+Optimization:
+        Many Rule elements are used only if a specific action is required from
+        the build system. EG: "Process_documentation" is only used when
+	someone  want a process documentation. keeping the data out of
+	memory is better.
+
+        this should be a REH attribute. EG the REH shall remove itself from
+	 the rule if it decides to. this should be logged
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

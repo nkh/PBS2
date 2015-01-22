@@ -1,0 +1,35 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'PBS2 reproducibility',
+
+DESCRIPTION => 'PBS2 reproducibility',
+
+LONG_DESCRIPTION => <<'EOD',
+	be able to run one of the previous build, keep a list of triggered node and use the list
+	even if the nodes don\\\\\\\'t trigger
+
+	use a cm system
+ 
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

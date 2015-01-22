@@ -1,0 +1,35 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Should all the nodes depend on all the loaded plugins?',
+
+DESCRIPTION => 'Should all the nodes depend on all the loaded plugins?',
+
+LONG_DESCRIPTION => <<'EOD',
+	* difficult with sub ref plugins, we need a sub md5
+	=> at least those changing the build like shell command evaluation plugins
+	YES! all of them
+	=> should also depend on pbs install
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

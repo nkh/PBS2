@@ -1,0 +1,40 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ABSTRACTION_LEVEL' => 'system',
+'ORIGINS' => [
+'48, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+'325, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+'324, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+'SR 149, CME3 System Requirements Specification (1/1056-CRH 109 891 Uen)',
+'IR 55267 from Fido  2008-06-09',
+'IR 153486 from Fido  2008-06-09',
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+'Build tool/System creation/Build'
+],
+'NAME' => 'Parallel builds',
+'DESCRIPTION' => 'More than one build can be run in parallel on the same computer.',
+'LONG_DESCRIPTION' => 'More than one build can be run in parallel on the same computer.
+The end-user can configure how many jobs that are run in parallel.
+The configuration is not limited by the number of cores / CPU\'s available. 
+The default setting is to run [___] jobs in parallel.',
+'RATIONALE' => 'Build performance.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => 5,
+'DISSATISFACTION' => 3,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' =>
+	[
+	'IR 165277 "U330_Build: enhancing QuickBuild"',
+	],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

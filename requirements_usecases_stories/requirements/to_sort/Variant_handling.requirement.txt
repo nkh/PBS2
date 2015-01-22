@@ -1,0 +1,106 @@
+{
+TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME => "Variant handling" ,
+
+DESCRIPTION => "Variant handling",
+
+LONG_DESCRIPTION => <<"EOD",
+	eg: build is going to be done with 2 different compilers
+	
+	create_rules_with_configuration
+		RULE => 'all',
+		CONFIGURATION => @configurations
+
+	given the rules
+	all: lib
+	lib: object
+	object: source
+
+	the following rules are generated
+		all: lib + config_1
+		lib: object + config_1
+		object: source + config_1
+		
+		...
+
+		all: lib + config_n
+		lib: object + config2_n
+		object: source + config2_n
+
+
+	# naming the configuration would allow to build a specific (target + config)
+
+	? do we automatically move the nodes in sub directories
+	? do we have nodes with multiple instances
+		? do the instances point to the 'root' node
+	? whats the best way to visualize common and not common nodes in a multiple 
+		variants build
+		
+	? how do we find the nodes that are common (their binary) between variants
+		best before rebuilding them
+		
+	original filesystem:
+	pbs root
+		module
+			a.c
+			
+
+	developer's filesystem:
+	pbs root
+		module
+			a.c
+			
+	Developers_root
+		cl
+			module
+				a.c
+
+	rules;
+	all: gcc cl
+
+	gcc : gcc/module/a.o
+	gcc/module/a.o : a.c
+
+	cl: cl/module/a.o
+	cl/module/a.o : a.c
+
+
+	Problem:
+		which a.c is to be choosen for the cl configuration?
+			pbs_root/*cl*/module/a.c or pbs_root/module/a.c
+			
+		how do we let the developer specify it via the -sd switches? and more
+		generaly, how do we make shadow trees that do not reflect the root tree?
+
+		how does a 'desc.extra' look in this case?
+	
+	
+
+	
+EOD
+
+RATIONALE => <<"EOD",
+
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}
+

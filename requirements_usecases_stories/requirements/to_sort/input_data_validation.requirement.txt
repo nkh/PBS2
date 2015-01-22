@@ -1,0 +1,21 @@
+validating input data before tools/configuration are run
+	at the top level, the configuration data input by the user must be checked
+	the build system itself may create configuration variables to pass to lower levels
+		these configuration variables must be checked
+	sometimes the validation can not be made at the top level bu must be done at the level where the configuration is used
+		it is possible to add validation at lower levels
+			in a wrapper/rule
+			in the tool itself if possible
+		it is possible to run the build in validation mode where only validation is done but no real build (dry run)
+
+	it is possible to get all the variable needing to be set from the system
+		including sub processes and levels
+
+	it is possible to show which variable as validation attached to it or not
+
+	the validation information can be used to creat forms for the user which will be validated before the validation is done by the system
+		discrepancy between a cached form and a new validation are catched
+
+	chek the pre-study done at TheBigO
+
+	if a REH is added to check the validity of the configuration parameters, the system can limit the access to only those variables

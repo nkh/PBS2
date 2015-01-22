@@ -1,0 +1,39 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'process_visiualization',
+
+DESCRIPTION => 'The build system shall document the process for nodes',
+
+LONG_DESCRIPTION => <<'EOD',
+Given one or more nodes, PBS shall generate documentation or meta data from 
+which the documentation can be generated.
+
+To make the documentation complete, the rules can be further documented.
+
+AddRule
+	Name =>
+	Process => "transform the glubi in bulga using a casimir" ;
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

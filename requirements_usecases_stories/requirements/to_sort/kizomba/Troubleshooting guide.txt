@@ -1,0 +1,22 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [],
+'CREATORS' => [],
+'CATEGORIES' => [],
+'NAME' => 'Troubleshooting guide',
+'DESCRIPTION' => '',
+'LONG_DESCRIPTION' => '
+The system delivery includes trouble shooting guides for the components
+comprised in the system',
+'RATIONALE' => 'The system developer can share their knowledge with the users.',
+'FIT_CRITERIA' => '',
+'SATISFACTION' => 5,
+'DISSATISFACTION' => 5,
+'DOCUMENTATION_LINKS' => ['http://www.troubleshooters.com/tuni.htm'],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

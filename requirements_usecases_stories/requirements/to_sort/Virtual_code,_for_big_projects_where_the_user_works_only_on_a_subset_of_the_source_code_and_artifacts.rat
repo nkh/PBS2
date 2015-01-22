@@ -1,0 +1,50 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Virtual_code,_for_big_projects_where_the_user_works_only_on_a_subset_of_the_source_code_and_artifacts',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- the source code the user works on is made available
+	- the generated artifact the project needs to link with the code the user works on is provided
+	- a md5 db for the source not needed is provided
+		- it needs to connect with the watch server
+	- a warp file is provided
+	- MW
+	=> as long as the user doesn\'t make a change that impacts the code that she is not working with
+		- the build will work as necessary
+
+	=> if the code she is not working on needs rebuild
+		- possibility to have the build fail
+			- might be of interest for the user who may chose to backtrack
+		- pbs builds other code
+			- locally after downloading it
+				- build can still be distributed
+			- remotely and just brings the pieces needed for the user to continue
+
+	- pbs creates the md5 object, locator, ...
+	- pbs can handle local source continuously
+		- start with little code locally 
+		- download code on "pbs" demand
+		- user can ask for a source to be local
+			- via pbs
+			- via vcs
+	- how does that relate to patch or new version delivery to the customer
+		- including debugging use case
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

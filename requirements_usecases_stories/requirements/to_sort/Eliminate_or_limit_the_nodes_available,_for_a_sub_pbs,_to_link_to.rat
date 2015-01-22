@@ -1,0 +1,32 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Eliminate_or_limit_the_nodes_available,_for_a_sub_pbs,_to_link_to',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- the limitation is done by the user in the sub pbs invocation
+	- limitation granularity
+		- node
+		- sub graph
+		- group
+			- by type 
+			- by name
+	- what do we do if a local node has the same identifier (name) as a node which is hidden in the dependency graph?
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

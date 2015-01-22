@@ -1,0 +1,37 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'compute a warp signature and add it to the output directory name',
+
+DESCRIPTION => 'compute a warp signature and add it to the output directory name',
+
+LONG_DESCRIPTION => <<'EOD',
+ this would remove the need to say "pbs -D=debug -output_directory debug"
+  we should find a way to make it look nice too , like asking for a name when a new warp signature is found
+ use out_$USER as the default output_directory but write a signature in it
+  if the signature for the current build is not the same, as for override or propose another directory
+ => do we allow multiple warp files in the same output directory? do we instead propose to add a source_directory 
+ to the command line (that is have a different build directory but still share the other build result)
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

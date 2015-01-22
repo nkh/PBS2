@@ -1,0 +1,36 @@
+
+{
+TYPE => 'requirement', # or 'use_case'
+ORIGINS => ['IR 58873 extracted from FIDO 2008-06-09'] ,
+UUID => undef ,
+NAME => 'Support unicode input in utf8' ,
+
+CATEGORIES => [],
+
+DESCRIPTION => 'input files to the build system can be ASCII or UTF8 format',
+
+LONG_DESCRIPTION => <<"EOD",
+
+EOD
+
+RATIONALE => <<"EOD",
+Build rules may manipulate information in unicode format (customers using non ASCII coding). The build rules are run in the build tool which must thereof support Unicode.
+EOD
+
+FIT_CRITERIA => <<"EOD",
+Rule manipulating unicode data succeeds
+EOD
+
+SATISFACTION => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 3,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+IMPLEMENTATION_STATE => 0,
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => [],
+
+CREATORS => ['ENADKHE', 'QKOLGRI'],
+REVIEWED => 0,
+
+IMPLEMENTATION_PRIORITY => X,
+}

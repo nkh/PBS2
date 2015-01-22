@@ -1,0 +1,9 @@
+searchable documentation
+	all documentation must be searchable from a command line 
+	or from the build system directly (or any UI on top of the build system)
+	
+	All documentation include:
+		FAQ,
+		rules
+		pbsfile
+		...

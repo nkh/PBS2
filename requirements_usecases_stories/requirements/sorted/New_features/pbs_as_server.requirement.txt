@@ -1,0 +1,36 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'pbs as a server:',
+
+DESCRIPTION => 'pbs as a server:',
+
+LONG_DESCRIPTION => <<'EOD',
+after a run, pbs stays in memory and keeps the graph in memory too
+
+differenc schemes keeping different parts of PBS in memery should be looked at
+
+"swapping out" eleemnts as memory gets low is a good idea too.
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

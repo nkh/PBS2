@@ -1,0 +1,42 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'warp 1.6',
+
+DESCRIPTION => 'warp 1.6',
+
+LONG_DESCRIPTION => <<'EOD',
+	# source files don\\\\\\\'t trigger
+	add subpbsfile triggering (trigger that have that as original package??)
+	add shadow nodes
+	add test
+	what happends when a source node becomes a generated nodes
+	what happends when a source node is removed but is in the cache
+	The load package changes from run to run and can\\\\\\\'t be used as unique index
+	#add some verbosity switch
+		show md5 diff or not
+		show the message for the node or not
+		show a dump of the pbsfil dependencoes or not
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

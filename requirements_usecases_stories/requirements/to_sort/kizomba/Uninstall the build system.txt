@@ -1,0 +1,45 @@
+{
+TYPE => 'requirement',
+ORIGINS => ['SDE FR-3, SDE FR-4, 2/1056-LXA 119 387, System Requirements for SDE, Rev PB5'] ,
+UUID => undef ,
+NAME => 'Uninstall the build system' ,
+
+CATEGORIES => [],
+
+DESCRIPTION => 'Initiate an uninstallation of the build system.',
+
+LONG_DESCRIPTION => <<"EOD",
+all the files related to the build system are removed
+	build tool
+	rules
+	...
+
+build made by the build system can, optionally, be removed
+
+removal can be initiated by an administrator , possibly automatically
+EOD
+
+RATIONALE => <<"EOD",
+EOD
+
+FIT_CRITERIA => <<"EOD",
+EOD
+
+SATISFACTION => 5, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+IMPLEMENTATION_STATE => 0,
+
+DOCUMENTATION_LINKS => [],
+
+RELATED_REQUIREMENTS => [],
+
+SUB_REQUIREMENTS => 
+	[
+	'Preconditions to uninstall the build system'
+	],
+
+CREATORS => ['ENADKHE','QKOLGRI'],
+REVIEWED => 0,
+
+IMPLEMENTATION_PRIORITY => X,
+}

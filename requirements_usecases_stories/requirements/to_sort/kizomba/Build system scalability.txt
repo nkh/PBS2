@@ -1,0 +1,50 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+ABSTRACTION_LEVEL => 'system',
+
+ORIGINS => ['Kizomba project'] ,
+CREATORS => ['qkolgri'],
+
+CATEGORIES => ['Metrics'],
+NAME => 'Build system scalability',
+
+DESCRIPTION => 'The build system is scalable in several aspects - performance wise, load wise, and geographically.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+Performance scalability:
+- The build system performance is improved in proportion to the capacity added. Increase capacity may e.g. translate to add more computers.
+
+Load scalability:
+- The build system can handle large "expected systems" without deteriorating usefulness and usability. This means that the only difference between a small and a large system with equal capacity is different performance.
+
+Geographic scalability:
+- The build system maintains performance, usefulness, and usability regardless of expansion from local build computers and clusters to a geographically distributed build environment.
+
+N.B. Requirements providing means on how to achieve desired scalability are related requirements rather than sub-requirements.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+The main reason to design for scalability is reduced cost and effort.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 3, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>['Build system performance'],
+
+SUB_REQUIREMENTS => 
+	[
+	'Description file complexity metric',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

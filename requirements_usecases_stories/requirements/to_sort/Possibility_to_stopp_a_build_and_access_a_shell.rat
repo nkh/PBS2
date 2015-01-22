@@ -1,0 +1,29 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Possibility_to_stopp_a_build_and_access_a_shell',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- ON_XXX_PBS_SHELL
+		-XX: depend, check, distribute, build, ...
+	- the PBS shell allows the user to query the node. It also allows access to the OS shell.
+	- PBS_SHELL is available when the build is local or on a remote machine	
+
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

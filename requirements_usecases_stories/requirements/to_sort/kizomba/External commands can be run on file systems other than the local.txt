@@ -1,0 +1,41 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => [] ,
+CREATORS => ['qkolgri'],
+
+CATEGORIES => ['Environment/External tools/File system usage'],
+NAME => 'External commands can be run on file systems other than the local',
+
+DESCRIPTION => 'External commands can be run on file systems other than the local.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+External commands can be run on:
+- on a remote computer running a different operating system.
+- on a remote computer that has no access to the local file system.
+- on a remote computer that on which access to the local file system must be configured.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 3, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 4,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

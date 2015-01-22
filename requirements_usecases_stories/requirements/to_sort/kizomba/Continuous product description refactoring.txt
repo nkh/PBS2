@@ -1,0 +1,30 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+
+'ORIGINS' => [
+'302, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+
+],
+'NAME' => 'Continuous product description refactoring',
+'DESCRIPTION' => 'Before each release, the product descriptions are re-factored to ensure that they follow good practice.',
+'LONG_DESCRIPTION' => 'Before each release, the product descriptions are re-factored to ensure that they follow good practice.
+',
+'RATIONALE' => 'The product description and build tool are also shipped to customer.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

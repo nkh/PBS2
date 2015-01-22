@@ -1,0 +1,26 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'Kizomba project',
+],
+'CREATORS' => [],
+'CATEGORIES' => [],
+'NAME' => 'Heterogenous build',
+'DESCRIPTION' => '',
+'LONG_DESCRIPTION' => '
+A build can be distributed to different OSes.
+',
+'RATIONALE' => 'Use as many build resources as possible',
+'FIT_CRITERIA' => 'Distribute a build on two computers using different OSes.
+Distribute build on two computers having a different Build environment.
+Distribute build on computers with an incomplete Build environment',
+'SATISFACTION' => 5,
+'DISSATISFACTION' => 2,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

@@ -1,0 +1,34 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'It_is_possible_to_query_a_build',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- pbs --build_name -root all -node hello.c
+	- display configuration
+	- ...
+
+	- query use caching system data if possible
+	- output is in a format that allows piping to other tools or in a format that can easily be parsed 
+	- output is in a format that facilitated reading
+		- HTML
+		- dynamic display of information
+		- ...
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

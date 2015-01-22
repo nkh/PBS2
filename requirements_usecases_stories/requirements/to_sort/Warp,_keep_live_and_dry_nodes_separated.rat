@@ -1,0 +1,28 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Warp,_keep_live_and_dry_nodes_separated',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- nodes are loaded from a warp file and created with minimal information. Those
+		nodes are called \'dry nodes\'. During warp verification, some nodes are replaced by 
+		\'live nodes\'. Live nodes are of interest to the build because those are rebuild.
+		By keeping live and dry nodes separated, we can optimize the build by only handling the dry nodes.
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

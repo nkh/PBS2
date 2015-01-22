@@ -1,0 +1,34 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'integrate_testing',
+
+DESCRIPTION => 'examples of how testing could be implemented should be given',
+
+LONG_DESCRIPTION => <<'EOD',
+test dependencies are not well understood. having test dependencies could speedup development.
+
+also, running the test in parallel is more effective.
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

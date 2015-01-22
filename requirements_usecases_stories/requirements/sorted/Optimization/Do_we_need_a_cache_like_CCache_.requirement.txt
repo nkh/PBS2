@@ -1,0 +1,35 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Do we need a cache like CCache?',
+
+DESCRIPTION => 'Do we need a cache like CCache?',
+
+LONG_DESCRIPTION => <<'EOD',
+	=> NFS is bad! a local cache seems like a very good idea
+	=> CCache make it worse localy!!!
+	How do we search for a node in multiple repositories instead for stopping at the first found
+	and eventualy rebuild while another node in the other repositories might match
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

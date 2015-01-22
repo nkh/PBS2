@@ -1,0 +1,36 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'68, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+'307, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+'SR 27, CME3 System Requirements Specification (1/1056-CRH 109 891 Uen)',
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'Configuration variable creation and manipulation traceability',
+'DESCRIPTION' => 'Individual configuration variables are associated to a System Description to enable traceability from the configuration variable to the System Descriptions that have defined or updated the configuration variable.',
+'LONG_DESCRIPTION' => 'Individual configuration variables are associated to a System Description to enable traceability from the configuration variable to the System Descriptions that have defined or updated the configuration variable.
+',
+'RATIONALE' => 'Today there are often ER\'s filed on build problems on product that is seldom built by the object causing the error. If there was a process that clearly mapped the configuration flags to the different products these ER\'s could be avoided.
+For example Multimedia often gets build errors on the BRIDGE variant where almost all Multimedia functionality is configured out of the product variant. Sometime there has been an error in the modules 1551, but more often the error has been that some flag has not been turned on or off in the product 1551.
+
+Configuration of modules and products can be faster if the available and relevant configurations variables can easily be displayed.
+
+Automatically verifying that the configuration will result in a buildable system can avoid unnecessary builds and their failure.
+
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => ['Display the value of configuration variables','Configuration variable dependency visualization'],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

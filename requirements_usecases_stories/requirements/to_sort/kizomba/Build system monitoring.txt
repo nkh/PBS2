@@ -1,0 +1,63 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ABSTRACTION_LEVEL => 'system',
+
+ORIGINS => 
+	[
+	'295, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+	'test and observability platform',
+	'performance_measurement_from_IBE_project.txt and https://ericoll.internal.ericsson.com/sites/EMP_IT/PerformanceMonitoring/default.aspx',
+	'IR 56474 "Official build server should be aware of clearcase backup periods'
+	] ,
+	
+CREATORS => ['ejerrus'],
+
+CATEGORIES => ['Interface/Output/Build environment information'],
+
+NAME => 'Build system monitoring',
+
+DESCRIPTION => 'It shall be possible to monitor the status and performance of the build system',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+It shall be possible to monitor the status and performance of the build system in order to identify build system problems.
+
+Basic monitoring of the following is required and will provide invaluable information when capacity planning.
+- Node and cluster availability and load
+- Network performance
+- File system performance and usage
+- Dependent systems availability
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+By monitoring the build system it is possible to identify performance problems as they occur. These can then be rectified in order to maximize the build system performance.
+Recorded performance metrics can be used to aid capacity planning (i.e. fully loaded cluster(s) and nodes, slow network, disk usage growth etc.)
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'Node and cluster availability and loading',
+	'Dependent systems availability',
+	'Monitor network performance',
+	'File system performance and usage',
+	'Store reported build statistics information',
+	'Warn when cluster load is close to maximum capacity',
+	'Collect statistics about distributed build resource usage',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

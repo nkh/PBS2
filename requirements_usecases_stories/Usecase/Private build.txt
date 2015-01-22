@@ -1,0 +1,39 @@
+{
+TYPE => 'use case',
+ORIGINS => ['Developer Builds, 1050-FCP 105 9167, Build Service Use Case Scenarios, PA2'],
+CREATORS => ['qkolgri'],
+
+NAME => 'Private build',
+DESCRIPTION => 'Build the expected (sub)system based on original sources and already built artefacts for the remaining system, in a user controlled environment.',
+
+ACTORS_INTERESTS =>
+	{
+	'Developer' => 'Build the expected (sub)system.'
+	},
+
+PRECONDITIONS =>
+	[
+	'Built artefacts for parts of the system may be available as labeled entities',
+	'Sources are available in the user controlled build environment',
+	],
+
+RELATED_REQUIREMENTS => undef,
+
+STEPS =>
+	ordered
+	(
+	'Set up a user controlled build environment.' => {},
+	'Optionally retrieve intermediate build artefacts based on labels if available.' => {},
+	'Retrieve source files if not locally available.' => {},
+	'Parse System Description files.' => {},
+	'Build required nodes in the expected system.' => {},
+	),
+
+SUB_REQUIREMENTS =>
+	[
+	'Build the expected system',
+	'Compare theoretical model with current system',
+	'External tools',
+	'System Description is the build system input data',
+	],
+}

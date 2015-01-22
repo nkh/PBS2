@@ -1,0 +1,33 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Watch server:',
+
+DESCRIPTION => 'Watch server:',
+
+LONG_DESCRIPTION => <<'EOD',
+	using watch server when none is running bails with a perl error
+	Registration to watch server should be uniq. use Warp signature + warp mode
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

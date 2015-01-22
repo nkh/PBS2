@@ -1,0 +1,39 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ABSTRACTION_LEVEL' => 'system',
+'ORIGINS' => [
+'238, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+'Support/EMP'
+],
+'NAME' => 'Architectural awareness',
+'DESCRIPTION' => 'The build system is aware of architectural rules and guidelines for the system to be built.',
+'LONG_DESCRIPTION' => 'The build system is aware of architectural rules and guidelines for the system to be built. The awareness makes it possible for the build system to tell the user when guidelines and rules are violated.
+
+The architectural rules and guidelines are defined together with SwAG (see the references for more information). Currently, SwAG expects the build system to support the separation of:
+1. Build entities, describing well delimited parts of a system. A build entity is described by following one of several pre-defined patterns, which describes what must be included to make a build entity of a certain kind. One such example is the OPA entity which are formalized into D-UNITS.
+2. System specification, describing which parts that make up the system. This specification points out the build entities to include and the logic to assemble the parts, i.e., how separated build entities are correctly combined. Notable is that the system specification is not updated frequently. The interfaces of the build entities are so well defined that the build entities can evolve without the need to change the system specification.
+3. Build specification, which describes how to translate the build entities and the system specification into compilation commands, link commands, etc. The build specification is updated by a few people. The build specification internals does not have to be known when changing and updating a build entity.
+',
+'RATIONALE' => 'The current script language (1551) is too oriented towards how to compile and link and does not help the organization to follow architectural rules and guidelines. Violations are easily made, which have bad consequences at customer sites as well as internally.
+It is very costly to manage the product architecture using the current build System Description language (1551).
+
+Design/Implementation Notes
+- The implementation proposal must be developed together with SwAG.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

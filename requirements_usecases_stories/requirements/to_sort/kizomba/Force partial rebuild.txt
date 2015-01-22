@@ -1,0 +1,45 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['67, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'] ,
+CREATORS => ['ejerrus'],
+
+CATEGORIES => [],
+NAME => 'Force partial rebuild',
+
+DESCRIPTION => 'It is possible to specify which modules that shall be rebuilt for a build. For modules not specified, already available build results, local or remote, are reused.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+It is possible to specify which modules that shall be rebuilt for a build. For modules not specified, already available build results, local or remote, are reused.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Today, if you want to be able to step in win32 or trace with Lauterbach you can't use "official build files" or the build server, because the symbols in the pre-built files wont match with your source files. Therefore I almost always have to build every project from scratch. Often I know which modules/files I will want to investigate so if I could mark some modules/files as the ones I want to build from scratch I could save a lot of time (save time on build a fully useful product).
+ 
+Design/Implementation Notes
+Since debug information is separated from the code all debug code could be built during official builds. This is not done because of the time it would take. If the time was not an issue, that would be a possible solution.
+
+Design/Implementation notes
+ENADKHE: Setting the configuration to BUILD_WITH_DEBUG, for the modules needing debugging information, is sufficient.
+
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS => ['Override System Description',],
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

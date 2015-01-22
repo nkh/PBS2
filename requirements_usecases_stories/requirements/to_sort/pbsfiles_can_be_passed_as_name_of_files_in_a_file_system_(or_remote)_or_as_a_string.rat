@@ -1,0 +1,32 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'pbsfiles_can_be_passed_as_name_of_files_in_a_file_system_(or_remote)_or_as_a_string',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- allow the construction of dynamic pbsfiles without having to generate files
+		- should the files be generated in the output directory anyway?
+			- how do we keep track of things that only exist in strings?
+		- string pbsfiles are named
+			- names are displayed in error message as well as where the string was created
+
+	- save and loaded when a pbsfile run is started
+	
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

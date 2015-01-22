@@ -1,0 +1,77 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Yet another warp idea!',
+
+DESCRIPTION => 'Yet another warp idea!',
+
+LONG_DESCRIPTION => <<'EOD',
+	as of 0.40, the warp tree is completely loaded and checked, some nodes are
+	removed and re-vivified. Warp 1.7 uses a db instead for a file but this is still the same principle.
+	What warp does, is to verify which nodes need to be re-vivified. To do that only the node md5 is needed.
+	The nodes md5 could be kept in a separate file/db which is fast to load. Once we have a list of nodes to
+	re-vivify, we could generate the tree of re-vivified and triggered nodes only instead for regenerating 
+	the whole tree, this is time and memory effective (might be a bit slower for full rebuild). The information
+	needed to generate the triggered nodes tree is distributed in the re-vivified nodes "parent" field.
+	the non re-vivified nodes still need to exist in $inserted_nodes but they do  NOT have to be real nodes but
+	only placeholder to allow PBS to link to them (a shadow node, it\\\'s data being available in the warp db).
+	
+	What do we need the warp tree for?
+		something to link to (which isn\\\\\\\'t necesserely a real node)
+		a dependency graph
+		
+	=> we could implenent warp as:
+		a list of files in the graph with their md5
+		a list of dependencies per node
+		
+	when verifing the warp tree, first create inserted node with phony nodes, verify the md5,
+	remove dependents for triggered nodes. Build, update the md5 in the db. No warpification needed!
+		=> Wrong, if a c nodes dependencies change, the warp file MUST be regenerated
+			there might be a less expensive solution; instead for regenerating the whole
+			warp graph, a diff between the _current_ "live" tree and the "dry" tree can be done,
+			if no nodes have been added or removed, no regeneration is needed, only an md5 update.
+			if nodes are added or removed, only modify the nodes that have lost/gained a new dependency
+			as well as adding removing the new/deleted nodes.
+	
+	If a dewarpification is needed for another pbs step (graph ...), do it only when needed or, better,
+	eliminate that step.
+	
+	Warp 1.5 introduced an optimization which consisted of removing the nodes that we knew would trigger if
+	a child node was to be rebuild; that allowed use to limit the amount of md5 to compute, that optimisation
+	is still possible and wished for. Note that the optimization itself is not optimal as we should verify the 
+	nodes with lots of dependents first.
+	
+
+	Important! the graph doesn\\\\\\\'t need to be regenerated. Shadow nodes are
+	not necessary, the re-vivified nodes can be phantom and not link to
+	the DB at all
+
+	if a watch server is running; warp load can be totally removed.
+	instead for verifying the nodes for changes, just keep the nodes that
+	HAVE changed. when a node needs to be accessed check with the modified
+	nodes and return  a phantom node if it wasn\\\\\\\'t modified.
+
+	
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

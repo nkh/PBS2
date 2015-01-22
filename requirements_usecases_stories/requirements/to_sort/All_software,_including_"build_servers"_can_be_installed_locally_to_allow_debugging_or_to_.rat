@@ -1,0 +1,32 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'All_software,_including_"build_servers"_can_be_installed_locally_to_allow_debugging_or_to_',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '
+	
+	run jobs without network
+	
+	if a build cluster is available for use, the build system can generate a tarball that can be manually transported to the build cluster
+	
+	a manifest containing all files and their MD5 is part of the tarball
+	
+
+',
+  'RATIONALE' => 'builds depending on network are a liability',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

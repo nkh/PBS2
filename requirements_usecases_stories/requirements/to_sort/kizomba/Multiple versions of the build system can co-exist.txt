@@ -1,0 +1,40 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['132, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'] ,
+CREATORS => ['ejerrus'],
+
+CATEGORIES => [],
+NAME => 'Multiple versions of the build system can co-exist',
+
+DESCRIPTION => 'More than one version of the build system tools/subsystems can coexist on the same client.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+More than one version of the build system tools/subsystems can coexist on the same client.
+
+Removing/overwriting old version(s) must not be required. Thus, a new version of the build system tools/subsystems does not require re-installation of the client operating system or client environment.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Different builds may require different versions of the components of the build system. For example, different compilers, different configurations, build tool, etc... It must be possible to build the different targets on the same client.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+Building projects requiring different version of the build system is possible without re-installing the build system.
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

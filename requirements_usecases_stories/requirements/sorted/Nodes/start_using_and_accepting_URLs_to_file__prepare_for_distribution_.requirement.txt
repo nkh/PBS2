@@ -1,0 +1,32 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'start using and accepting URLs to file (prepare for distribution)',
+
+DESCRIPTION => 'start using and accepting URLs to file (prepare for distribution)',
+
+LONG_DESCRIPTION => <<'EOD',
+	this is also good for the warp server
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

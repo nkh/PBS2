@@ -1,0 +1,39 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => [],
+CREATORS => ['qkolgri'],
+
+CATEGORIES => ['Build libraries'],
+NAME => 'External rule libraries customize the build system',
+
+DESCRIPTION => 'External rule libraries customize the build system.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+External command libraries are added to the build system by the user.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+External rule libraries enables the user to customize the build system to preferred processes and environment.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 4,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

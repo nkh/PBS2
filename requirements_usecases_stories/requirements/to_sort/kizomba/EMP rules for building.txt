@@ -1,0 +1,46 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+
+'ORIGINS' => [],
+'CREATORS' => [
+'qkolgri'
+],
+'CATEGORIES' => [
+'Build libraries/EMP specific libraries'
+],
+'NAME' => 'EMP rules for building',
+
+'DESCRIPTION' => 'EMP rules for building the expected system',
+
+'LONG_DESCRIPTION' => '',
+
+'RATIONALE' => '',
+
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' =>
+	[
+	'EMP compile object files from source',
+	'EMP System Description files priority order',
+	'IDL compilation',
+	'Object pre-linking',
+	'IR 60713 "Support for automatic lib generation"',
+	'IR 53496 "Forbidden files shall be compiled without debug information"',
+	'IR 92210 Extract all the object files from a module down to a top-product
+as to be able to invoke a library archiver program',
+	'IR 61617 "Official Build without ZIP and remove"',
+	'IR 123633 "Tools should be available to allow customers generate an LSC from RSC/ESC"',
+	'SDE.NF-4 "The system shall be able to build using Visual Studio 6.0."',
+	'SDE.FR-19 The system shall be able to store pre-processed files. Probably relates to chapter 6.4 "6.4	Automatically generated source and header files" in the SDE User Guide',
+	'SDE_User_Guide: Download a successfully generated load module to a target platform',
+	'IR 38009 "Add support for [-LinkFiles]"',
+	],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

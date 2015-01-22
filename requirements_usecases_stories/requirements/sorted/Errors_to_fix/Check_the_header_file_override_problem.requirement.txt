@@ -1,0 +1,34 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Check the header file override problem',
+
+DESCRIPTION => 'Check the header file override problem',
+
+LONG_DESCRIPTION => <<'EOD',
+	must add include path
+		=> change in the pbsfile
+		=> must be documented
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

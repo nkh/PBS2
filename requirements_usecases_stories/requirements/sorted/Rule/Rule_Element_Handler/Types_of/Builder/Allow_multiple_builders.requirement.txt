@@ -1,0 +1,45 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Allow multiple builders',
+
+DESCRIPTION => 'Allow multiple builders',
+
+LONG_DESCRIPTION => <<'EOD',
+  AddRule 
+    UNIQ_BUILDER => \\\\&Builder
+
+VS
+
+# two run builders
+
+  AddRule 
+    ADD_BUILDER => \\\\&Builder
+
+  AddRule 
+    ADD_BUILDER => \\\\&Builder
+  
+This also allows us to very simply separate the dependency list. We May define %RULE_DEPENDENCY_LIST. See Also dependency naming.
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

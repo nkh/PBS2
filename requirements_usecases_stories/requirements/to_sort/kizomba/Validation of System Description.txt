@@ -1,0 +1,47 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['13, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+						'249, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'] ,
+CREATORS => ['ejerrus'],
+
+CATEGORIES => ['Build libraries'],
+NAME => 'Validation of System Description',
+
+DESCRIPTION => 'For all System Descriptions, test cases are available to validate that the build behaves as expected.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+For all System Descriptions, test cases are available to validate that the build behaves as expected.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Validation ensures that the expected result is properly generated with the description files.
+
+Descriptions files must follow a certain format. Users will work more efficiently if they can get help from the system when a description file is not written correctly.
+
+Today, the description files (some known as 1551 files) are very complex and constructs are easily misused or erroneously used.
+
+If the build engine is a very open and flexible system, it cannot be determined how it will be used. Therefore, test suites must be provided to ensure:
+1. that new versions of the build system behave as intended. Constructs in the description files may be used in a unforeseen way. The tests helps ensuring that the used constructs are still working as expected.
+2. that automation of the build process produces the correct result. The build
+process can comprise several steps, which are interrelated. Tests helps ensuring that the output from the process is the expected result.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

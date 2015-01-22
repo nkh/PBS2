@@ -1,0 +1,58 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'14, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+
+'CATEGORIES' => [
+],
+
+'NAME' => 'Description file complexity metric',
+'DESCRIPTION' => 'The build system can be asked to calculate the complexity of provided description files.',
+
+'LONG_DESCRIPTION' => '
+The build system can be asked to calculate the complexity of provided description files.
+
+The system can take as input, one of the following
+- a single description file
+- a list of description files
+
+The system can return:
+- complexity metric of each isolated description file. Dependers are not traversed.
+- aggregated complexity metric for a single description file and all its dependers. Dependers are traversed.
+- aggregated complexity metric for the isolated description files from a provided list. Dependers are not traversed.
+- aggregated complexity metric for a provided list of description files and all its dependers. Dependers are traversed.
+
+Complexity of a description file is calculated based on the constructs used. The following metrics are calculated:
+a) McCabe (standardized measure if...else constructs)
+b) Number of elements/files in the description file
+c) Number of defined variables
+d) Number of customized make rules
+e) Number of sections in the description file
+The complexity metric is aggregated according to the following formula:
+C = a+b+c+d+e
+
+The user is presented with:
+- Complexity metrics for each single description file
+- Sum of the complexity metrics for the set of description files
+',
+
+'RATIONALE' => '1. To get a sorted list of description files, ordered by
+complexity, for enabling identification of the most complex description file, which is the best candidate for re-factoring.
+2. To get a figure on how complex a description file is, thereby getting an indication on if the description file is subject for re-factoring.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

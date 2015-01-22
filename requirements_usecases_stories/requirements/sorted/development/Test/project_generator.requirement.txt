@@ -1,0 +1,36 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'project generator',
+
+DESCRIPTION => 'project generator',
+
+LONG_DESCRIPTION => <<'EOD',
+	#CLI
+	scriptable => module
+	if all C files are identical, the builder could copy a pre-compiled binary
+	 thus reducing compile time (which we don\\\\\\\'t really care for)
+	 
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

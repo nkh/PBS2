@@ -1,0 +1,34 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Expansion_of_command_lines_is_done_by_a_plugin_that_the_user_can_modify',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- expansion is global in pbs but it can be defined, by the user, to be specific to
+		- a pbsfile
+		- a node
+		- a rule
+	- the expansion code can be in a plugin loaded by pbs
+	- the expansion code can be inlined in the pbsfiles (extend the API)
+		- use REH
+			- add_rule REGEX => *, EXPANDER => {}
+			- add_rule REGEX => *.c , EXPANDER => {}
+			- add_rule REGEX => file.c, EXPANDER => {}
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

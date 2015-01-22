@@ -1,0 +1,35 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'node_location',
+
+DESCRIPTION => 'a node location should be described by a URL',
+
+LONG_DESCRIPTION => <<'EOD',
+
+nodes can be located on another computer (possibly fetched automatically)
+
+this could also allow us to verify the output directly from a zip file that
+would also contain a md5 list
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

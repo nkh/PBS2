@@ -1,0 +1,36 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+
+'ORIGINS' => [],
+'CREATORS' => [
+'qkolgri'
+],
+'CATEGORIES' => [
+'Build libraries/EMP specific libraries'
+],
+'NAME' => 'EMP rules for accessing sources',
+
+'DESCRIPTION' => '',
+
+'LONG_DESCRIPTION' => '',
+
+'RATIONALE' => '',
+
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' =>
+	[
+	'Exclusion of non-build related files',
+	'SDE.FR-33 The system shall be able to copy the files in a ClearCase view to a local directory using SMB',
+	'IR 64324 "Improve dependency analysis performance"> "communicate with the clearcase view objects"',
+	'IR 125536 "Improve performance: minimize validation of old build files and include files"',
+	],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

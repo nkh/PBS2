@@ -1,0 +1,47 @@
+{
+TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME =>  run query"# ,
+
+DESCRIPTION => "",
+
+LONG_DESCRIPTION => <<"EOD",
+It is possible to add attributes to rules. The build tool can load pbs run
+definitions and evaluate it. after the evaluation, an external tool can send a
+query to retrieve the existing rules and their attributes. this also applies
+to configuration. this reauirements can also be seen as a post load hook; the
+difference is that the query might be done even if the build is not to be run.
+
+An immediate application is to tag the rules that define top targets and
+configurations that are important to the user.
+
+AddRule
+	...
+	UI_TARGET => 1
+
+
+EOD
+
+RATIONALE => <<"EOD",
+This can be used by external tools to build the user interface dynamically
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}

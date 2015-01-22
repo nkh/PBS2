@@ -1,0 +1,29 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'282, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [],
+'NAME' => 'Reuse of remotely available built artifacts',
+'DESCRIPTION' => 'Files built on another computer in the network can be reused.',
+'LONG_DESCRIPTION' => 'Files built on another computer in the network can be reused.
+',
+'RATIONALE' => 'Reduce server load.
+Design/Implementation Notes
+Peer-to-peer as a model for sharing built files (obj and any other build result). Several trackers advertise build file as MD5 hashes.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

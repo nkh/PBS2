@@ -1,0 +1,54 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Micro Warp',
+
+DESCRIPTION => 'Micro Warp',
+
+LONG_DESCRIPTION => <<'EOD',
+MW is a warp for a PBS run. It\\\\\\\'s a cache for a config + a Pbsfile + a target + possible external dependencies (that we should not have).
+
+  * Linked nodes: we must guaranty that node linked in the previous run are identical
+  * if a MW parent\\\\\\\'s config is changed, can we reuse the MW?
+
+Isn\\\\\\\'t MW equivalnent to to a warp where removed nodes are those whose Psfile or config changed?
+
+MW contains nodes and links to lower lever MW
+
+MW can ALSO be generated while depending, eliminating the need to traverse the graph one more time. This also means we can reuse MW in broken build systems as we don\\\\\\\'t need to finish depending to generate a single warp file.
+
+If a graph traversall is needed, we\\\\\\\'ll need too rebuild the Pbsruns from the nodes data or cache that information while depending.
+
+
+It should be possible to reuse MW between pbs runs. Locating MW should should use a system ressembling repositories.
+
+In a complex build, if a subpbs fails, fixing the failure and testing it also means running PBS on the whole system before getting to the failing subpbs. MW should make this faster but the whole build still needs to be handled. If we saved config + inserted nodes, we could run the subpbs locally for the fix/test period.
+
+what happends when a MW references a linked node and the MW defining the linked node is removed?
+  * we could remove MW that have a a linked node reference to a removed MW. but the rebuild MW might define the linked node again.
+
+
+ 
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

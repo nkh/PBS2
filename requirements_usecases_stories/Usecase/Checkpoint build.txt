@@ -1,0 +1,78 @@
+{
+TYPE => 'use case',
+ORIGINS => ['Use scenario: Check-point build, 1050-FCP 105 9167, Build Service Use Case Scenarios, PA2'],
+CREATORS => ['qkolgri'],
+
+NAME => 'Checkpoint build',
+DESCRIPTION => 'Build the expected system based on R-State branches as an official build.',
+
+ACTORS_INTERESTS =>
+	{
+	'System Integration' => 'Build and merge software together with the Total Code Base.'
+	},
+
+PRECONDITIONS =>
+	[
+	'An isolated build and a successful pre-integration test are performed.',
+	'Sources are available as labeled entities on R-State branches.',
+	],
+
+RELATED_REQUIREMENTS => undef,
+
+STEPS =>
+	ordered
+	(
+	'Do an initial official build.' =>
+		ordered
+		(
+		'Remove the build artifacts' => {},
+		'Official build' =>
+			{
+			HANDLED_IN => 
+				{
+				'Official build' => {},
+				},
+			
+			EXCEPTIONS =>
+				{
+				'Build failed' => 
+					{
+					HANDLED_IN => 
+						ordered
+						(
+						'Automatic build retry' => 
+							{
+							EXCEPTION =>
+								{
+								'build failed' =>
+									{
+									HANDLED_IN =>
+										{
+										'Manually analyze the build failure' => {},
+										},
+										
+									EXPECTED_RESULT =>
+										{
+										'Build failed due to erroneous sources - erroneous integration process.' => {},
+										'Build failed due to the build system or the build environment.' => {},
+										},
+									}
+								}
+							},
+						),
+					},
+				},
+			},
+		),
+		
+	'Merge from R-State branches to Mod-branches.' => {},
+	'Set label on Mod-branches.' => {},
+	),
+
+SATISFACTION => 4,
+DISSATISFACTION => 5,
+
+SUB_REQUIREMENTS =>
+	[
+	],
+}

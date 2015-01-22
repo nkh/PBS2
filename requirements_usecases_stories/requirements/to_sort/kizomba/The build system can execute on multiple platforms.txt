@@ -1,0 +1,58 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+ABSTRACTION_LEVEL => 'system',
+
+ORIGINS => ['265, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'] ,
+CREATORS => ['qkolgri'],
+
+CATEGORIES => ['Environment/Platform independence'],
+NAME => 'The build system can execute on multiple platforms',
+
+DESCRIPTION => 'The build system can execute on multiple platforms.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+To build software platform products on multiple platforms can be achieved through different means but may require a combination as well. Some software can be cross-developed where other requires a specific operating system. In the latter case the build system must support the OS in question.
+
+Since the summer of 2007 we are looking into Linux solutions for our platform. The current SDE cannot be used on Linux. Instead we chose to use a GNU makefile oriented framework by converting all 1551 files to GNU makefiles. We used Linux for developing and building our platform (instead of the usual SDE with another compiler) because we heard that changing to another compiler was a lot of work as well and because we build a Linux executable, which is run, debugged and profiled on a Linux OS.
+
+A particular difference between 1551 files and GNU Makefiles is that a empty variable in a GNU Makefile is undefined. In 1551 files empty variables are used in 2 ways: 
+1. to initialize a variable to append to this later
+2. to define it to be able to check later if the variable is defined. 
+
+For 1. a GNU makefile should use an empty variable (which actually means you don\'t have to do anything, since there is not distinction between an empty and an undefined variable)
+For 2. a GNU makefile should use a non-empty variable.
+
+As a consequence it is almost impossible to convert 1551 files to GNU Makefiles automatically.
+This would allow to use a heterogeneous cluster and use all the advantages of the different OS.
+Also it is still possible to use the CPU power and memory from developers PCs.
+
+(Experience says, Linux is usually mach faster in compiling than Windows)
+The independence makes the build system scalable and more stable.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+On different platforms, build the same component for the same target platform.
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 5, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS=>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'Execute the build system on POSIX.1 platforms',
+	'Execute the build system on Win32 platforms',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

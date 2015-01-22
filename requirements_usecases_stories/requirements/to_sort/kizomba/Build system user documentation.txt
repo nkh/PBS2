@@ -1,0 +1,54 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+ABSTRACTION_LEVEL => 'system',
+
+ORIGINS => ['224, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'] ,
+CREATORS => [qkolgri],
+
+CATEGORIES => ['User documentation/Build System'],
+NAME => 'Build system user documentation',
+
+DESCRIPTION => 'The build system functionality and interfaces are described in a set of user documents.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+This documentation describe for what and how to use the build system.
+
+User documentation, applicable to both administrators and users, is available including at least the following:
+- Build System context diagram
+- General description/overview
+- How to configure the build system
+- How to describe a build
+- How to build
+- FAQ
+- Support site
+- Example build & product descriptions
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Documentation is a means of helping the user to understand what features the build system offers and how to use them.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>['Build system maintenance documentation', 'Generate Documentation'],
+
+SUB_REQUIREMENTS => 
+	[
+	'System Description Documentation',
+	'Build System API Reference Manual',
+	'Best Practices Documentation',
+	'Troubleshooting guide',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

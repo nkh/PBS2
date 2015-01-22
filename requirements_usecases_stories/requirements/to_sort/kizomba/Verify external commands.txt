@@ -1,0 +1,37 @@
+
+{
+UUID => undef,
+TYPE => 'requirement', # or 'use_case'
+
+ORIGINS => [] ,
+CREATORS => ['ENADKHE', 'QKOLGRI'],
+
+CATEGORIES => [],
+NAME => 'Verify external commands' ,
+
+DESCRIPTION => 'Verify that external commands have the right version.',
+
+LONG_DESCRIPTION => <<"EOD",
+Give the build system maintainers the possibility to check if the external commands to be used have the right version.
+EOD
+
+RATIONALE => <<"EOD",
+multiple versions of the same command can be started with the same name but give different results
+EOD
+
+FIT_CRITERIA => <<"EOD",
+Tests calling a command of the wrong version fail.
+EOD
+
+SATISFACTION => 5, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS => [],
+
+SUB_REQUIREMENTS => [],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => undef,
+IMPLEMENTATION_PRIORITY => X,
+}

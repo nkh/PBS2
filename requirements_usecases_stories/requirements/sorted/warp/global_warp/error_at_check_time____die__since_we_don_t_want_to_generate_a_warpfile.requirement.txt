@@ -1,0 +1,32 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'error at check time => die, since we don\'t want to generate a warpfile',
+
+DESCRIPTION => 'error at check time => die, since we don\'t want to generate a warpfile',
+
+LONG_DESCRIPTION => <<'EOD',
+	=> return an error instead and see that no warp file should be generated
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

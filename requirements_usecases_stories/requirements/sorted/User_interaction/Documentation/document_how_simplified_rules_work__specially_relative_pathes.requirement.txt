@@ -1,0 +1,35 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'document how simplified rules work, specially relative pathes',
+
+DESCRIPTION => 'document how simplified rules work, specially relative pathes',
+
+LONG_DESCRIPTION => <<'EOD',
+	a => b
+	a => $path/b
+	a => ./b
+	...
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

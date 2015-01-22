@@ -1,0 +1,68 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['252, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'] ,
+CREATORS => ['ejerrus'],
+
+CATEGORIES => [],
+
+NAME => 'Store reported build statistics information',
+
+DESCRIPTION => 'It shall be possible to store reported build statistics information',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+Build statistics information should be centrally stored and will provide invaluable information when looking at overall build performance and potential bottlenecks, as well as providing information for capacity planning.
+
+The following metrics (and more to be identified) are collected, stored:
+- Code check-out time for a build (h:m:s) 
+- Check-out speed for a build (MB/s)
+- Build time, local (h:m:s)
+- Build throughput, local build (MB/s)
+- Build time, on cluster (h:m:s)
+- Build throughput, on cluster (MB/s)
+- Origin, which is the User ID running the build
+- IP-address, which is the IP-address of the computer from which the build is run
+- Total number of jobs (builds)
+- Total number of jobs running
+- Total number of jobs pending
+- Total number of jobs failed
+- Total number of jobs successful
+- Current total and individual build time (job-related)
+- Estimated time until build completion
+- [___]
+
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+By storing build statistics, it will be possible to perform detailed analysis, data mining and reporting to:
+- Identify build bottlenecks for specific variant and target builds.
+- Allow Repeat Fault Analysis to identify re-occurring build failures and problem areas.
+- Provide system metrics to identify busy times and improve build scheduling
+- Provide management with build metrics for mobile platforms.
+- Provide invaluable information when capacity planning.
+- .......
+
+Note that there is not necessarily a one--to-one relationship between a metric and a measurement. A few measurements can enable the production of a number of metrics.
+
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

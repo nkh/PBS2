@@ -1,0 +1,44 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['247, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'] ,
+CREATORS => ['ejerrus'],
+
+CATEGORIES => [],
+
+NAME => 'Recreate build environment',
+
+DESCRIPTION => 'It is possible to recreate the build environment used for a particular build.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+It is possible to recreate the build environment used for a particular build.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Build environments may differ and are not standard. 
+
+For easy troubleshooting and verification of both the build system and the system that is being built. The latter case is specifically interesting to recreate customer's environment.
+ 
+Design/Implementation Notes
+The build system could generate a 'build environment" file, specifying the environment on which the build system is dependent.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+start a build with environment re-creation data, the build proceeds without user interaction.
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

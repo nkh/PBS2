@@ -1,0 +1,41 @@
+{
+TYPE => 'use case',
+ORIGINS => ['Use scenario: ISO-build, 1050-FCP 105 9167, Build Service Use Case Scenarios, PA2'],
+CREATORS => ['qkolgri'],
+
+NAME => 'Manually analyze the build failure',
+DESCRIPTION => 'Analyze the build failure with support from the build system.',
+
+ACTORS_INTERESTS =>
+	{
+	'Build initiator' => 'Continue with the build.',
+	'Build system maintainer' => 'help the build initiator continue with the build.'
+	},
+
+PRECONDITIONS =>
+	[
+	'A build failed and the build system could not automatically retry the build.',
+	],
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+
+STEPS =>
+	ordered
+	(
+	'Analyze the build log' =>
+		{
+		EXPECTED_RESULT =>
+			{
+			'Build failed due to erroneous sources.' => {},
+			'Build failed due to the build system or the build environment.' => {},
+			}
+		}
+	),
+
+SUB_REQUIREMENTS =>
+	[
+	'Support debugging of the build system',
+	],
+}

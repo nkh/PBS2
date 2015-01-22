@@ -1,0 +1,48 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['SDE.FR-30, 2/1056-LXA 119 387, System Requirements for SDE, Rev PB5'] ,
+CREATORS => ['qkolgri'],
+
+CATEGORIES => [],
+NAME => 'Platform independent distribution',
+
+DESCRIPTION => 'The distribution functionality is platform independent',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+
+-The interface through which distributed build system components communicates is made platform independent
+	by using any or the following protocols or mixture of them:
+	- HTTP/SOAP
+	- RPC
+	- SMTP
+	- ...
+	(Do not use .Net, ...)
+
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Platform independency of the distribution functionality offers great flexibility in terms of the  environment the build system operates in.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+test distribution with two components running on different platforms
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 2, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS=>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

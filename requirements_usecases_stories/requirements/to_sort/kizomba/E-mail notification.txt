@@ -1,0 +1,41 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => 
+	[
+	'321, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+	'SR 112, CME3 System Requirements Specification (1/1056-CRH 109 891 Uen)',
+	] ,
+CREATORS => ['ejerrus'],
+
+CATEGORIES => ['Build libraries/EMP specific libraries'],
+NAME => 'E-mail notification',
+
+'DESCRIPTION' => 'The build tool allows emailing specified recipients based on information in the build result.',
+'LONG_DESCRIPTION' => 'The build tool allows emailing specified recipients based on information in the build result.
+Recipient can be:
+- Specific person (corporate ID).
+- Persons who have checked in the file containing build error.
+- Person who is MKR/Object leader for module containing build error.
+',
+'RATIONALE' => 'During each integration there is spent a lot of persons and time finding out who is responsible to fix build errors.
+',
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

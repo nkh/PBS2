@@ -1,0 +1,34 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'subpbs objects are kept betxween runs not only warp tree (which are also kep in memory)',
+
+DESCRIPTION => 'subpbs objects are kept betxween runs not only warp tree (which are also kep in memory)',
+
+LONG_DESCRIPTION => <<'EOD',
+	today, subpbs are kept in subpbs packages
+
+	subpbs objects depend on their pbsfiles, if the pbsfile is modified, the object is deleted
+ 
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

@@ -1,0 +1,32 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Large L2 cache:',
+
+DESCRIPTION => 'Large L2 cache:',
+
+LONG_DESCRIPTION => <<'EOD',
+	L2 cache is so large that it is worth trying to keep PBS recuring code in it or even use a small external component/server.
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

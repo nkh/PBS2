@@ -1,0 +1,44 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Can we distribute the dependency step',
+
+DESCRIPTION => 'Can we distribute the dependency step',
+
+LONG_DESCRIPTION => <<'EOD',
+	fs are synched
+	Distribute the subpbs
+	each subpbs tree becomes the head of a pbs on the slave box.
+	the master box (eventually) merges the build sequences and parralelize it to the slave boxes
+	the config for the the common nodes (which exist on all boxes) must be verified as no linking can be done remotely
+	if only few nodes are common they can be build on all boxes anyway, simplifying the parallelizer and build step
+	when a common node is build on a specific slave, it must be synched to the other slaves waiting fot it
+		best is to keep the nodes with dependencies on a shared medium.
+	
+	configurating, on the slave box, which subpbs is run on which box can be:
+		- dynamic
+		- simply through a local text file local text file can add rule with post depend which removes all nodes not to 
+			be handled localy	another text file could also define the distributor/build_sequencer
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

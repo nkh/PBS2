@@ -1,0 +1,35 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => '.objects can use blob format',
+
+DESCRIPTION => '.objects can use blob format',
+
+LONG_DESCRIPTION => <<'EOD',
+	=> faster
+	!!! we don\\\\\\\'t need to merge object files if we use a db
+	building large .object files (140 KB) takes 0.7s
+		=> we need to be able to generate some statistics about any builder (with type , name)
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

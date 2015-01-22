@@ -1,0 +1,260 @@
+Write use cases for rule elements
+	scoped rules that include rules that also have scope
+	those rules have in their turn rules with scope ...
+
+Should scoped rules run in their own package where the other rules are not present at all
+
+Is rule scoping for the current node or for the nodes dependencies
+
+Generate rule matching statistics
+
+Generate REH statistics
+
+
+
+
+
+[1]
+AddRule
+	element handler => arg ,
+	element handler => arg ,
+	
+[2]
+Rules are not inherited
+Rule element handlers are not inherited
+
+[3]
+Rules can be added and removed
+REH can be added and removed from the current package default REHs
+
+[4]
+Rules can be queried (information, when/where they were added, which ones exist)
+REH can be queried too (ex their definition file)
+
+[5]
+Rules and elements are per package. They should be move to the package config
+REH should also be in the package config. 
+
+Since Rules and REH are not inherited, they must be LOCAL in the package config
+Having them in a specific category in a Config::Hierarchical makes it easy to make them LOCAL
+
+[6]
+REH are named
+REH get one argument, the argument is typed (defined when the REH is registered)
+REH could accept multiple type of argument, ex a string or an array or an object
+
+PBS verifies the REH argument before calling the REH
+
+[7]
+PBS adds the root rule
+PBS add the default REH (found in a plugin directory)
+
+default REH can be manipulated, REH added or removed
+
+[8]
+REH registration, removal, replacement is kept in a history.
+a CLI switch displays the history of the REH and the list of REH
+a CLI switch displays the REH for a node at build time
+
+Having the REH in a Config::Hierarchical object would handle the history automatically
+
+[9]
+Users can define their own REH
+
+[10]
+REH should be called efficiently. Since the REH can be called at multiple time during 
+a rule run, it is important to reduce the amount of calls to REH to the strict minimum.
+This can be achieved by registrating a REH for specific event
+
+[11]
+REH act directely on a node (if it exists)
+
+[12] related to [10]
+REH handler loading and matching should be fast as there will be lots of REH calls
+
+[13]
+AddRule
+	Name
+	node regex
+	builder
+	is source
+	trigger control (did this node trigger)
+	argument naming
+	shell evaluation
+	if
+	rule scoping
+	type
+	md5 generation
+	pbsfile
+	build directory
+	other pbs_config elements
+	load package
+	post depend or position
+	distribution (where to build)
+	distribution (how to find where to build)
+	Alias
+	local
+	install
+	display info
+	creator
+	add dependency
+	additive builder
+	trigger (start other dependency before insertng this node)
+	depend a dependency before adding dependency (related to above, think .trace problem)
+	
+[14]
+REH should be self documenting
+use Carp module
+
+[15]
+PBS should be able to dispay REH help when a CLI switch is passed
+
+[16]
+Add a --rule_element_handler_path
+REH should be located in their own directory in the default plugin path
+
+[17]
+default plugin path should have sub directories. IE current data should be moved
+
+[18]
+AddRuleElementHandlers should accept
+	files
+	directories
+	code references
+
+[19]
+Nodes depend on the REH present in the rules they triggered, add the REH as dependencies
+Adding  the REH as dependencies could be done by a post insertion REH
+	AddRule
+		...
+		REGEX => '.'
+		Add_REH_dependencies => 1,
+
+[20]
+Dependencies should be groupped so we can easilly manipulate them in PBS and as %elements
+
+[21]
+REH can be called at
+	rule triggering
+	trigger check
+	pre node insertion
+	post node insertion
+	pre build
+	build
+	evaluate shell command
+	post build
+	
+[22]
+Can we have? :
+
+AddRule
+	...
+	Builder =>
+	...
+	Builder =>
+
+[23]
+name "Builder" after what it does most comman name would be ShellBuild => "...."
+
+[24]
+REH attributes:
+	name
+	accepted types
+	call time
+	code reference
+	help
+	definition place
+
+[25] Rule scoping
+
+Depender runs as:
+	input: name or node
+	
+	run all REH registred as "pre insertion" (ex if)
+	create node
+	run all REH registred as "post insertion" (ex rule scoping)
+	scope = get rule scope
+	run rule grep{scope} rules
+	
+does rule scoping evoluate under the rule run? IE is it only the first rule scoping that is applied 
+or do we modify the rule scoping on the run
+
+[26]
+even if only one rule scoping is allowed, the order of rule runs is important
+
+ex 1:
+	Rule 1
+		match
+		
+	Rule 2
+		scope => [ rule A B C (no rule 1 in the list)]
+		
+	Both rules would match
+	
+ex 1:
+	Rule 2
+		scope => [ rule A B C (no rule 1 in the list)]
+		
+	Rule 1
+		match
+		
+		
+	only rule 2 would match
+	
+[27]
+the node sub concept is replaced by REH. 
+
+Creating REH on the fly should be nearly as easy as the node sub mechanism
+
+add a wizard for REH
+
+[28]
+a REH can be reigistred for the current package or it could be localy defined within a rule.
+if defined in a rule, the scope is limited to the rule
+
+my @reh = (name => ..., ...) ;
+
+RegisterREH(@reh) ; # package available
+
+AddRule
+	...
+	RegisterRuleREH => \@reh
+	
+[29]
+AddRule must be passed the REH list so rules can be verified at definition time instead for run time
+
+[30]
+Condition elements must be run before other elements as they might stop the rule from further processing
+
+the fact that a rule is stopped in its run should be kept and displayed (on demand) to help debug the system
+
+[31]
+if the rule scoping is changed, it shall not trigger a node rebuild if the matching rules are still the same
+
+(this is a kind of verify dependencied at build time)
+
+[32]
+REH can have multipe names/aliases
+
+[33]
+REH alias can be added after the REH is registred
+
+[34]
+REH names must be uniq between REH
+
+[35]
+
+
+[36]
+
+
+[37]
+
+
+[38]
+
+
+[39]
+
+
+[40]

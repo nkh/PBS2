@@ -1,0 +1,50 @@
+
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['IR 81968, FIDO, 2008-06-09'] ,
+CREATORS => [qkolgri],
+
+CATEGORIES => [],
+NAME => 'Report build time',
+
+DESCRIPTION => 'Report build time when the build has stopped',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+Report build time when the build has stopped:
+- % done.
+- elapsed time per operation.
+- totally elapsed time.
+- distribution overhead.
+
+Note that "reported" refers to the output interfaces and depends on how they are configured.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Users can plan their time better.
+
+Better statistics on the build process can be gathered for informational purposes as well as to find build bottlenecks.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+Start a build and when the build has stopped check the log:
+- build time information is reported after other build activities was stopped.
+- the reported figures are in line with the actual build times.
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 4,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>['Build operations', 'Report build progress'],
+
+SUB_REQUIREMENTS => 
+	[],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

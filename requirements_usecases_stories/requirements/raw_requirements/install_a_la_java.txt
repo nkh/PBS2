@@ -1,0 +1,10 @@
+> 
+> 
+> [1] http://jcp.org/en/jsr/detail?id=294
+> [2] http://jcp.org/en/jsr/detail?id=277
+> [3] http://video.google.com/videoplay?docid=-8224544168880829029
+> [4] http://video.google.com/videosearch?q=%22Advanced+Topics+in+Programming+Languages+Series%22
+> [5] http://developers.sun.com/learning/javaoneonline/2007/pdf/TS-2401.pdf
+> [6] http://www.osgi.org/blog/2007/11/jsr-294-superpackages.html
+> [7] http://www.infoq.com/news/2006/11/jsr77_jsr294_qa
+> 

@@ -1,0 +1,33 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'366, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+'367, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'System Description parse reuse',
+'DESCRIPTION' => 'The results form parsing System Descriptions are reused to avoid unnecessary parsing when System Descriptions remain unchanged between builds.',
+'LONG_DESCRIPTION' => 'The results form parsing System Descriptions are reused to avoid unnecessary parsing when System Descriptions remain unchanged between builds.
+ENADKHE: shared micro-warp?
+',
+'RATIONALE' => 'Visual Studio reads the whole description each time it is time to rebuild. Should be possible to keep it in memory.
+Pull the description file from the network every time. Takes too long time. Having the description file locally requires a snapshot. Creating a snapshot takes hours in Basingstoke (~3 hours).
+
+Reduce time for rebuild.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

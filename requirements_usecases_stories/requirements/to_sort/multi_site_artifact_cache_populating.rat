@@ -1,0 +1,55 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ABSTRACTION_LEVEL' => 'system', # 'architecture', 'system', 'module', 'none'
+'ORIGINS' => [],
+
+'CREATORS' => ['nadim'],
+
+'CATEGORIES' => [ ],
+NAME => 'multi_site_artifact_cache_populating',
+
+'ACTORS' => [ ],
+'DESCRIPTION' => '',
+
+'LONG_DESCRIPTION' => '
+
+
+systematic vs on_demand populating
+
+sites with different processing power
+	one site doing most work for the other
+
+bandwididth used by the synchronisation
+
+
+full mirroring vs usage
+
+are the artifacts still verified or become source for builds on the other site?
+
+
+
+' ,
+
+'RATIONALE' => 'Very important, please fill',
+'FIT_CRITERIA' => '',
+
+'SATISFACTION' => 'undef', # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+'DISSATISFACTION' => 'undef', # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+'DOCUMENTATION_LINKS' => 
+	[
+	],
+
+'RELATED_REQUIREMENTS' => 
+	[
+	],
+
+'SUB_REQUIREMENTS' => 
+	[
+	],
+
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

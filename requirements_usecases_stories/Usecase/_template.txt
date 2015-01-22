@@ -1,0 +1,71 @@
+{
+TYPE => 'use case',
+ORIGINS => ['Kizomba project'],
+CREATORS => ['qkolgri'],
+
+ABSTRACTION_LEVEL => 'system',
+
+NAME => '',
+DESCRIPTION => '.',
+
+ACTORS_INTERESTS =>
+	{
+	'System Integration' => '.',
+	'Customer Project Office' => '.',
+	'Developer' => '.',
+	},
+
+PRECONDITIONS =>
+	[
+	'.',
+	],
+
+RELATED_REQUIREMENTS => undef,
+
+STEPS =>
+	ordered
+	(
+	'.' => {},
+	'.' => {},
+	'.' => {},
+	'.' => {},
+	'.' =>
+		{
+		HANDLED_IN => 
+			{
+			'' => {},
+			},
+			
+		EXCEPTIONS =>
+			{
+			'' =>
+				{
+				HANDLED_IN => 
+					ordered
+					(
+					'' =>
+						{
+						EXPECTED_RESULT =>
+							{
+							'.' =>
+								{
+								HANDLED_IN => 
+									{
+									'' => {},
+									},
+								},
+							},
+						},
+					),
+				},
+			},
+		},
+	),
+	
+SATISFACTION => 3,
+DISSATISFACTION => 5,
+	
+SUB_REQUIREMENTS =>
+	[
+	],
+}

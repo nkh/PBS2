@@ -1,0 +1,39 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['349, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'] ,
+CREATORS => ['ejerrus'],
+
+CATEGORIES => [],
+NAME => 'Restrictions on continue build if network access fails',
+
+DESCRIPTION => 'Builds that require network connections are fault tolerant to lost network connections.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+Over night builds should not fail because a file was temporarily unavailable.
+From time to time the network connections maybe lost. Build failure should be prevented by trying to reconnect to the server from time to time and recover the session.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+The build cannot continue if access to a file(s) is unavailable, retries should be attempted.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+Introduce file access errors to the network sources or files to build.
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 3, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 3,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

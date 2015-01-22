@@ -1,0 +1,56 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => "After MW is implemented, implement a mechanism that automatically merges/groups microwarps together" ,
+
+DESCRIPTION => "After MW is implemented, implement a mechanism that automatically merges/groups microwarps together",
+
+LONG_DESCRIPTION => <<"EOD",
+	Non merged MW: 
+		- a source low in the project hierarchy is modified 
+		- pbs loads the global warp and starts rebuilding the dependency graph
+		- each pbsfile in the 'branch' is loaded and executed till we get to the modified source
+		
+	Merged MW:
+		- a source low in the project hierarchy is modified 
+		- pbs loads the global warp and find the merged MW
+		- a SINGLE 'merged' pbsfile/MW is loaded
+		
+	single merged MW can be build on demand, ie, the first time, all needed pbsfiles
+		are loaded, after build the merged MW is generated
+		
+	The warp file can be the concatenation of all MW
+		- pbs run can generate the MW
+		- the unmerged MW can be done by simply marking the MW as invalid in the warp file
+			- this can be done by settign a byte in the warp file instead for re-creating it
+	
+EOD
+
+RATIONALE => <<"EOD",
+optimize the loading of MW
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	'Adaptive distributed reuse',
+	'Adaptive distributed reuse',
+	'Adaptive_micro_warp.rat',
+	'Adaptive_build_run_patch.requirement',
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}
+

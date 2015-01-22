@@ -1,0 +1,38 @@
+{
+TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME => "Late binding attributes" ,
+
+DESCRIPTION => "Late binding attributes",
+
+LONG_DESCRIPTION => <<"EOD",
+	PBS does a late binding allowing nodes to be dependent on unexisting nodes
+	It is possible to set attributes on the match to be done at late binding, a filter
+	mechanism to be sure to bind to the right node
+	
+EOD
+
+RATIONALE => <<"EOD",
+
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}
+

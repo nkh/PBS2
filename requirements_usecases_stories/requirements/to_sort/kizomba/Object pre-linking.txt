@@ -1,0 +1,30 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+
+'ORIGINS' => [
+'98, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'Object pre-linking',
+'DESCRIPTION' => 'A user working on one module has all other dependent object files available compiled and pre-linked.',
+'LONG_DESCRIPTION' => 'A user working on one module has all other dependent object files available compiled and pre-linked.
+',
+'RATIONALE' => 'If we are working on one module, we\'d like all objects from other modules are linked together.
+Reduces time for building.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => 3,
+'DISSATISFACTION' => 3,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

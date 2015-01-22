@@ -1,0 +1,50 @@
+{
+TYPE => 'use case',
+ORIGINS => ['Packing, 1050-FCP 105 9167, Build Service Use Case Scenarios, PA2'],
+CREATORS => ['qkolgri'],
+
+NAME => 'Package artefacts',
+DESCRIPTION => 'Package artefacts intended for distribution based on an official build.',
+
+ACTORS_INTERESTS =>
+	{
+	'System Integration' => 'Deliver the integrated platform to the developers',
+	'Customer Project Office' => 'Deliver the product to the customer',
+	},
+
+PRECONDITIONS =>
+	[
+	'An official build has been performed.',
+	],
+
+RELATED_REQUIREMENTS => undef,
+
+STEPS =>
+	ordered
+	(
+	'If the package is to be delivered to customers.' =>
+	ordered
+	(
+		'Retrieve an official build and unpack it.' => {},
+		'Read the System Descriptions to find out which files that are allowed to be distributed.' => {},
+		'Replace source code that are not allowed to be distributed with object files.' => {},
+	),
+	'Add source files and object files to an archive file.' => {},
+	'Verify the archive is complete.' =>
+		{
+		HANDLED_IN => 
+			{
+			'Build from archive' => {},
+			},
+		},
+	),
+
+
+SATISFACTION => 4,
+DISSATISFACTION => 5,
+
+SUB_REQUIREMENTS =>
+	[
+	'Package the current system',
+	],
+}

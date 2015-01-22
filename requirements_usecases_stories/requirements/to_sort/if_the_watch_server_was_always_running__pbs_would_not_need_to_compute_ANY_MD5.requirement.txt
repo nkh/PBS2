@@ -1,0 +1,36 @@
+{
+TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME => "if the watch server was always running, pbs would not need to compute ANY MD5" ,
+
+DESCRIPTION => "if the watch server was always running, pbs would not need to compute ANY MD5",
+
+LONG_DESCRIPTION => <<"EOD",
+	- WARN THE USER WHEN USING THIS MODE (need total rebuild on crash)
+
+EOD
+
+RATIONALE => <<"EOD",
+
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}
+

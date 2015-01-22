@@ -1,0 +1,32 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'timing/stat info: have an option to name the file where the info should be saved',
+
+DESCRIPTION => 'timing/stat info: have an option to name the file where the info should be saved',
+
+LONG_DESCRIPTION => <<'EOD',
+	=> format that can be used by gnumeric, html generator, ...
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

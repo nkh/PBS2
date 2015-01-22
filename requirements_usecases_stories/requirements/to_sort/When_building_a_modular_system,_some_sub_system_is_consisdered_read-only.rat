@@ -1,0 +1,39 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'When_building_a_modular_system,_some_sub_system_is_consisdered_read-only',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	(NKH, what was the goal with this requirement?)
+	
+	it is easy, in the sub system rules to defined the sub system as source or
+		as componenet to be build
+	 
+	 
+	AR A => B(in subpbs)
+	
+	AR B
+		IS(read_only)
+			=> is_source
+			=> normal rule
+	
+	Note that we still need to veryfy if the read-only B is compatible with the 
+		rest of the system
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

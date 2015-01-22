@@ -1,0 +1,54 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ABSTRACTION_LEVEL' => 'system',
+'ORIGINS' => [
+'236, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => ['Interface/Output/Visualization'],
+
+'NAME' => 'Build log visualization',
+
+'DESCRIPTION' => 'The log data can be presented in a format that makes it easier to follow what steps the build system has taken',
+
+'LONG_DESCRIPTION' => 'The following information can optionally be displayed to the user:
+- (2) Dependency graph
+- (1,2) Compilers and their versions required/used. Presented only once for each build.
+- (2) Source files used
+- (1,2) Artifacts generated
+- (1,2) How long it took to build each artifact
+- (1) Build warnings
+- (1) Build errors
+
+Information marked (1) is displayed by default. The user can suppress any or all of this information.
+Information marked (2) can be generated without the need to produce any build result/output.
+
+Design/Implementation Notes:
+- The build system is comprised of a set of smaller tools that work together to achieve a result. Each tool can output intermediate results that the user can use for trouble shooting.
+',
+
+'RATIONALE' => '
+Complex and big builds are very difficult to analyze and debug without visualization help.
+
+It is virtually impossible to do understand why something has gone wrong in the build when using the SDE system. The SDE does a bunch of things and then outputs an error. There are no intermediate results to support trouble shooting.
+Intermediate results can be anywhere in the process chain of the current build (whatever is "built"):
+CC LABEL => [] => [] => [] => [] => RESULT
+Each [] may provide intermediate results.
+',
+
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => 5,
+'DISSATISFACTION' => 4,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [
+'<SDE.FR-46> A list of all the generated nodes can be retrieved from the build system (virtual and physical name)',
+],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

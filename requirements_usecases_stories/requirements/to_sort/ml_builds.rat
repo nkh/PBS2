@@ -1,0 +1,53 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ABSTRACTION_LEVEL' => 'system', # 'architecture', 'system', 'module', 'none'
+'ORIGINS' => [],
+
+'CREATORS' => ['nadim'],
+
+'CATEGORIES' => [ ],
+NAME => 'ml_builds',
+
+'ACTORS' => [ ],
+'DESCRIPTION' => '',
+
+'LONG_DESCRIPTION' => '
+
+Synchronize and optimize as many builds at the same time
+
+merge all the build together
+	- variants of a build
+	- unrelated builds
+
+search for build artifacts on all "sites"
+
+build on all sites as much as possible, fill queues everywhere, 
+	- potentially copiing data to make it possible 
+
+' ,
+
+'RATIONALE' => 'optimisation of build',
+'FIT_CRITERIA' => '',
+
+'SATISFACTION' => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+'DISSATISFACTION' => 2, # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+'DOCUMENTATION_LINKS' => 
+	[
+	],
+
+'RELATED_REQUIREMENTS' => 
+	[
+	'flux_build',
+	'remote_repository_mirroring'
+	],
+
+'SUB_REQUIREMENTS' => 
+	[
+	],
+
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

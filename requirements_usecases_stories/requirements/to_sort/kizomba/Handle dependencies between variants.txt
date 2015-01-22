@@ -1,0 +1,70 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ABSTRACTION_LEVEL' => 'system',
+'ORIGINS' => ['kizomba project'],
+'CREATORS' => ['ejerrus'],
+'CATEGORIES' => [
+'Build tool/System creation/Depend'
+],
+'NAME' => 'Handle dependencies between variants',
+'DESCRIPTION' => 'Handle cross configuration compatibilities and shared nodes in the System Description.',
+
+'LONG_DESCRIPTION' => <<EOT,
+Dependencies between Subsystem Descriptions is handled:
+- Cross configuration compatibility between subsystems.
+- Nodes shared by several subsystems.
+
+Subsystems in an expected system can have different configurations. These configurations may or may not be compatible:
+- A shared node may be usable in both configuration.
+<pre>
+.-----------------------------------------------------------------------------.
+|                               Expected system                               |
+|-----------------------------------------------------------------------------|
+|                                                                             |
+|                              .----------.                                   |
+|                  .-----------|          |---------------.                   |
+|                  |           '----------'               |                   |
+|                  |                                      |                   |
+| .----------------|------------------..------------------|-----------------. |
+| | configuration 2|                  || configuration 1  |                 | |
+| |----------------|------------------||------------------|-----------------| |
+| |                v                  ||                  v                 | |
+| |          .----------.             ||            .----------.            | |
+| |        .-|          |-----.       ||       .----|          |-----.      | |
+| |        | '----------'     |       ||       |    '----------'     |      | |
+| |        v                  |       ||       |                     |      | |
+| |  .----------.             |       ||       |                     v      | |
+| |  |          |             |       ||       |               .----------. | |
+| |  '----------'  .----------|----------------|-----------.   |          | | |
+| |                |          v                v           |   '----------' | |
+| |                |    .----------.     .----------.      |                | |
+| |                |    |          |     |          |      |                | |
+| |                |    '----------'     '----------'      |                | |
+| |                |                                       |                | |
+| |                |  If these nodes are the same element, |                | |
+| |                |  are they compatible?                 |                | |
+| |                '---------------------------------------'                | |
+| |                                   ||                                    | |
+| '-----------------------------------''------------------------------------' |
+|                                                                             |
+|             'are configuration 1' and 'configuration 2' compatible?         |
+'-----------------------------------------------------------------------------'
+</pre>
+
+EOT
+
+'RATIONALE' => <<EOT,
+Detect configuration incompatibilities before building.
+EOT
+
+'FIT_CRITERIA' => '',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

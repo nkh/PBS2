@@ -1,0 +1,39 @@
+{
+TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME => "Builders can be wrapped without modifying the pbsf file" ,
+
+DESCRIPTION => "Builders can be wrapped without modifying the pbsf file",
+
+LONG_DESCRIPTION => <<"EOD",
+	use case: a big system with builder that compiles takes a lot of time to run,
+		if there is an error, the maintainer doesn't want to look at compilations all the time
+		replacing the compiler and maybe alll the builders by a builder that always succeds
+		can speed up maintainence
+		
+EOD
+
+RATIONALE => <<"EOD",
+
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}
+

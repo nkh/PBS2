@@ -1,0 +1,83 @@
+{
+TYPE => 'requirement',
+
+UUID => undef,
+ORIGINS => [],
+NAME => 'Rule arguments and Node subs',
+
+DESCRIPTION => 'Rule arguments and Node subs',
+
+LONG_DESCRIPTION => <<'EOD',
+We should use a better argument passing scheme using nmaed arguments or typed arguments. A generalisation of the "node sub" system to the default arguments would also be good. It would also be nice to unify subpbs rule definition with the normal rule definition.
+
+
+<code>
+
+AddSubpbsRule REGEX(\\\\\\\'d3\\\\\\\', \\\\\\\'d3\\\\\\\'), PBSFILE(\\\\\\\'d3/Pbsfile.pl\\\\\\\'), Namespace(\\\\\\\'my_namespace\\\\\\\') ;
+
+AddSubpbsRule 
+    REGEX(\\\\\\\'d3\\\\\\\')
+  , PBSFILE(\\\\\\\'d3/Pbsfile.pl\\\\\\\')
+  , Namespace(\\\\\\\'my_namespace\\\\\\\') ;
+
+
+AddSubpbsRule 
+    REGEX     => \\\\\\\'d3\\\\\\\'
+  , PBSFILE   => \\\\\\\'d3/Pbsfile.pl\\\\\\\'
+  , Namespace => \\\\\\\'my_namespace\\\\\\\' ;
+
+# unify local and subpbs api
+
+AddRule 
+    DEPENDER => \\\\\\\'d3\\\\\\\' ;
+
+#subpbs
+AddRule 
+    DEPENDER => \\\\\\\'d3\\\\\\\'
+  , PBSFILE  => \\\\\\\'d3/Pbsfile.pl\\\\\\\' ;
+
+# normal rule
+AddRule [TYPE; TYPE], \\\\\\\'name\\\\\\\'
+    REGEX   => \\\\\\\'d3\\\\\\\'
+  , SHELL   => BuildSomewhere()
+  
+# ...
+
+</code>
+
+This could also be applied to the typing system for rules and node subs
+
+<code>
+
+AddRule \\\\\\\'name must be first\\\\\\\', 
+  TYPE  => [VIRTUAL, USER_DEFINED_HANDLED_BY_A_NODE_SUB]
+  REGEX => \\\\\\\'\\\\\\\' 
+  NODE_SUBS => [ \\\\&ref, \\\\&ref] ;
+
+</code>
+
+The format above would allow us to have an internal node sub to handle the //standard// types.
+ Or even remove the //standard// node subs and have plugins. In other words, typing a node is left for a node sub to do.
+
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

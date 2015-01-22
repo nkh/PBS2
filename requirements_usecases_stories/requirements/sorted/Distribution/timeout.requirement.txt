@@ -1,0 +1,45 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => "timeout" ,
+
+DESCRIPTION => "",
+
+LONG_DESCRIPTION => <<"EOD",
+It is possible to define a timeout for a node.
+
+if the time needed to process the node (depend, check, build) crosses the
+timeout threashold, the node build fails.
+
+The timeout shall be defined through a REH.
+	- pbsrun rule defines a timeout REH
+	- user can override
+	
+redistribution to another build server sis also possible
+
+
+EOD
+
+RATIONALE => <<"EOD",
+
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => 2, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 2,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => 'nadim khemir',
+REVIEWED => 0,
+}

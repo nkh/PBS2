@@ -1,0 +1,34 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'serialized warp file can still be used to',
+
+DESCRIPTION => 'serialized warp file can still be used to',
+
+LONG_DESCRIPTION => <<'EOD',
+	save memory
+	keep the builders in memory and the graph in a warp file referencing the live builders
+	this would remove the neeed to runn the subpbs
+  
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

@@ -1,0 +1,31 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'70, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+'Build libraries/EMP specific libraries/Development'
+],
+'NAME' => 'Automated signing',
+'DESCRIPTION' => 'Artifacts can be specified to be automatically signed when they have been built. Thus, the build tool can be used to automate the signing process.',
+'LONG_DESCRIPTION' => 'Over night builds should not fail because a file was temporarily unavailable.
+From time to time the network connections maybe lost. Build failure should be prevented by trying to reconnect to the server from time to time and recover the session.
+',
+'RATIONALE' => 'I\'d like to have the z01-file signed automatically when building MAIN_PHONE_IAR-ARM-NAND.
+Most probably everybody who builds for MAIN_PHONE_IAR-ARM-NAND want to run on target. Then why do people have to manually sign the z01-file to the ssw-file if it\'s always done after building MAIN_PHONE_IAR-ARM-NAND?
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => 3,
+'DISSATISFACTION' => 3,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

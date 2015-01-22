@@ -1,0 +1,9 @@
+disabel REH definitions
+	the Build system adminitrator can disable the possibility to define
+	REH for the users
+	
+verify REH
+	if REH definitions have been overridden, a listing of such overrides
+	is available. The REHdefinitions can be diffed
+	
+	

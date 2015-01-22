@@ -1,0 +1,44 @@
+
+{
+UUID => undef ,
+TYPE => 'requirement',
+ORIGINS => [] ,
+CREATORS => ['qkolgri'],
+
+CATEGORIES => ['Build tool/Output/Expected system'],
+NAME => 'Generate physical artifacts of the expected system',
+
+DESCRIPTION => 'The build system generates physical artifacts based on the theoretical model of the expected system.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+A build system is expected to output different kinds of output:
+- physical (computer file) artifacts.
+- information about the system.
+- actions where the result is irrelevant or not available.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+Build and examine files in the output directories.
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS =>
+	[
+	'A physical node corresponds to a computer file',
+	'Generate an artifacts cache representing the current system',
+	'Build information embedded in output files',
+	'Build directories',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

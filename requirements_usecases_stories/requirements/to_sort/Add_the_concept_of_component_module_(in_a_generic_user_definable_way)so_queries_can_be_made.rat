@@ -1,0 +1,47 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Add_the_concept_of_\'component_module\'_(in_a_generic_user_definable_way)so_queries_can_be_made',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => <<'EOLD',
+   Add_the_concept_of_\'component_module\'so_queries_can_be_made',
+	at the component level instead for the node level
+
+	- with this config =>
+		- how many components do I have ?
+		- how many components need to be rebuild?
+		- ....
+
+if the component concept is user definable, the component  is just an attribute
+	this also allows a node to have multiple component type
+	
+	REH_COMPONENT_TYPE => 'something'
+	
+OK, so what?
+
+	 sub get_components_of_type($graph, @types)
+	 sub get node_component_types()
+	 sub get node_sub_graph_nodes
+
+this can be useful to make statistiques by type in a post pbs
+
+use case: what statistics?
+
+EOLD
+  'RATIONALE' => 'allow user to manipulate parts of a graph as a single component',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

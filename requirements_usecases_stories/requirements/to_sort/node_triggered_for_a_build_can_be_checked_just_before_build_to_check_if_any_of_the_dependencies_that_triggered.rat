@@ -1,0 +1,35 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'node_triggered_for_a_build_can_be_checked_just_before_build_to_check_if_any_of_the_dependencies_that_triggered',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	
+	chek if triggering dependencies are rebuild to the same thing
+		- was check_dependencies_at_build_time in pbs1
+		- Warn user as this could mean an optimisation of the build system is possible
+			- time should be checked to make sure some build has been done
+				- extra warning if unchanged
+		- untrigger the dependent
+			- dependent could keep a sum of triggering events
+			- no build if its triggering sum is zero
+		- information about what is really build or build to the same thing is of interest and can be
+		analysed in post pbs if the information is kept
+
+',
+  'RATIONALE' => 'do not rebuild the dependents if the dependencies rebuild to the sqme thing',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

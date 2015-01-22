@@ -1,0 +1,42 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Warp 1.5:',
+
+DESCRIPTION => 'Warp 1.5:',
+
+LONG_DESCRIPTION => <<'EOD',
+	#move the warp file into its own directory. 
+
+	#the directory should be name after the command line 
+		this wouldn\\\\\\\'t work as multiple commands can generate the same warp file
+		having the arguments in the warp name would defeat that. a simple solution is to
+		generate two files, the warp file and an unused file named: warp sig + arguments
+
+	#arguments to pbs instead for the warp signature. Include warp mode in the directory name
+	
+	after a cache flush and a fresh build, next two runs found mismatch, ran all pbsfiles and build 500 nodes. The
+	third run was OK!
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

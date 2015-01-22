@@ -1,0 +1,43 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['IR 53759 DataFiles in 1551 with identical file names does not work',
+						'IR 70828 Multiple documents cannot have the same name'],
+CREATORS => ['qkolgri'],
+
+CATEGORIES => [],
+NAME => 'Resolve multiple file matches',
+
+DESCRIPTION => 'Resolve multiple file matches.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+In case of multiple matches:
+- The first located file is used.
+- A warning is displayed and the other possible locations are displayed.
+- A log entry is added, containing all the possible locations.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+A selection criteria is needed in case a file name is found on several source directories.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 3, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

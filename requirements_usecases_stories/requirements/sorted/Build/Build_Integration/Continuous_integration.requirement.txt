@@ -1,0 +1,34 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Continuous integration',
+
+DESCRIPTION => 'Continuous integration',
+
+LONG_DESCRIPTION => <<'EOD',
+live update => a continuous information system which gives in real time what can be integrated
+
+  this should also be possible with software which doesn\\\\\\\'t change often (3rd part)
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

@@ -1,0 +1,35 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Node regeneration:',
+
+DESCRIPTION => 'Node regeneration:',
+
+LONG_DESCRIPTION => <<'EOD',
+	when we check a warp, we get a list of nodes to rebuild. the rest of the nodes are regenerated.
+	the warp file could contain what files are dependencies to the triggered nodes and we could only regenerate those.
+	The other (better?) solution is to regenerate the nodes on the fly. in this case we avoid keeping the 
+	dependency data in the warp file
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

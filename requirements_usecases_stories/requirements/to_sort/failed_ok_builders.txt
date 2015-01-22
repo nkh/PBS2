@@ -1,0 +1,5 @@
+command run even if the build fail
+	AR
+		Builder =>
+		Builder_fail_ok => command that doesn't really matter (lint)
+	

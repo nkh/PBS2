@@ -1,0 +1,49 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => "local_pbsrun_pbs_configuration_variables_set_within_a_pbsfile" ,
+
+DESCRIPTION => "local_pbsrun_pbs_configuration_variables_set_within_a_pbsfile",
+
+LONG_DESCRIPTION => <<"EOD",
+
+in a big system, it is difficult to give pbs options spefic to a pbsfile
+
+The desc extra mechanism can be used but sometimes the pbsfile author knows what kind of information
+should be displayed, most probably more data or in another format
+
+the user can write a rule matching the pbsfile rule to modify pbs as if the modifications where passed on 
+the command line or from a parent pbsfile
+
+the REH accept
+	a config API command
+	a switch as if was given on the command line
+
+
+
+EOD
+
+RATIONALE => <<"EOD",
+
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}
+

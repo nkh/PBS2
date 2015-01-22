@@ -1,0 +1,45 @@
+
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['Masterthesis_A_Next_Generation_Software_Build_System.pdf'] ,
+CREATORS => ['EIANKUM'],
+
+CATEGORIES => [],
+NAME => 'exact C file configuration dependency' ,
+
+DESCRIPTION => '',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+An analysis of C files is done to list the dependencies on the compilation flags. This is done by extracting #ifdef from source after pre-processing.
+
+The build system checks the above dependencies with the current configuration before triggering a re-build
+
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+many compilation flags are defined but each C file depends only on a subset. by knowing the subset we can avoid unnecessary compilation.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+change a configuration variable on which a single C file depends, only that C file is to be rebuild
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 5, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 2,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>['\\eseldna002\bmtpprj0b\kizomba\Requirements\Analysis_ongoing\build2010\divers to sort\Masterthesis_A_Next_Generation_Software_Build_System.pdf'],
+
+SUB_REQUIREMENTS => 
+	[
+	'application extracting C file dependencies on configuration flag',
+	'rules can add dependencies in digest',
+	'plug-in system to handle entries in a node digest',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

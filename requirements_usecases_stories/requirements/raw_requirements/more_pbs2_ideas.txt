@@ -1,0 +1,1029 @@
+
+IMMEDIATE_BUILD, creator and an interresting use case:
+	very serious work should be invested in creator and immediate builds as well looking into
+	dependending dependencies as they get added not after all the rules are run
+	
+	say we have a C file which includes "a.trace" and "a.trace" is generated from the C file itself. This is a cyclic dependency
+	but one of interrest. here is an example of what the trace could do.
+	
+	in the c file:
+		trace("xxxx", yyyy, "zzz") ;
+		
+	if trace is defined as a macro, this would allow us to define it (in a.trace) as:
+	
+	ifdef something
+		#define trace(x) some_function(x) // ie, somefunction is directly inlined
+	else
+		# define trace(x) other_function(mangled_value) // replacing the argument with something else
+	endif
+	
+	when generating a.trace, the mangled value is generated and stored somewhere.
+	
+	
+	IMMEDIATE_BUILD: once all depending rules are run, build before we depend the rest of the graph. in this
+		case, we have a full dependency graph for the node. note that all rules are run.
+		
+	creator: during a rule run, create the node if it doesn't exist. this is orthogonal to IMMEDIATE_BUILD
+
+	we may have these rules for the C file described above:
+	
+		AddRule *.c => C_depender
+		AddRule *.c => a.trace
+		AddRule a.trace => creator
+		
+		the above wouldn't work as the C depender is run before the creator
+		
+		AddRule *.c => a.trace
+		AddRule a.trace => creator
+		AddRule *.c => C_depender
+		
+		the above wouldn't work as the all C dependers is run before any rule matches  a.trace thus creating it
+		
+	what we need is to run the inserted dependencies rules before we run more rule on the node:
+		c => trace
+		trace => creator
+		c => a b
+		
+	instead for:
+		c => trace
+		c => a b
+		trace creator 
+		
+	The above solution does not fix the cyclic dependency problem just the creation problem. Since the trace is included
+	by the c file, the include path to the generated trace must also be added to the c node.
+	
+	here is how a solution could look like in PBS2:
+	
+	
+	PbsUse 'Rules/C' ;
+
+	AddRule
+		UUID => undef,
+ORIGINS => [],
+NAME               => 'c depends on trace',
+		REGEX              => '*.c',
+		BEFORE_RULE        => 'C_DEPENDER',
+		DEPENDENCY         => 'world.trace',
+		IMMEDIATE_DEPEND   => 1,
+		Config_Add         => 'CFLAGS_INCLUDE => '%DEPENDENCY_BUILD_DIRECTORIES' ;
+
+	AddRule 
+		UUID => undef,
+ORIGINS => [],
+NAME        => 'trace depends on c', 
+		REGEX       => '*/world.trace',
+		DEPENDENCY  => ''*.c'',
+		CREATORS     => "echo '#define true 1' > %FILE_TO_BUILD",
+		BREAK_CYCLE => 1 ;
+
+	
+configuration:
+	Nodes should get their config from their parent node not from the package. if a parent config is not to be inherited,
+	it should be declared LOCAL
+	
+	integrate the two part project configuration we that at TheBigO. one part is config and it is loaded only once, the other
+	part is the rules to load at each pbsfile run
+
+SDE allows the replacement of nodes in the graph. How can we handle this in a configuration?
+	compare that with giving multiple source directory
+
+testing:
+	we should have a project where each subpbs test some of the pbs functionality
+	
+Node regeneration:
+	when we check a warp, we get a list of nodes to rebuild. the rest of the nodes are regenerated.
+	the warp file could contain what files are dependencies to the triggered nodes and we could only regenerate those.
+	The other (better?) solution is to regenerate the nodes on the fly. in this case we avoid keeping the 
+	dependency data in the warp file
+
+memory usage:
+	to reduce memory usage, we could run subpses instead for the whole PBS
+	we just need to pass the right config. This might also be a good ways to distribute PBS.
+	we could start a remote build and just tell the node what has been build already
+	a config and a target; in this case we would have to synchronize the subpbs buildings 'manually'
+	
+	on multicore cpus (even on single core) distribution should be done with a share memory graph that
+	we synchronize manually
+	
+splitting warp files: 
+	this is related to microwarp but not the same.
+	Micro warp is a way to accelerate the generation of the warp cache when some
+	pbsfile has been modified. splitting the warp cache is a way to use less memory when
+	verifying the warp cache. it also allows us to verify the warp cache on multiple PBS nodes
+	
+mini warp and unified digest:
+	miniwarp are a construct to merge a bunch of nodes instead for applying rules to add them to the
+	dependency graph. When checking the graph, digests are verified. one per node.
+	we could group the digests so we load less files and do less checks.
+	This may be related to how the micro warps check themthelves
+
+new options:
+	display if a source file or pbsfile is not from the first source directory or generic so we can define multiple 'acceptable'
+	source directories. note that this could also be easily done in a post pbs.
+
+conditional rule triggering:
+	when distributing application in source code and/or binary form, EMP modifies the build system files
+	instead for having rules handling the conditional dependency. this means that sometimes a node has
+	dependencies and sometimes it a source node
+	
+	in PBS, this could be handled via a config:
+		*** note, this makes the nodes depend on the database ***
+		if(source_distribution_db{node})
+			{
+			Addrule xyz.o -> *.c
+			}
+		else
+			{
+			RemoveFromDigestGeneration(xyz.o) ;
+			No_match(xyz.o, qr//) ;
+			}
+		
+	
+	this is an interresting case as sometimes the object file has nodigest == is source
+	sometimes it's the c file that is a source.
+	
+	Also in the case the object file is source, we do not want the object from c rule to trigger. it's almost as if
+	we want a system to NOT match. A negative rule. No_Match(node, rule to not match)
+	
+	
+	it would be nice if we could incorporate the condition in the rule. it should in that case be possible to go 
+	through all the rules to get a list of conditional nodes.
+	
+	AddRule
+		Regex ...
+		ConditionalMatch ....
+		Builder
+		...
+		
+	it should be possible to conditionaly match on config variables, specially config set in the inserting node. ex a node
+	has its compiler set to gcc when it is added to the dependencies, we have two rules to depend the previous node,
+	one when the compiler is gcc when it is not. we want the condition to detect what the inserting node had for setting.
+	also related is the fact that the depender runs before node subs that might alter the node config.
+	
+	
+	*** when the compiler is changed for a node, we might need to change the depender
+	
+	Can we replace the RemoveFromDigestGeneration with another mechanism:
+		terminal nodes without rule get it automatically
+		RemoveFromDigestGeneration is a node sub so we can use AddRule **
+		All nodes get digest even source nodes
+
+conditional rule elements:
+	in certain cases, some attributes should be set on a node or not dependeing on, ex, a config variable. Except for that attribute,
+	the rule would be the same.
+	
+	in pbs <0.5
+		if(X)
+			{
+			AddRule 
+				Attribute => 1
+				Rest => ...
+			}
+		else
+			{
+			AddRule 
+				Attribute => 2
+				Rest => ...
+			}
+			
+	with Conditional rule triggering
+	
+		AddRule 
+			Condition => X
+			Attribute => 1
+			Rest => ...
+			
+		AddRule 
+			Condition => !X
+			Attribute => 2
+			Rest => ...
+		
+	with rule element conditions
+		AddRule 
+			Condition(X,	Attribute => 1)
+			Condition(!X,	Attribute => 2)
+			Rest => ...
+	
+
+		AddRule 
+			if(X) => {Attribute => 1}
+			if(!X) => {Attribute => 2}
+			Rest => ...
+
+		AddRule 
+			{Attribute => 1} if(X) 
+			{Attribute => 2} if(!X) 
+			Rest => ...
+			
+			
+trigger control:
+	it should be possible to trigger a node or stop the triggerring of a node.
+	
+	IE: a lib is dependent on a c node that depends on header file. if the header file is modified, the C node is
+	triggered as is the lib. The change in the header file may not gnerate a different object file but the object
+	file itself might be different because of header or dates incorporated in it(VC has this problem). The lib 
+	should not be rebuild and trigger its dependents either.
+	
+	the simplest would be to have an intermediate node:
+		lib -> n.intemediate_that_does_not_trigger_if_c_file_text_segment_is_identical -> n.c -> n.h
+		
+		
+	the trigger control should be part of the rule
+	
+	AddRule
+		Regex 
+		UserTrigger => sub(),
+		...
+	
+	
+	Builders are passed a list a dependencies and a list of triggering dependencies. when the builder is called, the triggering
+	dependencies have been rebuild. if all the triggering dependencies have been rebuild to the same value, the node
+	being build doesn't need to be rebuild. This is what pbs does when "verify dependencies at build time"  is active. Maybe 
+	this information should be passed to the builder or made available in the dependency nodes (by a rule element). Hmm,
+	why do we pass the "triggered dependencies" when the builder could find it out for itself? remove that information and
+	make a sub to extract the information if needed.
+
+
+	if the information about the node triggering itself is not needed (IE, we don't need to display triggered by delf, doesn't exist),
+	we do not need to verify a node's digest if any of it's dependencies has triggered. This is only interresting when lots of nodes
+	are triggering or a ground node (IE header included everywhere) has been changed, verifying 100 digests takes almost no time.
+	
+Patch:
+	related to "trigger control"
+	we want to use the build system to know what files to
+	send to a customer. normaly, the rebuild nodes are the ones to be send (though a real patch would
+	be better). we want to send as few files as possible.
+	
+	
+Find a system to keep files in the fs cache
+
+should we delete triggering files digests?
+
+Additive builders:
+	we sometimes build nodes with multiple commands
+	
+	AddRule  X => a, b, c
+		BUILDER =>
+			[
+			builder xxx a, b
+			builder xxy, c
+			builder xxz
+			] ;
+		
+	One of the problems we have is that DEPENDENCY-FILES contains all the dependencies but we need
+	specific dependencies for each builder. One solution is named dependencies. the other is to allow the
+	builder to be defined in multiple rules, IE:
+	
+	AddRule  X => a, b
+		ADDITIVE_BUILDER => builder xxx a, b
+	
+	AddRule  X => c
+		ADDITIVE_BUILDER => builder xxy, c
+	
+	AddRule  X => 
+		ADDITIVE_BUILDER => builder xxz
+	
+	ADDITIVE_BUILDER and BUILDER are not compatible
+	
+	
+node grouping:
+	two nodes are grouped in a single node. this allows us to handle commands that generate multiple node
+	IE Java.
+	
+	AddRule
+		REGEX => [qr//, qr//],
+		BUILDER => ...
+		
+Named dependencies:
+	allow naming of a dependency so it can be refered with %name
+	allow grouping of dependencies so it can be refered with %group. there two possibile input. single named to be added into a group
+	or directly a group and variation of:
+		AddRule A => node:group x, node_not_in_group, node:group x
+		AddRule A => @dependencies:group x, node_not_in_group
+		
+	yet another solution is to have the naming done in a rule element
+		AddRule A => @dependencies, node_not_in_group
+			GROUP_DEPENDENCIES : @dependencies => GROUP_X 
+	or
+		AddRule A => UUID => undef,
+ORIGINS => [],
+NAMED(GROUP_X => @dependencies), node_not_in_group
+	or
+		AddRule A => @dependencies, node_not_in_group
+			NAMING => sub{}
+			
+	if Pbsfiles are part of the dependency list, the Pbsfile will appear in the %dependency_list which might
+	not be what we want.
+
+Allow multiple instance of the same node:
+
+	one node, multiple config/compiler/flags
+	
+	we can also allow nodes to have multiple data (config, dependencies, ...)
+	
+	this may be usefull to handle variants in the same dependency graph. We need a system to differenciate
+	which node/config a node depends on.
+	
+	this could also happend in C dependency caches.
+	
+	When linking to a node, ie a header file, should it have exactely the same config? verified by a rule element? If no node + config
+	is found, create a new instance of the node
+	
+	if multiple instances exist, the md5 needs only be checked in a single instance as it is still the same file (the config difference means
+	it's going to be _used_ differently)
+
+Add check when linking nodes:
+	related to "Allow multiple instance of the same node
+	
+	we need to verify if the linked node is compatible with the node linking with it. Since PBS can't know how
+	to decide if the node is linkable, this shuould be done by a user configurable sub. This should be done through a rule element
+	
+	
+node Config:
+	since a node can have its own config (via node subs), we should have a switch to display the difference between 
+	the node's config and the package config. the node object itself shuold do this diff. Accept any config to diff with
+	instead for taking the package's config.
+
+	adding, removing, restricting, veifying config variables for a node should be done by specialized rule element
+	
+	the package config and pbs config shall be made available through the node config, the node rule elements can't access the
+	config in another way, this would let us modify the configs for a single node:
+	
+	# here the package config says CC = cl and the pbs config says BUILD_DIRECTORY = out_A
+	
+	AddRule
+		...
+		SetConfig => [CC => 'gcc', BUILD_DIRECTORY => 'OUT_B']
+		
+	the above means that ground functionality build in pbs (IE 'locate') should be move to the node class or it should get
+	its config from the node.
+	
+	Also, having the whole config in the node might make it easier to log the config for all nodes
+	
+watch server:
+	display more information. number of files watched
+	
+	if a pbs warp is unregistred, register as soon as warp is running not at the next run
+	
+	could keep the md5 of the files it watches. a pbs run could get the md5 list to fill its md5 cache. this could also be used
+	when synchronizing files between boxes.
+	
+watch server, check with multiple pbs session, with and without common files
+
+Node insertion not done by PBS:
+	the C depender inserts node into the dependency graph without PBS knowledge. PBS should always know
+	when nodes are inserted. Move the node merging into PBS and make the functionality available to the 
+	C depender. this should be documented so other components can use it. PBS can add its own information
+	in the nodes if necessary or display messages. PBS shuold allow for merging of a single node or a node graph.
+	there are multiple merging strategies so the user should be able to choose.
+	
+	any depender should be able to return a list of named dependencies for further depending or a dependency
+	graph to be merged.
+	
+	The merging functionality could be used to implement micro warp.
+	
+	It might be interresting to only have a list of the nodes and references to a graph. this could allow us to merge the 
+	existance" of a node without merging the node itself, saving memory.ex: a warp graph is such a usage.
+
+
+Remove Local Node from PBs and find a real solution for variants in the same dependency graph
+
+Warp:
+
+	when running in warp, the warp file is generated twice, when running pbs for the first time and no warp file is available at all,
+	we may be able to generate the warp file once only.
+	
+	warp 1.5 doesn't contain a graph but information for how trigger the graph. We don't need to keep the information
+	for how to rebuild the graph as we do that by running PBS. when loading a warp file, we rebuild nodes from the warp
+	information. Could we have ["rebuild" nodes + the information to trigger] in the warp file instead for 
+	["info to rebuild" nodes + the information to trigger]? this would make node regeneration uneeded.
+
+	try to make revivified nodes smaller or even virtual
+	
+	dry nodes do not need to be created if they are not needed by the part of the tree to be re-created:
+	
+	a -> b c
+	b -> 1 2 3
+	c -> alpha beta
+	
+	if b is modified, b and a will be rebuild and 1 2 3 need to exists so b can link to them. c also needs to exist
+	so a can link to it. but there is no need to recreate alpha and beta.
+	
+	way 1 to do this: do no recreate nodes that are not dependencies to triggering nodes
+	
+	way 2: link from an object. the object can create nodes on the fly. the objec could use the warp file to setup itself.
+	
+	We don't need to traverse the graph to find 'fresh' nodes, they are present in $inserted_nodes and marked as 'fresh'.
+	if traversing a the graph, we could prune nodes that are not 'fresh' to speedup traversal.
+	
+	is it possible to optimize warp verification by verifying certain nodes before other?
+	
+	warp 0 should use data generated by warp runs, IE changing warp mode from 1.5 to 1.8 might be able to use data
+	generated for warp 1.5 (IE micro warp). we must ensure that the warp data is valid before reusing it.
+	
+	Generate warp files after giving back the prompt to the user. we may need to synch between pbs runs. Defering actions
+	is a usefull mechanism that can be used with more than warp files, ex: documentation, etc. some targets could have certain
+	action defered while other would not. best would be if 'defered' was a node attribute set through a rule.
+	
+		AddRule
+			...
+			BUILDER =>
+			DEFERED => 1
+			
+	pushed to its limits, all nodes could be defered till accessed.
+	
+	do not verify the md5 of generated nodes, lock them to pbs instead
+	
+Warp 1.8 node warp naming:
+	!we use the md5 for warp name, replace by node name + md5
+		not really interresting as we never look in there can be done with a trace if ever needed
+
+	#move the warp file in a sub directory too (all warps)
+	
+Warp 1.8 node warp generation
+	put more than a node warp in a file to speedup node warp generation. we can use elements of the md5 to
+		group node warps. ex: using the first byte of the md5 would reduce the amount of files generated by 256
+		or use a database
+	
+	breadth first generation is more efficient (don't remember why!) than hash order
+	XDepend mechanism should be removed
+	
+	display how many warp nodes are to be generated before generating them.
+	
+	why does node warp updating take so much time? why do we need an update altogether? node warp doesn't contain 
+	data that is changed during a build
+	
+	if node warp contains the node config, we canreuse the node warp without running any subpbs. this is related to MW but 
+	not the same
+	
+	Node warps should be stored in the node's directory under out_xxx. this will make the file md5 listing bigger and slower to 
+	load as it must also contain the path to the node warp.
+	
+	Pbsfiles are normal nodes and should also get a node warp
+	
+Warp 1.8 storage:
+	creating single node warp is very time consuming, keeping the node warp in a db could be faster
+	
+	check what the load time of the whole db + access to a node warp is compared with the loading of a
+	file based node warp. keep a cache of mru nodes in memory, the rest in the db.
+	
+	we could also blob the files md5 and the nodes warps.regenerating a 30_000 files md5 file takes 2 seconds
+	even if we just want to update 20 md5s
+	
+	weird output:
+		generate first level dependencies 1899
+		single node warp                            1900
+		where does the difference come from?
+		
+Warp:
+	pbs file md5 and node md5 are handled in different ways. Refactor.
+		
+	do not include switches that do not modify behaviour in the warp signature.
+	
+	building the warp data while running the pbsfiles might be more effective
+	
+	instead for removing invalid node from a warp graph, we could mark the nodes as invalid and reuse
+	them if possible. at the end of the run we can see which nodes have been removed and which have been added.
+	
+	warp can be a rule element conditionaly added depending on a warp config. it can generate warp elements at creation/build time
+	
+	Could the warp rule element be used to trigger etc?
+	
+Warp:
+	Generate warp file in small increment. not micro warp. more a way to synchronize more often.
+	Generate Warp file after giving back promt. this means we must synchronize between PBS runs
+	if watch server is runing, do we need to load the warp file?
+	
+	double warp generation suck! in warp 1.8, 40 seconds are lost for G2
+	
+	warp 1.5 + --use_watch_server + non running watch server is fater than warp 1.5
+	
+	md5 verification is faster in warp 1.7 than 1.5!!
+	
+Warp 1.5:
+	#move the warp file into its own directory. 
+
+	#the directory should be name after the command line 
+		this wouldn't work as multiple commands can generate the same warp file
+		having the arguments in the warp name would defeat that. a simple solution is to
+		generate two files, the warp file and an unused file named: warp sig + arguments
+
+	#arguments to pbs instead for the warp signature. Include warp mode in the directory name
+	
+	after a cache flush and a fresh build, next two runs found mismatch, ran all pbsfiles and build 500 nodes. The
+	third run was OK!
+
+Warp 1.7:
+	broken when used with watch server. works with a newly started watch server only
+
+
+Warp 1.8:
+	loading can be speeded up if we do not verify a node warp file if it is itself part of another node's warp.
+	(don't remember how this works if it does (N))
+	
+	Warp 1.8 is just another rule element as it act on a single node. Can this be done with warp 1.5/7?
+	
+	instead for a node warp (many of them), can't we use a build sequence and a jump table? this is a kind
+	of graph serialization. ex:
+	a -> b c d
+	b -> 1 2 alpha
+	d -> alpha beta
+	
+	build sequence and jump table is  (look very much like a flex generated jump table)
+	alpha: d, b
+	beta: d
+	d: a
+	c: a
+	1: b
+	2:a
+	b:a
+	a:
+	
+	replacing the named jump by an index jump will speedup the tree 'drying'.
+	
+	How does warp 1.8 work when the pbsfiles are modified?
+	
+	Could inlining of the node warp with the md5 list be fast enough to load?
+	
+PBS granularity:
+
+	some of the granularity we already have or plan for PBS:
+		C dependency cache
+		subpbs
+		microwarp
+		
+	we could also use rules as a granularity. if a pbs is modified, only rules that are modified trigger the nodes they listed.
+	if a node's triggering rules are not modified, we can reuse the node withuot running the rules. We have to be carefull with
+	dependers written in perl as they might use config variables that are difficult to control. we could make the dependers depend
+	on their access to config variables though
+	
+Micro warp:
+	micro warp caches should be kept even if it's parent triggers it (micro warp depends on the parent as it might not exists
+	anymore if the parent is changed) it is likely that a triggering parent will still have the same dependency and config.
+	if the modified parent would use the same micro warp, we can reuse it instead for regenerating it. This means the 
+	subpbs/micro warp must keep the configs md5. best would be to name the microwarp after the config md5, the subpbs target
+	and the subpbsfile md5. if none of those has changed, the Micro warp is still valid. in case a new micro wwarp is needed,
+	we can still keep the old invalid microwarp as it might become valid again. This typical of a debug build followed by a release build.
+	
+	micro warp files should be saved as soon as possible. they should be updated while nodes are being build.
+	
+	if a pbsfile is modified, all the nodes that have been added to the graph, because of it, must be removed. as they might not be part 
+	of the graph anymore. after running the pbsfile, we reuse the microwarp files that are still valid.
+
+	microwarp does not need to be distributed in multiple files but this helps reuse between PBS runs
+
+	we can use a mechanism similar to the one used in Warp 1.8. a list of md5 at the top level, the nodes with different
+	md5 have a file containing all the dependents (including pbsfiles and MW), if a mw is part of the dependent list,
+	load the list of nodes to invalidate from the MW dependent list
+	
+	when a node within a c dependency file is modified, we re-depend and remerge. this is how micro warp should work too.
+	we may be able to have a generic mechanism for both
+	
+	can we make micro warp and warp mode orthogonal?
+	
+	if pbs runs are nodes, their builder could generate the microwarp cache
+	
+Time stamps in digests:
+	we use md5 in digests, forcing a md5 computation on all nodes. we dumped the timestamp check as it was insecure.
+	There is another way to use the timestamp than comparing registred and current TS for a node. It is possible to 
+	record the TS in the dependent digest instead for the dependency md5. Find if it is possible to make it more secure.
+	
+	In any case, it should be possible to choose what 'md5' is used in PBS.
+	
+PBS runtime information:
+	it should not be store in $PBS::pbsrun_information bit in a pbs run object itself part of the pbs config
+	
+Large L2 cache:
+	L2 cache is so large that it is worth trying to keep PBS recuring code in it or even use a small external component/server.
+
+Configuration switches:
+	keep them in a structured format:
+	$switches =
+		[
+		{
+		short =>
+		long =>
+		Help =>
+		defined_at =>
+		include_in_warp_signature =>
+		},
+		{
+		...
+		}
+		]
+		
+	have a look at Getopt::Fancy
+	
+Watch server:
+	using watch server when none is running bails with a perl error
+	Registration to watch server should be uniq. use Warp signature + warp mode
+	
+Output:
+	use terminal width for output so "**" doesn't warp.
+	
+	displaying the amount of files checked for md5 seems to take 50% cpu. If so, make that an option
+		warp 1.5 displays amount, warp 1.8 does not. make that the same.
+		
+Distribution:
+	dependency can be distributed
+	linking should be distributed
+	
+	Ideas discussed with anders few years ago, the build nodes must have access to the same source  and the same tools.
+	Control over the tools can be done with help of virtualization, thus running PBS in a controled virtual machine.
+	
+	source code synchronization can be done through a networked filesystem or synchronization handled by PBS.
+	
+	The pbs node controling the build is called 'the main node'. the main node can start remote nodes in multiple ways
+		the main node starts a distributed pbs for each subpbs
+		the main node starts the same build on all the distributed nodes, decision about who does  what is handled on the fly
+		
+	PBS can choose to synchronize  the fs in multiple ways:
+		always keep the whole source tree synchronized on all the distributed nodes
+		synchronize only the parts needed by the distributed node, this can be done from the main node or initiated from the
+		distributed node. this could be achieved when checking the dependency graph. instead for just comparing the current
+		md5 and the expected md5, the checker verifies the current md5 at the main node, if the main node's md5 is different,
+		the file is synchronized first then compared with the expected md5.
+		
+		synchronization should use P2P. The main node knows what nodes have been modified since it controles the nodes md5 or
+		has control over the filesystem directly
+		
+		we need real good dependency listing. a dependency checking at the filesystem level might be necessary.
+		
+		Knowing what PBS node build a node and where it is located on the pbs node is a good idea even if synchronization
+		to the local filesystem is done automatically. note that it might be possible to keep the newly build nodes on the
+		pbs node. this would require a system to locate nodes on the build network. This is equivalent to the synchronization
+		done from the main node for source files except it is done from any node for generated nodes.
+		
+	if we can define our build environment properly, distributing builds should not require any work for the pbs part.
+	
+	it would be good if the buld nodes kept multiple builds of systems and to 'locate' build node with the closest setup. also,
+	the same build node might already have a build setup that is close to the new build, local copy is cheaper than synchronization
+	even if it it is p2p based.
+	
+	distributing a node for build can be done in the following way:
+		given a node, and all it's dependencies (including it's pbsfile and the pbsused files) and the config used when generating the node,
+		it is possible to pack all these files and send them to a remote node for compilation. some of the dependencies might be fullpath
+		and need fiddling (like temporary chroot or using a vserver session) to work. it would be good to be able to isolate the runs done in the pbs nodes so we
+		don't change anything global (like a system header file).  isolating the build is a good thing but in other case, we might want to share
+		the chrooted session if we want to build more than a node (in multiple calls to the pbs node) on the same box
+		
+	small files should not be distributed as the network and distribution overhead makes it less profitable
+	
+	if local cpu is available, we should not distribute
+	
+	-J should be dynamic and set by PBS automatically
+	
+	Current distribution scheme is "first available-first used". We need something more controllable, user controlable
+	
+light weight build servers, work more on them
+
+.objects:
+	generalize the concept and find a simple and secure way to add things in a .object file from a builder/rule
+	
+	it is possible to extract elements through a node element
+	
+	AddRule
+		Dependencies => 'x.objects'
+		Depender => [\&LibFromObjects, arguments if necessary]
+		
+parallelization:
+	it is possible to start building nodes before the dependency is finished.
+	this might interfer with the current parallelization mechanism we use today. we may need to keep the 
+	build/parallelization status within the node
+
+	given a config, subpbs can be run in parallel. nodes to be linked have rules applied on them. if rule match locally
+	and at the parents level, check and merge. if no rules match a node, it will be marked as late dependency and we can 
+	link when the subpbs returns to the parent.
+	
+	late dependency may also allow us to run subpbs without passing $inserted_nodes. this is very usefull when distributing PBS
+	runs. the subpbs could be run remotely and return a graph that is merges in the main pbs node dependency graph. this is similar
+	to what a linker does.
+
+	md5 check can probabli be parallelized as only few % cpu is used and little disk I/O occures. 
+	
+Creator/Immediate build/incomplete dependencies:
+	use case :
+		3 generated files
+		C files depends on a a generated H file
+		H file itself depends on generated H file 
+		
+		
+C dependencies:
+	We may even not need to merge them at all. this also fixes the problem with false dependencies when we merge the H files.		
+	
+	it should be possible to create them as a side effect to the build. thus the first run would be build without complete dependency graph
+	
+	C depender shall not display a the located path for a full path node as it is the same.
+	
+	C dependencies need merging when one of the dependencies is generated
+	
+	Time how much time is spend merging nodes and how much time is spend in OneAndOnlyOne sub
+	
+	if we don't merge the nodes, we should verify the digest directly and trigger if necessary
+
+	if we are going to build and depend simulteanously, it would be good to have a generic mechanism that can be used
+	for other types of nodes
+	
+	In version <30x unsynchronized caches were named specifically after the pbs run. this was changed to something more simple
+	and reusable. why it was done the other way (which looks more strict and intelligent) is forgotten. Think about this, specially
+	in the case where we build debug and release code.
+	
+PBS internal functionality:
+	
+	Shall we keep rule and config namespaces in PBS2, anytime we override a rule we must know where it resides.
+	we should show the rule namespace when showing the rule.
+	
+	wrote tests creator module
+	
+	remove "builder override" if possible and return dependencies as a list from dependers.
+
+	intel compiled Perl and http://www.ccl4.org/~nick/P/Fast_Enough/
+	
+	check all the subs and try to minimize the amount of information passed. have subs that can be called when needed instead.
+	
+	when an error occures, pbs should stop instead for exiting,; let the user fix the problem and continue from that point if possible.
+	Running a bunch of small pbses (microwarp?) this could be a solution
+	
+	We need a way to start parallel processes and demonize them.
+
+	is it possible to make CheckDependencyTree faster? parallel? integrate it with the depend phase?
+
+	with multi core machines and machines building in parralelwith a single core, it makes sense to work on sharing the graph dependencies
+	between processes.
+	
+	Pbsfiles are normal dependencies to all the nodes inserted under the pbsfile run. it also has dependencies and sub dependencies
+	fro pbsuse calls. the Pbsfile dependency should be used through a rule element. note that it is possible to start a subpbs by setting
+	the Pbsfile rule element. this means that the rule element has two funcitons: setting a dependency and setting the right pbsfile to use.
+	
+	it should be possible to add dependencies after something is build, IE object files. 
+	
+	Inotify blows for very large projects
+
+	OS file caching doesn't kick in before third run, can we influence that?
+	
+	Given a node, Get a list of all its dependencies.
+	
+	Can the depend and the check phase be integrated and what do we we win?
+	
+	pre pbsfile loading (once again) or a pre/post hook system
+	
+	should pbs add nodes in the graph and the node list or should the nodes add themselves? related to 'Node insertion not done by PBS'
+	
+	It should be possible to load plugins in a pbsfile. ex: load a special plugin that handles cli evaluation. this means that the plugins
+	are part of the current config. 
+	
+	use PAR to package the build system, the source file, PBS
+	
+	$inserted nodes could be a hash where the value is the index in an array. This would let us keep the array in a db instead for
+	memory. We also don't need insertion time since the array is ordered.
+	
+	clearely mark dry and live nodes instead for guesing with __INSERTED_AT or at least do it through a sub
+
+	try to not pass $inserte_nodes to subpbs and see if merge time is acceptable. also define the merge rules before
+	diog this test.is it OK when merging a node to not merge nodes below it if a simmilar node already exists in the graph?
+	
+	Remove IGNORE_LOCAL_RULES and the other special case
+	
+	LINKED should keep the names of the node linking to it instead for a count, see if we can remove the DEPENDENCY_TO field
+	
+	Do we keep NO_EXTERNAL_LINK
+	
+	Replace LOCAL_NODES with a better though mechanism
+	
+	display the time spend running the pbsfiles (beside Processed xx Pbsfile,min max average). is that Total dependency time or part of it
+	
+	keep stats about what time is spend in pbsfiles (per pbsfil) as well as stats about what rules are run, how many times, how many
+	trigger, how long they take to run. that statistic is of the highest interrest when we start using scoped rules
+	
+	Also keep statistic for C dependency loading and merging. is it what takes most time
+	
+	generating big '.objects' files takes too long time : 1.objects for a 30_000 nodes is 40_000 lines long, 1.8 MB and takes .9 second to generate
+	
+	Give PBS the ownership of all the generated files so we do not verify their md5 but only their existance. if the user needs to modify generated files
+	(which is rather bad), have an OWNERSHIP rule element set that. to verify if a node is generated or not, we need to verify the output directory but in
+	warp mode we could add a GENERATED attribute so we skip the test. preliminary tests indicate a 20% faster check.
+	
+	#display amount of checked node every 100 check
+		=> saved 5 seconds in generated2
+	
+	what's the price of FirstAndOnlyOne check when we know we just have C files?
+	
+	warp 1.7 rebuild when Check.pm is modified, why?
+	
+	checking digests can take quite a long time, can we speed that up?
+		most of the time, digests and c dependency digest. Can we have a single comparison instead for
+		one per entry in the digest? we need a composit value to compare. a concatenation of all the entries could be enough
+	
+Rule elements:
+	ExcludeFromDigest and ForceDigestGeneration are applied to nodes. thus they should set node attributes.
+	Setting node attributes is best done through node subs and rules
+	
+	Any pbs config element can be made a rule element in in subpbs definition
+	
+	nodes can have a 'digest elements' attribute. node subs can add elements to the digest 'element'. This
+	allows us to replace AddFileDependency/AddVariableDependency/AddSwitchDependency by rule elements..
+	Note that we don't need an AddFileDependency and an AddNodeFileDependency as AddRule has a regex element.
+	if we need to add a dependency for all the node, the regex can match any node or a single node.
+	
+	Since AddFileDependency is a normal AddRule, Pbsfile dependency is now part of the graph instead for being a magic
+	handling of package dependencies. Pbsfile dependencies (pbsused modules) should be added by a depender. How do we handle
+	pbs modules that PbsUse depending on config? is it a problem at all since we pbsuse files only once? Pbsfiles have a 'null' builder
+	as C nodes have. W can also have a depender to return the pbs module list (a graph like the C dependers) of nodes that need to be
+	merged with the graph. Since the rules are added afer the pbsfile is run and the run 'uses' the pbs modules, getting the pbs module
+	graph is as simple as querying pbs (which must now remember what modules are loaded and in which order (could build rules
+	on the fly)). Remember to add a dependency to the top PBsfile to the PBS virtual root.
+	
+	Can/should all the rules elements be plugins? can they be implemented in their own package? is load time OK?
+	
+	Alias and InstallAs can be rule elements. InstallAs would be called after a node is build. this means that all rule components
+	should be called with the current action that is done on the node. This may be suboptimal as we'll be calling elements 
+	unecesserilly, a better mechanism would be let the elements register themselves. This can be nicely hiden from the users view,
+	if elements are objects, the rule could call a Register member in the elements
+	
+	AddNodeDependency could be replaced by a generic mechanism. it should be possible to add a dependency (not a file dependency)
+	at rule definition and from the node subs (particularely builders)
+	
+	LocatedAt overrides the Localization done by PBS. a warning should be displayed.
+	
+	rule elements may use external programs. these programs are dependencies to the node the elements act on. the rule elements
+	could return these dependencies and PBS could merge them in the dependency graph and make them elements of the warp cache
+	
+	are rule elements nodes? with dependencies?
+	
+Persistant rule elements:
+	a rule element that registers itself as persistant:
+		RegisterRuleElement( ..., SOME_CHECK, PERSISTANT, 'called_at...|called_at...|...) ;
+		
+		AddRule
+			Name => 'A',
+			Regex => '*.c',
+			SOME_CHECK => 1 ;
+			
+		AddRule
+			Name => 'B',
+			Regex => '*.c',
+			...
+			
+	SOME_CHECK is called as a rule lement when rule A is run _and_ when rule B is fired. called whenever the node in which it
+	is active matches a rule.
+
+	here are some use cases:
+		
+		Immediately depend a certain node when it is added to the node dependencies:
+			AddRule ...
+				PRE => [IMMEDIATE_DEPEND => '*.trace']
+				
+			AddRule ...
+				Dependencies => [x, y, a.trace] ; # immediate_depend will see the trace file
+				
+			AddRule ...
+				Dependencies => [x, y, a.trace] ; # immediate_depend will also see this trace file
+				
+				
+		Add the build path of a node to CFLAGS_INCLUDE whenever a dependency is added:
+			AddRule ...
+				PRE => [ADD_TO_CFLAGS_INCLUDE => xxx]
+
+Triggering builds:
+		RegisterRuleElement( ..., 'called_at...|called_at...|BEFORE_NODE_INSERTION') ;
+		
+		AddRule ...
+			TRIGGER=> [x.lib => [pbsfile, taget, alias, ..., config, ...],
+			
+		The rule element initiate a subpbs run, inserting the node before pbs checks if it can link or not.
+		of course the subpbs is not started if the node already exists.
+
+configs as nodes:
+	if configs were nodes, we could use the same triggering mechanism as 'normal' nodes. 
+	to reduce memory footprint, we plan to move nodes to an external storage (DB). handling config as nodes would allow us to move
+	config to external storage too.
+	
+config diff:
+	if we use Config::Hierarchical, we get the possibility to diff configs, this could be nice to have in generated graph instead for just saying
+	if the config are different or not. if there are many differences, we might need a 'clickable' graph.
+
+subpbs is a kind of immediate build:
+	AddRule
+		...
+		ACTION => DEPEND (what to do when REGEX has matched)
+		
+		
+	AddRule
+		...
+		ACTION => DEPEND, BUILD
+
+Virtual nodes:
+	Check with Anders why virtual nodes should have a digest.
+	Virtual is node attribute, this should be set through a node sub
+	
+Node attribute inheritence:
+	do nodes inherit from their parents? is a node config inherited from the package or from the parent node?
+
+Rule scoping:
+	AddRule
+		SCOPE => global # or should rules have global scope by default?
+		
+	AddRule
+		UUID => undef,
+ORIGINS => [],
+NAME =>
+		SCOPED_RULES => ['name', 'name2],
+		...
+		or SCOPE_UUID => undef,
+ORIGINS => [],
+NAME => 'name'
+		
+		or negative scope, IE disabling specific rules. this is very usefull for conditional rules where a node might be 
+		source or generated
+		
+	after matching a node with the above rule, only rules in the scoped rules or rules in the scope name are valid
+	for the node.
+	
+	how de we fore a rule to match even if it scoped out? ALWAYS_IN_SCOPE => 1?
+	
+	scoped rules should be additive (or shall we warn/die if they are redefined). Additive rule scoping makes it possible 
+	to define:
+	
+	AddRule
+		Regex => ..
+		Dependencies =>
+		
+	and later define
+
+	AddRule
+		Regex => ..
+		SCOPED_RULES =>
+		
+	this make scoped rules optional, letting use use the rule system we have today and optionaly optimizing it
+	at a later time. the scope defining rules can be in their own modules and drawn in in a single pbsuse
+		
+	When dumping matching information, scoping rules should be displayed. a cli option should make it possible
+	to dump what rules belong to the scope and which rules don't. in any case, this information should be queriable
+	in a post pbs.
+
+	Should the rule scoping also determine the order in which the rules are run? if so, a warning should be displayed if the 
+	rule order is changed.
+	
+optimization:
+	when a node triggers, pbsfiles are reloaded to find what builder to use. if the pbs file is not modified, the rules matching
+	will be the same. we could generate an optimized pbsfile without the non matching rules. Better yet, we could generate
+	scoping rules automatically.	
+	
+	pbsuse, we could generate a single pbs module that corresponds to all the used modules.
+		
+	in parellel build mode using other build nodes, are build files (the output of the commands) always send back? could we instead keep them
+	on the build node and send back a url instead.
+	
+Filesystem:
+	specialized filesystem holding md5. on modification, the fs guaranties the returned md5 is right or invalid. To optimize the md5
+	computation, we could compute md5 on sections and sum the md5s
+	
+	md5 could be computed on source code only if intermediate files get ownership that guaranties it can't be modified bu something else
+	than PBS.
+
+Node aliases:
+	it should be possible to alias nodes so installation becomes 'virtual'
+	
+	AddRule
+		regex => super/long/path/a.lib
+		alias => ./lib/a.lib or */lib
+		
+	now other nodes can refer to super/long/path/a.lib as a node in the pbs root/lib/a.lib or (in the second syntax)
+	as node lib/a.lib under the refering's node path. We must check that no two nodes are aliased under the same path.
+	
+	This should make 'triggers' easier and cleaner to implement.
+	
+	This also means that both names are in the $inserted_nodes
+	
+Builders subs:
+	some just generate 'advanced' shell commands. keeping those shell commands is better than keeping serialized
+	builder subs. builders should return the shell command and pbs should run it.
+	
+	if we can aserialize builder subs and those only need file to build and the dependency list, we can distribute the build without
+	distributing the dependency graph (like remote shells do today).it is possible to check if the generated script only uses
+	file_to_build and dependency_list, though time consuming (could be done after pbs run).
+	
+	the commands used to build are dependencies to the nodes. we should make nodes dependent on the tools used to build them
+	in a more strict way. for shell commands , a md5 on the command would help. we would need to control the dependencies of the command
+	too. the only way would be to have control over the build tools  is to control the filesystem. this is all overkill though. In any case,
+	if we have build command dependencies, they should be encapsulated in nodes and use the normal triggering mechanism.
+	
+Build time should show clock time and builder time as they differ in parallel mode
+
+change output indentation to 2 spaces
+
+Remove emil's way of defining builders as they make more perl builders and we want more shell command builders as they are
+	already possible to distribute.
+	
+Warp 2:
+	warp 1.8 + build sequence = no pbs running if no pbsfiles were modified.
+	it would still be acceptable to run perl code and even PBS code parts as long as this is a light mechanism. running PBS
+	code parts might be necessary for advanced features, variable, dependencies, etc ...
+	
+	as multiple nodes might trigger we must find a way to merge their build sequence and parallelize the result.
+	
+	some files need to be redepended when modified, IE: header and C files. 
+	
+	**** Maybe part of building a C file is to update	its dependencies?
+	
+	

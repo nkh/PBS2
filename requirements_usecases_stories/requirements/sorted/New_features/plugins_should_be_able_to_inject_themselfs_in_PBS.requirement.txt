@@ -1,0 +1,37 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'plugins should be able to inject themselfs in PBS',
+
+DESCRIPTION => 'plugins should be able to inject themselfs in PBS',
+
+LONG_DESCRIPTION => <<'EOD',
+ ie: the parallel build could be a plugin; it could take over the rest of the build or only parts
+ or we could query the plugins to see if they can handle some tasks
+ => this a good architectural change. pbs setup becomes a bit more complicated as we need to find and load the plugin
+ switches first, load the plugins selected through their switches and replace parts of PBS. This is a good way
+ to handle the different versions of warp. before loading plugins, we should give them the possibility to
+ verify their setup is complete. IE Warp 1.7 needs a DB module to work properly.
+ 
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

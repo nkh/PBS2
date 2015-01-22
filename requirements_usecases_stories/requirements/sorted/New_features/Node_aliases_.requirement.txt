@@ -1,0 +1,43 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Node aliases:',
+
+DESCRIPTION => 'Node aliases:',
+
+LONG_DESCRIPTION => <<'EOD',
+	it should be possible to alias nodes so installation becomes \\\\\\\'virtual\\\\\\\'
+	
+	AddRule
+		regex => super/long/path/a.lib
+		alias => ./lib/a.lib or */lib
+		
+	now other nodes can refer to super/long/path/a.lib as a node in the pbs root/lib/a.lib or (in the second syntax)
+	as node lib/a.lib under the refering\\\\\\\'s node path. We must check that no two nodes are aliased under the same path.
+	
+	This should make \\\\\\\'triggers\\\\\\\' easier and cleaner to implement.
+	
+	This also means that both names are in the $inserted_nodes
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

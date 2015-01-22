@@ -1,0 +1,33 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'dependers_dependencies',
+
+DESCRIPTION => 'the dependers shall verify and install their dependencies',
+
+LONG_DESCRIPTION => <<'EOD',
+IE: the C depender, depends on a compiler being installed. it can note function properly without it.
+
+note that in the C dependers case, PBS2 will allow for incomplete dependency graphs and automatic build tool installation
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

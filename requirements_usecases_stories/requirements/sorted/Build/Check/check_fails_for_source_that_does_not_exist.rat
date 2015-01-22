@@ -1,0 +1,36 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'check_fails_for_source_that_doe_not_exist',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	
+		
+if a node is a source and it is not located by the build system, the build will fail
+
+failing at check time is better than to wait till the node is scheduled for build
+
+A warning is displayed zhen the node is encountered
+
+multiple fails_to_be found errors can happen before the build system fails, but always fails before the 
+build step
+
+a list of the fail_to_be_found files is logged and displayed after the check step
+
+',
+  'RATIONALE' => 'the build would fail anyway',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

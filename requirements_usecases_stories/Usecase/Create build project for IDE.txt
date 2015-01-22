@@ -1,0 +1,35 @@
+{
+TYPE => 'use case',
+ORIGINS => ['Kizomba project'],
+CREATORS => ['qkolgri'],
+
+NAME => 'Create build project for IDE',
+DESCRIPTION => 'Create build project from the system description files.',
+
+ACTORS_INTERESTS =>
+	{
+	'Developer' => 'Setup the development environment.',
+	},
+
+PRECONDITIONS =>
+	[
+	],
+
+RELATED_REQUIREMENTS => undef,
+
+STEPS =>
+	ordered
+	(
+	'Setup connection with the build system.' => {},
+	'Query product setup.' => {},
+	'Query Configuration.' => {},
+	'Query commands implemented by the build system.' => {},
+	),
+	
+SATISFACTION => 3,
+DISSATISFACTION => 5,
+	
+SUB_REQUIREMENTS =>
+	[
+	],
+}

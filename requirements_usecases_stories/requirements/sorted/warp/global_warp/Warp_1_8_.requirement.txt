@@ -1,0 +1,57 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Warp 1.8:',
+
+DESCRIPTION => 'Warp 1.8:',
+
+LONG_DESCRIPTION => <<'EOD',
+	loading can be speeded up if we do not verify a node warp file if it is itself part of another node\\\\\\\'s warp.
+	(don\\\\\\\'t remember how this works if it does (N))
+	
+	Warp 1.8 is just another rule element as it act on a single node. Can this be done with warp 1.5/7?
+	
+	instead for a node warp (many of them), can\\\\\\\'t we use a build sequence and a jump table? this is a kind
+	of graph serialization. ex:
+	a -> b c d
+	b -> 1 2 alpha
+	d -> alpha beta
+	
+	build sequence and jump table is  (look very much like a flex generated jump table)
+	alpha: d, b
+	beta: d
+	d: a
+	c: a
+	1: b
+	2:a
+	b:a
+	a:
+	
+	replacing the named jump by an index jump will speedup the tree \\\\\\\'drying\\\\\\\'.
+	
+	How does warp 1.8 work when the pbsfiles are modified?
+	
+	Could inlining of the node warp with the md5 list be fast enough to load?
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

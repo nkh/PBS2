@@ -1,0 +1,78 @@
+{
+TYPE => 'use case',
+ORIGINS => ['Kizomba project'],
+CREATORS => ['qkolgri'],
+ABSTRACTION_LEVEL => 'system',
+
+NAME => 'Control build from IDE',
+DESCRIPTION => 'Control the build and related tasks from the IDE.',
+
+ACTORS_INTERESTS =>
+	{
+	'Developer' => 'Control the developer\'s subsystem.',
+	'System Integration' => 'Control the expected system.',
+	'Customer Project Office' => 'Control the customized system.',
+	},
+
+PRECONDITIONS => undef,
+RELATED_REQUIREMENTS => undef,
+
+STEPS =>
+	ordered
+	(
+	'Create a build project for IDE.' =>
+		{
+			HANDLED_IN => 
+			{
+			'Create build project for IDE' => {},
+			},
+		},
+		
+	'Add components to the expected system description using a wizard.' =>
+		ordered
+		(
+		Comment => 'One or more of the following',
+		
+		'Create system' => {},
+		'Create subsystem' => {},
+		'Create file' => {},
+		'Create configuration' => {},
+		'Create build rule' => {},
+		),
+		
+	'Configure the build.' =>
+		{
+			HANDLED_IN => 
+			{
+			'Configure the build' => {},
+			},
+		},
+	'Visualize configurations and dependencies.' =>
+		{
+			HANDLED_IN => 
+			{
+			'Visualize configurations and dependencies'=> {},
+			},
+		},
+	'Build the expected system.' =>
+		{
+		HANDLED_IN => 
+			{
+			'Build the expected system' => {},
+			},
+		}
+	),
+
+
+SATISFACTION => 4,
+DISSATISFACTION => 5,
+
+SUB_REQUIREMENTS =>
+	[
+	'Control the execution of the build',
+	'No direct graphical user interface',
+	'Automation API',
+	'Eclipse interface',
+	'Editor and syntax checker and debugger for System Descriptions',
+	],
+}

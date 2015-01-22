@@ -1,0 +1,73 @@
+{
+TYPE => 'use case',
+ORIGINS => ['Developer Builds, 1050-FCP 105 9167, Build Service Use Case Scenarios, PA2'],
+CREATORS => ['qkolgri'],
+
+NAME => 'Developer build',
+DESCRIPTION => 'Build the developer\'s subsystem in a user controlled environment.',
+
+ACTORS_INTERESTS =>
+	{
+	'Developer' => 'Build the developer\'s subsystem.',
+	'Customer Project Office' => 'Build the customized system.',
+	},
+
+PRECONDITIONS =>
+	[
+	],
+
+RELATED_REQUIREMENTS => undef,
+
+STEPS =>
+	ordered
+	(
+	'Do a private build.' =>
+		{
+		HANDLED_IN => 
+			{
+			'Private build' => {},
+			},
+			
+		EXCEPTIONS =>
+			{
+			'The build failed' =>
+				{
+				HANDLED_IN => 
+					{
+					'Private build failed' => {},
+					},
+				},
+			},
+		},
+		
+	'Modify the source.' => {},
+	
+	'Update the build artifacts.' =>
+		{
+		HANDLED_IN =>
+			{
+			'Private build' => {},
+			},
+			
+		EXCEPTIONS =>
+			{
+			'The build failed' =>
+				{
+				HANDLED_IN => 
+					{
+					'Private build failed' => {},
+					}
+				},
+			},
+		},
+	'Run module tests.' => {},
+	),
+
+SATISFACTION => 4,
+DISSATISFACTION => 5,
+
+SUB_REQUIREMENTS =>
+	[
+	'Support automated testing',
+	],
+}

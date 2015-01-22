@@ -1,0 +1,40 @@
+{
+UUID => undef,
+TYPE => 'requirement', # or 'use_case'
+
+ORIGINS => [] ,
+CREATORS => ['ENADKHE', 'QKOLGRI'],
+
+CATEGORIES => [],
+NAME => 'Black and white lists for external commands' ,
+
+DESCRIPTION => 'Commands can be listed as forbidden to use as well as acceptable to use.',
+
+LONG_DESCRIPTION => <<"EOD",
+Give the build system maintainers the possibility to forbid a set of external commands used in rules by the build system users.
+
+Give the the build system maintainers the possibility to allow only an exclusive set of commands.
+EOD
+
+RATIONALE => <<"EOD",
+Some external commands, e.g.: clearcase, shall not be called directly by the build system as they interfere with other commands or are not sanctioned by the build system maintainers.
+EOD
+
+FIT_CRITERIA => <<"EOD",
+Run rules using forbidden commands; those rules fail.
+EOD
+
+SATISFACTION => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 3,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+IMPLEMENTATION_STATE => undef,
+
+DOCUMENTATION_LINKS => [],
+SUB_REQUIREMENTS =>
+	[
+	'Forbid Clearcase usage',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_PRIORITY => undef,
+}

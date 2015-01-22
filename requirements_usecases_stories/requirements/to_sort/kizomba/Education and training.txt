@@ -1,0 +1,41 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+
+'ORIGINS' => [
+'373, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+'User documentation/Training',
+],
+'NAME' => 'Education and training',
+
+'DESCRIPTION' => 'Education and training on the build system is required.',
+
+'LONG_DESCRIPTION' => 'Education and training on the build system is required.
+New employees that have one of the following roles:
+- Developer
+- Integrator
+are invited to a workshop in which it is discussed how the build system works.
+
+Documentation to support education will exist.
+',
+
+'RATIONALE' => 'Build Systems are not common knowledge and work differently at different companies. A mutual understanding among all integrators and developers would greatly improve productivity and quality.
+',
+
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [
+],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

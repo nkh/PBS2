@@ -1,0 +1,53 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => "Data gathering API" ,
+
+DESCRIPTION => "There shall be a data gathering API",
+
+LONG_DESCRIPTION => <<"EOD",
+The API provides a way to store and retrieve user defined data 
+
+The user data can be store in the following places:
+	- global database existing for the duration of the build system run
+	- package specific database, specific for the sub system under build
+	- node specific database for node specific data
+
+The API is accessible from rules and actions
+
+There shall be an API for traversal of the dependency graph to allow
+collection of node specific data.
+
+life time: statistic data can have:
+	short life :
+		exist in memory during the run of the system
+
+	long life :
+		the data is serialized and can be accessed from an external
+		tool
+
+EOD
+
+RATIONALE => <<"EOD",
+define a base system for statistic generation
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => 3, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION=> 1,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => 'nadim khemir',
+REVIEWED => 0,
+}

@@ -1,0 +1,33 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'all output should go to a data structure and display should be done by plugins',
+
+DESCRIPTION => 'all output should go to a data structure and display should be done by plugins',
+
+LONG_DESCRIPTION => <<'EOD',
+	=> can we use DTD for the display, ie give -dtd a parent glyph
+	output should be kep in nodes and in "pbs". the output should be kept on file
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

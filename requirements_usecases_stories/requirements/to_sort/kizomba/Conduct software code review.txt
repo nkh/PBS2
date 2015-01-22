@@ -1,0 +1,38 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['389, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'] ,
+CREATORS => ['ejerrus'],
+
+CATEGORIES => [],
+NAME => 'Conduct software code review',
+
+DESCRIPTION => 'Formal code reviews are conducted.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+Formal software code reviews are done at regular interval or as response to specified events. The review process is described.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Ideas, implementation are going into the wrong direction can be found in a early phase of the project
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+the reviews are available 
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

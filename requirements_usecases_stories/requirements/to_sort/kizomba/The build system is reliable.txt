@@ -1,0 +1,61 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+ABSTRACTION_LEVEL => 'system',
+
+ORIGINS => [
+'Kizomba project',
+'SR 404, CME3 System Requirements Specification (1/1056-CRH 109 891 Uen)',
+'IR 125567 from Fido 2008-06-09', 
+] ,
+CREATORS => ['qkolgri'],
+
+CATEGORIES => ['Build tool/Reliability'],
+NAME => 'The build system is reliable',
+
+DESCRIPTION => 'The build system is reliable in that it behaves in a predictable manner under both normal and unexpected conditions.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The build system behavior is predictable under normal conditions, where normal refers to executing:
+- The input without failures.
+- With acceptable performance for the current environment.
+
+The build system behavior is also predictable under unexpected conditions which means:
+- Any deviation from normal operation is detected and reported.
+	- an exit code and a diagnostic are provided
+- When a deviation is detected the build system acts in a deterministic way, either the build fails or defined measures are taken.
+
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+The user expects the build system to behave in a repeatable and predictable manner. In case of deviations from normal conditions the user will benefit if the build system can automatically solve the problem and continue as close to normal conditions as possible. If that is not possible the user needs information to be able to pinpoint and correct the deviations.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'Deterministic results',
+	'Monitor the build system for low performance',
+	'Test the build system in case of errors and low performance',
+	'Automatically restart the build in case of hardware or software failure',
+	'Run-time adaptation to changing input',
+	'Restrictions on continue build in spite of failure',
+	'Fault-tolerant to dropped network connection',
+	'Fault-tolerant to missing licenses',
+	'Use a controlled build environment for each build',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

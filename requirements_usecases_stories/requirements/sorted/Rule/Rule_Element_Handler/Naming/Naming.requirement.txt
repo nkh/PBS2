@@ -1,0 +1,36 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Naming',
+
+DESCRIPTION => 'Naming',
+
+LONG_DESCRIPTION => <<'EOD',
+REH are named
+REH get one argument, the argument is typed (defined when the REH is registered)
+REH could accept multiple type of argument, ex a string or an array or an object
+
+PBS verifies the REH argument before calling the REH
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

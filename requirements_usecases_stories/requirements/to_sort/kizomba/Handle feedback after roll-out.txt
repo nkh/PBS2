@@ -1,0 +1,53 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+ABSTRACTION_LEVEL => 'system',
+
+ORIGINS => ['Kizomba project'],
+CREATORS => ['qkolgri'],
+
+CATEGORIES => ['Build system roll-out/User feedback'],
+NAME => 'Handle feedback after roll-out',
+
+DESCRIPTION => 'Facilitate for the user to send feedback after rollout.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The build system include functionality to facilitate for the user to send feedback after rollout. The feedback can be grouped in two categories - user experience and user proposals.
+
+User experience:
+- What impact on speed and memory compared with previous versions.
+- Are the errors reported by the customer fixed in this release (test with user data).
+- General happiness due to roll out.
+
+User proposals:
+- New requirements.
+- Rules to be part of common library.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+If the user easily can provide feedback on the build system:
+- It is clear that user opinions are important and the user will presumably be positively biased.
+- The supplier of the build system will easily receive valuable user input to be applied on the continuos improvement of the build system.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 5, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 4,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'User experience feedback mechanism',
+	'User proposal feedback mechanism',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

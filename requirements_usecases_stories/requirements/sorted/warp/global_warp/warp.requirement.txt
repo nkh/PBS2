@@ -1,0 +1,37 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'warp',
+
+DESCRIPTION => 'warp',
+
+LONG_DESCRIPTION => <<'EOD',
+	make warp 1.7 default and fallback to 1,5 with warning if no DB installed
+	merge warp modules
+	#have unique -warp switch with arguments
+	#make tests work with all warp mode (not dependent on output)
+	how expensive is it to gnerate the warp file in multiple small files (one per node?/subpbs)
+		=> implemented in W 1.8 and very expensive generation
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

@@ -1,0 +1,41 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'REH scope',
+
+DESCRIPTION => 'REH scope',
+
+LONG_DESCRIPTION => <<'EOD',
+a REH can be reigistred for the current package or it could be localy defined within a rule.
+if defined in a rule, the scope is limited to the rule
+
+my @reh = (name => ..., ...) ;
+
+RegisterREH() ; # package available
+
+AddRule
+	...
+	RegisterRuleREH => \\\\@reh
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

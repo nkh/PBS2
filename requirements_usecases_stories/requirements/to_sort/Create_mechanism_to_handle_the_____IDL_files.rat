@@ -1,0 +1,30 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Create_mechanism_to_handle_the_____IDL_files',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- IMMEDIATE_BUILD may be sufficient
+	- can we automatically find what has to be generated first?
+	- can we add a rules that would take an IDL file and tag it as
+	  IMMEDIATE_BUILD
+	- is the IMMEDIATE_BUILD output clear enough for the user. see "user
+	  controlled output"
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

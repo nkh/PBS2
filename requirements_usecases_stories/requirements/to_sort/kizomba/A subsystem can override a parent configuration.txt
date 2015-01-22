@@ -1,0 +1,41 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['SDE.FR-49, SDE.FR-50, 2/1056-LXA 119 387, System Requirements for SDE, Rev PB5'] ,
+CREATORS => ['qkolgri'],
+
+CATEGORIES => [],
+NAME => 'A subsystem can override a parent configuration',
+
+DESCRIPTION => 'A subsystem configuration can override the parent configuration.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The default behavior is to not allow a subsystem to set the value of a variable inherited from the parent subsystem. However, a subsystem configuration can make an explicit override of the parent configuration.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Combine the possibility to reuse configurations, inheritance, with the flexibility to define subsystem specific configurations, override.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'Explicit override of a configuration variable',
+	'Warn and log configuration override',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

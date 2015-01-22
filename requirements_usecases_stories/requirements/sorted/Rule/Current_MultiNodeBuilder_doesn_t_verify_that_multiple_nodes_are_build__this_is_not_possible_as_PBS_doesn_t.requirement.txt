@@ -1,0 +1,35 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Current MultiNodeBuilder doesn\'t verify that multiple nodes are build. this is not possible as PBS doesn\'t',
+
+DESCRIPTION => 'Current MultiNodeBuilder doesn\'t verify that multiple nodes are build. this is not possible as PBS doesn\'t',
+
+LONG_DESCRIPTION => <<'EOD',
+	accept multiple dependents (might be a good idea for PBS2). PBS would then have to remember what nodes
+	are to be build by that multiple node builder and guaranty that the nodes are build as well as generating
+	their digest.
+
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

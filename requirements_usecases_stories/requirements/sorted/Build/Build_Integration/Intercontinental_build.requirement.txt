@@ -1,0 +1,41 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Intercontinental build',
+
+DESCRIPTION => 'Intercontinental build',
+
+LONG_DESCRIPTION => <<'EOD',
+  * support intercontinental build
+    * how do we reduce the longhaul intercontinental connections and their latency
+      * p2p synch must be "local"
+
+  * the closer we come to the end of the build, the more "local" the PS node must be
+
+  * how do we know how much ressource is available 
+  * when a user in the US works with a project which is partly in EU, resources must be used with inteligence maximizing bandwidth
+    * parts that are already buil in the US must be reused in the EU and vice versa
+      * this is like a global ccache or binary source directory
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

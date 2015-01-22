@@ -1,0 +1,42 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'remoted run',
+
+DESCRIPTION => 'remoted run',
+
+LONG_DESCRIPTION => <<'EOD',
+  * if a subpbs target (a node in the dependency tree) is remote, ie: \\\\\\\'server:/path/node\\\\\\\',
+	it is natural to try building the node on that server. if that server is not a PBS node,
+	building it on the master or any PBS node is equivalent.
+	Thus, nodes on the master should be build on the master if possible.
+	
+    * should the master have any node to build?
+    * using P2P synch, don\\\\\\\'t all PBS nodes have the same distance to any node?
+    * if all nodes are synched, even "server:/path/node\\\\\\\' should be synched. Or?
+    * can we simply supply local node names and let PBS find where they are physically, eventually synchronizing them in the swarm (this is -sd distributed)
+    * the swarm should synchronize all the time even if PBS is not running
+      * depending on the synchronization state, a PBS node can accept some nodes but not other
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

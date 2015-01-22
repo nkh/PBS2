@@ -1,0 +1,36 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ABSTRACTION_LEVEL' => 'system',
+
+'ORIGINS' => [
+'304, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+'Support/EMP', 'Build libraries/EMP specific libraries',
+],
+'NAME' => 'Early verification that built product matches customer order',
+'DESCRIPTION' => 'Sales representatives define the agreed product offering in a structured format that can be verified towards the product description files.',
+'LONG_DESCRIPTION' => 'Sales representatives define the agreed product offering in a structured format that can be verified towards the product description files. Sales representative can specify both existing components of the product offering and not yet existing components. The verification presents the mismatch between what has been agreed and what is delivered. This allows a continuous report on what has actually not yet been delivered to customer.
+',
+'RATIONALE' => 'Saves time by enabling early verification that the product description matches what the customer has ordered. Today this is done manually by testers that discover that components are not activated correctly - late in . This wastes a lot of time since it is done after building and during the late test phase. By continuously, and as the first stage in the testing, check the specified product description automatically towards a formalized product offering definition, much wasted time can be saved.
+
+Design/Implementation Notes
+- Tags in Word that can be parsed by a tool and verify against product description.
+- A tool that enables tick marking of components that exists and components that do not exist.
+- It be better to create a customer order based on the information present in the product description files instead for verifying if the product description can match the order.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => ['Validation of System Description'],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

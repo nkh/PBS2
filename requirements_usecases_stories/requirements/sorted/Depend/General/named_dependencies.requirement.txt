@@ -1,0 +1,44 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'named dependencies',
+
+DESCRIPTION => 'named dependencies',
+
+LONG_DESCRIPTION => <<'EOD',
+Adding pbsfile and other dependencies throught the "normal" dependency mechanism is the right way to do it but it also means that %DEPENDENCY_LIST is going to include them.
+
+This will break all the rules we have today, IE an object file build command doesn\\\\\\\'t want to have the Pbsfile in the %DEPENDENCY_LIST.
+
+We have already planned to have a mechanism to name the dependencies. This mechanism should be expanded so new names can be created dynamically. IE %DEPENDENCY_LIST should be under user control, with a default implementation. We can then add the pbsfile dependency and name it PBS_PBSFILE. The plugin handling names is then free to add it or not to DEPENDENCY_LIST.
+
+The named variables should be made available to the builders.
+
+The existing lpugin to evaluate coammand line still exists but should be called after the named variable plugin.
+
+  * named variable plugin should be definable in a rule.
+  * variable naming should be done as a node sub (as well as the node attribute)
+
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

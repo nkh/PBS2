@@ -1,0 +1,38 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['316, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'] ,
+CREATORS => ['ejerrus'],
+
+CATEGORIES => [],
+NAME => 'Local build clusters',
+
+DESCRIPTION => 'Build clusters are available locally to organizational units.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+Build clusters are available locally to organizational units.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+The local build clusters have helped a lot increase build performance and automate other processes.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+a build is distributed to the local cluster and where the builds are effectively done is logged.
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 5, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

@@ -1,0 +1,42 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+ABSTRACTION_LEVEL => 'system',
+
+ORIGINS => [
+	'209, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+	'IR 104865 "Rebuild time is too long" - figures',
+	'KZ-PM_3 ....',] ,
+CREATORS => ['ejerrus'],
+
+CATEGORIES => ['Metrics/EMP'],
+NAME => 'Maximum build time',
+
+DESCRIPTION => 'Clean build takes less than 30 minutes',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The time required to completely build a Software Platform project, that is similar to a current project of R13, from scratch (clean build) takes less than 30 minutes.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Cost for longer build times is unacceptably high.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+The build time is less than the maximum build time
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

@@ -1,0 +1,32 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'229, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'Requirements-driven development',
+'DESCRIPTION' => 'The implemented functionality and properties of the build system are documented in requirements.',
+'LONG_DESCRIPTION' => 'The implemented functionality and properties of the build system are documented in requirements.
+',
+'RATIONALE' => 'There is no documentation today, which makes it virtually impossible to maintain the system properly - how is it known what the system is expected to do and not do?
+Furthermore, this enable test tracing to requirements.
+Design/Implementation Notes
+1. A requirements repository
+2. Requirements-driven development.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

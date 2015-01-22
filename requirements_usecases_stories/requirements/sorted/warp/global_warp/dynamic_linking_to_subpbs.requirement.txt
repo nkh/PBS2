@@ -1,0 +1,32 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'dynamic linking to subpbs',
+
+DESCRIPTION => 'dynamic linking to subpbs',
+
+LONG_DESCRIPTION => <<'EOD',
+	if another _build_ created a subpbs that can be reused, it shall not be created again
+ 
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

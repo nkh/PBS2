@@ -1,0 +1,33 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Rule_scoping',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- example
+		a => b; b => c; c => d; d => e;
+		\'pbs a\' would run 20 rules while the minimum is 4
+
+	- allow rule scoping
+	- Can the scoping could be made automatically
+	- per rule
+	- rules match a node and generates dependencies, rule scope is attached to the dependencies
+	- rules scope is by name, not by reference
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

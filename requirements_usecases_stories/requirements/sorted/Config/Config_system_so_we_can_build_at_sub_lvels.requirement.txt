@@ -1,0 +1,33 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Config system so we can build at sub lvels',
+
+DESCRIPTION => 'Config system so we can build at sub lvels',
+
+LONG_DESCRIPTION => <<'EOD',
+	use default config if none
+	keep the config used to build the sub level when the sublevel was a sub componant (kept in out directories?)
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

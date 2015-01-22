@@ -1,0 +1,627 @@
+
+Work very seriously on the repositories (is there still a repository in PBS2 when everything is distributed?)
+	when choosing a node from the repository, the first one might be invalid while
+		the second one, from an older build, might match the digest of the dependencies
+
+
+when modifying a very big project, we may just want to override some file and pbsfiles. The part that is not modified 
+	is stilled checked and cache is regenerated for it. adding a --source_directory for the changed elements has an impact 
+	on the whole project. still the whole project has to be verified as we can add and remove files at any time wothout
+	pbs knowledge. with micro warp and watch servers, this could be very fast anyhow. Anythin we can do to speedup thing?
+
+
+with new run projects, forking, the way it is implemented today, uses too much memory
+	=> we could generate a warp tree and restart in warp after the depend step
+
+
+use a DB to store the dependency graph?
+
+watch server scalability:
+	under linux, we don't need to watch all files since the directory
+		gets information about what node changed
+		
+	with big projects, storing the fukll path to the files is not efficient,
+		ex: 50_000 nodes * 60 chars = 3MB without perl overhead, this can be easilly reduced with a factor 10
+		30_000 is already enough for inotify to bail!
+
+Pbsfile cache:
+
+	     .------------------------------.
+             |  PBS ROOT, package 1 cache   |
+             '------------------------------'
+                             |
+                +------------+---------------+
+                V                            |
+             .----.          .---------------|------------------------------------.
+             | A  |          |               | .--------------------------------. |
+             '----'          |               | | Other dependencies than nodes  | |
+                |            |               | '--------------------------------' |
+                |            |               V                  ^                 |
+                |            |            .----.                |                 |
+        +-------+-------+    |            | B  |----------------+                 |
+        |       |       |    |            '----'                                  |
+        V       V       V    |               |                                    |
+     .----.  .----.  .----.  |       +------ |--------+                           |
+ +-- |DA1 |  |DA2 |  |DA3 |  |       V       |        V                           |
+ |   '----'  '----'  '----'  |    .----.     |     .----.                         |
+ |                           |    |DB1 |     |     |DB3 |---------------+         |
+ |     Local dependecies     |    '----'     |     '----'               |         |
+ |                           |               |                          |         |
+ |                           |               |                          |         |
+ |                           |  .------------|-----------.              |         |
+ |                           |  |            V           |              |         |
+ |                           |  |         .----.         |              |         |
+ |                           |  |         | C  |         |     .--------|------.  |
+ |                           |  |         '----'         |     |        V   P4C|  |
+ |                           |  |            |           |     |      .-.      |  |
+ |                           |  |    +-------+-------+   |     |      '-'      |  |
+ |                           |  |    |       |       |   |     |       |       |  |
+ |                           |  |    V       V       V   |     |  +----+----+  |  |
+ |    Do not forget links    |  | .----.  .----.  .----. |     |  V    V    V  |  |
+ +------------------------------->|DC1 |  |DC2 |  |DC3 | |     | .-.  .-.  .-. |  |
+                             |  | '----'  '----'  '----' |     | '-'  '-'  '-' |  |
+                             |  |                        |     '---------------'  |
+                             |  .------------------------.                        |
+                             |  |    package 3 cache     |                        |
+                             |  '------------------------'                        |
+                             |                                                    |
+                             .----------------------------------------------------.
+                             |        package 2 cache, includes sub caches        |
+                             '----------------------------------------------------'
+
+	This effectively means having a tree (graph?) of obsfile caches that we can use to buid
+	the dependency graph. if a pbsfile cache is valid, we can merge the nodes it contains into
+	the dependency graph as we do with C dependencies caches.
+	
+	if a pbsfile cache is invalid, we rebuild the cache and trigger all parents. We must
+	remember to check linked nodes when using this type of cache.
+
+	isn't building the cache from the bottom up close to eliminating from a warp cache?
+	
+	build md5 cache  while the files are 'hot'
+	
+keep md5 in the watch server so we can reconstruct the md5 cache without computing any md5
+
+keep node build time
+	=> parallelisation can profit from starting "heavy" node builds first
+	=> generate stats (longest node, # dependencies, ...)
+	=> graphs could be colorized depending on total build time for node and dependencies
+		+ could have the build time in the graph
+	=> graph could be colorized by node build time, showing the heavy nodes
+	=> colorize nodes by # dependencies or dependencies build time
+	
+
+use Micro::Sig to check argument type
+
+
+#C Depender and builder should fall back to the normal C depending if no corresponding object file is found in the graph
+	=> veryfy the object file is rebuild weather the object file comes in before or after the C file
+	=> give a warning when falling back to std method
+	
+Message  664 C files dpended, 664 in the cache should also  shw how many where not in the cache
+
+-dpu should show where the module was pbsuse'd (at least for level pbs modules
+
+
+through some  ctags and  gcc/xml, we could guess our way through a pbs file
+without use input
+
+defining subpbs with a sub (planed in version 2) allows us to:
+	give a sub that checks the type of the node to generate and create
+	a virtual subpbs if non exists in the sub directory (for known types)
+ 
+	show a message if a subpbs is generated
+	use pbsfile if it exists
+	if given --generate_missing_pbsfile, ask if a real
+		pbsfile should be generated. practical if the virtual
+		generated pbsfile doesn4t fit (ex dirs or files to ignore, more configs)
+  
+#include "xxx.h", node should be display as "./xxx.h" in a dnamic system view
+
+co-operation between the build system and the call graph system
+	given a function name, ze we could find zhere it was build and zhith what switches, etc..
+ 
+shall we dump the node config as a comment in the node digest?
+
+What happends when we want to give -Mcpu xx to the compiler?
+	do we rebuild properly
+	does warp rebuild properly
+ 
+
+Distribution via distcc:
+	when gettig close to the end of the build, we want to remove slow machines
+
+	when only slow boxes are left building, kill the builds and build
+	with fast nodes or locally
+
+Check pass:
+	we should use the md5 cache or the watch server data if available
+
+check why the check pass takes so long time
+
+statistic to show time spend by pbsfile instead for glkobal PBS run
+
+we need a system (UI?) to be able to show more debugging informations without needing to restart
+
+Watch server synch must take care of removed and added files during the new run
+	Resend and verify the node list (could keep the first list to compare with)
+	problem is also due to warp signature not matching
+	flush all watches and re register
+ 
+Verify with the watch server before loading the warp file to avoid loading it if unecessary
+
+Split warp file in smaller files (micro warp)
+
+why do we get a memory usage boost when generating the warp file
+
+possibility to register cli switches anywhere
+	pbs moduele / plugins / pbsfiles / pbsConfigSwitches.pm
+ 
+Add switch for building preprocessor information
+
+Depend and build: first time rebuild because the depeder changed and the object file digest contains it's md5. it doesn't matter if the
+	depender rebuild it. it might be possible to fix that by removing the digest
+
+why do already build nodes (not needed rebuild) show on the screen? was probably -bni
+
+change name from triggered to matched in dependers
+
+keep stat on what is build, where, by what. This will be even more important
+	when pbs gets distributed
+
+merge sequential and parallel build code
+	sequential build == -j 1 build
+	keep it effective if possible
+	use zeroconf to to parallelize build if possible
+ 
+warp verification is too long
+
+show watch server query time
+
+watch server http interface
+
+change d:d;cpp to use the same system as d:d:cl
+
+PrintInfo: get current level function and also accept a level when PrintInfo is called
+	this should make it easier to align output
+
+Regeneration of warp takes too long time
+
+keep in the node if has been 'touched' by the pbs run
+
+Add a LocateFile cache to find nodes faster
+
+encapsulate pbs runs in objects
+
+In warp mode Pbs, we know that nodes ARE triggered so we shouldn't need to check them just add them to the build sequence
+
+display which pbsfile is run at level xxx
+
+PBS2 UI should display what target are available, from the doc or the rules
+
+possibility to add docs to the rules and extract them
+
+find a way to make disgest compare faster. a digest of the digest?
+
+what is DEPENDING_PBSFILE and why can it be undef in digests
+
+change digest format
+ digest = 
+	{
+	variables =
+		{
+		}
+	dependencies = 
+		{
+		# checking this could be skipped if not in the watched file triggered nodes
+		}
+	pbsfiles =
+		{
+		}
+	...
+	}
+
+most of digests contents is for pbs modules!
+
+have a single function to generate digest instead for manually generating them at multiple places
+
+linking node xxx
+	inserted at c_depender = c_depender
+	give a better message ("from C depender cache ..")
+ 
+get display warp tree to work again
+
+pbsfile cache
+  if nothing changes use subpbs graph directly
+   check if linked nodes exist in the graph (can come later)
+   
+check config when linking??
+
+micro warp = split warp, pbsfile cache = reuse graph without warp
+
+distributed pbsfile
+ subpbs elements are on foreign systems (depend and or build)
+ 
+
+0.04s to display "build done' is too long
+
+warp file generation
+ use db
+ us different method/algorithm
+ 
+verify warp faster
+
+write test for thee external pbs componants rules/C Compiler/cl ....
+
+... has matching subpbs should display information on the subpbs
+
+profile pbs overhead when building a node
+
+libraries are normal dependencies and should not only be part of the config
+
+system libraries should also be dependencies
+ we have a problem when the linker/compiler  locates different libraries depending on switches (ex multi threaded, debug)
+ 
+peer to peer distribution of object files and other objects
+
+document (flow) how simplified rules work
+
+can we handle [LOCAL] through normal rules?
+
+how do we make distributed nodes local or find them when we need to link  with them?
+
+add install rules to pbs
+
+set node{BUILD_DONE} = "message" and display is when building the node
+
+virtual should have digests when they ie depend on variables
+
+digest and build should put the md5 in the cache while the file is 'hot'
+
+smaller (discrete) version of dcdi. showing a counter for example
+
+smaller version of --dd
+
+generate a big system online (generate C file, h files, ...) to test pbs
+
+accelerate warp writting
+
+make subpbs definiton format better and allow a sub to define subpbs
+
+message:
+ uniq id = explaination
+ single place = easy to change
+ remove pbs exception stack from display
+ 
+sort options + option UI
+
+display files left to check instead for rotor
+
+registrable exception handler; checkout file, explain, ...
+
+PBS2 reproducibility
+	be able to run one of the previous build, keep a list of triggered node and use the list
+	even if the nodes don't trigger
+
+	use a cm system
+ 
+dynamic linking to subpbs
+	if another _build_ created a subpbs that can be reused, it shall not be created again
+ 
+subpbs objects are kept betxween runs not only warp tree (which are also kep in memory)
+	today, subpbs are kept in subpbs packages
+
+	subpbs objects depend on their pbsfiles, if the pbsfile is modified, the object is deleted
+ 
+have a swapping policy for the objects live in pbs2 deamon
+
+debug application to show what is live in the pbs2 deamon (list; search; sort) and eventually
+	delete objects manually (hmm sounds much like normal processes! can we use system tools?
+ 
+Graph display is an important tool, we also want to see how nodes get into the graph (pbsfiles, rules, ...
+
+make debugging work again, add a debugger to pbs and give examples
+
+Builders should not be transformed to sub but kep as text. if the builder is a sub ref,
+	keep the name of the sub and the file where code is kep
+ 
+Try the sub seriliazzer again
+
+Use in memory compression (try to have a global dictionary to get real effective compression)
+
+serialized warp file can still be used to 
+	save memory
+	keep the builders in memory and the graph in a warp file referencing the live builders
+	this would remove the neeed to runn the subpbs
+  
+linking the dependency graph is not necessary (save memory and avoid circular references which bug perls memory mgmt)
+	instead have symbolic links
+ 
+identical rules, and other objects  should be shared between different builds (even remote ones)
+ 
+avoid reloading of pbs module, keep their text in a cache, same for pbsfiles
+
+config module/ utilities a la Ulf Obigo
+
+web interface to pbs2
+	start build
+	config
+	information about server
+
+automatic build
+	at time
+	on in checking of files
+	on file modification
+  
+add pbs packages for 
+	linting
+	memory checking
+	other languages (ex java)
+	interation with makefiles
+	integration with vcproj
+	unit testing
+	code coverage
+	node subs
+ 
+Usability
+	curses interface to choose among switches
+	group switches
+	change from progressbar tolittle to more  to full display while running (and back)
+	output windowd to be able to analysze a node while the rest of the build is running
+	pause/restart
+ 
+remove __private constructs from the code
+
+remove dependency on IxHash, use an array
+
+dependers should be able to return node subs
+
+support windows from the begioning (path:independent module)
+
+add auto install and test for windows (no user (nadim) interaction
+
+add losts of hello worlds example for the different parts of pbs
+
+merge obigo rules and config changes and use them as 'standard'
+
+check how to send args to dependers and depend post depender, the whole thingy is not clear at all
+
+subpbs shall be more hierarchical and return info to the top pbs (ex linker args)
+
+UI + cli for warp files
+
+no our for access from post pbs
+
+NO our even for do files (warp bug when using pbs from a subpbs!)
+
+add test for pbs calls from pbs (see bug above)
+
+Gui for the pbsfile => project manager?
+
+Config system so we can build at sub lvels
+	use default config if none
+	keep the config used to build the sub level when the sublevel was a sub componant (kept in out directories?)
+	
+Rewrite the Graphviz/movies module
+	is there something else we can use?
+	as a post pbs
+	
+Integrate some of the plugins and check if some build in functionality should be in plugins
+
+Add the delete random files in the out directory to the PBS distro
+
+Add a (almost)random source node modifier to check if the build should be remade
+	ex C and H files can be easilly modified without modfying what they define
+	
+Most testing should be done without testing PBS output
+	pbs output should go to a display/filter app (that app should be tested for output and look)
+	make it possible to test pbs elements as well as the whole pbs
+	=> keep a list of what is happening in pbs
+	loaded pbsfiles
+	run rules
+	added dependencies (when why, ...)
+	checked files
+	cached files (and what cache for what purpose)
+	build files
+	warp/md5 generation
+	...
+  
+heterogen build nodes (and depending and componant locations and build system)
+ distributed pbs on heterogen architerctures
+
+Nightly build/ test example
+
+Multiplatform builds (variations) on a single pass
+
+licence
+
+log/ interface theough a web server ?
+ cgi ajax?
+ 
+no globals in packages or subs (is there a pragma for that?)
+
+win32::Path::String module
+
+use ReadOnly module
+
+use ReadySet documentation templates http://readyset.tigris.org/
+
+For the UI app, stop after each main phase (warp check, depend, ...) to be able to check what is happening 
+	this is related to the possibility to recreate a state before a pbs run
+	even if things aren't stopped, we should be able to look through a "history"
+ 
+UI, if a node is displayed and pbs changes it, the window should update the display
+	debugging, this also means the node must be hookable to the display
+	it should be possible to select a node group (to be rebuild, in a package, ...)
+ 
+	this should also work with a view of a graph
+
+
+Add the warp file dependencies (all pbsfiles and the ones that fix pbs problem with variable dependencies)
+	to the watch server
+ 
+the scheck step could be optimized by using info from the watch server. When running in warp mode
+	all the new nodes are by definition triggered(with the exception of nodes for which dependencies as they
+	were before (recheck before build option)). thus checking is not necessary and build sequence creation
+	can be accelerated
+ 
+
+Some the pbs checks for a node can be delayed after the the sub dependencies check. We need to keep a list of all the triggering reasons.
+
+time/profile all major steps
+
+use $node->GetLocatedPath() to implements locate cache
+
+message "triggered by sub dependency" is not informative enough.
+
+Faster warp generation.
+
+Real documentation
+
+Extract info from pbsfile and generate a graph (overview)
+
+better documentation for the internals
+	all caches
+	warp trees
+	cache synchronisation (how it is done)
+	watch server and synch
+
+-documentation option is good and should be made better
+
+document how warp is different from normal run
+
+document how simplified rules work, specially relative pathes
+	a => b
+	a => $path/b
+	a => ./b
+	...
+	
+-sd in warp signature?
+
+creator creator => easy to write, avoid writting dependers
+
+explain creators and what they should do
+
+faster startup
+	reduce loaded modules and code size 
+	load modules only when needed
+	
+keep (or generate) build statistics
+	node, build time, percentage, pbs overhead, shell, distribution data
+	
+all generated data should be exportable to XML/HTML
+
+add/replace :silent_not_exists with :original_definition => warn if not true
+ config hooks ?
+ 
+catch broken builds and synch warp
+
+check should use watcher data
+	ask the node to check itself or tell it is has positively or negatively checked
+	
+automatically reduce the numberof pbsfiles to accelerate dependency steps
+ regenerate if pbsfile is modified
+ this is what warp does but it also removes the rules
+ 
+ subpbs would still be usable
+
+possibility to inline the rule documentation with the rule
+	AddRule 'some name'
+		ruledoc
+			"this rule does this and that" .
+			" because we want it to" .
+			" do it" 
+		=> [ Depender => xxx]
+		=> Builder ;
+		
+	this allows use to display info about the rule if queried or in --dd
+	 inline the information in graphs (specialy over view graphs)
+	the doc should still be available for pod (at least without redefining it)
+	
+	
+all elements to AddRule should be typed to allow giving them in different orders
+	use named arguments for all subs. And rules ?
+
+
+scoped rules
+	AR a => b
+		{
+		ar b => c
+		
+		# only there rules are valid
+		# or other global rules and these are valid on b when it was inserted by a
+		# or used to override a global rule (without having to redefine rules and run subpbs (as of today))
+		# or used to locally to override a local rule
+		
+		# shall we ba able to locally REMOVE a rule?
+		}
+	
+	are scoped rules attributes of nodes or rules?
+	
+discrepancy between added and watched files?
+discrepancy between triggered nodes (by warp) and nodes in the wrp mode pbs run
+
+timing by pbsfile (keep stats, depth, time, parent, node to depend)
+
+use watch server data in check
+
+no physical node dependencies, symbolic links only
+ difficult to dump ?
+ ancestor ?
+ 
+pbs server shall have a swap policy and maximum used memory
+
+seldom used node attributes shall be kept on the fs
+
+pbs UI should also interface with the pbs server
+
+it shall be possible to trigger nodes, branches from the gui (simulate modifications)
+	nodes that are build should be marked in the UI to see the result of the build
+ 
+explain why stopped warp builds only build what is necessary next time (does it go in the sub dependencies anyway)
+	this is good but how (:) why) does it work
+ 
+populate md5 cache from watch server or change the way md5 is verified
+
+do "check" in a more efficient order
+
+why did check remove BUILD_DONE?
+
+locate source should be cached + it seems that locate is called a bit too often
+	keep stats of how often a file md5 is checked and how often a locate is done, ....
+ 
+each pbs step shall be usable and testable separately
+	ie, would have been practical to be able to change warp module easily
+	
+warp shall not depend on the information generated in the other steps but extract it from the graph
+	ie, what pbsfiles are used is not generated in warp
+	
+source directory watch servers
+	if no change happened, no need to locate the files, last position is still valid
+	
+Are the pbsfiles watched?
+
+nodes that are inserted in the build sequence can be build immediatly if
+	no further modification of the build sequence is done, ie optimisation (multiple compile)
+	or parallel build (though it is possible to start the builds even when parallelisation will be done)
+	this is for VERY big builds or build where check takes a long time (ex remote nodes or generated nodes)
+ 
+UI to show how pbsfiles and files are choosen depending on the --source_director(ies) (a hook to popup the tree containing the choosen file?)
+
+
+Set the location of a node in the rule matching it thus overriding the locatefiel mechanism
+	ar 'nnn', [ ...................], builder, FIXED_LOCATION("somewhere") ;
+	all attributes should be accessible this way
+	
+make watch server protocole more light weight
+
+use standard protocole for watch server, soap, whatnot
+
+accelerate dependency nodes merging
+
+possibility to list what nodes are triggered or have their md5 changed (global check override)
+	this would allow us to test the system
+	same thingy we want in the ui except we do it by node and not in a file
+	
+
+

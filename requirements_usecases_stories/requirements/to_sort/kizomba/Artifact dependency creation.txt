@@ -1,0 +1,45 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => [] ,
+CREATORS => ['qkolgri'],
+
+CATEGORIES => [],
+NAME => 'Artifact dependency creation',
+
+DESCRIPTION => 'Rule dependencies can be created explicitly or implicitly',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+If dependencies are direct and known in advance, explicitly state them in a rule definition. On the other hand if dependencies are indirect and the dependents show up on the fly, a dynamic handing is needed.
+
+NOTES:
+enadkhe: this is why most pseudo intelligent systems fail! There might be interesting requirements related to this one but in itself this  is a very bad thing to do
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 1, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 4,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS =>
+	[
+	'Dependencies can be automatically generated',
+	'Dependencies can be added manually',
+	'Dependency generators are configured by the system user',
+	'Multi dependency',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

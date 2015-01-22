@@ -1,0 +1,33 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'349, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+'SR 103, CME3 System Requirements Specification (1/1056-CRH 109 891 Uen)',
+
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'Fault-tolerant to dropped network connection',
+'DESCRIPTION' => 'Builds that require network connections are fault tolerant to lost network connections.',
+'LONG_DESCRIPTION' => 'Builds that require network connections are fault tolerant to lost network connections.
+',
+'RATIONALE' => 'Over night builds will not fail because a file was temporarily not available.
+From time to time the network connections are lost. Builds are failing or tools have to be restarted.
+This shall be prevent by trying to connect to the server from time to time and recover the session.
+E.g. clearmake retries to find a file several times until it writes an error and stops a build.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

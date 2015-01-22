@@ -1,0 +1,35 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'39, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+'Support/EMP'
+],
+'NAME' => 'Build Process specification',
+'DESCRIPTION' => 'Each build process that the build system must be able to support is available to the build system owners and the IT department.',
+'LONG_DESCRIPTION' => 'Each build process that the build system must be able to support is available to the build system owners and the IT department.
+',
+'RATIONALE' => 'A specification of the build process helps IT to define possible points of congestion, where to measure, etc.
+Build system developers must understand what the build system must support so the build processes are part of the requirements on the build system.
+Design/Implementation Notes
+- Agree on a format in which the process descriptions must be documented. What to be included must be agreed upon by build system developers and IT department.
+- Create a template that shall be used for all process descriptions
+- Designate a central repository in which all supported processes must be placed.
+- Make the central repository publicly available.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

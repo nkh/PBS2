@@ -1,0 +1,32 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'350, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+'Environment/External tools',
+],
+'NAME' => 'Fault-tolerant to missing licenses',
+'DESCRIPTION' => 'A build does not immediately fail if there is a license problem with a subsystem that the tool rely on.',
+'LONG_DESCRIPTION' => 'A build does not immediately fail if there is a license problem with a subsystem that the tool rely on. If a subsystem is unavailable, a number of retries are made before the build fails.
+',
+'RATIONALE' => 'E.g. when a ClearCase license are missing a file cannot be read and the build fails.
+Fault-tolerance makes the system more robust.
+Design/Implementation Notes
+One solution for ClearCase is given by clearmake. If a file/vob is not access able clearmake tries to reach the file a second, third time. It is possible to configure this feature, so it can be decide how often clearcase retries to read a file, ...)
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

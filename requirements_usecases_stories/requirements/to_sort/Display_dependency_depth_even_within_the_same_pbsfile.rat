@@ -1,0 +1,47 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Display_dependency_depth_even_within_the_same_pbsfile',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- within the same pbsfile, dependency depth is not visualized,
+		subpbs dependency are indented and the dependency depth [PBS/0]
+		is displayed. Also when information about dependencies, which were
+		added in the current pbsfile but depended elsewhere, is displaed, the
+		information is difficult to grasp is there is no visual cue is given
+
+	- the dependency depth can be visualized by indenting the dependencies or by 
+		including the full dependency path
+
+	- the dependency path is passed to the subpbs for display
+
+	- current pbs version
+		** Depending [PBS/0] **  
+		=> Creating dependency tree for ... [PBS/0]
+		   [0] \'./all\' [ __VIRTUAL ] has dependencies [./1 ./2 ./3], rule 1:all:
+		   [0] \'./1\' has dependencies [./A.project], rule 2:patch_project:            
+ 
+	- PBS2 display
+		** Depending [PBS/0] **  
+		=> Creating dependency tree for ... [PBS/0]
+		   [0] \'./all\' [ __VIRTUAL ] has dependencies [./1 ./2 ./3], rule 1:all:
+		   	[0] \'./1\' has dependencies [./A.project], rule 2:patch_project:            
+
+ 
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

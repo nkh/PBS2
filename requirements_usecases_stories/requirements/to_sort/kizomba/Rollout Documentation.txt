@@ -1,0 +1,51 @@
+
+{
+UUID => undef ,
+TYPE => 'requirement',
+ABSTRACTION_LEVEL => 'system',
+
+ORIGINS => ['Kizomba project'],
+CREATORS => [qkolgri],
+
+CATEGORIES => ['User documentation/Build System'],
+NAME => 'Rollout Documentation',
+
+DESCRIPTION => 'A set of documents shall accompany every formal release of the build system.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The following documents shall accompany a formal release of a specific version of the build system:
+- Upgrade Document
+- Release Notes
+- Other
+
+Notes:
+Users complained about unclear content in the release notes:
+	All new bugs and changed behavior must be evident from release notes
+	
+SWBP users are surprised by the new behavior when a new build system is released and wish to have a better understanding of the new build system
+
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+The rollout documentation facilitates the use of a specific version of the build system.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 4,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

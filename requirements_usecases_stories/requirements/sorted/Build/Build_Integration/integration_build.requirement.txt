@@ -1,0 +1,39 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'integration build',
+
+DESCRIPTION => 'integration build',
+
+LONG_DESCRIPTION => <<'EOD',
+  * We already thought about letting a file modification trigger a build in the background.
+  This is like CruiseControl but at the file modification level instead for the file check in level.
+  In a distributed sytem, the build of a componant (project) could also act as a trigger for an **integration build**.
+  
+    * This could be used to have a graphical representation of the system and what is already "integrated"
+    * There are other visualisation ideas to find here, an example would be to choose a sub system and a version and check what other version of the other subsystems are needed to be able to release (some graphviz like representation)
+
+  * A system, like above, that lets any sub system trigger an **integration build** (in its own sandbox), doesn\\\\\\\'t need any master PBS node. It\\\\\\\'s exactly the opposit of what PBS does today
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

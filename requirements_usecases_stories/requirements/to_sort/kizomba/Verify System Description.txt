@@ -1,0 +1,53 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => [
+'310, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+'IR 86679, "Stop the build if product description file contains section [-Modules]',
+] ,
+CREATORS => ['ejerrus'],
+
+CATEGORIES => [],
+NAME => 'Verify System Description',
+
+DESCRIPTION => 'System Description files are verified.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+System Description files are verified to assure that:
+- the description syntax is followed
+- configuration variables are defined
+- [___]
+
+If verification fails, the build does not continue.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+For our Linux project we had to convert all 1551 files to GNU makefiles. We found that these contained syntax errors or at least unspecified syntax that was apparently accepted by SDE, though it was not always clear in what way. It also requires handwork to convert.
+
+Verification ensures that the description files are written correctly.
+
+Descriptions files must follow a certain format. Users will work more efficiently if they can get help from the system when a description file is not written correctly.
+
+Today, the description files (some known as 1551 files) are very complex and constructs are easily misused or erroneously used.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'Verification of System Description upon check-in',
+	'Verification of System Description upon build',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

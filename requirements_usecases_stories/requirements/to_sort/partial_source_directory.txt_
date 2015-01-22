@@ -1,0 +1,18 @@
+source directory can be defined for a sub directory only
+
+ex:
+	root1
+		S1
+		S2
+		S3
+			SS31
+		S4
+		
+		
+we want to use root 1 except for SS31 that we want to take fro m
+	root2
+		S1 (this one instead for Root1/S3/SS31)
+		...
+		
+		
+s-sd root2/S1=>root1/S3/SS31

@@ -1,0 +1,41 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => [
+'SDE.FR-16, 2/1056-LXA 119 387, System Requirements for SDE, Rev PB5',
+'SDE.FR-48, SDE.FR-49, SDE.FR-50, 2/1056-LXA 119 387, System Requirements for SDE, Rev PB5',
+],
+CREATORS => ['qkolgri'],
+
+CATEGORIES => [],
+NAME => 'Rules match node names using regular expressions',
+
+DESCRIPTION => 'Rules match node names using regular expressions.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Regular expressions allows for full flexibility in node name matching. A simpler interface can be added on top if required.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 4,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

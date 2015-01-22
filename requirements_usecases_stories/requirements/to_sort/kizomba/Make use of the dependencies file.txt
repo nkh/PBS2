@@ -1,0 +1,39 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'387, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'Make use of the dependencies file',
+'DESCRIPTION' => 'To avoid introduction of new packing errors, the "dependencies.txt" file generated during the build could be used (this file is available in the build environment of today). This should be used already on a module-level, before the module is integrated into the r-state of the product.',
+'LONG_DESCRIPTION' => 'To avoid introduction of new packing errors, the "dependencies.txt" file generated during the build could be used (this file is available in the build environment of today). This should be used already on a module-level, before the module is integrated into the r-state of the product.
+To verify a new label on a module, it is built against the product. During this build the dependencies.txt file should be compared with the previous one to find changes.
+Step 1.
+The user is prompted to check the packing directives for the files that have been changed manually with these help instructions:
+- If the first file in the row is declared as [Packaging_ExposedxxxFiles] then all following files in that row must be declared as [Packaging_ExposedxxxFiles] otherwise there will be build errors for the LSC packed sw
+- If the first file in the row is not declared as [Packaging_ForbiddenFiles], then none of the following files in that row must be declared as [Packaging_ForbiddenFiles] otherwise there will be build errors for the ESC packed sw
+- If the first file in the row is not declared as [Packaging_RestrictedFiles], then none of the following files in that row must be declared as [Packaging_RestrictedFiles] otherwise there will be build errors for the RSC packed sw
+There should be some kind of comment-field to mark that this has been done.
+Step 2
+The packing directives, for the changed rows, should be checked automatically by the same rules.
+When a file is to be checked in there should be check to see if there has been updates to the #include files. If there are updates you should be prompted to check the pack directives for the #include files, the rule is the same as above. 
+When checking in a completely new file, you should be prompted to check the packing directives of all files included by this file.
+',
+'RATIONALE' => 'By doing this, the pack-errors will be spotted and corrected already at module level and never integrated in the product!
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => ["A node is associated with a packaging type"],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

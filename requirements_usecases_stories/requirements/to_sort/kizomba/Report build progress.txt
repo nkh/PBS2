@@ -1,0 +1,53 @@
+
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['Chapter 6.1, 1/198 17-LXA 119 387, SDE User Guide, Rev PA12',
+						'358, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'] ,
+CREATORS => [qkolgri],
+
+CATEGORIES => [],
+NAME => 'Report build progress',
+
+DESCRIPTION => 'Report progress during execution of the build',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+Report progress during execution of the build:
+- % done.
+- elapsed time per operation.
+- totally elapsed time.
+
+This progress information is reported before each build operation starts. The progress is updated without the need for manual interaction.
+
+Note that "reported" refers to the output interfaces and depends on how they are configured.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Users can plan their time better.
+
+Better statistics on the build process can be gathered for informational purposes as well as to find build bottlenecks.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+Start a build and check the progress information:
+- is reported after each build operation.
+- the reported figures are in line with the actual build progress.
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 4,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>['Build operations', 'Report build time'],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

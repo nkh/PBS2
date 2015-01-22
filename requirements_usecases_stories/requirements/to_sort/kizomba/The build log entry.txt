@@ -1,0 +1,46 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => [] ,
+CREATORS => ['Qkolgri'],
+
+CATEGORIES => [],
+NAME => 'The build log entry',
+
+DESCRIPTION => 'The log entry is a data structure containing the information added to the system log.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The log entry:
+- A log entry contains information about the user and how the tool is used.
+- Every log entry has a log type.
+- An MD5 is always added to a log entry if it references a file.
+- Log entries written to the log are accepted or rejected depending on their type and the types accepted by the logging mechanism.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+To keep data in the build log structured, define the data container that encapsulates log each piece of information written to the log.
+
+A build log entry can contain miscellaneous information such as information about the user, how the build tool is used, progress of the build etc.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 3, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'Build log information written by the build tool',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

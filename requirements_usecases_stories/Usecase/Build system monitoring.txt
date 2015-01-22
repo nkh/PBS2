@@ -1,0 +1,83 @@
+{
+TYPE => 'use case',
+ORIGINS => ['Kizomba project'],
+CREATORS => ['enadkhe'],
+
+ABSTRACTION_LEVEL => 'system',
+
+NAME => 'Build system monitoring',
+DESCRIPTION => 'Monitor the build system to check the environment or do long term capacity planning.',
+
+ACTORS_INTERESTS =>
+	{
+	'All build system users' => 'Find which build system element is at fault..',
+	'Build system support' => 'Quickly fix the faulty element in the build system is at fault.',
+	'Build system administrator' => 'Long term build system planning.',
+	'IT system administrator' => 'Long term infrastructure planning.',
+	},
+
+PRECONDITIONS => 
+	[
+	'Build system elements are defined as elements of the build system',
+	'Databases containing information about the build system elements usage and the builds is up to date',
+	],
+
+RELATED_REQUIREMENTS => undef,
+
+STEPS =>
+	ordered
+	(
+	'Generate report on the current build system health' =>
+		ordered
+		(
+		Comment => 'One of the following',
+		
+		'Generate report on the current build system health' =>
+			ordered
+			(
+			'Query the build system elements' =>
+				ordered
+				(
+				'Network' => {} ,
+				'Document handling system and Document Version Handling system' => {},
+				'Acceleration technology agent' =>
+					ordered
+					(
+					Comment => 'Acceleration technology dependent',
+					'How much is used/how much maximal capacity' => {},
+					'Disk usage and capacity' => {},
+					),
+					
+				'Disk usage and capacity' => {},
+				),
+				
+			'Query the current build' =>
+				ordered
+				(
+				'Build targets and variants' => {},
+				'Build complexity' => {},
+				'Build current status' => {},
+				'List of generated errors' => {},
+				),
+			),
+			
+		
+		'Generate report on the build system health for a specified period' =>
+			ordered
+			(
+			'Query the build system elements database' => {},
+			'Query the build system log database' => {},
+			'Generate statics from the databases input' => {},
+			),
+		),
+	),
+	
+SATISFACTION => 4,
+DISSATISFACTION => 3,
+	
+SUB_REQUIREMENTS =>
+	[
+	'Build information',
+	'The build system is reliable',
+	],
+}

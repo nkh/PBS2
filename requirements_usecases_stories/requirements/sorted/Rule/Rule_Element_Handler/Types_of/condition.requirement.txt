@@ -1,0 +1,72 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'condition',
+
+DESCRIPTION => 'condition',
+
+LONG_DESCRIPTION => <<'EOD',
+
+AddRule
+	Active       => $some_argument,
+	
+	Name         => \\\\\\\'object builder\\\\\\\',
+	Regex        => qr/\\\\.o$/,
+	
+	Creator      => \\\\&object_creator,
+	Dependencies => \\\\\\\'whatever\\\\\\\',
+	Depender     => \\\\&object_depender,
+	
+	Named_dependencies => # call Dependencies and Dependencies_sub handlers
+		[
+		# note that the same dependency can appear have multiple name and be in multiple groups
+		C_FILE => \\\\\\\'$name.c\\\\\\\',
+		XYZ    => \\\\\\\'$path/xyz/$name\\\\\\\',
+		GROUP  => [\\\\\\\'$name.c\\\\\\\', \\\\\\\'$path/xyz/$name\\\\\\\'],
+		GROUP2 => \\\\&object_depender,
+		],
+	
+	Condition => [GetConfig(\\\\\\\'XYZ\\\\\\\'), Dependencies => \\\\\\\'extra_dependency_file\\\\\\\'],
+
+	Condition =>
+		[
+		! $WIN32,
+		Config => [ CC => \\\\\\\'gcc\\\\\\\'],
+		Builder => \\\\\\\'%CC %FILE_TO_BUILD %XYZ\\\\\\\'
+		] ,
+		
+	Condition =>
+		[
+		$WIN32,
+		Config => [ CC => \\\\\\\'cl\\\\\\\'],
+		Builder => \\\\\\\'%CC /silly-option %FILE_TO_BUILD %XYZ\\\\\\\'
+		] ,
+
+	Condition =>
+		[
+		GetConfig(\\\\\\\'LINT\\\\\\\'),
+		Builder => \\\\\\\'%LINT %FILE_TO_BUILD\\\\\\\', # builders are additive
+		] ;
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

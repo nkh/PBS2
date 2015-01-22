@@ -1,0 +1,54 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ABSTRACTION_LEVEL' => 'system', # 'architecture', 'system', 'module', 'none'
+'ORIGINS' => [],
+
+'CREATORS' => ['nadim'],
+
+'CATEGORIES' => [ ],
+NAME => 'install_REH_automatically',
+
+'DESCRIPTION' => '',
+'LONG_DESCRIPTION' => '
+
+when a REH is encountered, PBS2 checks if there is an implementation for it. if none is found, the REH files are
+scanned to find a matching code file
+
+reh files register which reh they can provide
+the reh are not instanciated before they are used
+
+plugin reh are either
+	located in the reh to always load
+		even if loading does not mean instantiating the reh but just registrating it
+
+	located in the autoload directory
+		reh file name is the same as reh
+
+using reh on the pbsfile_run node is equivalent to an #include!
+
+
+keep track of the REH users if option set
+',
+'RATIONALE' => 'remove administrative burden from user',
+'FIT_CRITERIA' => '',
+
+'SATISFACTION' => 'undef', # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+'DISSATISFACTION' => 'undef', # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+'DOCUMENTATION_LINKS' => 
+	[
+	],
+
+'RELATED_REQUIREMENTS' => 
+	[
+	],
+
+'SUB_REQUIREMENTS' => 
+	[
+	],
+
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

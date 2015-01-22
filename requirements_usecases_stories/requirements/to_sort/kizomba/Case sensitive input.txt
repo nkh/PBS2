@@ -1,0 +1,37 @@
+
+{
+UUID => undef ,
+TYPE => 'requirement', # or 'use_case',
+
+ORIGINS => ['IR 79590, IR 99272, IR 99274, FIDO, 2008-06-09'] ,
+CREATORS => [qkolgri],
+
+CATEGORIES => [],
+NAME => 'Case sensitive input',
+
+DESCRIPTION => 'All input is case sensitive',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+To be platform and Operating System independent the build system has handle input and output data case insensitive.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 2, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 2,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

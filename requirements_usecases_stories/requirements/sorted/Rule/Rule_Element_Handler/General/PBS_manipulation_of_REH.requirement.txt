@@ -1,0 +1,35 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'PBS manipulation of REH',
+
+DESCRIPTION => 'PBS manipulation of REH',
+
+LONG_DESCRIPTION => <<'EOD',
+PBS adds the root rule
+PBS add the default REH (found in a plugin directory)
+
+default REH can be manipulated, REH added or removed
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

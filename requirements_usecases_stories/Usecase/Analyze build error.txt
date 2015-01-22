@@ -1,0 +1,38 @@
+{
+TYPE => 'use case',
+ORIGINS => ['Kizomba project'],
+CREATORS => ['qkolgri'],
+
+NAME => 'Analyze build error',
+DESCRIPTION => 'Analyze the current system in order to track build errors.',
+
+ACTORS_INTERESTS =>
+	{
+	'Build initiator' => 'Analyze build errors.',
+	},
+
+PRECONDITIONS =>
+	[
+	'A build failed.',
+	],
+
+RELATED_REQUIREMENTS => undef,
+
+STEPS =>
+	ordered
+	(
+	'Check the build data (log, artifact, ...)' => {},
+	'Run analysis tools' => {},
+	'Query information from the build system' => {},
+	),
+
+SATISFACTION => 4,
+DISSATISFACTION => 5,
+	
+SUB_REQUIREMENTS =>
+	[
+	'Build log visualization',
+	'Build logs',
+	'Structured output data',
+	],
+}

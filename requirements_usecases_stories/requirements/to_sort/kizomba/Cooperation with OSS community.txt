@@ -1,0 +1,33 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'375, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'Cooperation with OSS community',
+'DESCRIPTION' => 'The core functionality of the build tool and generic build rules are either coming from the open source community or are shared with that community.',
+'LONG_DESCRIPTION' => 'The core functionality of the build tool and generic build rules are either coming from the open source community or are shared with that community.
+Interaction is done through a medium and in a format that is non-proprietary. However, internal EMP processes are to be followed and the OSS development process is synchronized with the EMP process.
+',
+'RATIONALE' => 'Rationale
+We must be able to communicate without forcing the community to use proprietary tools.
+Design/Implementation Notes
+Use OSS tools and format for the OS part and synchronize with EMP\'s tools. This is trivial for most tools, IE: Clearcase, CDM, ...
+Experience can be drawn from the other projects using OSS components.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

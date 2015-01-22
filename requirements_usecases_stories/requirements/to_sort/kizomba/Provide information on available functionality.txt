@@ -1,0 +1,53 @@
+
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['Kizomba project',] ,
+
+CREATORS => ['QKOLGRI'],
+
+CATEGORIES => [],
+
+NAME => 'Provide information on available functionality',
+
+DESCRIPTION => 'Provide information on what functionality is available and how to use it.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The build system provides standard build functionality:
+	- build a project
+	- show configuration
+	- list dependencies
+	- ...
+	
+and functionality added by the user (new targets, rules, ...).
+
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+The build system can provide the information on the 'current' functionality to the layer interacting with the user, for display and to allow the control of the 'current'  functionality.
+
+The functionality is 'current' because different versions of the build tool, build rules, and even configuration, can influence what functionality is available.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 4,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS =>
+	[
+	'Get available rules',
+	'Get help on rules',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

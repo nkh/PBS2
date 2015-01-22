@@ -1,0 +1,50 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => 
+	[
+	'SDE.FR-72, 2/1056-LXA 119 387, System Requirements for SDE, Rev PB5',
+	'329, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+	],
+CREATORS => ['qkolgri'],
+
+CATEGORIES => [],
+NAME => 'A node is associated with a packaging type',
+
+DESCRIPTION => 'A node is associated with a packaging type.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The user can specify a packaging type for each node. The packaging type is a node attribute used by packaging rules.
+By default the node packaging type is undefined and invalid.
+
+NOTE:
+The current packaging section in the 1551-configuration file is extremely error prone.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Different (physical) nodes are delivered depending on the needs of the customer and what agreement the customer has.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+Build the system and package one of each package type. Check that the content corresponds to the configuration.
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'Permissible node packaging types can be configured',
+	'Validate packaging information',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

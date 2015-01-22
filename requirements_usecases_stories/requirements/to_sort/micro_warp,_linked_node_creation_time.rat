@@ -1,0 +1,29 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'micro_warp,_linked_node_creation_time',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '		- if a pbsfile re-run creates new nodes that where already present in the dependency graph, we need to check if the 
+			creation of the "linked to" nodes id done before or after the re-runed pbsfile. If previously, link to the
+			node, else all nodes "linked to" must now link to the newly generated node
+
+		- the mechanism to re-create the links must be configuration aware.
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

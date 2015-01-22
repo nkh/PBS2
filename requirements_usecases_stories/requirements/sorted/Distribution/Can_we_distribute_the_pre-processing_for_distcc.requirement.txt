@@ -1,0 +1,42 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Can we distribute the pre-processing for distcc',
+
+DESCRIPTION => 'Can we distribute the pre-processing for distcc',
+
+LONG_DESCRIPTION => <<'EOD',
+	1/ let n boxes run pbs till the dependency tree is buils on all boxes (fs are synched)
+		all boxes get the same build sequence
+		the master builder gives a slice of nodes to build to the slave builders
+		fs are synched
+		
+	2/ synch the needed files to the slave (do this smartly by building the nodes that have the same dependencies on the same box)
+		by remoting the distcc call to another box, synch of the dependencies must be done to  the builder box
+		if gcc is used instead for distcc, we get a normal remote shell build except for the synch (instead for nfs)
+		if we remote multiple builds and use distcc, we get part of the parallel build pre processed on the slave box
+			and the compilation distributed by distcc
+		!! no need to install the any files on the slave box as the needed dependencies are automatically synched! we have the md5s
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

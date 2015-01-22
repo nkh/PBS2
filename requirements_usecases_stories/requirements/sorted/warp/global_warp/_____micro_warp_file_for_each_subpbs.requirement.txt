@@ -1,0 +1,47 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => '...? micro warp file for each subpbs',
+
+DESCRIPTION => '...? micro warp file for each subpbs',
+
+LONG_DESCRIPTION => <<'EOD',
+	=> usefull if the whole warp tree must be rebuild . ex a Pbsfile is changed
+	=> not realy usefull in common case where pbs is run in warp mode
+	=> might be used to speed up warp file creation which become a list of micro warps
+	
+	=> decentralize warp files.
+		each warp file would depend on it\\\\\\\'s own dependencies instead for the global warp file to depend on all
+		Only the warp file part would need to be rebuild. 
+		We might even be able to restart building from a specific node instead for the root
+		another example is subpbses, they could have their own warp files
+	
+	=> hmmm isn\\\\\\\'t this no more than adding the pbsfiles as dependencies to the nodes?
+		=> except it is top down instead for bottom up!!!!
+		
+	=> if every node in the tree has a dependency to a pbsfile-node, a modification in a pbs file
+		would \\\\\\\'trigger\\\\\\\' the nodes, except that children to the triggered
+		nodes must also be removed as we don\\\\\\\'t know if they are part of the warp tree or not
+		
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

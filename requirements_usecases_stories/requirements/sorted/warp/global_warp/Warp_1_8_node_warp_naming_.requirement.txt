@@ -1,0 +1,35 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Warp 1.8 node warp naming:',
+
+DESCRIPTION => 'Warp 1.8 node warp naming:',
+
+LONG_DESCRIPTION => <<'EOD',
+	!we use the md5 for warp name, replace by node name + md5
+		not really interresting as we never look in there can be done with a trace if ever needed
+
+	#move the warp file in a sub directory too (all warps)
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

@@ -1,0 +1,66 @@
+{
+TYPE => 'use case',
+ORIGINS => ['241, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'],
+CREATORS => ['qkolgri'],
+ABSTRACTION_LEVEL => 'system',
+
+NAME => 'Packaging and delivery to customer',
+DESCRIPTION => 'Package the current system and deliver to customers.',
+
+ACTORS_INTERESTS =>
+	{
+	'Customer Project Office' => 'Package and deliver a customized system.',
+	},
+
+PRECONDITIONS =>
+	[
+	'The locally built product have passed verification (test).',
+	],
+
+RELATED_REQUIREMENTS => undef,
+
+STEPS =>
+	ordered
+	(
+	'Build the expected system as an official build.' =>
+		{
+		HANDLED_IN => 
+			{
+			Comment => 'The result is tested',
+			'Release build' => {},
+			},
+		},
+		
+	'Package the built system for customers' =>
+		ordered
+		(
+		Comment => 'One of the following',
+		
+		'First delivery to the customer.' =>
+			{
+			HANDLED_IN => 
+				{
+				'Package artefacts' => {},
+				},
+			},
+			
+		'Incremental delivery.' =>
+			{
+			HANDLED_IN => 
+				{
+				'Generate minimal patch' => {},
+				},
+			},
+		),
+	
+	'Make delivery available to customer.' => {},
+	),
+
+
+SATISFACTION => 4,
+DISSATISFACTION => 5,
+
+SUB_REQUIREMENTS =>
+	[
+	],
+}

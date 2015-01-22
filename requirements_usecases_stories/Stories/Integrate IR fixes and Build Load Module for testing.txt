@@ -1,0 +1,51 @@
+{
+'UUID' => undef,
+'TYPE' => 'use story',
+'ORIGINS' => [
+'240, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+'Build libraries/EMP specific libraries',
+],
+'NAME' => 'Integrate IR fixes and Build Load Module for testing',
+'DESCRIPTION' => 'Integrate IR fixes and Build Load Module for testing.',
+'LONG_DESCRIPTION' => 'The build system shall support the task specified below, remedy the specific problems, and reach the specified performance targets.
+== Actor
+Integration & Delivery Engineer (I&D)
+== Goal
+Build an bug-fixed load module.
+==Trigger
+SW object leader sends an e-mail to I&D Engineer indicating that an Emergency Correction (EC) shall be delivered to customer.
+== Precondition
+EC available, listing the IRs that comprise the fixes.
+== Success flow
+1. The I&D Engineer creates a dynamic ClearCase view through CME based on a new product iso branch.
+2. The I&D Engineer picks the next unhandled IR that shall be part of the delivery (identified through the EC)
+3. The I&D Engineer updates labels and flags in the product configuration (CRHxxxxx/y.cfg) as specified in the IR.
+4. The I&D Engineer starts a local build on his/her own computer to build all required variant-target combinations of the load module (LM). *). PROBLEM: Takes too long time.
+5. Steps 1-4 are repeated until all IR\'s are handled.
+6. The I&D Engineer informs the test team that the LM is available for testing.
+== Alternate flows:
+2-4: Parallelization to save time. Up to three iso branches are worked on simultaneously, integrating several IR\'s (one after the other) on each ISO branch.
+5a. The build failed. The I&D Engineer repeats step 3 & 4, trying to fix the build problem.
+5b. The build failed. The I&D Engineer informs SW Object leader and the developers that the fix does not work (often due to unknown dependencies).
+== Performance target
+4: [___] minutes for each variant-target combination [Oct-07: about 1 hour. For larger changes, about 2 hours].
+*) Oct-07: At least 1 build set + Access & Application variants for Win32. Up to 5 build sets, for which there is not always time. Work is somewhat parallelized to speed up the build: "APPLICATION" and "MAIN" built sequentially in Eclipse, "ACCESS", "FUA", & "SUG" built using \'sde-product\'. This parallelization requires dual-core processor or two CPUs. Furthermore, Eclipse does not display the log files which required extra manual work.
+',
+'RATIONALE' => 'This use case is one of the most common build use cases within CPO I&D.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

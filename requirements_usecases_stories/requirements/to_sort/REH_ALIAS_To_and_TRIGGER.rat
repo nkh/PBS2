@@ -1,0 +1,32 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'REH_ALIAS_To_and_TRIGGER',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- fact: TRIGGER only starts a subpbs
+	- fact: ALIAS_TO connects the current node to another node
+	- should TRIGGER have an obligatory ALIAS_TO field?
+	- ALIAS_TO doe not force the aliased node to exist
+	- if TRIGGER and ALIASED_TO are used together but the ALIASED_TO node
+	does not exist, should we fail! (as should a ALIAS_TO field in TRIGGER)
+	- the problem exists between other REH combinations as the \'depemded\'
+	  state is only reached after all the REH in a rule are run
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

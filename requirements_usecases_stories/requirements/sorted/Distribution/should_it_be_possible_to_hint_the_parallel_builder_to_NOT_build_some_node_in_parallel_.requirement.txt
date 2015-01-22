@@ -1,0 +1,35 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'should it be possible to hint the parallel builder to NOT build some node in parallel?',
+
+DESCRIPTION => 'should it be possible to hint the parallel builder to NOT build some node in parallel?',
+
+LONG_DESCRIPTION => <<'EOD',
+	=> like build them first
+	=> in which order?
+	=> AddRule \\\\\\\'\\\\\\\', [xyz] => Builder, BuildGroup(\\\\\\\'name\\\\\\\', priority_for_node) ;
+	=> can build groups be virtual nodes
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

@@ -1,0 +1,33 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'config diff:',
+
+DESCRIPTION => 'config diff:',
+
+LONG_DESCRIPTION => <<'EOD',
+	if we use Config::Hierarchical, we get the possibility to diff configs, this could be nice to have in generated graph instead for just saying
+	if the config are different or not. if there are many differences, we might need a \\\\\\\'clickable\\\\\\\' graph.
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

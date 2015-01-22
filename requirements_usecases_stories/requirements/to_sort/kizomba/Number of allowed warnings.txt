@@ -1,0 +1,41 @@
+
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['IR 63235, FIDO, 2008-06-09'] ,
+CREATORS => ['qkolgri'],
+
+CATEGORIES => [],
+NAME => 'Number of allowed warnings',
+
+DESCRIPTION => 'The maximum allowed number of warnings before the build is interrupted can be specified as a run-time option.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+When the number of warnings during a build exceeds maximum allowed number of warnings the build is interrupted.
+
+By default a build is not interrupted by a warning.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+It would save time for developers to have the possibility to stop a build when a warning occur. During development some warnings are caused by incomplete input, such as spelling errors, wrong path etc in description files. If the developer don't discover the warnings, unnecessary time will be spent building before the developer becomes aware of the mistake.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+Introduce some kind of warning in the sources, e.g. that will cause a compilation to issue warnings, that exceeds the allowed number of warnings. Set the run-time option to allow at least one warning. Start the build and check that the build warning(s) are reported and the build continues. When the number of warnings exceeds the allowed number of warnings the build shall stop.
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 4,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

@@ -1,0 +1,31 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'nodes_can_be_more_than_files',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	Nodes are just \'named\' in  the Pbs files. nodes are matched to \'real\'
+	files or vitual \'targets\'.
+
+	- targets can be services
+	- targets can be manual asteps that are continued in an automatic way
+	- matching the nodes is done on file name but matching may be based on
+	\'content type\'
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

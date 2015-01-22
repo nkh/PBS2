@@ -1,0 +1,32 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'it shall be possible to trigger nodes, branches from the gui (simulate modifications)',
+
+DESCRIPTION => 'it shall be possible to trigger nodes, branches from the gui (simulate modifications)',
+
+LONG_DESCRIPTION => <<'EOD',
+	nodes that are build should be marked in the UI to see the result of the build
+ 
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

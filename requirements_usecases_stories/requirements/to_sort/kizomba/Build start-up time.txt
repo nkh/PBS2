@@ -1,0 +1,38 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['246, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1', '334, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'] ,
+CREATORS => ['ejerrus'],
+
+CATEGORIES =>[],
+NAME => 'Build start-up time',
+
+DESCRIPTION => 'The build tool start-up time is below 5 seconds.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The build tool start-up time is below 5 seconds.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Start-up times are slow. It seems like a lot of unnecessary things are done. The feeling is that SDE tries/prepares for any situation instead of concentrating on what the user wants to do.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+The build tool start-up time is below 5 seconds.
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

@@ -1,0 +1,29 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'290, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+'Build libraries/EMP specific libraries/Development'
+],
+'NAME' => 'Automated flashing',
+'DESCRIPTION' => 'Artifacts can be specified to be automatically flashed to target when they have been built.',
+'LONG_DESCRIPTION' => 'Artifacts can be specified to be automatically flashed to target when they have been built. Thus, the build tool can be used to automate the flashing process.
+',
+'RATIONALE' => 'Unattended flashing after build and sign would improve process efficiency.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

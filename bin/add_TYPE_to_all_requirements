@@ -1,0 +1,3 @@
+#!/bin/bash
+
+find -type f | xargs grep -s -L TYPE | xargs perl -pi -e 's{NAME}{TYPE => "requirement",\nNAME} ;'

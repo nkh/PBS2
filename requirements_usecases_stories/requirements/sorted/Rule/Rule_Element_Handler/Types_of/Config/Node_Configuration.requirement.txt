@@ -1,0 +1,34 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Node Configuration',
+
+DESCRIPTION => 'Node Configuration',
+
+LONG_DESCRIPTION => <<'EOD',
+Using a node sub, it is possible to set a node\\\\\\\'s config to something different from the node\\\\\\\'s package config. The system used today directely accesses the node configuration though it should use an access layer as the one used for packages. This will allow us to have access control to the config as well as getting warnings and error messages
+
+
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

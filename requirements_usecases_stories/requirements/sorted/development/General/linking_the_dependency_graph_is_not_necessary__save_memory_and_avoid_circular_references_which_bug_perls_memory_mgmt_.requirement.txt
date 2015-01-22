@@ -1,0 +1,32 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'linking the dependency graph is not necessary (save memory and avoid circular references which bug perls memory mgmt)',
+
+DESCRIPTION => 'linking the dependency graph is not necessary (save memory and avoid circular references which bug perls memory mgmt)',
+
+LONG_DESCRIPTION => <<'EOD',
+	instead have symbolic links
+ 
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

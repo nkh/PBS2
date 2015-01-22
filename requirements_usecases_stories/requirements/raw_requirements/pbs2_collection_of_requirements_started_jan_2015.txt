@@ -1,0 +1,781 @@
+
+HTTP server to synch sub graphs between build
+	gt dependency graphs
+	get ressource need
+
+	we can synch when the build is done
+
+
+Config snapshot
+	immutable config object
+	can return an MD5 for its contents to make it easier to know if configs are identical
+	
+	non snapshot configs can also return a current MD5
+	
+	node can have a config that is not the package config, it also can return an MD5
+	
+	node MD5 could be excludig some config variables
+		pbs set TARGET_PATH and that is of no interrest for comparing configs
+		multiple md5 functions for different parts of the config
+			md5 for the C files
+			one global
+			one without some variable
+			...
+			
+Config from parent can be inherited via rule
+	makes it easy for user to chose if config is inherited (IE: neo) or what is inherited
+	
+	AddRule
+		MATCHES
+			pbsfile_run_node #package
+			
+			all_nodes # remove the need for a package config
+			specific_nodes # point at which node get which configuration
+		
+		AddConfig => all_from parent (some magic name that changes for each package)
+		AddConfig => fromParent => specific config
+		
+		
+REH origin dump
+	in debug mode, display where each REH is defined
+
+REH aliases
+	REH definition can contain multiple aliases
+		lower case
+		
+	user can alias REHs
+	
+	
+PBS2 prototype has two special REHs, UUID => undef,
+ORIGINS => [],
+NAME and REGEX
+	REGEX should be a phase and match any REH
+	Name is the only thing that we really need, a rul without matcher is OK, but we should warn
+	
+	we add REHs like DEFINED_AT_ LINE/FILE
+
+REHs that are returned by function or that have parts defined as functions should be kept in textual form
+	may not work if we need closures
+	can be late evaluated if the REH  type is known
+	
+	REH => sub(32)
+		REH => REH_CALL(sub, 32)
+			when dumpd it shows how we got the data rather than the data (which we could also display just make CALL smart enough)
+			
+	sub_reh_and_value(a, b, c)
+		REH_CALL(sub_reh_and_value, a, b, c)
+		
+	would be good if they look very close to each other.
+
+REH to tag nodes for PBS services
+	some services are provided by pbs/plugins but hey either wok globally, all rules, all nodes, ... or
+		options are used to math specific rules, node, ...
+		
+	we could use REH to match rules, nodes, ... and thus unify the mechanism used to control pbs services with buil tool think
+	
+	we must also be able to override those tools to allow a global way of working
+	
+	we need a code injection mechanism to implement the tags at the PBS level
+		IE: an option in pbs is implemented by adding rules in each pbs run
+		
+	we need service level phases defined to be able to match them
+	
+
+User define node information display in tree or other pbs displays
+	if a node has a specific renderer, pbs uses it, renderers are phase specific
+		pbs phase:
+			node dump in tree
+			node dump with minimum data
+			node dump during build
+			node dump after node insertion, can also be done by node subs (which are REHs too)
+			
+	
+node display in tree
+	it is possible to remove a node from a tree display
+	it is also possible to add a node that is a virtual pbs node in a tree
+	
+	
+tree dump options
+	for each of te multiple trees that are displayed, it is possible to set
+		depth
+		number of nodes
+		no subpbs
+		specific subpbs
+		nodes matchn specific rules
+		node with or without dependencies
+		specific nodes
+		nodes with specific dependencies
+		nodes with specific configs
+		subpbs with specific configs
+		...
+		
+Can every build be cheaply done in a controlled/protected environment?
+
+REH_INFO_XXX
+	Handles progressbar and other pbs display options
+	uses user verbosity levels
+	can write to file => log, dump
+	phase specific REH as well as REH type specific
+		means a REH can exist in multilpe REH type
+		
+	generic phase/reh type REH_INFO => {phase => sub, other phase = sub}
+	
+	works with breakpoints!
+	
+	
+REH_WARP
+	applies to pbsfile node to generate warp data
+	is there a way to run warp through a REH?
+
+in the debugger/terminal, it is possible to run a set of rules on some nodes
+	including virtual pbs nodes
+	rules can be collected in a file and all rules in a file applied
+
+PBS phases
+	eg: depend phase, pbsfile load phase, rules run phase, check phase, ...
+
+	phases can be scoped
+
+	phases are defined in a user visible file
+		phases are documented
+		phases definition file is used as input to phase drivers
+		phase drivers are listed and documented
+		breakpoints can be set on phases
+		options can be used to display the phases and display information on the phases
+	
+	depend phases can be defined in rules under user control
+		special dependers don't need to be special to pbs but to the rules
+		
+		do we have a node that is named depend_phase that we match to rules in the pbsfile
+		
+	breakpoints can be set on phases and phases setup
+			
+	phase sets are given an md5
+		includes order of the phases
+		includes which steps are in the phases
+			allow us to warn if phases uses in a subpbs are different from another subpbs
+		
+		
+		
+		
+	rule
+		name: build
+		type: phase definition # needed to create the phases before we start creating the node dependency graph
+		dependencies: pbsfile_loading depend check parallelize build
+		sub: prinf done
+		exception: ...
+		
+		
+	rule
+		name: depend
+		type: phase definition
+		dependencies: none
+		Matched_REH: DEPEND
+		sub: do something
+		
+		
+	now we can change the depend phase rule to make it multi layer depend, we ontrol the order too
+	
+	rule
+		name: depend
+		type: phase definition
+		dependencies: normal_depend special_depend
+		sub: do nothing
+		
+	rule
+		name: normal_depend
+		type: phase definition
+		dependencies: 
+		Matched_REH: DEPEND # use this to filter the REH for the rule sub, makes the sub shorter and self documenting
+		sub: do something
+	rule
+		name: special_depend
+		type: phase definition
+		dependencies: 
+		Matched_REH: SPECIAL_DEPEND SPECIAL_DEPEND_2
+		sub: do something
+
+
+UNTYPED VIRTUAL LOCAL FORCED POST_DEPEND CREATORS META_RULE META_SLAVE INTERNAL IMMEDIATE_BUILD
+	are all REH
+	
+	POST_PBS existed to allow he creation of the physical node (via a sub in the depender list) before the depender (C depender in our case) 
+		could depend it.
+		
+		CREATORS phase eliminates the need for POST_DEPEND
+		user can define her own phases
+		
+options sets
+	let user define a set of options for pbs
+		implement at multiple prf on the command line, each one containing a set of different options
+		
+Pbs config should be structured
+	eg: all options about tree display under $pbs_confi{TREE_DISPLAY}{}
+	
+	
+man page for pbs
+	complete
+	
+built in help
+	document phases, how to debug, ...
+	screencasts
+	video
+	more advanced wizards
+	
+generate pdf documentation from command line
+
+use perl command line completion to help the user
+	
+Generate pbs executable for the current build system
+	Rickard is doing it
+	search for documentation in executable
+	
+REH help/wizard
+	can be run from command line to generate the code that is needed to add to the pbsfiles
+		REH files are parsed for REH
+
+EVALUATE_SHELL_COMMAND (ESC)
+	short wrapper to declare a shell command ESC
+		either as a REH that can be inserted in a rule
+			nice and clean
+		
+		or as a rule, make the transmogrifier node specific
+		
+	if evaluate shell command is a phase, we can set a break point on it
+	
+	default ESC do not handle prefix
+		except PBS_REPOSITORIES
+		
+	ESC as functions in the command line
+		%dependencies_matching(regex)
+		%prefix(-M )_dependencies
+		%dependency_transfor_s///
+		
+
+	
+Breakpoints as REH
+	Rule sets breakpoints
+		matches specific nodes
+
+	? is a virtual node created for the breakpoint
+		let's us visualize which nodes havea breakpoint
+		we can cluster those nodes
+
+	it is possible to list which nodes have breakpoints
+	
+	either single REH that contains all the data necessary for defining a breakpoint
+		AddBreakpoint
+		(
+		'insertion breakpoint test',
+		NODE_REGEX => '.',
+		TYPE => 'INSERT',
+		PRE=> 1,
+		USE_DEBUGGER => 1,
+		ACTIVE => 1,
+		ACTIONS => [ sub{}, sub {} ],
+		) ;
+
+		becomes
+
+		AddRule
+			UUID => undef,
+ORIGINS => [],
+NAME => 'insertion breakpoint test',
+			MATCHES => '.',
+			BREAKPOINT =>
+				{
+				TYPE => 'INSERT',
+				PRE=> 1,
+				USE_DEBUGGER => 1,
+				ACTIVE => 1, # can be replaced by REH_IF around the BREAKPOINT
+				ACTIONS => [ sub{}, sub {} ],
+				} ;
+
+		
+	How do we load the rules?
+		today breakpoints are added by --debug and global
+
+		do we inject pbsfiles?
+			generic code for injecting any code
+			LOTS of warning and debuging!!!
+
+
+Pbs creators generate mini build systems
+	mechanism used to generate and check the creator digest
+	pbs command line switches (-bni, -conf, ...) are also used
+	
+node "matchers"
+	rather than use regex use a file type (which still can be implemented as a regex for simple cases)
+	the "matcher" can match depending on a configuration (eg the current OS, tool chain, ...) as file extensions are copiler/os dpendent
+	
+	current REH is REGEX, that reflet the mechanism used to match not the matching
+		new REH:
+			MATCHES =>
+			MATHES_SPECIFIC_NODE =>
+			MATHES_REGEX =>
+			MACHES_TYPE =>
+			MATCHER => &sub
+				what we used to call a depender
+				
+			single word matcher, needs a perl pre declaration
+				MATCH_OBJECT_FILE, # preferably without parentheses
+				
+			MATCHES can be specialized and accept specific language; Hieroglyph, simplified rule "*.*, ...
+					
+		Are MATCH REH
+			additive
+			sbstractive
+			exclusive
+			
+			They are additive and substractive MATCHERS exists
+				MATCHES => *.c
+				MATCHES =>  *.ccp
+				DOESNT_MATCH => special.cpp
+				
+				
+			A post match REH can verify if only one mached
+				MATCHES => *.c
+				NODE_MATCHES_ONLY_ONCE => 1 # post match REH
+			
+		
+		
+Typed nodes matching
+	pbs inserts virtual nodes to represent:
+		breakpoint
+		pbsfiles, dependency to all nodes in package
+		pbs_run, parent to target node
+		alias_node
+		targets for top pbsfile
+		sub targets
+		config (by md5 name)
+			makes it easy to see who uses the same configs
+			if we keep the relationship between the configs we can see when changes occure
+			pbsfile name in the config name too or as an attribute of the node
+			
+		warp and micro warp?
+		
+		rules can match the type of those nodes
+		
+	user can type node 
+		REH_TYPE => type
+		
+	rules can be applied on nodes matching types
+	
+	rules can be applied on all the nodes matching types in the graph or on node in a sub tree
+	
+	rules can match multiple elements of the node
+		configuation
+		package (eg: libs)
+		types
+		name
+		alias
+		
+		Can the chek phase be replaced by a rule runnng on the complete graph?
+		
+	tree display can match multiple elements of a node
+
+subpbs access to already inserted nodes
+	pbs defaults to sending all nodes to subpbses
+		nodes may be linked
+			linking needs to verify configuration
+			
+	subpbs config and pbs config can be altered for a specific subpbs
+	
+	nodes can be limited for a specific subpbs by parent
+	
+Warp (1.8) optimization
+	No need o check md5 of all nodes
+		start by deepest nodes, if they don't match, no need to match their parents as they need to be rebuild
+			but if we check dependencies at build time we will need to do the md5 checking
+				that can be done at check at build time time
+				
+		checking pbsfiles remove even more files
+		
+		checking nodes with most dependents first can also remove lot or unnecesssary checking
+		
+		
+	when building an no wap file exists, warp file generation is done bfore building and after building
+		is the cache used?
+		MD5 requests: 52791(cached requests: 14397, non cached requests: 38394), cache hits: 36188 (68%)
+				
+
+Node rule scoping vs node typing
+	scoping
+		lib -> object + what rules object can match
+				object -> C + what rules C match
+				
+	typing
+		lib ->
+			dependency-type -> object
+				can have multiple types for different dependencies
+			dependencies -> A B C
+			
+			or
+			
+			typed_dependencies => { objects => A, B, C}
+			
+			or
+			
+			#wrapper REH to allow other traits, IE named dependencies
+			
+			TYPE_NODE =>
+				TYPE => objects
+				MATCHES =>
+				MATCHES_UUID => undef,
+ORIGINS => [],
+NAMED
+			
+			
+		object ->
+			matches_only -> object # this rule will never match anthing but object type
+			
+			
+
+REH compiling
+	to allow for more efficient REH running, it is possile for a REH to replace its definition with another  REH
+		eg:
+			REH_MATCHES => [arg1, arg2, ..., argN]
+			
+			handling all the arguments are costly at run time because it has to be done on all the nodes
+				it i better that REH_MATCHES compiles itself and returns a specialized REH. since the arguments are static
+				PBS could skip passing them after compiling
+	
+			
+	
+multiple GetBuildName subs defined in the code
+
+example in Pbsfile/Creator do not work
+
+Merge STE PBS
+
+Create template/example for STE like data driven pbsfile (neo)
+
+option to filter out/in nodes when displaying tree
+	generate list of files that are displayed qnd not displayed, their amount, ...
+	
+
+possibility to generate multiple trees with different roots
+	to display only the relevant nodes
+	can still filter nodes in and out
+	
+generate DHTML tree
+
+
+Multiple node builders
+	default is linear, builders run in the order of rule matching
+		option to display the builders and their order
+		
+	builders declare if they are singletons, an error is generated if builders exists before or are added after
+	
+	
+build phases
+	a node with multiple builders has its builders run in a specific order
+	a builder declares which phase it belongs to
+	a rule can declare the phases a builder can belong to 
+		check is done for multiple rules declaring different orders
+		check is done to verify that each phase has a builder
+			should it fail?
+	
+	
+Mechanism, at a higher level, to declare in which order REH are run
+ 	similar to build phases
+	
+	
+Builders chaining
+	get all previous builders results
+	get information pointer to the previous builder
+	get the last builder build buffer
+		can request the build buffers of all the previous builders
+		
+	builder can make variables available after build
+		eg: tell the rest of the build chain what files are created, ...
+		
+
+Build buffers 
+	switch to keep build buffers
+		filter which ones are kept
+
+failed build buffer
+	always keep the buffer
+		garbage collect the filters after successful build
+			rule matching all the files
+			do we want to garbage collect at the global level or after each node, after each subpbs, ...
+				object_files can collect the names of the buffers to garbage collect
+		
+		
+	keep information about the builder
+	create a mini build system
+		config
+		possibility to run just that builder/ builders for a node
+	
+	
+possibility to display the tree in warp mode
+	global tree, warp tree
+	filters should still apply
+	
+File not found for MD5 computation
+	most probably a node that is not declared as virtual (altthoughwe have defined somewhere that virtual nodes should have a digest)
+	builder failed
+	=> display as much information as possible
+		mioni build system for just that error
+		
+generation of mini build systems
+	in big systems, the developer does not want to re-run the build system just to find out what the problem is but wants a small build to debug the problem
+	
+Post pbs 
+	can be implemented with a rule that matches the pbs run virtual node
+		better than a rule that matches a target in case there are multiple runs of the pbsfile with different targets
+		REH_POST_PBS => \&post_pbs_sub
+		REH_POST_PBS => GetPBSConfig('POST_PBS_FILE')
+		
+	can be used for post pbs per pbsfile rather than global pbs run
+		we need to name the virtual node for easy match
+		
+PBS switch handling with rules
+	many of the pbs switch are handled in code when they could be run as actions on pbs virtual nodes
+		we need to make sure the rules run even if nodes or sub nodes fail to build
+			we need to have an exception mechanism at the build level not at the perl level
+			
+	note that many switches are handled in plugins already
+	
+
+IDL support
+	any tool with multiple output that must be post processed
+	some tools have a variable output
+		output can vary per run
+		
+		
+	
+pbs run statistics
+	number of run run/matching
+	number of nodes inserted local/subpbs
+	number of subpbs
+	
+	rule on virtual node 
+		usser can match node and do her own display
+		
+
+match global pbsfile
+	can a run, a type of virtual node, match
+	is the PBS config check a type of rule match
+		in case the user changes things in a wrong way
+	
+	user can add own option	is the PBS config check a type of rule match
+		in case the user changes things in a wrong way
+ 
+	user can change display options
+	
+	warn when using user defined pbs run matchers
+	
+Node configuration
+	decide if config is from package or from parent node
+		what if the node has different parents?
+			REH_ON_LINK => pbs_default_link_check  
+			REH_ON_LINK => user check or asomething that can check the configs without having to write code
+			
+				How does one replace a REH?
+					default REH can do nothing if it knows there are other REHs in the same phase
+					
+					
+move C flags out fro, C depender
+	C depender should use the flags defined by the user rather than force flags on the user
+	
+	
+override after **------ -dpl
+	don't know what I meant
+	if subpbs run (two extra phases here prepare to run subpbs and run subpbs, plus subpbs ran) matches a rule, it can display something else
+	
+	
+Make clear how build command line parameters (%FILE_TO_BUILD, ...) are defined and handles
+	also defined in plugins or rules
+	
+	
+plugin to generate report on configuration usage
+	a post pbs part of the examples in the distribution 
+	
+	config in, defined, used, delta with parent, delta with children (available after the subpbs runs)
+	knowing how many config variables (along with rules, targets) can be used to automatically find what pbsfiles should be split
+	
+give example of C code generation
+	or anything that needs to be depended
+	explanation and example of IMMEDIATE_BUILD or creators
+	
+Creator, IMMEDIATE_BUILD, VIRTUAL, FORCED
+	all can be REH!
+	
+rethink/document IMMEDIATE_BUILD FORCED, LOCAL_RULES and other exceptional mechanisms
+
+REH_TRIGGER rather than pbs functionality
+	starts a subpbs before the REH_LINK_TO
+	
+C_FILE_SYNCH
+	it's a post build REH
+	Make it visible
+	
+ON_ERROR REH
+	for un interesting parts of the build just ignore the failures
+		need to make it very clear
+		
+		
+Express complicated dependencies
+	references to dependency lists, but still locally defined
+	depender subs are all mighty already
+	simple interface to the dependers, better wizard
+	
+user defined wizards
+	possibility to have multiple wizard directories 
+		no need to put user wizards where pbs wizards are
+		
+		
+
+rescheduling builds
+	when a node fails build, we may want to try to build it again 
+
+	UC: cluster error
+
+
+node to match start of PBS phase
+	PBS load
+	pbsfile loading
+	pbsfile transformed
+	running pbsfile code
+	running pbs rules
+
+	adding node in the dependency graph
+
+	start of build
+		useful to present a shell to make quaries
+
+	end of build
+		post pbs
+
+	
+
+virtual PBS nodes have a prefix 
+	normally fitered out from tree generation
+
+	prefix can be changed by user in case they have nodes that have the same name	
+		
+	
+
+Resource allocation for distributed builds
+	uc: some nodes need specific resources
+		eg: test need a traffic generator
+
+	we need to handle
+		resources errors
+		build errors
+		build machine failure	
+			how are the resources released
+		build rescheduling
+
+	resource in this definition is slightly different from using a distribution system as distcc or pbs fork/shell
+
+	resource may be needed 
+		at dependency time to contain the system to be build (IE files to depend)
+		at build time, for cpu time, network capacity, a specific phone hardware, ...
+
+		This may require two PBS phases where the REAHs can be run
+
+resource specific for a group of nodes
+	top node in the group of nodes is responsible for
+		allocating and de-allocating the resource (which is also a node to be a dependency)
+			de-allocation must happen when resource is
+				not needed anymore
+				an error has happened
+				
+			we can use a, generic, system like PBS_SYNCHRONIZE
+			we can implement, at the graph level, destructors and exception handling
+				is destructor called when all dependent are build ?
+			
+
+		make the resource known to the sub nodes
+			need to communicate with sub nodes via config
+				scope config
+				package config set when the node is added; REH_PACKAGE_CONFIG_ADD
+
+			the resource is a dependency (virtual node)
+				top node adds it to it'd dependencies
+				sub nodes
+					either add a dependency directly
+					a rule (from a project setup lib or from the parent (scoped rule),
+						 we did something related with BUILD_SHELL,
+						rule can read resource name from a config inherited from parent package
+
+	
+		pbsfile:
+		
+		AddRule
+			UUID => undef,
+ORIGINS => [],
+NAME => resource,
+			COMMENT => resource for all node in the package, declare within rule for private/scoped usage
+			IMMEDIATE_BUILD => 1, #if needed during depend otherwith will be created at build time
+			VIRTUAL_MACHINE => {}, 
+			DESTRUCTOR => END_VIRTUAL_MACHINE # one solution for releasing resource
+
+
+		AddRule
+			Name => setup resource for build
+			COMMENT => all nodes in the package will now depend on the recsource
+			Matches => *.*
+			Dependency => resource
+
+		AddConfig RESOURCE_FOR_XXX => resource # if needed in subpbs by project rule
+			# that is needed if multiple instanciations of the subpbs need different resources
+			# if the same resource is needed, simply name the resource by name as a dependency
+
+		AddRule
+			Name => top node for group
+			VIRTUAL => 1
+			dependencies => resource, list of dependencies, kill_resource (other solution for releqing resource)
+
+
+
+
+Build faiure handing
+	REH_on_this_node_build_failure
+	REH_on_direct_dependency_build_failure
+	REH_on_any_dependency_build_failure
+		handlers for an exception mechanism
+
+		can continue building even if dependencies have failed
+			uc: code and documentation nodes, doc fails
+
+REH_BUILD_IN_BACKGROUND
+	Nodes with the REH continue building in the background the result of their build is not important for the main build
+	the background build results are kept
+	an option on the command line makes the REH active, normal build consider the node a normal node
+		is there a need for multiple levels?
+		are the levels user defined? a definitive yes
+
+
+REH_WATCHDOG
+	wrap around one or multiple builders and insures the builder has not died
+		what about creator, depend, ... time which watchdog handles that?
+
+	watch_dog can be around
+		a single builder
+			BUILDER_WATCHDOG =>
+				{
+				BUILDER => 
+				MAX_TIME => 2 hours
+				USER_DEFINED_CHECKER => {SUB =>, INTERVAL=> }
+				}
+
+		every builders
+			BUILDER_IN_THIS_RULE_WATCHDOG =>
+
+		all builders of rule
+			NODE_BUILD_TIME_WATCHDOG => 
+			RULE_BUILD_TIME_WATCHDOG =>
+			ANY_BUILDER_WATCHDOG =>
+
+
+
+
+
+ 
+
+		
+		

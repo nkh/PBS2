@@ -1,0 +1,33 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'All_pbs_runs_generate_a_data_structure_that_can_be_queried_for_information',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '
+	- pbs will generate the structure and if it already exists and is up to date, will output the location of the 
+		serialized structure
+		- many of the post pbs run option can be extracted from the structure
+			- today, warp disables most of them
+
+		$> pbs .... .... -structure | show_all_files -option -option ...
+		
+	The data structure can be MW
+
+',
+  'RATIONALE' => 'queries do not have to be made to a live system if the data has already been computed',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

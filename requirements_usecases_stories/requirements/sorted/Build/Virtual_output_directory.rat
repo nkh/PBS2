@@ -1,0 +1,62 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ABSTRACTION_LEVEL' => 'system', # 'architecture', 'system', 'module', 'none'
+'ORIGINS' => [],
+
+'CREATORS' => ['nadim'],
+
+'CATEGORIES' => [ ],
+NAME => 'Virtual_output_directory',
+
+'ACTORS' => [ ],
+'DESCRIPTION' => '
+
+The node output directory is normally deducted by PBS or given explicitely on the command line.
+
+it is also possible to set the output directory per node type via a REH
+	- REH_BUILD_DIRECTORY
+		- warning is dissplayed
+		- WARNING!! is displayed if output directory is given full path
+			- link to installation mechanism is displayed
+
+It is possible to define a virtual filesystem wich is held by PBS,
+nodes can be written in that file system and the file system can be used for temporary files
+
+The files are available for the post pbs
+
+
+More thoughs are needed in:
+
+The files system may get saved and be an artifacts
+
+do the nodes in the VFS have digest, trigger dependents, ...
+
+
+',
+
+'LONG_DESCRIPTION' => '' ,
+
+'RATIONALE' => 'unclutter the output directory',
+'FIT_CRITERIA' => '',
+
+'SATISFACTION' => 'undef', # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+'DISSATISFACTION' => 'undef', # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+'DOCUMENTATION_LINKS' => 
+	[
+	],
+
+'RELATED_REQUIREMENTS' => 
+	[
+	],
+
+'SUB_REQUIREMENTS' => 
+	[
+	'REH_BUILD_DIRECTORY'
+	],
+
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

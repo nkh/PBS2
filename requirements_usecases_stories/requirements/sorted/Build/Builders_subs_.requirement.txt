@@ -1,0 +1,42 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Builders subs:',
+
+DESCRIPTION => 'Builders subs:',
+
+LONG_DESCRIPTION => <<'EOD',
+	some just generate \\\\\\\'advanced\\\\\\\' shell commands. keeping those shell commands is better than keeping serialized
+	builder subs. builders should return the shell command and pbs should run it.
+	
+	if we can aserialize builder subs and those only need file to build and the dependency list, we can distribute the build without
+	distributing the dependency graph (like remote shells do today).it is possible to check if the generated script only uses
+	file_to_build and dependency_list, though time consuming (could be done after pbs run).
+	
+	the commands used to build are dependencies to the nodes. we should make nodes dependent on the tools used to build them
+	in a more strict way. for shell commands , a md5 on the command would help. we would need to control the dependencies of the command
+	too. the only way would be to have control over the build tools  is to control the filesystem. this is all overkill though. In any case,
+	if we have build command dependencies, they should be encapsulated in nodes and use the normal triggering mechanism.
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

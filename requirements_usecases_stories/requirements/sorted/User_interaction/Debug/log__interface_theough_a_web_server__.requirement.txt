@@ -1,0 +1,35 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'log/ interface theough a web server ?',
+
+DESCRIPTION => 'log/ interface theough a web server ?',
+
+LONG_DESCRIPTION => <<'EOD',
+
+the log is formated in HTML to allow the user to navigate it.
+
+the log in HTML format does not require a web server.
+
+EOD
+
+RATIONALE => <<'EOD',
+logs can be long, boring, and difficult to naviagete 
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => ['searcheable log'],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

@@ -1,0 +1,87 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['331, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+						'219, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'] ,
+CREATORS => ['qkolgri'],
+
+CATEGORIES => [],
+NAME => 'System Description content',
+
+DESCRIPTION => 'The complete System Description comprises dependencies, configuration and build commands',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The expected system is described by the complete System Description through:
+- build targets: what to build.
+- dependencies: from what to build.
+- build commands: how to build.
+- configuration: which particular way to build.
+
+A System Description can have the following components:
+	- rules.
+	- configuration variables.
+	- executable code.
+	- build system API calls
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+To be able to build a theoretical model of the expected system dependencies for build targets, what configuration to use and how to build have to be defined.
+
+Define a new product structure/description language to get rid off all exceptions / special rules that have been introduced in the past.
+Would like to write in English rather than having to understand a new language or complicated regular expressions. 
+Would like a flag for packaging a module.
+
+Parsing the 1551-configuration files takes a long time. Opposite to the initial approach files are even parsed several times. This leads to a long delay until the actual build starts.
+Description files are too complicated for what we want to achieve.
+The grammar could be improved to enable better syntax checking.
+There is an unknown dimension to the building.
+Build => Object file at RTP
+Sending .c files to SEMC =>Another object file pops out
+Depends on the environment? .dll files?
+Miss most from UNIX days: Just type "make" and everything happens, instead of a million configurations. Make it simpler to build: Specify (a) what to build, (b) where to build, and then just "make" and it\'s done.
+
+Today\'s (Oct 2007) 1551 files are too complex. Changes in the files are not certain, they must be run (building). Support takes extra time as building is required.
+Today (Oct 2007), extra manual verification of the build system is made to try to assure that nothing is broken. This verification is undocumented and based on gut feeling of the developers. It is unknown if the verification is correct, needed or sufficient.
+
+Design/Implementation Notes
+1.
+If the structure of the 1551-files are to be completely changed, an idea would be to change the concept completely and let all files be forbidden as default and you must implicitly expose files to get them as source code in the ESC. This is the reverse of how it is done today!
+Today:
+ESC = All code as source except files declared as [Packaging_ForbiddenFiles]
+LSC = All code as obj except files declared as [Packaging_ExposedxxxFiles]
+New ide:
+ESC = All files as obj except files declared as [Packaging_ESC_Expose…Files]
+LSC = All files as obj except files declared as [Packaging_ESC_Expose…Files] and [Packaging_LSC_Exposed_...Files]
+By this approach is more unlikely that forbidden files are delivered as source-code in the packed sw.
+2.
+If the structure of the 1551-files is to be changed, an idea could be to exchange the 1551-files with a 1551-database. It should then be possible to extract the files that should be part of a certain delivery.
+
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 5, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS =>
+	[
+	'Rules define how to use dependencies, configuration and build commands',
+	'System Description configuration variables',
+	'System Description executable code',
+	'System Description API calls',
+	'A System Description can include other System Descriptions',
+	'IR 88719 "SDE should use ModuleLookup information when reading the [Targets] section"',
+	'IR 43463 "Add a section called [LinkInit] in SDE"',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

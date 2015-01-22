@@ -1,0 +1,38 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Debugging',
+
+DESCRIPTION => 'Debugging',
+
+LONG_DESCRIPTION => <<'EOD',
+add a step mode that is easy to control:
+  * stop at next insertion
+  * stop at next rule run
+  * stop at next subpbs run
+  * ...
+
+it should also be possible to add filter subs or regexes to the above
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

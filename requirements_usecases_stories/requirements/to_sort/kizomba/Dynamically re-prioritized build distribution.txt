@@ -1,0 +1,32 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'295, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+'Kizomba project',
+],
+'CREATORS' => ['enadkhe'],
+'CATEGORIES' => [],
+'NAME' => 'Dynamically re-prioritized build distribution',
+'DESCRIPTION' => '',
+'LONG_DESCRIPTION' => '
+The build system re-prioritizes the build distribution and the build job to
+generate the system as efficiently as possible
+
+examples of re-prioritization:
+	- move builds from slow machine when a faster machine is available
+	- move build closer geographically to insure fast artifact transfer
+	- make build serially when resources < build jobs to insure as fast
+	  delivery as possible
+',
+'RATIONALE' => 'Insure minimum build time',
+'FIT_CRITERIA' => '',
+'SATISFACTION' => 4,
+'DISSATISFACTION' => 4,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

@@ -1,0 +1,32 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Runshellcmd should have a \'no output\' option',
+
+DESCRIPTION => 'Runshellcmd should have a \'no output\' option',
+
+LONG_DESCRIPTION => <<'EOD',
+
+it should also be possible to redirect the output in a file.
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

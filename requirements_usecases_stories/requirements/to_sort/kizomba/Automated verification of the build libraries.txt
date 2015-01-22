@@ -1,0 +1,45 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['214, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+						'234, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+] ,
+CREATORS => ['ejerrus'],
+
+CATEGORIES => ['Build libraries/Process/Test'],
+NAME => 'Automated verification of the build libraries',
+
+DESCRIPTION => 'The build libraries is verified through automated testing.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+Automated testing of the build libraries is used to verify the build system. All the elements that are used in a build (e.g.: rules, external commands ...) are tested.
+e.g.:
+	a rule accepts some configuration and produces an output
+	tests to verify that the rule work properly have to exist in parallel with the rule
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+- Build libraries are modified and we need to know if it has an adverse impact on the build system.
+- Facilitates changes & maintenance.
+- Documents the system.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+all rules have tests or the build fails
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

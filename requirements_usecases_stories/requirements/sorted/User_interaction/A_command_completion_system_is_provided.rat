@@ -1,0 +1,49 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'A_command_completion_system_is_provided',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => <<'EOLD',	
+  
+  - the application implements the completions system generation
+  
+ This should be at a higher level than just command but more of a user help system 
+
+-commands can be
+	- in the command line
+	- in the pbs shell
+	- while writing pbsfile
+		- completion is done by the text editor
+	
+commands do not have to be single words, they can be a batch of words
+
+commands should be categorized so the user can find them more easilly
+	the categorisation also has a completion system
+	
+	eg: I want to debug something
+		- is it the last error, which can be got from the build system
+		- do I want to add a post pbs
+			- what predefined post pbs exis
+		- do I need to add a break point
+			what type
+			for what node regex
+		..
+EOLD
+
+  'RATIONALE' => 'user can not remember all the commands',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

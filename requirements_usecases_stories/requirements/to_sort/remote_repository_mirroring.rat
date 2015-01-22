@@ -1,0 +1,59 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ABSTRACTION_LEVEL' => 'system', # 'architecture', 'system', 'module', 'none'
+'ORIGINS' => [],
+
+'CREATORS' => ['nadim'],
+
+'CATEGORIES' => [ ],
+NAME => 'remote_repository_mirroring',
+
+'ACTORS' => [ ],
+'DESCRIPTION' => '',
+
+'LONG_DESCRIPTION' => '
+
+when the system is idle
+	- cpu available
+	- bandwidth available
+
+pre-emptively synchronize the remote sites/build nodes in this order
+	- tools
+	- source code
+		- module/component wise
+	- built artifacts
+
+The synchronized data should be kept as components that can be installed on the remote nodes
+without interfering with other components
+	- virtual machine
+	- chroot
+	- different directories
+	- virtual FS under the build system control
+	- ...
+
+synchronisation can be stopped to allow builds to run
+' ,
+
+'RATIONALE' => 'premetively synchronize sites/build nodes',
+'FIT_CRITERIA' => '',
+
+'SATISFACTION' => 'undef', # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+'DISSATISFACTION' => 'undef', # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+'DOCUMENTATION_LINKS' => 
+	[
+	],
+
+'RELATED_REQUIREMENTS' => 
+	[
+	],
+
+'SUB_REQUIREMENTS' => 
+	[
+	],
+
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

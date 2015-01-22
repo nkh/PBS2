@@ -1,0 +1,45 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['157, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'] ,
+CREATORS => ['qkolgri'],
+
+CATEGORIES => ['Environment/EMP'],
+NAME => 'EMP persistent configurations of build environment',
+
+DESCRIPTION => '',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+Each build context allows the definition of:
+- View
+- Variants
+- DescrExtra
+- Output folders for
+- Build results
+- Logs
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+For each build the developer sets up he has to manually go through the same several configuration settings over and over again same goes for signing. Wasting a lot of time and easy to make small mistakes that takes hours to correct.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+build, on computer B,  reusing a persistent configuration, generated on computer A, can be started without manual setting.
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 5, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 3,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'IR 97169, SDE must support site specific common target configurations',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

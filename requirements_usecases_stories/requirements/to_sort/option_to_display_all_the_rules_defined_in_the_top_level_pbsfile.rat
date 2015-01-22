@@ -1,0 +1,30 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'option_to_display_all_the_rules_defined_in_the_top_level_pbsfile',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- with or without the rules defined in the include rule files?
+	- dynamic or static rules?
+		- if a rule is conditionaliy added, do we always display it
+		or only in the case the configuration would make it active?
+		- static display would mean we need to parse the pbsfile
+		  ourselves
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

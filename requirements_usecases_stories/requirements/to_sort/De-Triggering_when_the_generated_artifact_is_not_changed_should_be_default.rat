@@ -1,0 +1,35 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'De-Triggering_when_the_generated_artifact_is_not_changed_should_be_default',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- if the node that is re-generated belongs in multiple build graphs
+	  and the re-generated node is generated differently but the new
+	  generated node exists in another build graph, Is it possible to
+	  merge the other build graph in the current one? is this any
+	  different from having multiple binary repositories or a build cache?
+
+	- If merging is possible, finding it out should involve little
+	  computation (not having to re-create all the other possible build
+	  graphs). merging (from the regenerated node upwards) should merge
+	  the whole up-tree in one action not involve the same checks again
+	  and again for the zhole up-tree
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

@@ -1,0 +1,36 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+
+'ORIGINS' => [],
+'CREATORS' => [
+'qkolgri'
+],
+'CATEGORIES' => [
+'Build libraries/EMP specific libraries'
+],
+'NAME' => 'EMP rules for dynamic testing',
+
+'DESCRIPTION' => 'EMP rules for dynamic testing of the expected system',
+
+'LONG_DESCRIPTION' => '
+User defined common rules must have tests:
+- Rules must have 100% coverage.
+- Untested rules generate a warning.
+',
+
+'RATIONALE' => '',
+
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' =>
+	[
+	],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

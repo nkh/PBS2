@@ -1,0 +1,39 @@
+{
+TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME => "use git as the release mechanism" ,
+
+DESCRIPTION => "use git as the release mechanism",
+
+LONG_DESCRIPTION => <<"EOD",
+	allows to easilly have access to all release and choose which one is used
+	This should not be exposed to the user
+	There are problems with git on fat32 fs
+	The release mechanism should play nice with PAR
+	
+EOD
+
+RATIONALE => <<"EOD",
+
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}
+

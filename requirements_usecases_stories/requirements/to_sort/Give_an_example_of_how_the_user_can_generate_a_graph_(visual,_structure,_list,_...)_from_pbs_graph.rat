@@ -1,0 +1,48 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Give_an_example_of_how_the_user_can_generate_a_graph_(visual,_structure,_list,_...)_from_pbs_graph',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- EG: display statistic about \'component\' where component is not a concept understood by by pbs
+	- EG: list the number of components to rebuild
+	- ...
+
+	- the mechanism to generate, ie, the statistic is a build
+		- provide a wizard to create the specific pbsfile
+		
+		- create a pbsfile
+			- add a rule to build the \'statistic\' target
+			- make statistic depend on the project target
+			- generate the statistic in the builder
+			- make the builder run after depend time
+			- disable the artifact build
+
+			add_rule 
+				NAME => statistic
+				REGEX => 
+				DEPENDENTS => project
+				AT_POST_DEPEND =>
+					sub { $tree ; $filter; ...}
+				END_RULE
+			
+			add_rule
+				NAME, REGEX, SUBPBS => ;
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

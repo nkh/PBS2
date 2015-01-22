@@ -1,0 +1,43 @@
+{
+TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME => "it is possible to step through a build. this can be done in the perl" ,
+
+DESCRIPTION => "it is possible to step through a build. this can be done in the perl",
+
+LONG_DESCRIPTION => <<"EOD",
+	debugger, in a pbs shell or in a graphic shell. the user is located
+	and informed about what is going to happend next is displayed  before 
+	stepping. It is possible to go from the high level shells to the
+	perl debugger
+
+	successful or failed builds generate data (the log ?) that can be used
+	as input to the vizualization system. This allows the users to
+	'browse' the build after completion
+
+EOD
+
+RATIONALE => <<"EOD",
+
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}
+

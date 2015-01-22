@@ -1,0 +1,45 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Node insertion not done by PBS:',
+
+DESCRIPTION => 'Node insertion not done by PBS:',
+
+LONG_DESCRIPTION => <<'EOD',
+	the C depender inserts node into the dependency graph without PBS knowledge. PBS should always know
+	when nodes are inserted. Move the node merging into PBS and make the functionality available to the 
+	C depender. this should be documented so other components can use it. PBS can add its own information
+	in the nodes if necessary or display messages. PBS shuold allow for merging of a single node or a node graph.
+	there are multiple merging strategies so the user should be able to choose.
+	
+	any depender should be able to return a list of named dependencies for further depending or a dependency
+	graph to be merged.
+	
+	The merging functionality could be used to implement micro warp.
+	
+	It might be interresting to only have a list of the nodes and references to a graph. this could allow us to merge the 
+	existance" of a node without merging the node itself, saving memory.ex: a warp graph is such a usage.
+
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

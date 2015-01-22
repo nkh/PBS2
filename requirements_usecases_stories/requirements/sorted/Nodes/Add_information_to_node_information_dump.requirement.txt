@@ -1,0 +1,34 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Add information to node information dump',
+
+DESCRIPTION => 'Add information to node information dump',
+
+LONG_DESCRIPTION => <<'EOD',
+	#shell => display_shell_info gives a good enough result
+	commands when using -ni => difficult as commandes are embeded within a closure
+		=> commands should be added to the dependency tree when the nodes are created
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

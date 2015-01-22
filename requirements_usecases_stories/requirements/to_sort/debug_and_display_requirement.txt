@@ -1,0 +1,17 @@
+
+http://static.usenix.org/events/lisa11/tech/full_papers/Bernstein.pdf
+http://bashdb.sourceforge.net/remake/
+
+logs and terminal dumps must give a very precise textual context for rules
+	a mechanism insures that we refer to the original input file
+
+the debugger displays what part of a rule is being run instead/and whatcode in the build system is run
+	- this is very important as different parts of a rule are run at different times
+	- a counter displays how many times a REH has been run (per node)
+	- it is possible to show where in the build we are
+	- "threads" can be stopped
+	- log allows debugging backwards
+	- ddd interface
+	- support break point like PBS1 and also set breakpoints on REH and run level
+
+

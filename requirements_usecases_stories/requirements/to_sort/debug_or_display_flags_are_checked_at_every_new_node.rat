@@ -1,0 +1,30 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'debug_or_display_flags_are_checked_at_every_new_node',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- this allows the build to be paused, flags to be changed and the build to be continued
+	- the flags can be changed through a UI
+	- the flags can be changed depending on the node or pbsfile, or config, ...
+		- easiest is by calling a user defined sub
+	- the node is given its own configuration and flags, the global flags are not changed
+
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

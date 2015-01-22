@@ -1,0 +1,31 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Creator for C files',
+
+DESCRIPTION => 'Creator for C files',
+
+LONG_DESCRIPTION => <<'EOD',
+A rule template for generating c files using the creator mechanism.
+EOD
+
+RATIONALE => <<'EOD',
+The creator mechanism is useless without templates.
+EOD
+
+FIT_CRITERIA => <<'EOD',
+Use the template to for generating c files from flex.
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 1,
+
+}

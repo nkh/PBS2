@@ -1,0 +1,34 @@
+{
+TYPE => 'use case',
+ORIGINS => ['Kizomba project'],
+CREATORS => ['qkolgri'],
+
+NAME => 'Make delivery available to customer',
+DESCRIPTION => 'Make delivery available to customer.',
+
+ACTORS_INTERESTS =>
+	{
+	'Customer Project Office' => 'Deliver a customized system.'
+	},
+
+PRECONDITIONS => undef,
+
+RELATED_REQUIREMENTS => undef,
+
+STEPS =>
+	ordered
+	(
+	'Setup delivery area (example: ftp server).' => {},
+	'Setup access control.' => {},
+	'Mail information to customer.' => {},
+	),
+
+
+SATISFACTION => 4,
+DISSATISFACTION => 5,
+
+SUB_REQUIREMENTS =>
+	[
+	'Release and Deployment of new versions',
+	],
+}

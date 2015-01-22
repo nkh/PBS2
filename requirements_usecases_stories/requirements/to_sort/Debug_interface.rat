@@ -1,0 +1,33 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Debug_interface',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- REH to jump in the debugger when it matches
+	- listing and manipulating registered pbs breakpoints
+		- manipulation can be done from within a breakpoint
+		- adding, removing, deactivating, ...
+	- present help about the debugger  while debugging
+		- manual
+		- wizards
+		- command completion
+	- query the build system
+	
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

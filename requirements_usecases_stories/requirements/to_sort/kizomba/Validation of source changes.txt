@@ -1,0 +1,36 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'86, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1', 'SDE.FR-84, 2/1056-LXA 119 387, System Requirements for SDE, Rev PB5'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'Validation of source changes',
+'DESCRIPTION' => 'A time-efficient and bullet-proof mechanism is used to validate if sources has been changed.',
+'LONG_DESCRIPTION' => 'A time-efficient and bullet-proof mechanism is used to validate if sources has been changed.
+
+uses a cryptographic signature system to guarantee the status of nodes
+- default system is MD5
+- cryptographic signature system is pluggable
+- Only authorized personnel can change the signature plug-in
+',
+'RATIONALE' => 'The methods used today, checking the time stamp, takes a long time for very large systems and does not cover all cases. It is better to use a checksum to verify if a file needs to be rebuilt.
+Design/Implementation Notes
+a) Dependency checker and build system must not poll files to check for file change, but rather get this information from a subscription service in the file system/OS. 
+b) Dependency check must be MD5 hash based. Not time stamp.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => 3,
+'DISSATISFACTION' => 3,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

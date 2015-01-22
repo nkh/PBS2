@@ -1,0 +1,36 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'repositories',
+
+DESCRIPTION => 'repositories',
+
+LONG_DESCRIPTION => <<'EOD',
+Could we keep the node and their physicall location in a DB to replace the --source_directory mechanism.
+This is closely related to the node URL idea; if a node can be located via an URL, the source directory could be an ftp server where we upload the results.
+
+The URL system should use plugins to handle the protocols. allow for home grown protocols.
+
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

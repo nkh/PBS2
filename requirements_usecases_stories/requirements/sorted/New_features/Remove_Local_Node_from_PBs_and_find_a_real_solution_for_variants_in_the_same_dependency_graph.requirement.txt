@@ -1,0 +1,42 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Remove Local Node from PBs and find a real solution for variants in the same dependency graph',
+
+DESCRIPTION => 'Remove Local Node from PBs and find a real solution for variants in the same dependency graph',
+
+LONG_DESCRIPTION => <<'EOD',
+
+node can be know by their name+configuration id instead for just name, they
+can keep the node name as a dependency allowing normal triggering
+
+this can also be use das a node between object files and C source file
+where the node in between is a mix of C+H+config passed through the pre-processo
+	- but that should not take longer than the normal compilation, thus not
+	start multiple processes
+		- pre-processing + compiling
+
+
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

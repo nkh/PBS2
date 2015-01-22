@@ -1,0 +1,43 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => [] ,
+CREATORS => ['qkolgri'],
+
+CATEGORIES => [],
+NAME => 'Verification of the build system - have we built the software right',
+
+DESCRIPTION => 'The build system is tested to verify it meets the requirement specification.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Verification aims to verify the build system meets the requirement specification and increases the build system quality. It is one of several required ways to achieve satisfied users.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 3, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'SDE.VM-1 Each functional requirement shall have a corresponding test unit',
+	'SDE.VM-2 Each non- functional requirement shall have a corresponding test unit',
+	'SDE.VM-3 Each interface related requirement shall have a corresponding test unit',
+	'Dynamic testing of the build system',
+	'Static testing of the build system',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

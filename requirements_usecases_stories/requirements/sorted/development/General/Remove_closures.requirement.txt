@@ -1,0 +1,32 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Remove closures',
+
+DESCRIPTION => 'Remove closures',
+
+LONG_DESCRIPTION => <<'EOD',
+  * To solve the warp dependencies problem (node dependencies, etc..) the dependency could be added via a sub. extract the sub, run it in pbs context and outside pbs context. If the result is not the same, the sub is a closure and we should refuse it.
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

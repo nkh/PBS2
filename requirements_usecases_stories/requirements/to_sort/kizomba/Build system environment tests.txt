@@ -1,0 +1,22 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => ['Kizomba project'],
+'CREATORS' => ['enadkhe'],
+'CATEGORIES' => [],
+'NAME' => 'Build system environment tests',
+'DESCRIPTION' => 'Tests to verify the build system environment are delivered with the build system',
+'LONG_DESCRIPTION' => '
+the tests are run during installation and also during builds
+',
+'RATIONALE' => 'manual verification of the environment is time consuming and error prone',
+'FIT_CRITERIA' => 'failure',
+'SATISFACTION' => 5,
+'DISSATISFACTION' => 3,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

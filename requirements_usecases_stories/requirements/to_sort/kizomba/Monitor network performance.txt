@@ -1,0 +1,41 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['Jeremy Russell'] ,
+CREATORS => ['ejerrus'],
+
+CATEGORIES => [],
+
+NAME => 'Monitor network performance',
+
+DESCRIPTION => 'It shall be possible to monitor the build system network performance',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+It shall be possible to monitor the build system network performance in order to identify network related build system problems.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+By monitoring the build system network availability and performance it is possible to identify performance bottlenecks (i.e. slow ping times, unavailable nodes etc).
+Administrators can be automatically notified if problems occur.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

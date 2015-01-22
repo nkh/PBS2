@@ -1,0 +1,46 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'scheduling_mechanism',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- allows the comparison of different scheduling algorithms
+
+different scheduling mechanisms exist in pbs 2
+	scheduling of the build syste in a distributed netwoek
+		who depend, who build
+		size of the chuncks handled by each entity
+		locality of data to the entity
+		synchronisation overhead
+			build system
+			network
+			
+	scheduling of the physical build of artefacts
+		distcc
+		pbs
+		commercial third party
+		
+
+the mechanisms used to schedule
+	can be user defined
+	log data
+		to permit auditing
+		to automatically chose a better way to schedule
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

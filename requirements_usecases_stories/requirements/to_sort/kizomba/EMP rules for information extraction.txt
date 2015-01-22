@@ -1,0 +1,35 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+
+'ORIGINS' => [],
+'CREATORS' => [
+'qkolgri'
+],
+'CATEGORIES' => [
+'Build libraries/EMP specific libraries'
+],
+'NAME' => 'EMP rules for information extraction',
+
+'DESCRIPTION' => 'EMP rules for extracting information from the inputs sources and the current system.',
+
+'LONG_DESCRIPTION' => '',
+
+'RATIONALE' => '',
+
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' =>
+	[
+	'IR 100686 Get which freeze a certain module has on compile-time',
+	'IR 126632 "SDE should provide a simple API for getting all forbidden files in a product"',
+	'IR 56845 "Generate list of mapping between process/signal identifiers and symbolic text ("name")"',
+	],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

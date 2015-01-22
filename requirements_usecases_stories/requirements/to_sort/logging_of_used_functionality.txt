@@ -1,0 +1,3 @@
+logging_of_used_functionality
+	to check what is used in a build
+	to check what part of the build system is used in the company

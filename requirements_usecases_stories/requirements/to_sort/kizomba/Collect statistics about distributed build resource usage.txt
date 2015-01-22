@@ -1,0 +1,22 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => ['295, 1056-FCP 103 8434, Build	2010 Requirements Snapshot,
+Rev PA1'],
+'CREATORS' => [],
+'CATEGORIES' => [],
+'NAME' => 'Collect statistics about distributed build resource usage',
+'DESCRIPTION' => '',
+'LONG_DESCRIPTION' => '',
+RATIONALE => 'As the cluster gets more loaded and closer to its capacity,
+the throughput decreases.',
+'FIT_CRITERIA' => '',
+'SATISFACTION' => 'undef',
+'DISSATISFACTION' => 'undef',
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

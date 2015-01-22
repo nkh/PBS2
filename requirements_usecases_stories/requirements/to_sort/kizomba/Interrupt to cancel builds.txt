@@ -1,0 +1,31 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'339, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+'IR 60096 - Canceled official build must cancel sub activities',
+'IR 60096 - Canceling an official build does not cancel the deployed builds',
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'Interrupt to cancel builds',
+'DESCRIPTION' => 'Builds and parts of builds can can be interrupted/canceled.',
+'LONG_DESCRIPTION' => 'Builds and parts of builds can can be interrupted/canceled.
+',
+'RATIONALE' => 'Stop single builds during compile time is necessary if changes arriving after starting the build.
+What we need is stop complete builds (kill the master job which is than killing the child processes- all variants), but we also want to be able to kill single variants (not the complete build).
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

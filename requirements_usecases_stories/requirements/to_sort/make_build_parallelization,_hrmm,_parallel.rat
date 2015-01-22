@@ -1,0 +1,27 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'make_build_parallelization,_hrmm,_parallel',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- a single process merges the builds, that can be done in parallel, that should be changed so that it can
+		be done on multiple machines at the same time (there are some pointers in PBS1 todo "distribution of pbs")
+	- the protocol to synchronizing between the build nodes should be "thought" and use standard mechanisms
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

@@ -1,0 +1,52 @@
+
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['Chapter 6.1, 1/198 17-LXA 119 387, SDE User Guide, Rev PA12', 'IR 81968, FIDO, 2008-06-09'] ,
+CREATORS => [qkolgri],
+
+CATEGORIES => ['Interface/Output/Build information'],
+NAME => 'Build operations',
+
+DESCRIPTION => 'A build is divided into a number build operations',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+A build is divided into a number build operations:
+- Set up source directories
+- Handle configuration
+- Check current system
+- Create a build sequence
+- build the sequence in parallel
+- Compile
+- Link
+- ...
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+By dividing the whole build into a number of distinct operations, a fundamental concept is introduced that makes it possible to handle the build as pieces rather than as a huge monolith. This can for example be used to report build process.
+
+Implementation/Design ideas: the build system generates events which can be used to give feedback to the user. the feedback definition is not part of the build system (user generated)
+
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 3, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 3,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'Replaceable build operations implementation',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

@@ -1,0 +1,39 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'output plugin in linux boot style',
+
+DESCRIPTION => 'output plugin in linux boot style',
+
+LONG_DESCRIPTION => <<'EOD',
+	Dependinf subpbs    xyw                                               [OK]
+           Depending subpbs    abc                                            [OK]
+	Checking dependency tree                                              [OK]
+	Creating build sequence                                               [OK]
+	parallelizing build sequence                                          [OK]
+	Compiling c_chdir.c:                                             [12%][OK]
+	Compiling c_chdirlist.c:                                         [16%][OK]
+	...
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

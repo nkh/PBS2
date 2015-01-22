@@ -1,0 +1,65 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Rule elements:',
+
+DESCRIPTION => 'Rule elements:',
+
+LONG_DESCRIPTION => <<'EOD',
+	ExcludeFromDigest and ForceDigestGeneration are applied to nodes. thus they should set node attributes.
+	Setting node attributes is best done through node subs and rules
+	
+	Any pbs config element can be made a rule element in in subpbs definition
+	
+	nodes can have a \\\\\\\'digest elements\\\\\\\' attribute. node subs can add elements to the digest \\\\\\\'element\\\\\\\'. This
+	allows us to replace AddFileDependency/AddVariableDependency/AddSwitchDependency by rule elements..
+	Note that we don\\\\\\\'t need an AddFileDependency and an AddNodeFileDependency as AddRule has a regex element.
+	if we need to add a dependency for all the node, the regex can match any node or a single node.
+	
+	Since AddFileDependency is a normal AddRule, Pbsfile dependency is now part of the graph instead for being a magic
+	handling of package dependencies. Pbsfile dependencies (pbsused modules) should be added by a depender. How do we handle
+	pbs modules that PbsUse depending on config? is it a problem at all since we pbsuse files only once? Pbsfiles have a \\\\\\\'null\\\\\\\' builder
+	as C nodes have. W can also have a depender to return the pbs module list (a graph like the C dependers) of nodes that need to be
+	merged with the graph. Since the rules are added afer the pbsfile is run and the run \\\\\\\'uses\\\\\\\' the pbs modules, getting the pbs module
+	graph is as simple as querying pbs (which must now remember what modules are loaded and in which order (could build rules
+	on the fly)). Remember to add a dependency to the top PBsfile to the PBS virtual root.
+	
+	Can/should all the rules elements be plugins? can they be implemented in their own package? is load time OK?
+	
+	Alias and InstallAs can be rule elements. InstallAs would be called after a node is build. this means that all rule components
+	should be called with the current action that is done on the node. This may be suboptimal as we\\\\\\\'ll be calling elements 
+	unecesserilly, a better mechanism would be let the elements register themselves. This can be nicely hiden from the users view,
+	if elements are objects, the rule could call a Register member in the elements
+	
+	AddNodeDependency could be replaced by a generic mechanism. it should be possible to add a dependency (not a file dependency)
+	at rule definition and from the node subs (particularely builders)
+	
+	LocatedAt overrides the Localization done by PBS. a warning should be displayed.
+	
+	rule elements may use external programs. these programs are dependencies to the node the elements act on. the rule elements
+	could return these dependencies and PBS could merge them in the dependency graph and make them elements of the warp cache
+	
+	are rule elements nodes? with dependencies?
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

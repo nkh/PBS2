@@ -1,0 +1,77 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => "Adaptive build run patch" ,
+
+DESCRIPTION => "Adaptive build run patch",
+
+LONG_DESCRIPTION => <<"EOD",
+	patch a build while it's being run
+	
+	the idea is tha while a build is done, a file for that specific build is changed
+	
+	find what in the dependency graph has changed and transform the running build
+	just for that change
+	
+	the advantages 
+		no need to re-run the build system in it's entirety, just patch
+			note that finishing the build and then run the build again in warp mode has the same result
+			BUT there is one HUGE difference
+				say that 300 modules are build
+				all the module are linked together
+				
+				running a second build will entail 
+					rebuilding a module
+					re linking
+					
+				if the patch was applied while the modules where still building
+					we would avoid the unnecessary link step
+					
+					
+It is still possible to write down the result of the build so far as well as a warp file for the original
+build. Should the user decide to look at the original build or finish it, the data to do so is available
+
+a build patch is logged with the differences between the builds
+
+the build system can be queried for what would be patched and what would need to be rebuild as well as the differences
+in what is build between both systems
+
+the build can be paused while the user queries the differences
+
+EOD
+
+RATIONALE => <<"EOD",
+		no need to re-run the build system in it's entirety, just patch
+			note that finishing the build and then run the build again in warp mode has the same result
+			BUT there is one HUGE difference
+				say that 300 modules are build
+				all the module are linked together
+				
+				running a second build will entail 
+					rebuilding a module
+					re linking
+					
+				if the patch was applied while the modules where still building
+					we would avoid the unnecessary link step
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}
+

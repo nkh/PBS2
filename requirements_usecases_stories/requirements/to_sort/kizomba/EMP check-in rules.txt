@@ -1,0 +1,40 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+
+'ORIGINS' => [],
+'CREATORS' => [
+'qkolgri'
+],
+'CATEGORIES' => [],
+'NAME' => 'EMP check-in rules',
+
+'DESCRIPTION' => '',
+
+'LONG_DESCRIPTION' => '
+Check in into a development branch:
+* Successful tests are run before the check-in can take place:
+  - Artifacts must build (e.g.: compile and link).
+	- Multiple variants and OSes if applicable.
+
+Check in into a release branch:
+* Successful system tests are run before the check-in can take place
+  - multiple variants and OSes if applicable
+',
+
+'RATIONALE' => '',
+
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' =>
+	[
+	'tests for the sub modules comprised in the build are distributed to the modules',
+	],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

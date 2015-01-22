@@ -1,0 +1,53 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+'ABSTRACTION_LEVEL' => 'system',
+
+ORIGINS => ['332, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'] ,
+CREATORS => ['ejerrus'],
+
+CATEGORIES => ['Interface/System interaction with user',],
+NAME => 'Editor and syntax checker and debugger for System Descriptions',
+
+DESCRIPTION => 'An editor with syntax checking and debugger is provided to edit and troubleshoot the System Descriptions.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+An editor with syntax checking and debugger is provided to edit and troubleshoot the System Descriptions. 
+
+The editor provides
+- Syntax highlighting
+- Automatic inclusion of new header- or source files by browsing the file system to find it (as an option to writing the explicit path as today).
+- Automatic inquiry of required packaging directives when adding a source file.
+- Assisting the creation empty "template files" before adding the to the System Description.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Impact of changes in the 1551-configuration file are hard to predict as the size of the configuration files continue to increase.
+
+If clauses spanning several pages may lead to errors due to missing !endif's or misplaced !endif's.
+
+A syntax checker would lower the risk of errors and reduce the time required for debugging such errors.
+- As the tool can provide direct feed back on the user input, errors and undesired constructs can be avoided. 
+- Detailed knowledge that the user must have today can be abstracted by the tool. 
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+RELATED_REQUIREMENTS => ['Eclipse interface'],
+
+SUB_REQUIREMENTS => 
+	[
+	'Build configuration management interface',
+	'Description file definitions provided to CDT',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

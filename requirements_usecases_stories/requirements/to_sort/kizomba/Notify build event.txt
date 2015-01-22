@@ -1,0 +1,48 @@
+
+{
+CREATORS =>['QKOLGRI'],
+TYPE => 'requirement',
+ORIGINS => [
+'1/198 17-LXA 119 387, SDE User Guide, Rev PA12',
+'57, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',] ,
+UUID => undef,
+NAME => 'Notify build event' ,
+
+CATEGORIES => [],
+
+DESCRIPTION => 'If configured, a build event is notified when it occurs.',
+
+LONG_DESCRIPTION => <<"EOD",
+If configured, a build event is notified when it occurs. Optional notification methods:
+- <SDE.FR-31> send mail. Specify the mail recipients.
+- Update information on an intranet.
+- Send notification to developers IDE.
+
+The following build events can be configured:
+- Build started.
+- Source code checked out from CM.
+- Compilation started: specified files or subsystem. The latter is identified by a System Description.
+- Build succeeded.
+- Build failed.
+- Disk full.
+EOD
+
+RATIONALE => <<"EOD",
+
+EOD
+
+FIT_CRITERIA => <<"EOD",
+EOD
+
+SATISFACTION => 2, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 4,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+IMPLEMENTATION_STATE => 0,
+
+DOCUMENTATION_LINKS => [],
+
+SUB_REQUIREMENTS => [],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_PRIORITY => X,
+}

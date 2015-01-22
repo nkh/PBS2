@@ -1,0 +1,44 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => "force comment" ,
+
+DESCRIPTION => "force comment",
+
+LONG_DESCRIPTION => <<"EOD",
+optionaly force  actions done in build scripts to be commented.
+
+the principal action would be setting configuration variables and specially
+overriding variables. the build script author must comment why he takes such
+an action or the build system refuses to run the build script. preventing the
+use of phony comments should be considered.
+EOD
+
+RATIONALE => <<"EOD",
+following the changes of a configuration variable is avaluable but doesn't
+always carry a comment that can be used to understand why a variable is
+modified. through a versionning system the author can be tracked back but the
+author may not be available for comments or may not remember why the changes
+where done.
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => 4,  # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 3,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => 'nkh',
+REVIEWED => 0,
+}
+

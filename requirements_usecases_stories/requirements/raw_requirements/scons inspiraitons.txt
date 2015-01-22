@@ -1,0 +1,67 @@
+DONE
+	==> Dependencies on ifdef:s:
+
+	From reading the paper it seems like scons depends on defines which might be defined on the commandline.
+	How much this affects or how smart this is done is yet to be determined.
+
+	example:
+		CFLAGS += -DTHING=1
+		vs
+		CFLAGS += -DTHING=2
+
+		only one file is rebuilt since only one file has a dependency on that define.
+	---
+	
+NOT INTERRESTING
+	==> Provide build variables with support.
+
+	scons allows you to add variables for special builds, f.ex. debug builds.
+
+	In the example they use debug and release variables.
+
+		 opts = Options()
+		 opts.Add('RELEASE', 'Set to 1 to build for release', 0)
+		 env = Environment(options = opts,
+				   CPPDEFINES={'RELEASE_BUILD' : '${RELEASE}'})
+		 env.Program(['foo.c', 'bar.c'])
+
+	Which could be done better, adding --<variable name> or -<variable name> or just <variable name> 
+	and making them 'toggle' by default.
+---
+
+{
+UUID => undef ;
+TYPE => 'requirement', # or 'use_case',
+SUB_TYPE => 'build system', #'build tool',
+
+ORIGINS => [] ,
+CREATORS => [],
+
+CATEGORIES => [],
+NAME => '' ,
+
+DESCRIPTION => '',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

@@ -1,0 +1,44 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+ABSTRACTION_LEVEL => 'system',
+
+ORIGINS => [] ,
+CREATORS => ['qkolgri'],
+
+CATEGORIES => ['Debugging'],
+NAME => 'Support debugging of the build system',
+
+DESCRIPTION => 'Support a methodical process of finding and reducing the number of bugs.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+Support a methodical process of finding and reducing the number of bugs in all parts of the build system. The actual support depends on which part of the build system that is debugged.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Debugging aids the user - end user or build system developer - to find the reason of build errors or errors within the build system.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 5, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 4,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS => [],
+
+RELATED_REQUIREMENTS => ['Build system environment',],
+
+SUB_REQUIREMENTS =>
+	[
+	'Recreate build environment',
+	'Automatic error reporting',
+	'Mechanism to send the system being build to the developers for fix (remote debugging done by EMP for xxx customer)',
+	'Mechanism to send a "fix" to the user reporting an error (remote debugging done by EMP for xxx customer)',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

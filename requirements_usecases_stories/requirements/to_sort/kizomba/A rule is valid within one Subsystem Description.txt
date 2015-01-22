@@ -1,0 +1,40 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => [] ,
+CREATORS => ['qkolgri'],
+
+CATEGORIES => [],
+NAME => 'A rule is valid within one Subsystem Description',
+
+DESCRIPTION => 'A rule that is defined within the scope of one System Description is valid within the same scope.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+A rule that is defined as the result of the interpretation of one System Description, is only valid within the scope defined by that interpretation. The rule is in other words not inherited by nodes created by other System Descriptions.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+By restricting inheritance of rules a predictable and robust creation of the expected system will follow.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 2, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 4,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'Rules can be overridden',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

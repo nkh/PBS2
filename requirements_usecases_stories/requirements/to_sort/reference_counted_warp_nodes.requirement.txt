@@ -1,0 +1,37 @@
+{
+TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME => "UNEXPECTEDLY SUCCEEDED" ,
+
+DESCRIPTION => "",
+
+LONG_DESCRIPTION => <<"EOD",
+When regenerating the warp graph after a node is changed, some nodes might stay in the 
+graph though nobody depends on them. Warp doesn't handle reference
+counting of nodes yet.
+
+EOD
+
+RATIONALE => <<"EOD",
+There should not be any faulse positive triggering
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => 4, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 2,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}

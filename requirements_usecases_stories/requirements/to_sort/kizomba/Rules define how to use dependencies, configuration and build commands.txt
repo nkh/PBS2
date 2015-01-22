@@ -1,0 +1,51 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => [] ,
+CREATORS => ['qkolgri'],
+
+CATEGORIES => [],
+NAME => 'Rules define how to use dependencies, configuration and build commands',
+
+DESCRIPTION => 'Rules define how to use dependencies, configuration and build commands.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+Rules defines:
+- configuration manipulation.
+- dependency graph creation directives.
+- dependency graph verification.
+- build commands.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Some means are required to describe logical relations between configuration, describe dependencies and describe build commands.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 3,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'Dependencies at the node level are defined in a rule',
+	'Artifact dependency creation',
+	'A rule is valid within one Subsystem Description',
+	'Conditional statements can be used in a System Description',
+	'Rules describe node creation (e.g. idl files compilation, C files compilation, Document generation)',
+	'Multiple build commands, internal or external, can be executed. The sum of all command execution is a built node.',
+	'<SDE.FR-69> The user can specify the physical location of a node (AddRule: NAME => ./a.c, LOCATED_AT => C:\here\a.c)',
+	'Specification of required command version',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

@@ -1,0 +1,35 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Plugin FileWatchClient has a peculiar way of finding out what a node __BUILD_NAME is',
+
+DESCRIPTION => 'Plugin FileWatchClient has a peculiar way of finding out what a node __BUILD_TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME is',
+
+LONG_DESCRIPTION => <<'EOD',
+	=> define the nodes (passed as arguments) in a better way
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

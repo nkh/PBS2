@@ -1,0 +1,52 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => "Actions may take place long after a build start" ,
+
+DESCRIPTION => "Actions may take place long after a build start",
+
+LONG_DESCRIPTION => <<"EOD",
+
+Builder that take a long time to execute can find errors in their parameters at the check time
+	- eg: incompatible configuration options
+	- eg: invalid input
+	- eg: missing input
+		IE: patching system depending on a patch file
+		
+Implement as a REH		
+	- REH_BUILD_PRE_CHECK
+	- REH is passed it's state, its dependencies state, the dependency graph
+
+The implementation is trivial but the use case is still missing
+
+EOD
+
+RATIONALE => <<"EOD",
+transforms a late failure into an early one
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+SUB_REQUIREMENTS => 
+	[
+	'check_fails_for_source_that_does_not_exist',
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => ['nadim'],
+REVIEWED => 0,
+}
+

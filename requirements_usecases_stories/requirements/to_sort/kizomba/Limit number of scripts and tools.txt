@@ -1,0 +1,30 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'342, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'Limit number of scripts and tools',
+'DESCRIPTION' => 'The number of scripts and tools are kept to a minimum.',
+'LONG_DESCRIPTION' => 'The number of scripts and tools are kept to a minimum. Specifically:
+- Avoid wrapper scripts to \'hide\' compiler flag settings.
+- Take advantage of functionality that is available by existing tools where possible.
+',
+'RATIONALE' => 'Any additional scripting causes additional build time/delay and makes it harder to understand and maintain the tool set. 
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

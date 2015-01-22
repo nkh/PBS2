@@ -1,0 +1,49 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ABSTRACTION_LEVEL' => 'module', # 'architecture', 'system', 'module', 'none'
+'ORIGINS' => [],
+
+'CREATORS' => ['nadim'],
+
+'CATEGORIES' => [ ],
+NAME => 'pbs_provides_utility_functions_to_locate_nodes_in_the_dependency_graph',
+
+'DESCRIPTION' => '',
+'LONG_DESCRIPTION' => '
+
+search nodes
+	matching regex
+	in a specific pbsfile run
+	dependent of a specific pbsfile run
+	dependency to a node
+	matching a specific rule
+	having a specific configuration
+	having a specify type or pbs attribute (triggered, checked, ...)
+	A mix of the above
+
+search can return more than one node
+
+',
+'RATIONALE' => 'Better write the functions manipulating the dependency graph than letting the user do it, in case of updates, user function would not be updated',
+'FIT_CRITERIA' => '',
+
+'SATISFACTION' => 'undef', # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+'DISSATISFACTION' => 'undef', # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+'DOCUMENTATION_LINKS' => 
+	[
+	],
+
+'RELATED_REQUIREMENTS' => 
+	[
+	],
+
+'SUB_REQUIREMENTS' => 
+	[
+	],
+
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

@@ -1,0 +1,38 @@
+What do ci systems do that build system  don't?
+	co-operation between different groups
+		ci is used as a repository of tasks
+	
+	graphical presentation of results
+	
+	grapical representation of reciptes and "easy" overview of configuration
+		
+	point and clik/hyperlinks
+	
+	access control to third parties
+	
+	RSS feedback
+
+	ressource management (build hosts)
+	
+	provide help fields that can be collapsed
+	
+good ideas from ci systems that could be used in a build system.
+build system gives feed back to user in the environment the dev is using
+	- sink types:
+		web browser for web dev
+		ides
+		console
+		logs
+	- more than one output sink
+	- user can register and event sink
+	
+
+
+use cases for ci and who are the users
+	build systems are too difficult and confusing for management that needs
+		pre chewed information and usually can't look in a large amount of data for the results
+		
+	centralised location where results can be found
+		ie: build, test results, quality statistics
+		
+	

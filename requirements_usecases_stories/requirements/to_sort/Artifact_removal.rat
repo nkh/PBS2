@@ -1,0 +1,34 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Artifact_removal',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- remove the artifact to be build if it already exists
+		- remove only if the artifact is generated 
+		- remove only if the artifact is not a source
+		- moving the artifact to a global cache is an alternative
+
+	- remove artifact from other builds, artifacts present in the build
+	  directory but that are not part of the current build are remove or
+	  moved
+	- removal is logged to allow the generation of a patch that removes
+	    files
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

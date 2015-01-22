@@ -1,0 +1,32 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Late_depending',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- in older pbs versions, nodes had to be depended by the time its inserting pbsfile was left
+		- the node could be depended in subpbs or triggered pbs
+	- in later versions, nodes where allowed to be inserted without being depended
+		- nodes that were not depended, or not source, were detected at check time
+
+	- this mechanism allows some flexibility as it allows nodes to just state that they have dependencies
+		the build system is responsible for inserting the dependencies not the dependents
+
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

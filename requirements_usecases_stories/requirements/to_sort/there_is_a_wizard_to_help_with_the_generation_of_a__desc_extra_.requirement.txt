@@ -1,0 +1,46 @@
+{
+TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME => "there is a wizard to help with the generation of a 'desc.extra'" ,
+
+DESCRIPTION => "there is a wizard to help with the generation of a 'desc.extra'",
+
+LONG_DESCRIPTION => <<"EOD",
+	use case: suer with little experience is using the system
+
+- Ask the system for nodes matching a regex
+- ask the system to generate boilerplate (rules, config, documentation) to be used
+	as a desc extra
+- the system displays how to use the boilerplate generated
+	- information about the rules override order and what it does, as well as 
+	the warning displayed by the system is found in the user documentation
+	- a link to the above documentation is listed in the boilerplate 
+
+
+	
+EOD
+
+RATIONALE => <<"EOD",
+creating a desc extra is a complex operation and should be supported by the build system/tool
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}
+

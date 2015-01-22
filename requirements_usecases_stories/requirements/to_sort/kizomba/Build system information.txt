@@ -1,0 +1,47 @@
+
+{
+CREATORS =>['ENADKHE', 'QKOLGRI'],
+TYPE => 'requirement', # or 'use_case'
+ORIGINS => ['SDE-FR2'] ,
+UUID => undef ,
+NAME => 'Build system information' ,
+
+CATEGORIES => [],
+
+DESCRIPTION => 'Make version and location information available to user.',
+
+LONG_DESCRIPTION => <<"EOD",
+The build system can give the following, non exclusive, information:
+-	build tool version and install location
+-	build system common rules version and location
+-	local user rules (available after a build)
+	
+The information is made available in a format that can be automatically parsed.
+The information is available through the build system API.
+The information is displayed by the build system UI when asked to.
+
+Information about the environment (build system, tools, rules, ...) is embedded in the build log.
+EOD
+
+RATIONALE => <<"EOD",
+The user may want to make sure she has the right build system version before starting a build.
+
+The information embedded in the build log allows the build to be reproduced.
+EOD
+
+FIT_CRITERIA => <<"EOD",
+Information available in the build log and from the UI
+EOD
+
+SATISFACTION => 2, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 4,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+IMPLEMENTATION_STATE => 0,
+
+DOCUMENTATION_LINKS => [],
+
+SUB_REQUIREMENTS => [],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_PRIORITY => X,
+}

@@ -1,0 +1,34 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'We should display a warning when intermediate file is excluded from digest',
+
+DESCRIPTION => 'We should display a warning when intermediate file is excluded from digest',
+
+LONG_DESCRIPTION => <<'EOD',
+	=> intermediate files should _aways_ have a digest
+	=> or is it nodes with builders that should always have a digest
+		what about having a creator?
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

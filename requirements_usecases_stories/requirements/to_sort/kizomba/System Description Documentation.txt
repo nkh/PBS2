@@ -1,0 +1,51 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['Chapter 5, 1/198 17-LXA 119 387, SDE User Guide, Rev PA12', 'IR 60888, FIDO, 2008-06-09'] ,
+CREATORS => [qkolgri],
+
+CATEGORIES => [],
+NAME => 'System Description Documentation',
+
+DESCRIPTION => 'Document the format of a System Description',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The System Description documentation shall explain:
+- Description files organization.
+- <analyze IR 60888> File paths.
+
+<The following is a temporary placeholder for what to write in the documentation. To be removed from this requirement file>
+- Hierarchy.
+- Inheritance between Subsystem Descriptions or Subsystem Description scope.
+- Conditional statements.
+- Configuration syntax.
+- Dependency directives syntax.
+- Build commands syntax.
+- 
+- ...
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+To be able to create input, i.e. the System Description, to the build system the user needs a detailed description.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 5, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>['Generate Documentation', 'Best Practices Documentation'],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

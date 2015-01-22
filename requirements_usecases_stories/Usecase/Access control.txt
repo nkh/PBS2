@@ -1,0 +1,83 @@
+{
+TYPE => 'use case',
+ORIGINS => ['Kizomba project'],
+CREATORS => ['qkolgri'],
+
+ABSTRACTION_LEVEL => 'system',
+
+NAME => 'Access Control',
+DESCRIPTION => 'Document forbidden usage due to access control.',
+
+ACTORS_INTERESTS =>
+	{
+	'All build system users'=> 'Find out why an action is not allowed.',
+	'System Integration' => 'Find out which configurations are most wished for but not allowed.',
+	'Build system administrator' => 'Collect statistics about access violations',
+	},
+
+PRECONDITIONS => undef,
+
+RELATED_REQUIREMENTS => undef,
+
+STEPS =>
+	ordered
+	(
+	'Building a product result in failure due to access credentials' =>
+		ordered
+		(
+		'Setup the product description and configuration' => {},
+		'Start the build' =>
+			ordered
+			(
+			HANDLED_IN =>
+				{
+				'Build the expected system' => {},
+				} ,
+			),
+			
+		'An access exception is caught by the build system' =>
+			ordered
+			(
+			Comment => 'One or more of the following',
+			
+			TYPES_OF_EXCEPTIONS  =>
+				ordered
+				(
+				'Access source that is not allowed with the user credential' => {},
+				'Access services that are not allowed with the user credential' => {},
+				'Run parts of the build system that is not allowed with the user credential' => 
+					ordered
+					(
+					'Packing' => {},
+					'Debugging' => {},
+					),
+					
+				'Run build system functionality  reserved for the build system administrator with the user credential' => {},
+				'Pack artifacts that are not allowed for the current packaging recipient (customer)' => {},
+				'Access cache data that is not allowed with the user credential' => 
+					ordered
+					(
+					'The cache exists locally (within the company)' => {},
+					'The cache exists as a service provided through the WWW' => {},
+					),
+				),
+			},
+			
+		'An error message is displayed to the user' => {},
+		'A log entry is added' => {},
+		),
+		
+	'Analyze the error message produced by the build system and the proposed remedies' => {},
+	'Get access credentials or change configuration' => {},
+	'Re-Build' => {},
+	),
+	
+SATISFACTION => 3,
+DISSATISFACTION => 5,
+	
+SUB_REQUIREMENTS =>
+	[
+	'Verify Access  credentials before building',
+	'Access control to and from the build system',
+	],
+}

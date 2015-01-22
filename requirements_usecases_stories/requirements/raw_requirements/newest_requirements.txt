@@ -1,0 +1,856 @@
+scalability tests:
+	quickly handle up to 250_000 nodes and 10_000 pbsfile
+	handle up to 5 running pbs
+	handle 2500 queued nodes in slave mode per core
+	handle 2-3 building nodes per core
+	handle 25  connections to slaves/master pbs nodes
+
+Minimized linking
+	A node contains 1000 object files (lib) but the node using it only
+	needs a few symboles, link a local lib with those symboles only. this
+	forces the ssytem to send information from the higher level
+
+distributed repository matching
+	- when the nodes list is known, it is send to the repositories for
+	  matching. as the list can be big and the repositories many, publish
+	  the list on a p2p server and tell the repositories to fetch the list
+	  from the server
+
+batch remote-cache copy
+	when fetching a node from a remote repository, check if other nodes
+	are also located on the other repository and fetch then simulteanously
+
+Read rights in cache
+	US: the user can not access files for which he has no local rights in
+	the man cache or in a cahe owned by another node
+
+Verifying nodes without explicit rules
+	Node A depends on node B. Node B is not given a set of rules to match
+	( depending node B is not done). 
+
+	PBS locates one or more matching nodes for B in the repositories. 
+		- How do we choose? 
+
+	PBS locates a single node with matching configuration
+		- if the information about B's dependencies were available,
+		  should we check those dependencies too?
+
+when an error occures at a user site, the build system can pack all the
+	pertinent information the maintainance engineer needs. the packaging
+	can be done when the error occures or on th user's request.
+
+the maintainer can specify switches and modules to use (including shipping a
+	replacement module) within a single object that the end user can give
+	as arguments to the build system.
+
+the end user system uses locally installed modules but can , at the request of
+	the maintainers, use one or more modules located at the maintainer location.
+	a delta between the user's system and the maintainer's system is
+	automatically computed
+
+a maintenance process description is developed in parallel with the build system
+	UC: the maintenance engineers can follow it ot fix problems
+
+node  build result is kept in a location named after the configuration used
+	during the build. this avoid overriding the build directory. This can
+	also be used to check the difference between variants. The variantS
+	names should be kept as well as the different binaries produced.
+
+control the verbosity for a specific node or builder from the command line
+
+if the watch server was always running, pbs would not need to compute ANY MD5
+	- WARN THE USER WHEN USING THIS MODE (need total rebuild on crash)
+
+visual / exploration tool with the possibility to diff builds visualy
+
+
+post pbs is available at each subpbs run
+
+it is possible to step through a build. this can be done in the perl
+	debugger, in a pbs shell or in a graphic shell. the user is located
+	and informed about what is going to happend next is displayed  before 
+	stepping. It is possible to go from the high level shells to the
+	perl debugger
+
+	successful or failed builds generate data (the log ?) that can be used
+	as input to the vizualization system. This allows the users to
+	'browse' the build after completion
+
+The build system can package itself and send itself to specific users
+	on installation, the new system makes a backup of the old system
+	or install itself in a location that can't harm previous 
+	installations. The front end to the system allows the user to choose
+	what version to use.
+
+The log format should be easilly searchable. It should also make it easy to
+	browse through the log by clearly separating sections and show
+	sections interdependency
+
+Maintenance engineers find errors in the build rules, the build tool and 
+	the external applications called by the build system. The system
+	should make easy for them to find and report errors as well as fixing
+	them
+
+when an error occures, PBS generates a PBS breakpoint or a perl breakpoint
+	that can be used in the next run. we also probably want to build only
+	the node that generated the error.
+
+	- this should run with sequential and parallel builds sequences
+	- this should work with internal modules and external programs
+	possibly programs not written in perl
+	- some functions are called recursively or at multiple places so
+	a call stack will probably not be enough information to set a
+	breakpoint
+
+	use case:
+	when running the build system, an error occures in module X line xxx
+	or it occures in external_command.pl at line xxx. we want to re-run
+	the build but stop before we get on that line
+
+
+The test framework helps finding error. It is possible to diff the current
+	build with a previous successful build. the diff takes into account
+	that not all the build was done (not always needed to see diff for
+	elements we know haven't been build) a diff of the build rules and
+	tools is also generated
+
+use pbswarning qw()
+	add user and build in checking to the pbs runn
+	check the warning hierarchy for perl
+
+immediat build and creators can also be run in parallel
+
+Update documentation and  presentation
+	all code in documentation is syntach hilited
+	
+Type REH so DTD can display them nicely
+
+Control PBS the way we control DeltaTool with adavnced config
+	for a specific build after its elements are known
+	for PBS standard steps
+	
+RSS in PBS to let users know what is new in the build, libs, ...
+
+OpenID as login mechanism
+
+SSH single sign in
+
+Build rollback
+	controll to what point to run or rollback
+	stop / continue (through the debug script mechanism?)
+	possibility to hook in a terminal as the perl debugger does
+	
+Late binding attributes
+	PBS does a late binding allowing nodes to be dependent on unexisting nodes
+	It is possible to set attributes on the match to be done at late binding, a filter
+	mechanism to be sure to bind to the right node
+	
+Check does not stop at the first non matching match but continues through the source direcories till
+	all candidates are checked
+	check can be a user defined sub
+	maybe possible to use this mechanism for layered delivery (see below)
+	
+graphical graph diff
+
+Actions may take place long after a build start
+	it is possible for the actions to check it environment or the build graph before
+	the action is run. An early transforms a late failure into an early one
+		IE: ppz depending on a patch file
+		
+Cache parts of the build system not only files
+
+The cache contains "done" nodes as well as "being done" nodes
+
+REH: TOOL_SETUP
+
+Throug the configuration object, find what is used by an action
+	C::H has logging, add start and stop indexes
+	
+
+Generate Xref after build
+
+Open make
+
+Eclipse integration
+
+User interface to choose components
+
+On demand file Loading
+	The FS is connected to PBS and the P2P storage
+	
+Remote Build and remote debug
+	maintainers shall be able to run the build on user system
+	
+IMPORTANT: PBSlibs must be tested
+
+Storing nodes to DB or memory is transparant
+	Reload from DB
+	Convert DB to Text
+	Convert memory to DB
+	
+Check pre-condition in Commander
+
+Cache time varies on node/build type 
+	IE iso 7 days
+	release 1 year
+	
+Keep Build time and other information in the node digest
+
+nodes in warp MUST have digest
+
+Patch tool: unchanged modules don't have to be part of the delta
+	=> no need to have the  modules in the dependency graph
+	
+Path virtualization
+	some tools "burn" the node path in theor product. The path shall be the same independent 
+	of where the nodes reside physically
+	
+When an error occures, it takes little time before one can reproduce the problem
+	and start debuging
+	save cache and outdir
+	
+save warp at node build time
+
+Local node packed in a delivery object
+	if dependencies are not present but their source is not changed, use the local node 
+	without rebuilding the dependencies => layered delivery
+	
+Error reporting is TOP NOTCH
+	how where why, what to do
+	getting there again
+	debugging info
+	
+Packed zip with md5 and meta data as input
+	no direct md5 computation
+	automatic extraction of files
+	
+Adaptive build run patch
+	patch a build while it's being run
+	
+Use cases
+	write a least use case for each requirement
+	build
+	new module
+	new source
+	new platform
+	new release project
+	module is modified
+	modules is moved ***
+	include files are moved
+	module is enabled or disabled
+	delta between releases
+	delivery to customer
+	source not available
+	object node  with new config but no source
+	matching source and object deliveries
+	build error repored by customer
+	
+documetation generation in pbs generates a pod with a section that describes the errors in the pod.
+this may be a nice utility / test
+
+All non trivial regexes are x typeand use named capture
+
+Utilities to go through a build ssytem and document it
+
+multiple --post_pbs runs
+
+--pre_run --pre_check -- pre_build
+
+Check that PBS2 doesn't suffer from any of the recursive make symptoms
+
+Write use case and optimize for most common usage
+	build + test the module under development many times, do integration build some times
+	how does modulat, componentand test driven development match the continuous
+		integration paradigm, find specilist names and work about continuous integration
+
+if many files must be rebuild, the developer probably wants his files rebuild first then the files depending on his changes
+
+Unit tests should be run just after the unit is build or in parallel with delayed result
+
+
+Reduce memory footprint 
+	Smaller nodes.
+	Use a node window instead for having all nodes in memory
+	keep only the current 'branch' od packages i memory
+	keep nodes and rules, etc in a db
+
+After MW is implemented, implement a mechanism that automatically merges/groups microwarps together
+	Non merged MW: 
+		- a source low in the project hierarchy is modified 
+		- pbs loads the global warp and starts rebuilding the dependency graph
+		- each pbsfile in the 'branch' is loaded and executed till we get to the modified source
+		
+	Merged MW:
+		- a source low in the project hierarchy is modified 
+		- pbs loads the global warp and find the merged MW
+		- a SINGLE 'merged' pbsfile/MW is loaded
+		
+	single merged MW can be build on demand, ie, the first time, all needed pbsfiles
+		are loaded, after build the merged MW is generated
+	
+Warp, MW could be saved as a graph instead for the information needed to rebuild the graph. after loading,
+	we could remove the nodes that are not up to date
+	
+	This would remove the graph regeneration (if any regeneration is done) time
+	
+	This is close to what Warp 1.0 did. We removed it as the format was not effective enough
+		this may change if we use a db as format. Also check this with Warp 1.8
+
+Write a PBS best practices
+	Automatize the practices through Perl::Critic or other automation
+	
+The result of a PbsUse chain is a set of config and rules
+	the set can be cached and reused
+	for the same input configuration the set * should* be identical
+		we can cache multiple sets depending on the input configuration
+		it is possible to "spy" on the PbsUse usage of GetConfig and other PBS functions
+		
+Error Logging
+	the information displayed on the terminal is not enough, log the error:
+		the error message
+		the call stack
+		the configuration
+		the rules used
+		the dependency graph
+		running PIDs
+		network connections
+		build seauence,
+		BS specific information (views, ...)
+
+Bug: sometimes a parallel build dies without error reported
+
+Different Buidl Systems require different kind of information in the error log
+	
+error REH
+	ON_ERROR (eg: automatic analysis of error)
+	ON_BUILD_ERROR
+
+Allow user defined diagnostics over the PBS diagnostics
+
+Build system writer may want to give environement information
+	- version control down, problem with network, update of cluster, ...
+	
+	The niformation can be displayed priore to the build system run or on error
+	
+Build system writer may want to send the error log to a specific maintainer
+
+The --help switch shows the switches grouped by categories
+
+It is possible to define switch grouping and display them through the --help option
+	definition is done in a plugin
+	definition is done in the user's prf
+	
+PBS verifies that the input is documented through POD, with the help of Perl::Critic
+
+PBS loads multiple prfs, overriding or adding information in each loaded prf
+	override and locking is also possible within the prf
+	options to displqy the effect of prf loading exist (eg: what targets are added)
+	
+Command line argument and prf content can be written in a normal Pbsfile
+
+Terminal output can be controlled per Pbsfile loading or node
+
+PBS POD
+	= for PBS =head1
+	blah
+	=cut
+	
+	is replaced by
+	
+	= for PBS 
+	=head1
+	blah
+	=cut
+	
+PBS breakpoints are defined through rules and REH
+
+The PBS breakpoints can be loaded as pbs libs or pbs breakpoint files (as in PBS 1)
+
+The PBS breakpoints REH can not be mixed with other REH
+	or should they?
+
+PBS breakpoints have no effect on digest generation
+	problematic when defined in the "normal" pbsfile
+
+if PBS breakpoints REH are used for visualization, their name should reflect that.
+
+Build buffers are distributed in the same file structures as the nodes
+
+Build buffers names reflect the node name and it's build status to easilly find the build buffers
+	for failed builds
+	
+the Build buffers root directory is dependent on the current build/warp
+
+multiple Build buffers for the same node and build are handled
+	either by adding a timestamp to the name or by moving the non-latest builds in subdirectories
+		and adding a timestamp to them
+		
+After PBS run, a resume of all the build failures, including build buffer location is displayed
+	The information displayed by the resume is user configurable and the resume is implemented
+		as a plugin or a post pbs
+		
+Multiple post pbs are possible
+
+Separate PBS plugins from the user defined plugins
+
+Implement
+	GetConfigOrDie
+	ExistsConfigOrDie
+	
+	or implement them as arguments to GetConfig, possible is an overlay object over Config::Hierarchical
+	
+Postponed dependencies
+	IE C_depender for compilers taking too long time to depend (cl)
+	
+	The dependency can be gathered:
+		- at the same time as the compilation
+		- while other actions take place (IE idl compilation)
+		- in another process which needs to be synchronized with the next PBS run
+	
+
+Automatic lookup of binary repository when the build system is given a version controlled
+	view to build.
+
+If the C depender encounters a missing header file, check if any rules exist for generaating the 
+	missing header file.
+	
+Depend and check can be run in parallel and/ or distributed
+
+Devel::cycle run in parallel or distributed
+	UC: big dependency graphs with many cycles take ages to run
+	
+Devel:: Cycle has a timeout or can be cancelled
+
+-sd keeps all the matching files and waits till build time to verify if any of the matching
+	nodes can be used
+	
+any pbs config variable can be set on:
+	the command line
+	in a config files
+	in a subpbs definition
+	in a rule definition
+	
+normal configuration variables can be set in:
+	a pbsfile
+	a subpbs definition
+	in a rule definition
+	
+The config locking and warning/error mechanism is also used for pbs config variables
+
+Config equality checking is for any perl data not only scalar variables
+
+It is possible to depend on an element that may or may not exist
+	use case: use a cache if it exists otherwise build the cache
+	
+Find files by their signature to allow for file moving and renaiming
+	use case: a module is moved
+		this means that the warp cache matching can not be done by position either
+		
+Test tool dependenies
+	use case: simply firing the build sets up the environment
+		the setup can be as simple as seting up a view
+		
+Compatibility between tools and between modules is checked:
+	See the Savant build system
+	
+it is possible to generate graphs from the debugger
+
+Colorize the dependency graph generated by Data::TreeDumper
+	use case: it is easier to see which node need rebuild and which nodes trigger the build
+	
+Wrap Pbs in an exe for all platforms as a part of the distribution build
+
+Changes to the build system (buisiness rules) are automatically logged
+	Use case: the information must be made obvious to the system users
+	
+	the change log is part of the documents generated by the build
+	the change log is made public on a web site
+ 
+Gettting devellopers in a new project using a Pbs base build system is a no brainer
+	Use case: it take one single command and very short time to setup a development environment
+	
+	the environment is gathered from all the current users in a P"P fashion
+	
+It is possible to trigger a node without physically modifying 
+	use case: control what happends if a node was modified
+	
+the cache, warp or repository, can have multiple formats
+	file system
+	database
+	binary blob
+	crypted
+	
+	use case: same as warp formats
+
+there is a wizard to help with the generation of a "desc.extra"
+	use case: suer with little experience is using the system
+	
+removal of cache is quick
+	warp 1.8 removal took ages
+	it  shall be quick for the extreme case 250_000 nodes
+	
+background synchronizing of repositories
+	use case: if there is local room available, synch during idle time to speed up builds
+	
+	the sychronization is configurable (project, bandwidth, storage, ...)
+	automatic synchronization based on usege
+	
+	balance this requirement with the 'layered delivery' requirement
+	
+Documentation material is available
+	user manual
+	faq
+	trouble shooting
+	web training
+	screencasts
+	use case examples
+		continuous integration
+		nightly build
+		
+	
+Accept input in perl, Json, XML format
+	or any other format with a converter, thus a converter plugin mechanism exists
+	
+support Parrot to support front ends in other laguages
+
+integrate within a continuous integration framework
+	cabbie, buildbot, cruise control, ...
+	give examples of the integration or bette automatize it
+	
+Wrap $ENV and other system commands to spy on the build system
+
+The user can set priorities on the nodes to be build
+		specially parallel/distributed builds and "delayed" builds
+		
+Can, should, how ??
+	scripts/rules are allowed to manipulate the dependency graph
+	
+it is simple to replace the build of an element with another build system
+	use case: project wants to build an element with maven or other tool
+	
+Given a build system, the user can ask the following (not exhaustive, complete)
+	what can be done with this system
+	how to do something with the system
+	are the changes I have just done OK?
+	what has been done to the system since snapshot X?
+	who and when has done the change?
+	what impact would my changes have if I did run them?
+	...
+	
+run an updatedb like for the distributed pbs nodes
+	keep a local cache to avoid requesting information frm the swarm
+	
+Separate/ visualize version controlled files from local files
+
+create perlysense like help for the major editors
+
+create a specialized editor for eclipse or the standard perl IDE
+
+New graph model:
+	extension dependencies, showing the rules matching or 'click to show'
+	see makepp for other type of visualization
+	eg: node type => shape or color
+	eg: all nodes matching a specific rule => color
+	...
+	
+visualization should support huge graphs with zooming
+
+Generate a project documentation that can be displayed in a browser
+	the document is searchable
+	X refs
+	visual representation
+	configuration used
+	virtual nodes represented differently
+	location graph with difference between local and non local locations
+	
+
+rules can save information in the warp files and digests
+
+rules can load information from digests/warp
+
+rules can define a digest generator as well as a warp element generator
+
+CM like commands to move, rename, change files and configuration
+	use case: going through the commands immediately checks the dependency graph
+		and minimizes the need for rebuild
+		
+	=> warp elements must be relocatable
+	
+MW is used when two separately build modules are brought together in a single project
+	the mw can be merged and reused
+	the mw can be used to detect incompatibilities
+	
+	
+MW at multiple levels
+	it is possible to take a mw file and split it in sub components
+		thus we start with a big warp and generate MWwith the needed granularity only
+	
+The build tool or a set of rules is used to pack
+	the tool
+	the build system
+	the source code
+	the derivated objects
+	the tool dependencies
+	...
+	The whole system is then packed, optioally compressed, to allow a simplified delivery
+		internal or to an external customer
+		
+	This can also be used to simplify support
+	use case: a user having problem simply packs his system, a rsynch like mechanism
+		is used to copy the users system at the maintenair location
+		
+Clearcase specific, The build tool is used to automatically setup view through the --sd switch
+	this could also be done in a rule or at the subpbs definition level
+	
+	a cache is needed to minimize the CM call overhead
+	
+a simple mechanis,m to allow for user Setup() functions in a subpbs definition
+	the Setup is called on demand
+	it would be best if the Setup only added rules
+	
+Have a look at:
+	Mbuild => dead
+	Xcode
+	Sant
+	Mozilla build system
+	** Conary, specially receip inheritance
+	codefast
+	**Udraw Ugraph
+	Cm croassroads
+	makepp
+	
+Resilience to fail to failed build is handled with these mechanisms:
+	tbd
+	special attention to global builds is needed
+	
+keep build run status in node digests
+	use case:
+	
+god object structure is not effective if a node or node group isto be serialized to a pbs build node
+
+have a java rules library
+
+Generate documentation of pbs internals
+	automatically if possible
+		Xref
+		call tees
+		uml diagrams
+
+follow IEEE stabdards for documentation, project
+
+if low level rules are used in a high level interface function, the function and the 
+	rules are described automatically in the error report or extracted on the 
+	maintainer request => extraction of perl subs
+	
+define and implement a set of review and validations for pbs and pbs libraries
+	automate the extraction of metrics and static analysis
+	
+test scalability under peak load with failing elements, eg:
+	cpu unavailable
+	faulty pbs nodes
+	network down
+	memory low
+	...
+	
+graphically represent the flow of data, config and rules as well as the impact of plugins in a pbs run
+
+graphically represent the elements composing a build system including pbs plugins, etc...
+
+use  low overhead, standard, protocol in the pbs swarm
+	it is piossible to spy on the protocol with standard tools
+	the amount of information send between nodes should be adapted to the networl load odr user configuration
+	the network load varies with time, so doe the amount of data
+	data are kept local as much as possible and only send on requests
+	
+try different network topologies
+
+optimize the the build distribution by choosing the node closest the the system to build
+	use case: it may be faster to build on 2 local nodes than 100 remote
+	
+	closest applies to
+		network distance ( which is a factor of the bandwidth and other elements)
+		data locality (P2P, local data, layared delivery, ...)
+		state of build (which nodes has stuff already done)
+		
+		time to delivery, eg a delivery in 24 hours can be done on a remote node
+		
+	As hese vary with time, the distribution must be dynamic
+			
+Global optimizations of builds (note the S in builds)
+	local builds are synchroized together to reduce building, this plays well
+		with layerd delivery.
+	It it important to not optimize at the detriment of speed
+	
+local usage of cpu ressource for pbs nodes is configurable
+	generous users or groups are rewarded
+	
+good interface for the user and the pbs nodes administrators means good feed back
+	eg: long build report their state via sms, web, after they finish
+	restarting a build is possile, pausing a build is possible, stoping a build is possible
+	
+A distributed pbs scales up to 250_000 nodes, 25_000 pbsfile and hundreds of pbs nodes
+
+Bulk loading of pbsfiles in specific packages is possible. this could aact as a pbsfile cache
+	Loading the pbsfile in "generic" modules and keep them available for the next pbs run is also a solution
+	
+For massive builds, loading of pbsfiles in parallel may go faster
+	the top targets (relocatable) can be depended. this is a kind of stem cell pbsfiles just waiting to 
+		become something. cache the blanks and share them with other nodes.
+		
+	the result of a pbsfile run must be retargetable
+
+All the pbsfiles don't have to use the same libraries. Is there a way to optimize library loading?
+	can library loading be done in a distributed fashion
+	
+Profile the graph generation, it shouldn't take 30s to create a graph that take 2 secs to generate from warp
+
+if a pbsfile is loaded jsut to find out how to rebuild a node, a cache could be used to optimize away the loading
+	of the libraries and the handling of the configurations. this is jsut a little different from warp 2
+	
+try to only use shell commands 
+	or make shell commands of the perl subs used
+	
+rebuilding only a few nodes is the most common use case for developers. optimize for it
+	integrators don't. shall we have multiple optimization strategies?
+
+External events could trigger pre-emptive actions from pbs
+	new boxes => automatically extend the swarm and synchronize
+	new project for a team => prepare builds for developers and fill their local caches
+	new checkin
+	new config => update configuration graphs
+	new targets nodes => cache dependency graphs
+	
+pbs creates a dependency graph and can also add nodes in a previously created graph (warp mode)
+	next version should be able to merge graphs, add or remove nodes, move nodes around
+	this also means that node have to be relocatable
+	
+if the different variable configuration for a node are known or can be extracted, all possible combinations
+	could be build and cached. This of course means a lot of builds and might not be possible. nevertheless
+	it is interresting to think how that would be done. by multiple runs or multiple nodes in asingle run
+	
+REH ONLY_USES_CONFIG_VARIABLES => [qw(name name2 ...)]
+	if a node declares what configuration variables it will use, pbs will mask all other variables 
+	during the build
+
+	if another variable than those declared is used, an error is generated
+
+	we could also generate a manifest of the variables used, queried, during the node build (and all other
+	operations the node does)
+
+Subpbs config mask
+	it is possible to mask the config passed to subpbses
+	make variables read only at the subpbs parent level (with a lock key)
+	
+REH document, in the node, that they have accessed it or modified it
+
+if a REH adds an element, it also adds an accessor to that element (à la VIP object)
+	a front end coud query the node for it's capabilities and offer an interface to the user
+	accessors must have documentation and help
+	
+Builders can be wrapped without modifying the pbsf file
+	use case: a big system with builder that compiles takes a lot of time to run,
+		if there is an error, the maintainer doesn't want to look at compilations all the time
+		replacing the compiler and maybe alll the builders by a builder that always succeds
+		can speed up maintainence
+		
+Test: given a dependency graph. if pbs is given targetS to build and thos targets are not in the 
+	same order as they would be in the build sequence, do we build them in the proper order
+	and as effectively as possible? does it also work properly in distributed or parallel builds?
+	
+Get a perl sub op tree and genearate signature that is not location dependent
+	use case: when loading a pbsfile, some subs (builders) are compiled. Those builders have a high 
+	probability to exist in other packages. if an equivalen builder exists in another package, the 
+	builder could reference the existing builder and memory freed
+	
+	
+REH that generate subs are evaluated on demand
+	use case: builders based on a textual description are not compiled before they are needed
+
+
+Pbs accepts multiple target@toot
+	use case: the current limitation is ungrounded
+	
+Globally synched builds (separate builds synchronized) may be less effective than local builds
+	use case: a single file needs to be build locally but exists in the global build.
+		1/ the global build optimization overhead > local build
+		2/ node is already queud for build but time to build > local build
+		
+	for [2] the node could be build locally and made available for the global build. this means the
+	global build sequence is dynamic not a queuing system.
+	
+
+rule definition and/or configuration definition can be disable on a file basis
+	use case: force the separation of configuration and rule can be enforced
+	
+	the mechanism can be applied to pbsfiles
+	the mechanism can be used in a subpbs definition
+
+there is a standard way to define which files will be pbsus'ed in subpbses
+
+there is a way to disable 'pbsuse' in subpbses. the mechanism can be made inheritable
+
+pbs can generate a report listing all the configuration overrides, per package, in a build
+
+older build buffer and/or build buffer for successfull builds are automatically 
+	compressed (possibly by an external service)
+	removed, based on age or other build buffer availability
+	
+build buffers contains meta data about the node
+	this should be optional
+	
+build buffers are kept in the output_directory, on rebuild, the previous build buffer is moved
+	to an archive directory
+	use case: finding the build buffers is made trivial
+	
+build buffers are named after the node and the build time
+
+
+requirement
+		      .------.
+		      | all  |
+		      '------'
+			  |
+	    .-------------+-------------.
+	    |                           |
+	    V                           V
+	.------.                    .------.
+	| m1/a |                    | m2/a |
+	'------'                    '------'
+	    |                           |
+	    |                           |
+	    --------------+------------
+			  |
+			  V
+		.------------------.
+		|  path/a_source   |
+		'------------------'
+
+
+			  .------.
+			  | all  |
+			  '------'
+			      |
+		  .-----------+-----------.
+		  |                       |
+		  V                       V
+	      .------.                .------.
+	      | m1/a |                | m2/a |
+	      '------'                '------'
+		  |                       |
+		  V                       V
+	.------------------.    .------------------.
+	|  path1/a_source  |    |  path2/a_source  |
+	'------------------'    '------------------'
+
+	when aliasing nodes, their path must be changed before matching with --source_directory
+	
+	wether a node matches a physical file or two physical files can only be know after the matching
+		is done. this could be used to have a shadow tree that is not equivalent to the source
+		tree. There is a simple way to describe the relations between shadow source tree and
+		standard source tree. that mechanism can be used from the command line or in a desc.extra
+
+
+start building ASAP, no need to wait for the dependency step to be finished
+
+take all the articles of Ask Mr. Make and show how much easier it is in PBS
+

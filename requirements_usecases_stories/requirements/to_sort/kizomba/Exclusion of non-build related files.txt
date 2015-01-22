@@ -1,0 +1,37 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['IR 56599 "Speed up daily builds in SDE'] ,
+CREATORS => ['ejerrus'],
+
+CATEGORIES => [],
+NAME => 'Exclusion of non-build related files',
+
+DESCRIPTION => 'Is it possible to exclude documentation files and other non-build related files when the copying files from the configuration management system.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+Is it possible to exclude documentation files and other non-build related files when the copying files from the configuration management system during the initial phase of an official build.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+There is no point in copying non-build related files when performing an initial build. If the CM system is a potential bottleneck then a reduction in unnecessary file copy will reduce the build time of the Expected System. 
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

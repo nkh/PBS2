@@ -1,0 +1,35 @@
+
+{
+TYPE => 'requirement', # or 'use_case'
+ORIGINS => [] ,
+UUID => undef ,
+NAME => 'Monitor the build system for low performance' ,
+
+CATEGORIES => [],
+
+DESCRIPTION => 'Monitor the build system for low performance',
+
+LONG_DESCRIPTION => <<"EOD",
+EOD
+
+RATIONALE => <<"EOD",
+hint the build system maintainers for probable errors to come
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+IMPLEMENTATION_STATE => 0,
+
+DOCUMENTATION_LINKS => [],
+
+SUB_REQUIREMENTS => [],
+
+CREATORS => ['ENADKHE', 'QKOLGRI'],
+REVIEWED => 0,
+
+IMPLEMENTATION_PRIORITY => X,
+}

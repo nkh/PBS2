@@ -1,0 +1,35 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'show_plugins_explanation',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- instead for reading the documentation, show the user (in color) where
+	he could have modified PBS through plugins
+
+	$> pbs .... -display_plugin_calls
+
+	doing this 
+	*using plugin \'...\' for \'doing that\'*
+	doing that
+		*Undefined plugin for \'sub_level_start\'*
+		sub level
+		doing this
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

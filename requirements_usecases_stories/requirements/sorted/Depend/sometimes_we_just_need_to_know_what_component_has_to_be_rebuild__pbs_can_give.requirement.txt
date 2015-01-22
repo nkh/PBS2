@@ -1,0 +1,34 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'sometimes we just need to know what component has to be rebuild, pbs can give',
+
+DESCRIPTION => 'sometimes we just need to know what component has to be rebuild, pbs can give',
+
+LONG_DESCRIPTION => <<'EOD',
+	us a list of files but doesn\\\\\\\'t understand the concept component. Can this
+	be achieved?
+	
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

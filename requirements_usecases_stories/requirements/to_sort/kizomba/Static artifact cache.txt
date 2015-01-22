@@ -1,0 +1,23 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'Kizomba project'
+],
+'CREATORS' => ['enadkhe'],
+'CATEGORIES' => [],
+'NAME' => 'Static artifact cache',
+'DESCRIPTION' => 'An artefact cache for a specific build',
+'LONG_DESCRIPTION' => '',
+'RATIONALE' => 'The cache is used to trade space for time and make the build
+faster',
+'FIT_CRITERIA' => 'A build using a cache is faster than a build without',
+'SATISFACTION' => 3,
+'DISSATISFACTION' => 5,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => ['Dynamic artifact cache'],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

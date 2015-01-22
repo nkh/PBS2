@@ -1,0 +1,36 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'mw_requirement.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Linkage_information_is_part_of_the_MW',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- information must include
+		- the linked node configuration
+			- to allow us to link to an equivalent note
+		-  if the linked node has been depended or not
+			- to allow us to link to an equivalent node
+		- where/when/why the linked node was depended
+
+	- note that all that information is present in the node
+		- node information is included in the warp file or can be reconstructred
+		- if MW is checked from within warp, the linked node information need not be duplicated
+			- this doesn\'t work if the MW is reused in another build where we need the 
+				information to decide if the MWcan be merged in the warp or not
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

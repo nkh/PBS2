@@ -1,0 +1,42 @@
+{
+TYPE => 'use case',
+ORIGINS => ['Kizomba project'],
+CREATORS => ['qkolgri'],
+
+NAME => 'Set build priority',
+DESCRIPTION => 'A build priority is modified.',
+
+ACTORS_INTERESTS =>
+	{
+	'System Integration' => 'Get a build ready faster.',
+	'Customer Project Office' => 'Get a build ready faster.',
+	'Developer' => 'Get a build ready faster.',
+	},
+
+PRECONDITIONS =>
+	[
+	'A build is running.',
+	],
+
+RELATED_REQUIREMENTS => undef,
+
+STEPS =>
+	ordered
+	(
+	'Display current builds, their priority, and their estimated completion time.' => {},
+	'Requested new build priority.' => {},
+	'Build priority change approval.' => 
+		{
+		'Developer builds priority change is always accepted.' => {},
+		'Official builds priority change is subject to approval based on the build initiator.' => {},
+		},
+	'Display new priority and estimated completion time.' => {},
+	),
+	
+SATISFACTION => 3,
+DISSATISFACTION => 5,
+	
+SUB_REQUIREMENTS =>
+	[
+	],
+}

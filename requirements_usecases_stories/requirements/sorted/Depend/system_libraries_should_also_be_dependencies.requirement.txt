@@ -1,0 +1,32 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'system libraries should also be dependencies',
+
+DESCRIPTION => 'system libraries should also be dependencies',
+
+LONG_DESCRIPTION => <<'EOD',
+ we have a problem when the linker/compiler  locates different libraries depending on switches (ex multi threaded, debug)
+ 
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

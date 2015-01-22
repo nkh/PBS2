@@ -1,0 +1,72 @@
+{
+UUID => undef ,
+TYPE => 'use story',
+
+ORIGINS => ['241, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'] ,
+CREATORS => ['ejerrus'],
+
+CATEGORIES => [],
+NAME => 'Official Build and Packaging',
+
+DESCRIPTION => 'The build system shall support the task specified below, remedy the specific problems, and reach the specified performance targets.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The build system shall support the task specified below, remedy the specific problems, and reach the specified performance targets.
+
+== Actor
+Integration & Delivery Engineer (I&D)
+
+== Goal
+Verify building and prepare customer package.
+
+==Trigger
+A locally built product variants shall be prepared for customer.
+
+== Precondition
+The locally built product variants have passed verification (test).
+
+== Success flow
+1. The I&D Engineer performs a checkpoint freeze on the product.
+2. The I&D Engineer invokes the 'build and packaging' for the required variant-targets.
+3. The system starts the build (compiling & linking) through Electric Accelerator (i.e., on the official build cluster). PROBLEM: Takes too long time.
+4. The system incrementally unpacks (takes partial results during the build) the results from Electric Accelerator. PROBLEM: Takes too long time.
+5. The system parses the description files to pick the correct artifacts (sources and build result) and packs them into zip files (one zip for each ESC & LSC). Problem: Takes too long time.
+
+== Alternate flows:
+None
+
+== Performance target
+3. The system starts the build (compiling & linking) through Electric Accelerator (i.e., on the official build cluster). PROBLEM: Takes too long time.
+3: [Oct-07: average: 2-3 h, can take 1h - 6h]
+
+4. The system incrementally unpacks (takes partial results during the build) the results from Electric Accelerator. PROBLEM: Takes too long time.
+4: [Oct-07: 45 min on local cluster, 1-1.2 GB source files, 50-300 MB for each variant-target combination].
+
+5. The system parses the description files to pick the correct artifacts (sources and build result) and packs them into zip files (one zip for each ESC & LSC). Problem: Takes too long time.
+5: [Oct-07 reference: 45 min on local cluster].
+
+3-5: [___] minutes for each variant-target combination. [Oct 2007: Normal case: 3-5 h. Best case ever: 4h40m INCLUDING building the "test" build - see separate use case]
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Official build is made to get a receipt that the build made locally is actually working (not only in the local environment).
+Packaging is made to ensure that the customer receives files according to the signed contract.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

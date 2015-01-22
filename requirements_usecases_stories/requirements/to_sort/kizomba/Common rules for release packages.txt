@@ -1,0 +1,33 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+
+'ORIGINS' => [],
+'CREATORS' => [
+'qkolgri'
+],
+'CATEGORIES' => ['Build system roll-out/Release packaging'
+],
+'NAME' => 'Common rules for release packages',
+
+'DESCRIPTION' => 'Common rules for creating and accessing release packages of the current system.',
+
+'LONG_DESCRIPTION' => '',
+
+'RATIONALE' => 'Supply built-in rules for basic functionality the users expect to find in a build tool.',
+
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' =>
+	[
+	'SDE_User_Guide, IR 81142: Source and build result together or separate',
+	'Embed the build system in the user release package',
+	],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

@@ -1,0 +1,43 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['318, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+						'216, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+] ,
+CREATORS => ['ejerrus'],
+
+CATEGORIES => [],
+NAME => 'Display differences in System Descriptions',
+
+DESCRIPTION => 'Differences between two versions of a System Description can be displayed.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+Differences between two versions of a System Description can be displayed
+- dependencies
+- configuration variables
+- source versions
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+There are often build errors that must be tracked back to the product configurations and dependencies, e.g. showing that different versions of source files are used. 
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+known differences are compared with the result delivered by the build system
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

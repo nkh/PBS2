@@ -1,0 +1,32 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'359, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+'Environment/Network/EMP'
+],
+'NAME' => 'Network bandwidth between Ericsson sites',
+'DESCRIPTION' => 'Between Ericsson sites, the build system should use a configurable predefined network bandwidth.',
+'LONG_DESCRIPTION' => 'Between Ericsson sites, the build system should use a configurable predefined network bandwidth.
+The limitation should not impact the perceived performance of the build system.
+',
+'RATIONALE' => 'Network transfer speed is very slow on some site (~50 kbps). There is 1 hour time lag to get 5GB data via ClearCase. Such large files are not of interest to send separately anyway as that would take very long time.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => 3,
+'DISSATISFACTION' => 3,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => 
+	[
+	],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

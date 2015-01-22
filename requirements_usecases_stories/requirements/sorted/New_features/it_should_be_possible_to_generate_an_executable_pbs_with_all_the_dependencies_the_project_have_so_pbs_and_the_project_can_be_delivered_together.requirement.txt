@@ -1,0 +1,34 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'it should be possible to generate an executable pbs with all the dependencies the project have so pbs and the project can be delivered together',
+
+DESCRIPTION => 'it should be possible to generate an executable pbs with all the dependencies the project have so pbs and the project can be delivered together',
+
+LONG_DESCRIPTION => <<'EOD',
+	=> this is as simple as accepting a -sd PAR:/
+	=> all file acces should be through an URL and default to the local file system if no base given
+		=> this could allow us to generate file on the fly through a PERL://
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

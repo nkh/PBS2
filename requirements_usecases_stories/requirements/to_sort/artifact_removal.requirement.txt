@@ -1,0 +1,98 @@
+{
+TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME => "artifact removal" ,
+
+DESCRIPTION => "artifact removal",
+
+LONG_DESCRIPTION => <<"EOD",
+	How do we remove files or nodes (including nodes in the output directory)
+
+	Use case:
+	1/
+	a sub build is known to break if some files are not removed
+	IE: RT build can't be done in a delta build
+	
+	if the build is not under pbs control, a list of all artifacts to remove must be provided
+	the list can use relative path allowing the sub sytem to be placed anywhere
+	
+	
+	2/
+	removing files that are generated as part of a build
+	a normal PBS does require artifacts to be removed, one case where
+	this can be useful is when a tool doesn't work properly if some
+	artifacts exist. Either failing or asking the use for input
+	
+	AR
+		TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME =>
+		DEPS =>
+		BUILD =>
+		BUILD_CLEANUP => [ regex, regex, ...]
+	
+	
+	if the sub system is under PBS control:
+		Note: the location to be removed can be in the build directory
+		which is not know before nodes are build
+		
+		
+	The problem can be handled in different ways:
+	
+	- let the builder remove the unwanted artifacts
+	- let the depender remove the unwanted artifacts
+	
+	-erase files in the output directory before depend or build
+		note: some files may be full path due to the tool used to create them
+		note: if the artifacts to remove are under the build directory, we may not be 
+			able to remove them before running the rules as the rules can define
+			the output directory
+		
+		
+
+               .-----.
+       .-------| all |----------------.
+       |       '-----'                |
+       v                              v
+     .---.                          .---.
+     | A |                     .----| B |-----.
+     '---'                     |    '---'     |
+                               v              v
+   edit_meremove            .----.         .----.
+   before build (RBB)       | BB |         | BA |
+                            '----'         '----'
+                               |               (RBB)
+                               |
+                               v
+                            .-----.
+                            | BBA |
+                            '-----'
+                                (RBB)
+	
+EOD
+
+RATIONALE => <<"EOD",
+
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}
+

@@ -1,0 +1,34 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'GUI_to_define_dependencies',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- drag-drop from a file system view
+	- round trip editing
+	- insertion of virtual nodes
+	- configuration manipulation per pacakage/node
+	- PBS rules library can be choosen and attached to the pbsfiles
+		- list of libraries as icon list
+	- directly show the build status
+	- pick the builder from a list
+	- rules/reh, that need a complex setup, pop up a wizard
+	- user settable detail level per pbsfile/node/group
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

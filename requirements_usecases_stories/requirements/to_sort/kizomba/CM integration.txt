@@ -1,0 +1,32 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ABSTRACTION_LEVEL' => 'system',
+'ORIGINS' => [
+'85, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1', 'KZ-PM18, PRS'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+'Environment/External tools'
+],
+'NAME' => 'CM integration',
+'DESCRIPTION' => 'The build system integrates with the configuration management (CM) system.',
+'LONG_DESCRIPTION' => 'The build system integrates with the configuration management (CM) system. The integration ensures that the build system gets access to the sources required for building.
+
+The integration is implemented so that the configuration management system can be replaced without major impact on the build system and vice versa.
+',
+'RATIONALE' => 'Today CME uses SDE to list modules in the module section of the 1551 and all the files listed in the source_files/include files sections. This is needed in order to generate ClearCase configuration specs and to label files.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

@@ -1,0 +1,29 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Nodes_can_be_depended_under_an_alias',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- say we have a node named A of type T. Depending nodes of type T us done in subpbs S. Unfortunately, only nodes named B
+	are recognized by the rules in S. Pbs can alias node A to B thus letting S depend A but under another name.
+	- A warning is displayed when using aliased nodes as it most probably points to a subpbs that is not generic enough and need
+	refactoring
+
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

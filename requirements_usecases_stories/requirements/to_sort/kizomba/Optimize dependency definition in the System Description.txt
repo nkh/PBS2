@@ -1,0 +1,104 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'390, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'Optimize dependency definition in the System Description',
+'DESCRIPTION' => 'When compiling a file, one of the options given to the compiler is the paths where it should search for include files.',
+'LONG_DESCRIPTION' => <<EOT,
+When compiling a file, one of the options given to the compiler is the paths where it should search for include files. 
+Build systems usually will specify several paths and those can be different per module or even per file. 
+SDE copies all of the include files to a local hard drive at the beginning of the build. That way the same include paths can be specified for pretty much all of the compilation units. I have heard the argument that building is faster after copying the files, but I am not sure about this. 
+We also pay a price for checking these copies when we rebuild. The solution would be to have specific include search paths per module and check dependencies directly on the include files in ClearCase.
+Another issue with all this copying is that it takes a lot of space on hard drives.
+
+From email Henrik Gustafsson XH  & Nadim
+----------------------------------------
+
+A module can have two types of dependencies;
+* Dependencies the code in the module depend on
+* Dependencies common between all sub-modules
+  - Which would only be a simplification of stating the
+    same dependencies in all sub-modules, for example,
+    the main module could depend on (its own) compiler
+    module, effectively redistributing the system includes
+    (and provides free support for multiple compilers :)
+	Top definition of a mandatory dependency, OK
+
+* Dependency on the parent module
+
+	Not OK at all! There should be no dependency on a parent level module. It's ok to configure the child module from the parent though
+
+That would have the effect as having an implicit dependency from the child to the parent in all the cases I care about (probably :) so that sounds quite alright as well.
+
+I assume the last one will be implicit, and the second is not required, but could be a nice bonus.
+
+Some modules would export different kinds of resources, used in different stages of the build.
+Configuration time
+* Configuration tooling
+* Configuration files
+Compile time
+* Compile tooling
+* Sources
+* Includes
+Link-time
+* Link tooling
+* Libraries
+* Object files
+* Linker scripts
+etc
+
+From what I can see all types of 'exports' are one of two kinds, resources and tools (which are a kind of resources?).
+
+What is your view on granularity, by the way, is it up to the module to say 'I provide all files in include/ to all who depend on me', or up to the dependent to say 'I need all files in include/ from <dependency>'? It doesn't really matter. I like the possibility to put include files wherever I please so the unique 'include path' is not to my personal liking. As long as it is very easy for the development environment to point to what include files is used we don't need to have a special directory. EMP might have a rule for that though.
+
+Yes they do, but there are exceptions, for example when using externally provided modules that assume some other structure.
+
+Could there instead of 'tooling' be a way for modules to export 'verbs' (compile, link, archive) and 'subjects' (debug, optimize, whatnot) as well as 'objects' (resources)? (I've heard of people stabbing their eyes out after having to have worked like this, but that's true of everything, of course :)
+Interesting idea but I think full blown object oriented sub modules is a waste of time. What you want is a way to query sub system or to do some work (the equivalent of a target build) I believe it is better to have targets as object, the verbs can be implemented by target that are virtual (e.g. their only function is to create sub objects or sub verbs). The description you give is too high level for me to understand all details but we could sit and write some cases and see what can be done. Crazy idea are bad 90% of the time and genius 10%. Let's not miss the genius :)
+
+I think it's an interesting idea, but very hard to implement. It's fun to just throw all the ideas out there and after a while of adding and stirring use a sieve of reason to filter out the crazy and 
+
+I imagine the 'main' module can (hard-code or) query tool modules etc to generate 'sentences' which will be the equivalent of today:s targets and target variants etc.
+
+If there would be a way for each module to say that 'I provide these (typed?) resources at stage X' and a declarative interface on top of that to see all (transitive) resources I think you have it all there, so let's just use Prolog (no, not really :)
+Prolog is not a bad choice except the fact nobody understands prolog.
+I believe the normal approach is more effective. You say "I need X and Y" and the system tells you if it can provide them. Compare this with a system that tell you all it can provide. The former can be dynamic (think item factory) while the later can only be static. The later is also less efficient in term of time/resources. Still, there might be cases where you want to know all variants possible.
+
+Yes, I'll say I need X and Y, but I will state that on a module level whereas the resources provided by each module might be stored either in that module or re-exported from sub-modules. 
+
+What I was aiming at was 'I need you for your INCLUDE resources' (silly example, but I hope you get the idea) and get a list of all resources (include directories?) either directly exported from that module or re-exported from other (presumably sub-) modules
+
+The module description would probably just contain (with whichever syntax)
+cnh1.magic-build-system-configuration:
+export
+	INCLUDE = { "include/", import(cnh2/INCLUDE) }
+	LIBRARIES = { "lib/libc.so" }
+
+build
+	INCLUDE = { "include/", "internsw/", import(cnh3/INCLUDE) }
+	import(cnh4)
+
+Which would mean;
+  export the "cnh1/include/" directory and re-export all the exported include directories from module cnh2 to whoever depends on this module (for include resources). It also exports the library lb/libc.so (or perhaps that should be a directory)
+ When building, use the "include/", "internsw/", whichever includes are provided by cnh3 and 4. Use whichever other resources are provided by cnh4
+EOT
+
+'RATIONALE' => '',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

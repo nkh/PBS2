@@ -1,0 +1,38 @@
+
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => [],
+CREATORS => ['qkolgri'],
+
+CATEGORIES => [],
+NAME => 'User selectable run-time options for the expected system',
+
+DESCRIPTION => 'The user can at run-time select options for the expected system.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The options for the expected system that the user can select at run-time, are a subset of what is defined by the System Description. These options do not affect the build tool configuration.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Run-time options offer a quick and easy way for the user to extend or modify the System Description.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 4,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

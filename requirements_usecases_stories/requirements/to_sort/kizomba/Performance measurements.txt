@@ -1,0 +1,44 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['345, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'] ,
+CREATORS => ['ejerrus'],
+
+CATEGORIES => ['Development & maintenance/Process/Quality and traceability/EMP'],
+NAME => 'Performance measurements',
+
+DESCRIPTION => 'During the phase of early implementation of the new build environment teams at different E/// sites measures performance.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+During the phase of early implementation of the new build environment teams at different E/// sites measures build performance.
+
+This activity shall not be limited to Lund only. Relevant test environments need to be defined and setup in advance.
+
+This should be part of the continuous integration of the build system.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Ideas, implementation are going into the wrong direction can be found in a early phase of the project. valuable input about the site bandwidth, cluster, .. can be collected and impact the development strategy.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+Tests are run on multiple sites and results are analyzed. Feedback is given to the development team.
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

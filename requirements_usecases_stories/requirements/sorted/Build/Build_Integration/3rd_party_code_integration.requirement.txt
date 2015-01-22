@@ -1,0 +1,39 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => '3rd party code integration',
+
+DESCRIPTION => '3rd party code integration',
+
+LONG_DESCRIPTION => <<'EOD',
+Continuous integration == Continuous release. This means 3rd part systems must also be integrated continuously. There might be security concerns so a system should be devised to allow 3rd parties to be part of the continuous integration without forcing them to release their code/build system.
+
+
+
+
+
+
+
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

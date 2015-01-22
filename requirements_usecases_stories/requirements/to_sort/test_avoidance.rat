@@ -1,0 +1,41 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'test_avoidance',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- test should generate an artifact and digest so it is not run again
+
+	=>>> this is why VIRTUAL nodes MUST have a digest!
+	given:
+		rule all => a
+		rule test => a (should be all but this is for simplification sake)
+
+	- we build \'all\', a digest for \'a\' is created
+	- we build \'test\', nothing is run as virtual nodes trigger only if one of their dependencies
+	has triggered and \'a\' is up-to-date
+	- we make test a \'forced\' node
+		- now \'test\' is always run even if \'a\' hasn\'t changed
+
+	One design error is to not generate a \'test\' artifact, like a report. But we wanted it to be virtual!
+
+	The other error is not remember the dependencies digest at \'test\' time, IE not have a digest 
+	for virtual node \'test\'
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

@@ -1,0 +1,30 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'346, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [],
+'NAME' => 'Build system design documentation',
+'DESCRIPTION' => 'The build system is specified and described in a way that makes it possible for the end-user to understand why certain implementations/measures were chosen.',
+'LONG_DESCRIPTION' => 'The build system is specified and described in a way that makes it possible for the end-user to understand why certain implementations/measures were chosen.
+
+This documentation is no
+',
+'RATIONALE' => 'Currently a lot of time is spent at different sites to measure the build performance and figure out why certain things have been implemented in a specific way. Since no documentation is available this activity costs a lot of effort and time.
+Motivations in the documentation makes it easier to understand the build system and his behavior.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

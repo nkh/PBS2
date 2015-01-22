@@ -1,0 +1,61 @@
+{
+TYPE => 'use case',
+ORIGINS => ['Kizomba project'],
+CREATORS => ['qkolgri'],
+
+NAME => 'Generate minimal patch',
+DESCRIPTION => 'Generate a minimal patch based on differences between the current system and the previous version.',
+
+ACTORS_INTERESTS =>
+	{
+	'Customer Project Office' => 'Generate a minimal customer delivery.'
+	},
+
+PRECONDITIONS => 
+	[
+	'Current system is built',
+	'previous system version is built',
+	],
+
+RELATED_REQUIREMENTS => undef,
+
+STEPS =>
+	ordered
+	(
+	'Find the difference, for all files, between the current system and the previous system' =>
+		ordered
+		(
+		'Find differing artifacts' =>
+			ordered
+			(
+			'compare functionality between the new artifact and the old artifact' =>
+			'Collect the differing artifacts' => {}
+			),
+			
+		'Find removed artifacts' =>
+			ordered
+			(
+			'Find all files that do not exist in the current system but exists in the previous system' => {},
+			'Collect meta-data to remove files when applying the minimal customer delivery' => {},
+			),
+			
+		'Find added artifacts' =>
+			ordered
+			(
+			'Find all files that do not exist in the previous system but exists in the current system' => {} ,
+			'Collect the new artifacts' => {}
+			),
+		),
+		
+	'Generate a report, including statistics' => {},
+	'Pack the report, the collected files, and the meta-data' => {},
+	),
+
+SATISFACTION => 4,
+DISSATISFACTION => 5,
+
+SUB_REQUIREMENTS =>
+	[
+	'Generate incremental patch ',
+	],
+}

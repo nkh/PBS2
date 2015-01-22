@@ -1,0 +1,49 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => 
+	[
+	'IR 56474 "Official build server should be aware of clearcase backup periods'
+	] ,
+	
+CREATORS => ['ejerrus'],
+
+CATEGORIES => [],
+
+NAME => 'Dependent systems availability',
+
+DESCRIPTION => 'It shall be possible to monitor the status and availability of the build systems dependent systems and interfaces',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+It shall be possible to monitor the status and availability of the build systems dependent systems and interfaces.
+
+Monitoring of the following.
+- CM system availability and status.
+....
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+When official builds are started in the early morning (0230-0600), the build will fail since a view can not be created.
+This is caused by ClearCase as it can not set up views during a backup.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

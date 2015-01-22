@@ -1,0 +1,37 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Warpify function is the one taking much time in warp generation',
+
+DESCRIPTION => 'Warpify function is the one taking much time in warp generation',
+
+LONG_DESCRIPTION => <<'EOD',
+	optimize (XS?) or eliminate it
+	optimization could be achieved by reducing node information and not warpify
+		? keep warp info and other separated from the begining in the node
+	should the nodes serialize themselves in a db instead for running from memory?
+	if the nodes are written to a DB, the warp file generation is distributed through the PBS run
+	   thus much shorter at warp file generation time
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

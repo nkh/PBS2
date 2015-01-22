@@ -1,0 +1,30 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'information_can_be_displayed_for_every_pbsfile_that_is_run',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- is is close to the information displayed for nodes, except that it is for pbsfiles
+	- use the same mechanism
+		- pbsfile runs are nodes
+		- dtd the whole node with user defined filters seems like a good system
+			- type the elements in the node to allow simple filtering
+			- color the dtd output, also via user defined colorization 
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

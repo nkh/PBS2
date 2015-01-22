@@ -1,0 +1,35 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'a_response_file_mechanism,_using_perl,_allows_the_user_to_store_command_lines_options_in_a_file',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '
+  works as prf in pbs 1
+	- perl interface
+	- commands available limited by pbs
+	
+	- a pbsfile per user
+	- no pbsfile usage option
+	- warn if prf and command line options are used simultenously
+	- specify a specific prf
+	- have a default prf, the users prf
+	
+  
+',
+  'RATIONALE' => 'simple argument passing to pbs',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

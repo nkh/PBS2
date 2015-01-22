@@ -1,0 +1,33 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'node_detriggering',
+
+DESCRIPTION => 'nodes building to the same functional content shall
+de-trigger their dependents',
+
+LONG_DESCRIPTION => <<'EOD',
+
+note: this may mean we can/should keep the dried nodes in the dependency graph
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

@@ -1,0 +1,36 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'many_to_one_dependency_in_a_single_rule',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	example
+		AR 
+			NAME => ...
+			REGEX => A
+			REGEX => B
+			REGEX => C
+
+	- there should be a single rule body not a rule body per regex
+	- this doesn\'t mean that all dependents should be build simulteanously
+	  but that they all have the same dependencies
+	
+	
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

@@ -1,0 +1,76 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'conditional rule triggering:',
+
+DESCRIPTION => 'conditional rule triggering:',
+
+LONG_DESCRIPTION => <<'EOD',
+	when distributing application in source code and/or binary form, EMP modifies the build system files
+	instead for having rules handling the conditional dependency. this means that sometimes a node has
+	dependencies and sometimes it a source node
+	
+	in PBS, this could be handled via a config:
+		*** note, this makes the nodes depend on the database ***
+		if(source_distribution_db{node})
+			{
+			Addrule xyz.o -> *.c
+			}
+		else
+			{
+			RemoveFromDigestGeneration(xyz.o) ;
+			No_match(xyz.o, qr//) ;
+			}
+		
+	
+	this is an interresting case as sometimes the object file has nodigest == is source
+	sometimes it\\\\\\\'s the c file that is a source.
+	
+	Also in the case the object file is source, we do not want the object from c rule to trigger. it\\\\\\\'s almost as if
+	we want a system to NOT match. A negative rule. No_Match(node, rule to not match)
+	
+	
+	it would be nice if we could incorporate the condition in the rule. it should in that case be possible to go 
+	through all the rules to get a list of conditional nodes.
+	
+	AddRule
+		Regex ...
+		ConditionalMatch ....
+		Builder
+		...
+		
+	it should be possible to conditionaly match on config variables, specially config set in the inserting node. ex a node
+	has its compiler set to gcc when it is added to the dependencies, we have two rules to depend the previous node,
+	one when the compiler is gcc when it is not. we want the condition to detect what the inserting node had for setting.
+	also related is the fact that the depender runs before node subs that might alter the node config.
+	
+	
+	*** when the compiler is changed for a node, we might need to change the depender
+	
+	Can we replace the RemoveFromDigestGeneration with another mechanism:
+		terminal nodes without rule get it automatically
+		RemoveFromDigestGeneration is a node sub so we can use AddRule **
+		All nodes get digest even source nodes
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

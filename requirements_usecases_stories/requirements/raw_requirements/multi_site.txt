@@ -1,0 +1,15 @@
+list all the types of problems a multi site build systems has
+	- limited bandwidth
+	- synch errors
+	- time difference
+	- no build ressources on some sites
+
+
+build system can trigger an artifact synchronisation if it knows the results will be needed remotely
+
+encryption and P2P to use the public architecture
+
+transparent files system to other sites
+
+shell for the maintainer to other site
+

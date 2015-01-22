@@ -1,0 +1,31 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Some the pbs checks for a node can be delayed after the the sub dependencies check. We need to keep a list of all the triggering reasons.',
+
+DESCRIPTION => 'Some the pbs checks for a node can be delayed after the the sub dependencies check. We need to keep a list of all the triggering reasons.',
+
+LONG_DESCRIPTION => <<'EOD',
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

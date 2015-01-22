@@ -1,0 +1,40 @@
+
+{
+UUID => undef ,
+TYPE => 'requirement', # or 'use_case',
+
+ORIGINS => ['Chapter 10.3.2, 1/198 17-LXA 119 387, SDE User Guide, Rev PA12', '50, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'] ,
+CREATORS => [qkolgri],
+
+CATEGORIES => [],
+NAME => 'Specify build system processes priority',
+
+DESCRIPTION => 'Specify build system processes priority to allow other non build system processes access to the CPU.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+This can be convenient for developers using a single CPU PC. Lowering the priority for the build means that editing and other interactive tasks will run much smoother. As long as no more time consuming tasks are performed the increase in build time will be negligible.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+Start a build and at the same time do an interactive task in a non build application, e.g. graphics intensive. Notice the response time in the latter application.
+
+Restart a build but at a lower priority than non build processes and at the same time do an interactive task in a non build application, e.g. graphics intensive. The response time in the latter application should now be faster.
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 3, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 4,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

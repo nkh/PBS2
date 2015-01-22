@@ -1,0 +1,36 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Patch:',
+
+DESCRIPTION => 'Patch:',
+
+LONG_DESCRIPTION => <<'EOD',
+	related to "trigger control"
+	we want to use the build system to know what files to
+	send to a customer. normaly, the rebuild nodes are the ones to be send (though a real patch would
+	be better). we want to send as few files as possible.
+	
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

@@ -1,0 +1,44 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => [] ,
+CREATORS => ['qkolgri'],
+
+CATEGORIES => [],
+NAME => 'Support web browsers',
+
+DESCRIPTION => 'The build system supports major web browsers',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The build system supports major web browsers:
+	- Internet Explorer
+	- Firefox
+	- WebKit (Safari, Chrome, Konqueror)
+	- Opera
+
+Supported version are specified and tested for.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+One graphical user interface is based on the HTTP interface. To satisfy most users the build system shall support many enough external web browsers.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+Connect to and use the build system from all supported web browsers.
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 3, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => [],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

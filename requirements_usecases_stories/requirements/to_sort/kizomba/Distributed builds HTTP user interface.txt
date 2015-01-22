@@ -1,0 +1,43 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => [] ,
+CREATORS => ['QKOLGRI', 'ENADKHE'],
+
+CATEGORIES => [],
+NAME => 'Distributed builds HTTP user interface',
+
+DESCRIPTION => 'The user can control and view distributed builds through an HTTP interface',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+Use an HTTP interface through which the user:
+- controls the distributed builds functionality.
+- receives information from the distributed builds functionality.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+No need for a specialized application to control distributed builds
+No version problem with a specialized application
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 3, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>['HTTP interface'],
+
+SUB_REQUIREMENTS => 
+	[
+	'Distribution access control',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

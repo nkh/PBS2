@@ -1,0 +1,45 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['PBS project'] ,
+CREATORS => ['enadkhe', 'qkolgri'],
+
+CATEGORIES => [],
+NAME => 'User read-write generic build system node attributes',
+
+DESCRIPTION => 'The user have read-write access to some generic build system node attributes.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The user can attach (streamable) information to a specific node. the user can also query the information associated with a node.
+
+The information can optionally  be written to the node's digest.
+
+The user can query embedded information from a node digest through the build system interface.
+
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+When actions to take are node specific but up to the user to choose, use read-write node attributes that are defined by the build system but assigned a value by the user.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 3, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 4,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>['Modularization of the Platform Software: 2/1551-1/FCP 101 3863 Uen Rev A'],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'A node is associated with a packaging type',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

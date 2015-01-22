@@ -1,0 +1,55 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Formatting',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- Remove the need to call AddRule
+		AR
+			NAME => \'\',
+			REH => {...},
+			...
+
+
+		becomes:
+		
+		NAME => \'\',
+		REH => {...},
+		...
+	
+	- First argument to AR is the name as in PBS1
+		AR \'name\' =>
+			REH =>{...},
+			...
+
+	- AR take a list or a hash ref (to make it easy to not forget the semi
+	  colon)
+		AR
+			REH ...
+			REH ...
+
+		or:
+
+		AR	{
+			REH ...
+			REH ...
+			} ;
+
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

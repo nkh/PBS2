@@ -1,0 +1,49 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['157, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'] ,
+CREATORS => ['ejerrus'],
+
+CATEGORIES => [],
+NAME => 'Persistent configurations of build environment',
+
+DESCRIPTION => 'The build system supports persistent configurations of different build environments. The user can select which build environment configuration that a build system shall use.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The build system supports persistent configurations of different build environments. The user can select which build environment configuration that a build system shall use.
+
+The build environments configuration are available to the build system owner to enable testing the build systems prior to deployment of new tool versions.
+
+For each build environment configuration several build contexts can be defined.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+For each build the developer sets up he has to manually go through the same several configuration settings over and over again same goes for signing. Wasting a lot of time and easy to make small mistakes that takes hours to correct.
+
+Environments at different sites differ which presents problems with new tools versions. The environments 
+ 
+Design/Implementation Notes
+Text files in which the build environment can be configured. Different text files can be used to store information about different build environments. The build environment configuration and build definitions (DescrExtra:s) are separated.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+build, on computer B,  reusing a persistent configuration, generated on computer A, can be started without manual setting.
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 5, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 3,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'IR 97169, SDE must support site specific common target configurations',
+	'EMP persistent configurations of build environment',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

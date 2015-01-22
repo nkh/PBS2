@@ -1,0 +1,5 @@
+checked all user input
+	if the length of the user input can't be handle, a diagnostic message is displayed
+		e.g.: file name too long, path too long, variant, target, .....
+		
+	the limitation can be in Perl, the build system or the operating system

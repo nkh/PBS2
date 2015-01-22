@@ -1,0 +1,50 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => "a simple mechanis,m to allow for user Setup() functions in a subpbs definition" ,
+
+DESCRIPTION => "a simple mechanis,m to allow for user Setup() functions in a subpbs definition",
+
+LONG_DESCRIPTION => <<"EOD",
+	the Setup is called on demand
+	it would be best if the Setup only added rules
+	
+	
+	The setup is per pbsfile run
+	
+	the setup is done by a rule which matches the pbsfile run
+	
+	list of possible REH in a pbsfile run rule
+		- configuration
+		- check some external tools
+			- this could be in the per node rules too
+		- ...
+		
+	a mechanism to check that not REH not allowed in the rule
+	
+EOD
+
+RATIONALE => <<"EOD",
+
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}
+

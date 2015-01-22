@@ -1,0 +1,43 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+ABSTRACTION_LEVEL => 'system',
+
+ORIGINS => ['1/198 17-LXA 119 387, SDE User Guide, Rev PA12- section 12.4.1.1 Access control',] ,
+CREATORS => ['qkolgri'],
+
+CATEGORIES => ['Security/Access control'],
+NAME => 'Access control to and from the build system',
+
+DESCRIPTION => 'Use access rights to control access to and from the build system.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Restricted access rights can be used to restrict the damage a user can cause as well as to hide confidential material. This applies both to what to view and run within the build system and to what the build system itself accesses.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 3, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 4,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'User access rights to the build system',
+	'Access rights of the build system',
+	'Secure remote access of the build system',
+	'Support integration of standard authentication mechanisms',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

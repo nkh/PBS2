@@ -1,0 +1,30 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'289, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'A configuration variable used in a build must exist',
+'DESCRIPTION' => 'All configuration variables used in a build must exist or the build fails.',
+'LONG_DESCRIPTION' => 'All configuration variables used (read) in a build must exist or the build fails, informing the user:
+- which configuration variable does not exist.
+- where the configuration variable(s) are used.
+',
+'RATIONALE' => 'A developer may add code that depends on certain configuration variables in which case the developer defines these in her own DescrExtra.cfg during build and unit test. When another developer builds the system, the configuration variables may be undefined because someone forgot to define them in the product description. Without the warning, parts of the system may be included in (or excluded from) the build. Through explicit definition, human errors may be caught earlier in the development process. Furthermore, having the build system inform the user where a configuration variable is used, the reason for build failures may be easier to identify.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

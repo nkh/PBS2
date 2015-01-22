@@ -1,0 +1,30 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'277, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'Build system police',
+'DESCRIPTION' => 'Build system police.',
+'LONG_DESCRIPTION' => 'There is a group of persons with authorization to enforce stakeholders to comply to agreed quality standards of the build system.
+The build police comes with suggestions on how to improve and do things better, and is not just informing the stakeholders when things are wrong.
+When things are not done as they should, the build police has a predefined chain of command to report up through.
+',
+'RATIONALE' => 'Degeneration of the process and product descriptions WILL occur if this is not fulfilled.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => ['Continuous product description refactoring'],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

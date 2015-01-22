@@ -1,0 +1,21 @@
+#!/usr/bin/perl -w
+
+use strict ;
+use warnings ;
+
+$|++ ;
+
+use lib qw(../../lib ./lib) ;
+
+use PBS2 ;
+my $pbs = new PBS2 ;
+
+die "No Pbsfile passed as argument!" unless defined $ARGV[0] ;
+
+$pbs->Depend
+	(
+	PBSFILE => $ARGV[0],
+	PACKAGE => 'PBS',
+	ROOT_NODE => $ARGV[1] || 'all',
+	)  ;
+

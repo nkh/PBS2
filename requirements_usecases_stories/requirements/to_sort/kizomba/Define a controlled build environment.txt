@@ -1,0 +1,29 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [],
+'CREATORS' => ['qkolgri'],
+'CATEGORIES' => [],
+
+'NAME' => 'Define a controlled build environment',
+
+'DESCRIPTION' => '',
+
+'LONG_DESCRIPTION' => 'A build environment is specified by an environment description:
+- A specified computer (e.g. some modules containing intellectual property, need to be build on computers where access is strictly limited).
+- Build system version.
+- Type of compiler.
+',
+
+'RATIONALE' => 'To build in a repeatable and predictable manner the build environment has to be defined.',
+
+'FIT_CRITERIA' => '',
+'SATISFACTION' => 'undef',
+'DISSATISFACTION' => 'undef',
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

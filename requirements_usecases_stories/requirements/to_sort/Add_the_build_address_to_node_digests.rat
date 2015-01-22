@@ -1,0 +1,38 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => ['nadim'],
+  'CATEGORIES' => [],
+  'NAME' => 'Add_the_build_address_to_node_digests',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => <<'EOLD',
+
+eg: nodes_xx@root_node or better node_xx@config and keep the config somewhere in the warp directory
+  
+  add information about how a node got created and depended in the node's digest
+  
+	path to the node from root node
+	path to the node from its pbsfile run root node
+	link to a configuration => md5
+		files with config dumped in is called configuration_MD5
+		
+	
+	Should all the node info be dumped?
+		matching rules
+		...
+EOLD
+  'RATIONALE' => 'full information about the node is available in the digest to help debug builds',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

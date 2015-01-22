@@ -1,0 +1,41 @@
+{
+TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME => "background synchronizing of repositories" ,
+
+DESCRIPTION => "background synchronizing of repositories",
+
+LONG_DESCRIPTION => <<"EOD",
+	use case: if there is local room available, synch during idle time to speed up builds
+	
+	the sychronization is configurable (project, bandwidth, storage, ...)
+	automatic synchronization based on usege
+	
+	balance this requirement with the 'layered delivery' requirement
+	
+EOD
+
+RATIONALE => <<"EOD",
+
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}
+

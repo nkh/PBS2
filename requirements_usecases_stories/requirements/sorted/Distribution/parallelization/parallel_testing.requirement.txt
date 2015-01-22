@@ -1,0 +1,32 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'parallel testing',
+
+DESCRIPTION => 'parallel testing',
+
+LONG_DESCRIPTION => <<'EOD',
+parallel test => ir module is build, continue integration and run tests in parallel. synch with tests is done later. In case of test failure, build over tested node gets invalidated.
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

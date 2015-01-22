@@ -1,0 +1,34 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'nodes that are inserted in the build sequence can be build immediatly if',
+
+DESCRIPTION => 'nodes that are inserted in the build sequence can be build immediatly if',
+
+LONG_DESCRIPTION => <<'EOD',
+	no further modification of the build sequence is done, ie optimisation (multiple compile)
+	or parallel build (though it is possible to start the builds even when parallelisation will be done)
+	this is for VERY big builds or build where check takes a long time (ex remote nodes or generated nodes)
+ 
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

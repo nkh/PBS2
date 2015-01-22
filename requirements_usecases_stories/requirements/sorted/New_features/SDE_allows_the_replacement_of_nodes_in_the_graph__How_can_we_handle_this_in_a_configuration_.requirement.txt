@@ -1,0 +1,32 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'SDE allows the replacement of nodes in the graph. How can we handle this in a configuration?',
+
+DESCRIPTION => 'SDE allows the replacement of nodes in the graph. How can we handle this in a configuration?',
+
+LONG_DESCRIPTION => <<'EOD',
+	compare that with giving multiple source directory
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

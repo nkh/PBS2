@@ -1,0 +1,51 @@
+
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['IR 52186, FIDO, 2008-06-09', 'SDE.FR-100, 2/1056-LXA 119 387, System Requirements for SDE, Rev PB5', '319, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'] ,
+CREATORS => ['qkolgri'],
+
+CATEGORIES => [],
+NAME => 'Number of allowed failures',
+
+DESCRIPTION => 'The maximum number of targets that can fail before the build is interrupted can be specified as a run-time option.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The build continues event though a target fails and the number of failed targets does not exceed the maximum number of failed targets.
+
+By default a build is interrupted at the first failure.
+
+build2010 id 319 - Build failure when views cannot be created.
+Failure types are:
+	- failed target build
+	- file system access error
+	- CM error
+	...
+	
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Although it is not recommended to build with failed targets can be useful in at least the following situations. During development all parts of the system is not stable but it is cumbersome to rewrite the description files to extract parts that is not needed. When the build incorporates some kind of read-only sources that fails but is not strictly needed.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+Introduce some kind of errors in the sources, e.g. that will cause a compilation to fail, that exceeds the allowed number of failures. Set the run-time option to allow at least one failure. Start the build and check that the build failure(s) are reported and the build continues. When the number of failures exceeds the allowed number of failures the build shall stop.
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 3, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 3,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'Report build continues in spite of failure',
+	'Restrictions on continue build in spite of failure'
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

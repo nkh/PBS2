@@ -1,0 +1,36 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Node_attributes',
+
+DESCRIPTION => 'a REH that allows setting a user defined attrbute to a node',
+
+LONG_DESCRIPTION => <<'EOD',
+A history should be kept, including who sets the attribute.
+
+the attribute could be available in
+	as a config variable (all the attributes could be kept there)
+	the REH
+	to IF REH in the conditional part
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

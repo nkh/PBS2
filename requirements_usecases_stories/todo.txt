@@ -1,0 +1,30 @@
+
+document the directory structure used 
+	in each directory, create a directory_content.dhd
+		in the dhd, create a structure of information
+			- purpose => ''
+			- allowed files regexes => []
+			- ignore directory, test, tmp, ...
+			- iterate in sub directories
+			
+	create an application to crawl the directories and present an overview
+		tree
+		dhd present or not
+		dhd data
+			- mismatch with dhd constraints
+			- warn about non iteration
+		information about the content of the directories
+			files
+			sizes
+			sub dirs
+
+create a technical glossary
+	expected digest
+	
+split current glossary into a high level glossary and the technical glossary
+
+create project documents
+
+create documentation structure
+
+create a development plan

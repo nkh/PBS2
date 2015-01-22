@@ -1,0 +1,39 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['Kizomba project'] ,
+CREATORS => ['qkolgri'],
+
+CATEGORIES => [],
+NAME => 'Configuration variables cannot be removed',
+
+DESCRIPTION => 'Configuration variables cannot be removed.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+the configuration variable can be set to an undefined or invalid value
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Configuration variable manipulation history is important when analyzing a build
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 3, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 3,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>['SDE.FR-49, 2/1056-LXA 119 387, System Requirements for SDE, Rev PB5'],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS =>
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

@@ -1,0 +1,73 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'trt/rt.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'support_Rational_Test_RealTime',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '									   .--------.
+									 .--------. |
+	   instrumenting a node doesn\'t                                .--------. | |
+	   always add it to the build                                  | object | |-\'
+						.-----.                | code   |-\'
+						| all |                \'--------\'
+		  .----------------------.      \'-----\'                     ^
+		  |      startup.h       |         |     **********         |
+		  |----------------------|         \'---->* ACCESS *---------.---------.
+		  | P1     |    P1       |\\        |     **********         |         |
+		  | P2     |    ATL proc | \\       |                        v         |
+		  | ...                  |  \\      |                .--------------.  |
+		  \'----------------------\'   \\     |                | instrumented |  |
+					      \\    v                | object code  |  |
+					       v.-----.             \'--------------\'  |
+	     .-----------------------.----------| App |---------------------.         |
+	     v                       |          \'-----\'                     |         |
+	 .------.                    |             |                        |         |
+	( libcrt )-.                 v             v                        |         |
+	 \'------\'  |           .----------.   .---------.                   |         |
+		   |           | ATL proc |   | startup |                   |         |
+		   v           |----------|   \'---------\'                   |         |
+	  .----------------.   | %ATLTGT  |        |                        |         |
+	  | pat/EMP libcrt |   \'----------\'        v                        |         |
+	  \'----------------\'--.               .---------.                   |         |
+		| Enea libcrt |               | App.lib |                   v         |
+		\'-------------\'               \'---------\'              .---------.    |
+						   |                   | OPA.obj |    |
+		      .--.-------------------------\'--------------.    \'---------\'    |
+		      |  |                         |              |         |         |
+		      |  v                         |              |         |         |
+	   .--------------------------.            v              |         |         |
+	   | instrumented object code |   .-----------------.     |         |         |
+	   |--------------------------|   | instrumentation |     |         |         |
+	   | %CC %CCFLAGS             |<--|  run-time data  |     |         |         |
+	   |   changed by RT          |   \'-----------------\'     |         |         |
+	   |   modify the build rules |                           |         |         |
+	   \'--------------------------\'                           |         |         |
+		      |                                           v         |         |
+		      v                                   .--------------.  |         |
+	.--------------------------.                      | object code  |  |         |
+	| instrumented object code |                      |--------------|  |         |
+	|--------------------------|                      |              |  |         |
+	| %INST %F                 |                      \'--------------\'  |         |
+	|   changed by RT          |                                        |         |
+	|   modify the build rules |                                        |         |
+	\'--------------------------\'                                        |         |
+		      |                      .--------------------------.   |         |
+		      \'--------------------->| RT instrumentation setup |<--\'---------\'
+					     \'--------------------------\'
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

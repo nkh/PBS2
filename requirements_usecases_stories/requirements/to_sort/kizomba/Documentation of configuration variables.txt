@@ -1,0 +1,30 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'143, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+'55, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'Documentation of configuration variables',
+'DESCRIPTION' => 'All configuration variables must be documented. When the build system detects an undocumented variable, a warning is issued and logged.',
+'LONG_DESCRIPTION' => 'All configuration variables must be documented. When the build system detects an undocumented variable, a warning is issued and logged.
+The documentation shall comprise a description of what the configuration variable is used for or what it affects in the build.
+',
+'RATIONALE' => 'More and more flags are added to the build environment without anyone knowing the exact conditions for that flag.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

@@ -1,0 +1,40 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ABSTRACTION_LEVEL' => 'system',
+
+'ORIGINS' => [
+'232, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+'Build system roll-out/Distribution',
+],
+
+'NAME' => 'Release and Deployment of new versions',
+
+'DESCRIPTION' => 'New releases of a build system may be available at any time. End-users want these updates as soon as possible.',
+
+'LONG_DESCRIPTION' => 'New releases a build system may be available at any time. End-users want these updates as soon as possible.
+',
+
+'RATIONALE' => 'The tools group and end users wants quick and unobtrusive upgrading to new versions of the build system.
+However, since organizational units allow upgrade during specific calendar slots only, deployment of new version can be perceived as very slow.
+ Due to the lack of verification, organizational units allow upgrade at certain point of time only to allow "live" verification of the build system before it is further released to customer.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+
+'SUB_REQUIREMENTS' => [
+	'Education and training',
+],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

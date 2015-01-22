@@ -1,0 +1,57 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ABSTRACTION_LEVEL' => 'system', # 'architecture', 'system', 'module', 'none'
+'ORIGINS' => [],
+
+'CREATORS' => ['nadim'],
+
+'CATEGORIES' => [ ],
+NAME => 'split_build_system',
+
+'ACTORS' => [ ],
+'DESCRIPTION' => '
+
+
+it is possible to deliver build artifacts and source code with the build system (see other requirement)
+
+it is possible to split the build system to deliver only parts of it
+	- delivering a specific library
+	- deliver an installation system
+	- the delivered artifacts correspond to a specific configuration that must be clearly stated and visible
+	- if only part of source needed to rebuild are delivered
+		- the system  uses a configuration to select which rules are applied
+		- a wizard handles the creation of a boilerplate configuration
+		
+	- build system parts (splits) can be reassembled together
+
+	
+
+
+',
+
+'LONG_DESCRIPTION' => '' ,
+
+'RATIONALE' => 'Very important, please fill',
+'FIT_CRITERIA' => '',
+
+'SATISFACTION' => 'undef', # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+'DISSATISFACTION' => 'undef', # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+'DOCUMENTATION_LINKS' => 
+	[
+	],
+
+'RELATED_REQUIREMENTS' => 
+	[
+	'binary_delivery',
+	],
+
+'SUB_REQUIREMENTS' => 
+	[
+	],
+
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

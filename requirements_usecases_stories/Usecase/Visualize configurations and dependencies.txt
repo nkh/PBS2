@@ -1,0 +1,74 @@
+{
+TYPE => 'use case',
+ORIGINS => ['Kizomba project'],
+CREATORS => ['qkolgri'],
+ABSTRACTION_LEVEL => 'system',
+
+NAME => 'Visualize configurations and dependencies',
+DESCRIPTION => 'Visualize configurations and dependencies for the current and expected system.',
+
+ACTORS_INTERESTS =>
+	{
+	'Developer' => 'Visualize configuration and dependencies.',
+	'Architect' => 'Analyze system complexity.',
+	'System Integration' => 'Visualize configuration and dependencies.',
+	'Customer Project Office' => 'Visualize configuration and dependencies.',
+	},
+
+PRECONDITIONS => undef,
+
+RELATED_REQUIREMENTS => [],
+
+STEPS =>
+	ordered
+	(
+	'Generate a process description' => 
+		ordered
+		(
+		Comment => 'One of the following',
+		'Generate a process description from the system description' => {},
+		'Generate a description of the process used to build the current system' => {},
+		),
+	
+	'Visualize configuration' =>
+		ordered
+		(
+		Comment => 'One of the following',
+		
+
+		'Visualize the impact of configuration changes on the current system' => {},
+		'Visualize configurations of the expected system.' => {},
+		),
+		
+	'Visualize dependencies' =>
+		ordered
+		(
+		Comment => 'One of the following',
+		'Visualize dependencies within the expected system.' =>
+			ordered
+			(
+			'Generate a dependency graph based on the expected system for one configuration.' => {},
+			'Navigate in the dependency graph to understand how different parts of the system depends on each other.' => {},
+			),
+			
+		'Visualize dependencies within the current system.' =>
+			{
+			HANDLED_IN =>
+				{
+				'Analyze successful build' => {},
+				}
+			}
+		),
+	),
+
+SATISFACTION => 4,
+DISSATISFACTION => 5,
+
+SUB_REQUIREMENTS =>
+	[
+	'Visualize the configuration',
+	'Visualize the dependency graph',
+	'Create a theoretical model of the expected system',
+	'A configuration defines one particular way to build the expected system',
+	],
+}

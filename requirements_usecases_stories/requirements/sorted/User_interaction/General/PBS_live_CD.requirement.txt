@@ -1,0 +1,33 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'PBS live CD',
+
+DESCRIPTION => 'PBS live CD',
+
+LONG_DESCRIPTION => <<'EOD',
+  * make a pbs distribution with distcc on it
+    * a distribution like where one could boot remote and use of an unionfs on USB drive
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

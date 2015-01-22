@@ -1,0 +1,23 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'kizomba project'
+],
+'CREATORS' => ['enadkhe'],
+'CATEGORIES' => [],
+'NAME' => 'User define artefact cache filter',
+'DESCRIPTION' => '',
+'LONG_DESCRIPTION' => 'The system user can provide filters to validate the
+contents of the artefact cache for the current build',
+'RATIONALE' => '',
+'FIT_CRITERIA' => '',
+'SATISFACTION' => 3,
+'DISSATISFACTION' => 3,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

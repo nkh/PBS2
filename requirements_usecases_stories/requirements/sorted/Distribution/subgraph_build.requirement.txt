@@ -1,0 +1,34 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'subgraph_build',
+
+DESCRIPTION => 'subgraphs shall be build on the same build server',
+
+LONG_DESCRIPTION => <<'EOD',
+this allows for efficient synchronization (and even eliminates the needs for
+synchronization)
+
+better build localization
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

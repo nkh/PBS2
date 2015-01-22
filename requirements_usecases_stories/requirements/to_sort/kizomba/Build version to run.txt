@@ -1,0 +1,40 @@
+
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => [],
+CREATORS => ['qkolgri'],
+
+CATEGORIES => [],
+NAME => 'Build version to run',
+
+DESCRIPTION => 'The build system version to run can be specified as a run-time option.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The build system version to run can be specified as a run-time option. The version includes the build tool, common rule libraries and tools used by internal commands.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+To choose version as a run-time option removes the need to keep track of where different versions are located. This is user friendly when running from the command line and simplifies start of the build from scripts.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+Start different versions using the same executable.
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 4,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'Multiple versions of the build system can be run simultaneously',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

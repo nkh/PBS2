@@ -1,0 +1,35 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Digest_entries_can_be_added_by_REH,_REH_is_also_responsible_for_checking_it',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '
+
+REH_ADD_DIGEST_COMMENT => ''
+
+REH_DIGEST_ENTRY =>
+	{
+	TITLE =>
+	COMMENT => 
+	WRITE => \&sub,
+	CHECK => \&sub,
+	}
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

@@ -1,0 +1,51 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['298, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'] ,
+CREATORS => ['qkolgri'],
+
+CATEGORIES => [],
+NAME => 'Hierarchy of system configurations',
+
+DESCRIPTION => '',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+Each system defines its own configurations or expects its parent system to define it.
+
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Dividing the system configuration in a hierarchy of subsystem makes:
+
+- System configuration more maintainable as the user can work
+	- on smaller parts
+	- at different levels (higher level configurations can be used as common or default definitions for lower levels).
+	
+- Sub-systems can be reused
+
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+Build a system, not needing configuration from a parent system
+Build a system, not needing configuration from a parent system, as a sub-system to a parent system
+Build a system, needing configuration from a parent system, it should fail if the required configuration is missing
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 3, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 4,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'Configuration is inherited by subsystems',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

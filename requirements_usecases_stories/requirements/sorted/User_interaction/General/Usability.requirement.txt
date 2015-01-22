@@ -1,0 +1,36 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Usability',
+
+DESCRIPTION => 'Usability',
+
+LONG_DESCRIPTION => <<'EOD',
+	curses interface to choose among switches
+	group switches
+	change from progressbar tolittle to more  to full display while running (and back)
+	output windowd to be able to analysze a node while the rest of the build is running
+	pause/restart
+ 
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

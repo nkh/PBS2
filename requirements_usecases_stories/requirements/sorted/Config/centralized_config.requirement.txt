@@ -1,0 +1,64 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'centralized config',
+
+DESCRIPTION => 'Allow users to configure a project in a centralized location',
+
+LONG_DESCRIPTION => <<'EOD',
+In large projects, the user wants to override files and configuration in a
+centralized location. 
+
+PBS file override is done through multiple source directories, not unlike
+Clearcase.
+
+It is possible to override config by overriding the pbs files in an alternate
+source directory.
+
+the mechanism above are sufficient but may be unintuitive to users.
+
+A mechanism to audit these changes and show the difference with the other
+source director / config does not exist in PBS
+
+the locating of files and pbsfiles is done through "real" directories but they
+could be located anywhere (using an URL)
+
+the locating sould be possible through a user defined sub that could accept a
+global configuration file (this would also allow auditing)
+
+node config can be changed by a second pass or the node configuration could
+also use a mechanism similar to --source_directory.
+
+	--config-directory user_defined_config_files
+	--config_directory user_defined_sub
+	--config_directory default_config_inherited_by_pbsfile
+
+
+other solution: "use" a file that can manipulate the current
+pbsfile by modifying the source directories and rules/config
+
+other solution: use triggers to modify a node as soon as it is injected. this
+makes it very easy to run an audit.
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

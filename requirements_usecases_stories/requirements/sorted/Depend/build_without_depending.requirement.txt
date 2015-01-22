@@ -1,0 +1,35 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'build_without_depending.requirement',
+
+DESCRIPTION => '',
+
+LONG_DESCRIPTION => <<'EOD',
+files that have dependencies can be build directly if their dependency cache file does not exist.
+
+the dependency cache file can be build asynchronously, or better yet, as a side effect
+
+at next build, wait till the dependency files are created (if asynchronously)
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

@@ -1,0 +1,33 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Set the location of a node in the rule matching it thus overriding the locatefiel mechanism',
+
+DESCRIPTION => 'Set the location of a node in the rule matching it thus overriding the locatefiel mechanism',
+
+LONG_DESCRIPTION => <<'EOD',
+	ar \\\\\\\'nnn\\\\\\\', [ ...................], builder, FIXED_LOCATION("somewhere") ;
+	all attributes should be accessible this way
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

@@ -1,0 +1,54 @@
+# very similar to 'Automatic installation and use of build system tools and subsystems' and 'Fully automated installation'
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => [
+'388, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+'202, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+'203, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+'IR 149176, FIDO, 2008-06-09',
+] ,
+CREATORS => ['ejerrus'],
+
+CATEGORIES => [],
+NAME => 'Automated installation of required tool versions',
+
+DESCRIPTION => 'The tool versions required for a build can be automatically fetched and installed by the build system.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The tool versions required for a build can be automatically fetched and installed by the build system. This means that the expected system configuration of a build defines the version(s) of a tool that can be used to succeed with the build.
+
+This shall work seamlessly for both customers as well as any site within the company.
+
+Which option to use is specified in the build system configuration options. The default option is "manual installation"
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Different builds may require different versions of the components of the build system. For example, different compilers, different configurations, etc. It must be possible to build the different targets on the same client.
+We can build old release all the time. We do not have to be compatible to old tool versions.
+
+- Tool dependencies are made explicit.
+- Errors in tools can be handled by the build system
+- Possibility to replicate customer's environment.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+A build on a machine with no dependencies install succeeds without manually installing the dependencies
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'Multiple versions of a required tool can be installed simultaneously'
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

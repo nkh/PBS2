@@ -1,0 +1,36 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'History',
+
+DESCRIPTION => 'History',
+
+LONG_DESCRIPTION => <<'EOD',
+REH registration, removal, replacement is kept in a history.
+a CLI switch displays the history of the REH and the list of REH
+a CLI switch displays the REH for a node at build time
+
+Having the REH in a Config::Hierarchical object would handle the history automatically
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

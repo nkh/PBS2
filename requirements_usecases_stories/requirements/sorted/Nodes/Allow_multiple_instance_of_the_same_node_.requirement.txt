@@ -1,0 +1,45 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Allow multiple instance of the same node:',
+
+DESCRIPTION => 'Allow multiple instance of the same node:',
+
+LONG_DESCRIPTION => <<'EOD',
+	one node, multiple config/compiler/flags
+	
+	we can also allow nodes to have multiple data (config, dependencies, ...)
+	
+	this may be usefull to handle variants in the same dependency graph. We need a system to differenciate
+	which node/config a node depends on.
+	
+	this could also happend in C dependency caches.
+	
+	When linking to a node, ie a header file, should it have exactely the same config? verified by a rule element? If no node + config
+	is found, create a new instance of the node
+	
+	if multiple instances exist, the md5 needs only be checked in a single instance as it is still the same file (the config difference means
+	it\\\\\\\'s going to be _used_ differently)
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

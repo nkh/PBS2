@@ -1,0 +1,41 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+
+'ORIGINS' => [
+'218, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+'257, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'Process and product description ownership',
+'DESCRIPTION' => 'The process and product descriptions are owned by the owner of the build system.',
+'LONG_DESCRIPTION' => 'The process and product descriptions are owned by the owner of the build system. 
+The ownerships stipulates a responsibility. Changes are allowed by others, but it is the owners responsibility to assure that guidelines are not being violated.
+',
+'RATIONALE' => 'The product descriptions have no designated owner. 
+Changes are made to the description files by different people in different ways. Integrators try to clean the product descriptions according to their view of how things shall be done, which makes it difficult for other originators to understand the updated product description (they cannot find their own changes).
+Today (Oct 2007) the product configurations has degenerated into something it was not intended for. This severely impedes maintainability and tool support. 
+The ownerships means that the build system owners have full access to the
+description files to monitor how they are used. Thus, it is possible for the
+owners to identify violations to the guidelines, and help violators to do it
+in a better way. This also ensures that the build system owners are involved
+in build processes and quickly understand the actual need, which can be used
+as a basis for architectural and design decisions.
+
+Clear responsibilities is imperative to be able to quickly and easily resolve issues regarding the build processes that the build system must support.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => ['Delays in build flag availability'],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

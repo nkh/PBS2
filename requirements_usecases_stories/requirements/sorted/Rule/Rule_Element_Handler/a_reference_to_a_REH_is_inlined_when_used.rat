@@ -1,0 +1,44 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'a_reference_to_a_REH_is_inlined_when_used',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	
+	REH
+		NAME => the_name_that_references_the_reh
+		something => ...
+		something_else => ...
+
+
+	AR
+		Regex => ...
+		reh => ...
+		reh_ref => the_name_that_references_the_reh
+
+
+	- what\'s the difference with a list?
+		are REH executed differently in an AR?
+
+	- is this the same as an alias
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => 
+	[
+	'REH override',
+	'locally_defined_REH',
+	],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

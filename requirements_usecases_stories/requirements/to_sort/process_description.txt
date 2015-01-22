@@ -1,0 +1,12 @@
+force process description
+	As part of the development, describe each process in details to allow 
+	new developers to quickly get into the development
+	- adding a module
+	- doing debugging
+	-adding test case
+	- adding a requirement
+	- correspondance between the OSS and EMPS
+	-where to put ideas
+	- what to do with error reports
+	- who when are reviews done
+	...

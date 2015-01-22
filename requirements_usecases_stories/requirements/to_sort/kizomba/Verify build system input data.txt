@@ -1,0 +1,43 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ABSTRACTION_LEVEL' => 'system',
+
+'ORIGINS' => ['Kizomba project'],
+'CREATORS' => ['QKOLGRI'],
+
+'CATEGORIES' => ['Build tool/System creation/Verification'],
+'NAME' => 'Verify build system input data',
+
+'DESCRIPTION' => 'Changes in the build system input data trigger a rebuild if necessary.',
+
+'LONG_DESCRIPTION' => <<EOT,
+EOT
+
+'RATIONALE' => <<"END_OF_RATIONAL",
+If the preconditions or the definitions for the expected system changes, a rebuild may be required.
+END_OF_RATIONAL
+
+'FIT_CRITERIA' => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+'SATISFACTION' => 4,
+'DISSATISFACTION' => 4,
+
+'DOCUMENTATION_LINKS' => [],
+
+'RELATED_REQUIREMENTS' => [],
+
+'SUB_REQUIREMENTS' =>
+	[
+	'Verify changed environment for the expected system',
+	'Verify configuration variables passed on the command line',
+	'Verify System Description',
+	'Verify build system configuration variables',
+	'Validation of source changes',
+	],
+
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

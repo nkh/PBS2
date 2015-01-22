@@ -1,0 +1,9 @@
+PBS Functionality is divided in security categories. 
+
+Users are assigned a security level
+
+User defined rules and definitions can be signed
+	the user defining the rules can ussie sub certificates to their users
+	
+Could this be used to allow PM to create a config that allows
+	the delivery of a sub component

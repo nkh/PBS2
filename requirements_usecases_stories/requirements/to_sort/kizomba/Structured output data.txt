@@ -1,0 +1,46 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ABSTRACTION_LEVEL' => 'system',
+'ORIGINS' => ['kizomba', 'SR28.2, CME3 System Requirements Specification (1/1056-CRH 109 891 Uen)'],
+'CREATORS' => ['enadkhe'],
+'CATEGORIES' => ['Interface/Output/General'],
+'NAME' => 'Structured output data',
+'DESCRIPTION' => 'The data output by the build system is structured',
+'LONG_DESCRIPTION' => '
+The data output by the build system is structured to allow:
+	easy understanding due to the structure
+	post processing of the data for audit or profiling
+	simplify visualization (graphs and specialized editor)
+	searching in the output data
+	validation of the resulting system (IE architectural rules)
+	
+The data types are (not limited to):
+	System Description or the internal representation of it
+	dependency graph
+	build results
+	rule usage and dependencies
+	...
+',
+
+'RATIONALE' => '
+The output of the current tool is difficult to read. Post processing does not involve screen scraping.
+',
+
+'FIT_CRITERIA' => '',
+
+'SATISFACTION' => 3,
+'DISSATISFACTION' => 5,
+
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+
+'SUB_REQUIREMENTS' => 
+	[
+	'Structured data is searchable',
+	],
+
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

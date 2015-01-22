@@ -1,0 +1,33 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'336, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1', 'SDE.FR-15, 2/1056-LXA 119 387, System Requirements for SDE, Rev PB5',
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+'Build tool/System creation/Configuration',
+],
+'NAME' => 'Extensions for new compilers',
+'DESCRIPTION' => 'The system can be extended with arbitrary compilers.',
+'LONG_DESCRIPTION' => 'The system can be extended with arbitrary compilers.
+
+- multiple compilers can be installed simultaneously.
+- different nodes can be compiled by different compilers
+
+',
+'RATIONALE' => 'Tool chain shall be easily extendable with new compilers.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

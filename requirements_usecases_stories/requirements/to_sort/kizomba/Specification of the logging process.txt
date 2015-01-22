@@ -1,0 +1,23 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => ['Kizomba project'],
+'CREATORS' => ['enadkhe'],
+'CATEGORIES' => [],
+'NAME' => 'Specification of the logging process',
+'DESCRIPTION' => '',
+'LONG_DESCRIPTION' => '
+Different situations call for different types of logging. Implement a
+mechanism that allows the system user to configure what kind of logging is
+needed. Also allow for multiple logs to be created.',
+'RATIONALE' => 'proper logging enables efficient troubleshooting and audit',
+'FIT_CRITERIA' => '',
+'SATISFACTION' => 3,
+'DISSATISFACTION' => 3,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

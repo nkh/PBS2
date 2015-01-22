@@ -1,0 +1,39 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'optimization:',
+
+DESCRIPTION => 'optimization:',
+
+LONG_DESCRIPTION => <<'EOD',
+	when a node triggers, pbsfiles are reloaded to find what builder to use. if the pbs file is not modified, the rules matching
+	will be the same. we could generate an optimized pbsfile without the non matching rules. Better yet, we could generate
+	scoping rules automatically.	
+	
+	pbsuse, we could generate a single pbs module that corresponds to all the used modules.
+		
+	in parellel build mode using other build nodes, are build files (the output of the commands) always send back? could we instead keep them
+	on the build node and send back a url instead.
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

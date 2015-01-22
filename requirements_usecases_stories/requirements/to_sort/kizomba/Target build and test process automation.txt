@@ -1,0 +1,53 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+
+'ORIGINS' => [
+'156, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'Target build and test process automation',
+'DESCRIPTION' => 'Target build and test process automation.',
+'LONG_DESCRIPTION' => 'The build system shall support the task specified below and remedy the specified problems.
+== Actor
+Developer
+== Goal
+Build and regression test the build on target phone.
+== Trigger
+The developer has made changes to the module and wants to test it.
+== Precondition
+Sources available.
+== Success flow
+1. The user starts the build of the test application.
+2. The user signs the resulting binary Z01 (or equivalent) file. PROBLEM: The signing must be started manually.
+3. The user flashes the signed binary Z01 (or equivalent) file. PROBLEM: The flashing must be started manually.
+2. The user starts the test application. PROBLEM: The test application must be started manually
+3. The user configures [___]. PROBLEM: The configuration must be made manually.
+4. The user tells [___] to start simulation. PROBLEM: The configuration must be made manually.
+5. The user tells [___] to start the test. PROBLEM: The configuration must be made manually.
+6. [___] generates test logs. PROBLEM: The test logs are voluminous and there is more information than required for the individual developer. Specific information is of interest and should be possible to extract automatically.
+',
+'RATIONALE' => 'All Regression tests are done manually, which takes a lot of the developers time - time that they could use to more productive tasks such as study, develop, solving ER\'s, customer support, etc.
+Design/Implementation Notes
+Automatic signing and flashing of phone when target build is finished, if the user has selected auto flash.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => ['MoseS build and test process automation', 'Test build before sending to customer'],
+'SUB_REQUIREMENTS' => 
+	[
+	'Automated signing',
+	'Automated flashing',
+	'Support automated testing',
+	],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

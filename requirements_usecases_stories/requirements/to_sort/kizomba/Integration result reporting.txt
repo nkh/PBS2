@@ -1,0 +1,44 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'125, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+'Build libraries/EMP specific libraries',
+],
+'NAME' => 'Integration result reporting',
+'DESCRIPTION' => 'Produce an integration report for all the projects using the module under development',
+
+'LONG_DESCRIPTION' => '
+Produce an integration report for all the projects using the module under development.
+
+* produce integration status report after builds
+* produce report on integration for project/module part of an integration (needs to include CPO projects)
+
+
+Below are not requirements on the build system but on SCM but were part of the original requirement
+------------------------------------------------------------------------------------------------
+We need support for keeping common code in modules between projects. 
+	* configurations (differences between projects HW, requirements, sales objects)
+	* updating to latest main product freeze on each project. 
+
+',
+'RATIONALE' => '
+if a module is modified, we want to know what impact the modifications have projects using it.
+There are several APO projects with different products in parallel with added CPO projects.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

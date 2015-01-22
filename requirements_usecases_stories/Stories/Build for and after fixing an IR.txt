@@ -1,0 +1,74 @@
+- Related to UC "Internal build and delivery.txt"
+- Change type to "User story" and possibly split in substories when
+		  implementing in presumably different sprints.
+
+
+{
+'UUID' => undef,
+'TYPE' => 'use case',
+'ORIGINS' => [
+'243, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'Build for and after fixing an IR',
+'DESCRIPTION' => 'Build for and after fixing an IR.',
+'LONG_DESCRIPTION' => 'The build system shall support the task specified below, remedy the specific problems, and reach the specified performance targets.
+== Actor
+CPO Core Sw Engineer
+== Goal
+Based on a product label, produce a bug-fixed artifact that can be flashed to and run on target environment.
+== Trigger
+An IR in FIDO shall be fixed.
+== Precondition
+None
+== Success flow
+1. The CPO Core Sw Engineer starts a full build on the local computer using a product label that is based on the label in the IR. *). PROBLEM: Takes too long time.
+2. The CPO Core Sw Engineer signs the resulting binary Z01 (or equivalent) file. PROBLEM: Extra manual intervention required; should be an optional part of step 1.
+3. The CPO Core Sw Engineer flashes the signed binary Z01 (or equivalent) file to target environment. PROBLEM: Extra manual intervention required; should be an optional part of step 1.
+4. The CPO Core Sw Engineer reproduces the error.
+5. The CPO Core Sw Engineer makes changes to enable the output of specific debugging information. Changes may impact both source code and description files (flag changes), of which the latter can have major impact on build times. [Typically, DescrExtra.cfg is used to temporarily replace source or header files used in the build.].
+6. The CPO Core Sw Engineer rebuilds the product. PROBLEM: Takes too long time.
+7. The CPO Core Sw Engineer signs the resulting binary Z01 (or equivalent) file. PROBLEM: Extra manual intervention required; should be an optional part of step 6.
+8. The CPO Core Sw Engineer flashes the signed binary Z01 (or equivalent) file to target environment. Extra manual intervention required; should be an optional part of step 6.
+9. The CPO Core Sw Engineer identifies the reason for the error
+10. The CPO Core Sw Engineer creates a new isolated branch and corrects the bug.
+11. The CPO Core Sw Engineer rebuilds the product. PROBLEM: Takes to long time.
+12. The CPO Core Sw Engineer signs the resulting binary Z01 (or equivalent) file. Extra manual intervention required; should be an optional part of step 1.
+13. The CPO Core Sw Engineer flashes the signed binary Z01 (or equivalent) file to target environment. Extra manual intervention required; should be an optional part of step 1.
+14. The CPO Core Sw Engineer makes a checkpoint freeze and notifies CPO I&D.
+== Alternate flow
+4a. The CPO Core Sw Engineer cannot reproduce the error and contacts the customer for clarification.
+4b. The CPO Core Sw Engineer cannot reproduce the error and contacts the customer for clarification.
+9a. The CPO Core Sw Engineer cannot yet identify the reason for the error. Continue from step 5.
+== Performance target
+1. [___] minutes [Oct-07: 4-5 hours. Planned so that builds are made during the night]
+2. [___] minutes [Oct-07: APPLICATION_PHONE_*: 1-3 min, COREAPPS: 5-10 min, Worst case: 30 min]
+3. [___] minutes [Oct-07: 5-10 min]
+6. [___] minutes [Oct-07: Half the cases 5 min, other half 30 min-1 hour, Wost case 4-5h]
+11. [___] minutes [Oct-07: ~15 min]
+*) Oct-07: 
+- Not allowed to use Electric Cloud. 
+- Incremental build not possible because 
+(a) the IRs to solve affects completely different product labels and hard drive space is limited, 
+(b) labels are very often changed on a module level, requiring a full rebuild
+(c) source files are needed for debugging which requires a change in DescrExtra.cfg that forces the compiler to copy the sources during build - if a source is not compiled, no copy is made, thus a full rebuild is required. This is a tip that is available in debugging manuals at Ericsson, thus everyone uses it.
+- There may be official builds available from CPO I&D, but not always. 
+- Using a newer computer build goes slightly faster, otherwise no noticeable change.
+',
+'RATIONALE' => 'This use case is one of the most common build use cases within CPO Core Sw.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

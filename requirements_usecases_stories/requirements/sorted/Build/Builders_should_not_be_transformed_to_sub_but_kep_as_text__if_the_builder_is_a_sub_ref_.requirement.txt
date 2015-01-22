@@ -1,0 +1,32 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Builders should not be transformed to sub but kep as text. if the builder is a sub ref,',
+
+DESCRIPTION => 'Builders should not be transformed to sub but kep as text. if the builder is a sub ref,',
+
+LONG_DESCRIPTION => <<'EOD',
+	keep the name of the sub and the file where code is kep
+ 
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

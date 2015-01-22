@@ -1,0 +1,9 @@
+complete information in case of build failure
+	If any error occures, save extra information about the machine:
+		processes running
+		HD space left
+		user logged in
+		CC version, views, VOBs
+		...
+		
+		

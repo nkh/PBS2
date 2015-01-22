@@ -1,0 +1,33 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'failed build handling',
+
+DESCRIPTION => 'failed build handling',
+
+LONG_DESCRIPTION => <<'EOD',
+  * Should nodes that fail on remote PBS nodes be tried locally?
+    * first reaction is NO, since there should be no differences between the environments.
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

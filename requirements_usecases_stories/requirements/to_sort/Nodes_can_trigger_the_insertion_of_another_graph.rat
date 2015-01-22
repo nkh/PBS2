@@ -1,0 +1,33 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Nodes_can_trigger_the_insertion_of_another_graph',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- the graph is inserted by running pbs on a top node
+	- warn if the graph is already inserted
+		- check current configuration and inserted graph configuration
+	- warn if the top node is part of the current graph
+	- the graph is inserted before the inserting node is depended
+	- multiple graphs can be inserted by a single node
+	- warn if node is not part of the inserted graph
+		- visualise in graphs
+
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

@@ -1,0 +1,31 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'we need a system (UI?) to be able to show more debugging informations without needing to restart',
+
+DESCRIPTION => 'we need a system (UI?) to be able to show more debugging informations without needing to restart',
+
+LONG_DESCRIPTION => <<'EOD',
+	and all the information should be logged so one can look at it in the UI after the pbs run
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

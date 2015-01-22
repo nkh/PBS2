@@ -1,0 +1,35 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Catch ^C when building and die nicely',
+
+DESCRIPTION => 'Catch ^C when building and die nicely',
+
+LONG_DESCRIPTION => <<'EOD',
+	=> show what builders we are killing and what they were building
+	=> generate warp file
+		=> complicated as warp needs the inserted files list and C can happend at any place
+		=> none of the build files will get their md5, this means next run will be slow anyhow
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

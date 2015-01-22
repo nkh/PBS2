@@ -1,0 +1,36 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'ShellCommandGenerator in Builders.pm re-evaluates PBS_REPOSITORIES for every node',
+
+DESCRIPTION => 'ShellCommandGenerator in Builders.pm re-evaluates PBS_REPOSITORIES for every node',
+
+LONG_DESCRIPTION => <<'EOD',
+	but BuilderFromStringOrArray doesn\\\\\\\'t! in any case the way to re-evaluate
+	PBS_REPOSITORIES modifies the config for all the nodes sharing the
+	pbs_config.
+
+	#what about the special %PBS_REPOSITORIES handling in Config.pm
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

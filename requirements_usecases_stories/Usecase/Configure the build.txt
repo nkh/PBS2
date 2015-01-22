@@ -1,0 +1,33 @@
+{
+TYPE => 'use case',
+ORIGINS => ['Kizomba project'],
+CREATORS => ['qkolgri'],
+
+NAME => 'Configure the build',
+DESCRIPTION => 'Configure the build.',
+
+ACTORS_INTERESTS =>
+	[
+	{'Build initiator' => 'Configure the expected subsystem.'},
+	],
+
+PRECONDITIONS => undef,
+RELATED_REQUIREMENTS => undef,
+
+STEPS =>
+	ordered
+	(
+	'Configure the platform to use.' => {},
+	'Configure components to use.' => {},
+	'Configure compilers to use.' => {},
+	'Configure ...' => {},
+	),
+
+SATISFACTION => 4,
+DISSATISFACTION => 5,
+
+SUB_REQUIREMENTS =>
+	[
+	'A configuration defines one particular way to build the expected system',
+	],
+}

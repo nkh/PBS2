@@ -1,0 +1,34 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [],
+'CREATORS' => ['qkolgri'],
+'CATEGORIES' => [],
+'NAME' => 'EMP compile object files from source',
+
+'DESCRIPTION' => '',
+
+'LONG_DESCRIPTION' => '
+Specify product:
+- IR 163125 product@label, Checkpoint-builds also only label: product and label
+- SDE.FR-93 a product@label can be given as input to the build system to reuse so a static cache for that "produkt@label" can be retrieved
+SDE_User_Guide Ch 5.1
+EMP System Description files are used in the following priority order
+		- Private description files
+		- System description files
+		- Module description files
+		- Software target description files
+',
+
+'RATIONALE' => '',
+
+'FIT_CRITERIA' => '',
+'SATISFACTION' => 'undef',
+'DISSATISFACTION' => 'undef',
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

@@ -1,0 +1,88 @@
+{
+TYPE => 'use case',
+ORIGINS => ['Use scenario: ISO-build, 1050-FCP 105 9167, Build Service Use Case Scenarios, PA2'],
+CREATORS => ['qkolgri'],
+
+NAME => 'Integration build',
+DESCRIPTION => 'Build the system with implemented features or incident reports as an initial official build, in order to run a pre-integration test.',
+
+ACTORS_INTERESTS =>
+	{
+	'System Integration' => 'Build modified software with the Total Code Base.'
+	},
+
+PRECONDITIONS =>
+	[
+	'Incident reports are in state pending conclusion.',
+	'Modified sources are available as labeled entities on ISO-branches.',
+	'Other sources are available as labeled entities.',
+	],
+
+RELATED_REQUIREMENTS => undef,
+
+STEPS =>
+	ordered
+	(
+	'Do an initial official build.' =>
+		ordered
+		(
+		'Remove the build artifacts' => {},
+		'Official build' =>
+			{
+			HANDLED_IN => 
+				{
+				'Official build' => {},
+				},
+			EXCEPTIONS =>
+				{
+				'The build failed' =>
+					{
+					HANDLED_IN => 
+						ordered
+						(
+						'Automatic build retry' => {},
+						'Manually analyze the build failure' =>
+							{
+							EXPECTED_RESULT =>
+								{
+								'Build failed due to erroneous sources.' =>
+									{
+									HANDLED_IN => 
+										{
+										'Isolated build failed' => {},
+										},
+									},
+								'Build failed due to the build system or the build environment.' =>
+									ordered
+									(
+									'Remove the build artifacts' => {},
+									'Official build' =>
+										{
+										HANDLED_IN => 
+											{
+											'Official build' => {},
+											},
+										},
+									),
+								},
+							},
+						),
+					},
+				},
+			},
+		),
+		
+	'Run preintegration tests.' => {},
+	'Close error reports in FIDO.' => {},
+	'Merge from ISO-branch(es) to R-State branches.' => {},
+	'Set checkpoint label on R-State branches.' => {},
+	),
+	
+SATISFACTION => 3,
+DISSATISFACTION => 5,
+	
+SUB_REQUIREMENTS =>
+	[
+	'Support automated testing',
+	],
+}

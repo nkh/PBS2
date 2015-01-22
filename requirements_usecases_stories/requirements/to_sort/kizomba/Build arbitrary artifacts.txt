@@ -1,0 +1,31 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'379, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'Build arbitrary artifacts',
+'DESCRIPTION' => 'The build system allows describing and adding dependencies to resources that require a custom process description.',
+'LONG_DESCRIPTION' => 'The build system allows describing and adding dependencies to resources that require a custom process description.
+',
+'RATIONALE' => 'Some things have been added into or is treated in a special way by the build system. One example is the software module Second-stage boot (CNH1602877): The code in this module is built separately and the object binary code is added back into ClearCase. When performing a normal build of the platform, this binary images is copied from ClearCase to hard drive and added in assembly of final image. Thus the code in the module is not built when in normal platform build.
+It happens quite often that CPO CoreSW team makes updates to the code in this \'special\' module, and we have encountered at least one case where the dependency checks are not complete for this case, probably because not enough developers are building the module.
+Another example is linker directive files and memory map files in the the product. These are not easy (we often use a work-around) to replace with local files when testing a bug fix. It would be preferable to be able to replace those with the same ease as regular C source files.
+The summary of the two examples above is that CPO Core SW tends to hit all those \'non-standard\' features in the build system when we are updating the basic configurations of the software. 
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

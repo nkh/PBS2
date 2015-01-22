@@ -1,0 +1,42 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ABSTRACTION_LEVEL' => 'system', # 'architecture', 'system', 'module', 'none'
+'ORIGINS' => [],
+
+'CREATORS' => ['nadim'],
+
+'CATEGORIES' => [ ],
+NAME => 'alien_configuration',
+
+'DESCRIPTION' => '',
+'LONG_DESCRIPTION' => '
+If data used by other ssytems is contained within the build system data; IE CMS data, the data can be extracted
+by asking the build system to build a target which exports the alien configuration.
+
+Even if the data is a mix of build system configuration and alien configuration, or even if it only consists
+of build configuration data, it is exported by building a target
+
+',
+'RATIONALE' => 'minimise dependency of external systems on the build tool internal format',
+'FIT_CRITERIA' => '',
+
+'SATISFACTION' => 'undef', # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+'DISSATISFACTION' => 'undef', # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+'DOCUMENTATION_LINKS' => 
+	[
+	],
+
+'RELATED_REQUIREMENTS' => 
+	[
+	],
+
+'SUB_REQUIREMENTS' => 
+	[
+	],
+
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

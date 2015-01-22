@@ -1,0 +1,36 @@
+REH that checks the output of a command
+	eg: we want a version to be higher than some thing or a specific version
+	
+
+continuous integration is continuous delivery
+	the end user must receive the latest version and if he wants
+	use the version, be able to report problems and revert to another version
+	including all the changes he's done in the new version
+		=> this mean we version control it ??!
+		
+sandboxing
+	is needed inthe following cases:
+	...
+	
+Mechanism to kill delayed builds
+	as delayed builds are distributed, we need to find them somewhere
+	
+use git as the release mechanism
+	allows to easilly have access to all release and choose which one is used
+	This should not be exposed to the user
+	There are problems with git on fat32 fs
+	The release mechanism should play nice with PAR
+	
+QUERY_WITHOUT_BUILDING
+	it is possible to query the system without having to build it.
+
+	eg: 
+		get exported include pathes for a sub module
+		get file listing for a module and all it's dependencies
+		...
+
+DISTRIBUTED VERSION CONTROL SETUP
+	in the CC case, we want the conf spec to be generated only if the sub module is needed
+	and only necessary view to be mounted
+
+	this needs further thinking

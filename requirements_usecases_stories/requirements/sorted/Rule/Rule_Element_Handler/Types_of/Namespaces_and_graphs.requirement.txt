@@ -1,0 +1,78 @@
+{
+TYPE => 'requirement',
+
+UUID => undef,
+ORIGINS => [],
+NAME => 'Namespaces and graphs',
+
+DESCRIPTION => 'Namespaces and graphs',
+
+LONG_DESCRIPTION => <<'EOD',
+//AddSubpbsRule// requires a "namespace" argument which is in turn required by //RegisterRule//
+
+
+<code>
+AddSubpbsRule(\\\\\\\'d3\\\\\\\', \\\\\\\'d3\\\\\\\', \\\\\\\'d3/Pbsfile.pl\\\\\\\', \\\\\\\'d3\\\\\\\') ;
+
+# becomes 
+
+RegisterRule
+	(
+	$file_name, $line, $package
+	, \\\\\\\'User\\\\\\\'
+	, [UNTYPED]
+	, $rule_name
+	, {
+	    NODE_REGEX         => $node_regex
+	  , PBSFILE            => $Pbsfile
+	  , PACKAGE            => $pbs_package
+	  #~ , IGNORE_LOCAL_RULES => 1
+	  , @other_setup_data
+	  }
+	, undef
+	, undef
+	) ;
+</code>
+
+
+
+The namespace you give for a subpbs is just the base of the sandbox namespace as pbs adds a uniq ID to it. The namespace argument is meant to be human redeable and to allow the **Graph** module to arrange all the nodes belonging to  the same name close.
+
+**PBS** should qive a unique id and NOT require a namespace. The user should be able give extra information about the subpbs run which are saved in PBS internal structures. The graph module shoud accept plugins that would modify its behaviour according the the extra data the user passed to the subpbs run (ie namespace). This is like "node subs".
+
+<code>
+AddSubpbsRule(\\\\\\\'d3\\\\\\\', \\\\\\\'d3\\\\\\\', \\\\\\\'d3/Pbsfile.pl\\\\\\\') ; # no namespace
+AddSubpbsRule(\\\\\\\'d3\\\\\\\', \\\\\\\'d3/Pbsfile.pl\\\\\\\') ; # even more compact
+
+AddSubpbsRule \\\\\\\'d3\\\\\\\' => \\\\\\\'d3/Pbsfile.pl\\\\\\\' ;
+
+# Give namespace if we so want
+
+AddSubpbsRule(\\\\\\\'d3\\\\\\\', \\\\\\\'d3\\\\\\\', \\\\\\\'d3/Pbsfile.pl\\\\\\\', Namespace => \\\\\\\'my_namespace\\\\\\\') ; { like Data::TreeDumper arguments
+AddSubpbsRule(\\\\\\\'d3\\\\\\\', \\\\\\\'d3\\\\\\\', \\\\\\\'d3/Pbsfile.pl\\\\\\\', { Namespace => \\\\\\\'my_namespace\\\\\\\', OTHER_USER_DEFINED => {]}) ;
+AddSubpbsRule(\\\\\\\'d3\\\\\\\', \\\\\\\'d3\\\\\\\', \\\\\\\'d3/Pbsfile.pl\\\\\\\', Namespace[\\\\\\\'my_namespace\\\\\\\']) ;
+AddSubpbsRule(\\\\\\\'d3\\\\\\\', \\\\\\\'d3\\\\\\\', \\\\\\\'d3/Pbsfile.pl\\\\\\\', Namespace(\\\\\\\'my_namespace\\\\\\\')) ;
+
+</code>
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

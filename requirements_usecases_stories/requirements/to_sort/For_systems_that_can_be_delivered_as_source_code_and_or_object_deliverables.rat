@@ -1,0 +1,32 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'For_systems_that_can_be_delivered_as_source_code_and_or_object_deliverables',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- have a mechanism that allows the system description files to be
+	identical when delivered:
+		- handle privacy problems like file names that can give away
+		  information
+
+	- have a mechanism that allows the user to choose if source or binary
+	  will be used
+	  	- setting per module, file, ...
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

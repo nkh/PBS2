@@ -1,0 +1,30 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'357, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [],
+'NAME' => 'Run-time adaptation to changing input',
+'DESCRIPTION' => 'During a running build, the build tool can be instructed to adapt to changing input.',
+'LONG_DESCRIPTION' => 'During a running build, the build tool can be instructed to adapt to changing input. The input that can changed is:
+- Product descriptions ("1551")
+- Source files
+',
+'RATIONALE' => 'Instead of interrupting and restart the whole build or guess which parts of a build that are affected and stop those, the build tool can adapt to the new situation and continue building with the new input.
+The need is primarily to save build time, but also to get a reliable rebuild. It will be more reliable to have the tool sort out the dependencies as it is not always possible for the developer/integrator to know exactly what all the dependencies are.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

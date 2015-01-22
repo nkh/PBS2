@@ -1,0 +1,43 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+ABSTRACTION_LEVEL => 'system',
+
+ORIGINS => ['Kizomba project'] ,
+CREATORS => [qkolgri],
+
+CATEGORIES => ['Development & maintenance/Documentation',],
+NAME => 'Build system maintenance documentation',
+
+DESCRIPTION => 'Build system maintenance documentation supports development and maintenance.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+Build system maintenance documentation comprises different aspects to development and maintenance of the build system:
+- How to develop and maintain the software.
+- How the software is designed.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Documentation is a means of helping build system developers and advanced users of the build system.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>['Build system user documentation', 'Generate Documentation'],
+
+SUB_REQUIREMENTS => 
+	[
+	'Build system design documentation',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

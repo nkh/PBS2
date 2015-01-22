@@ -1,0 +1,3 @@
+Either handle  or reduce long path names
+	note that removing the nodes with long path names is very problematic through the windows explorer
+	

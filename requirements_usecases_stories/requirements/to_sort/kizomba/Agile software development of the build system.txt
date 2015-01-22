@@ -1,0 +1,55 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+ABSTRACTION_LEVEL => 'system',
+
+ORIGINS => ['Manifesto for Agile Software Development, http://www.agilemanifesto.org/'],
+CREATORS => ['qkolgri'],
+
+CATEGORIES => ['Development & maintenance/Process'],
+NAME => 'Agile software development of the build system',
+
+DESCRIPTION => 'Use agile software development of the build system to encourage frequent inspection and adaptation.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The following principles guide software development of the build system:
+- Customer satisfaction by rapid, continuous delivery of useful software.
+- Working software is delivered frequently (weeks rather than months).
+- Working software is the principal measure of progress.
+- Even late changes in requirements are welcomed.
+- Close, daily cooperation between business people and developers.
+- Face-to-face conversation is the best form of communication (Co-location).
+- Projects are built around motivated individuals, who should be trusted.
+- Continuous attention to technical excellence and good design.
+- Simplicity.
+- Self-organizing teams.
+- Regular adaptation to changing circumstances.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Agile practices allow for rapid delivery of high-quality software and aligns development with customer needs and company goals.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'Continuous integration of the build system development',
+	'Requirements-driven development',
+	'Formal change process',
+	'Cooperation with OSS community',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

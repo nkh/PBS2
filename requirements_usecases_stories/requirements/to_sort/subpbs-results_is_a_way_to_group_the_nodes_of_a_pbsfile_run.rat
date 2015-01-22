@@ -1,0 +1,51 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'subpbs-results_is_a_way_to_group_the_nodes_of_a_pbsfile_run',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- sounds like something MW wants to refer to
+	- document the api
+		- the api should let the user categorize the nodes
+		- the api can contain more than node names
+			- eg, link information, ...
+	- let it be distributed so they are quickly generated
+
+	- often the information contained in the subpbs-results need to be processed to be used in a build command
+		- the processing should be done by a REH before the build
+		- multiple REH can be run before the build
+		- the processing results should be set in a configuration variable
+		- the configuration variable should be local to the builder
+
+		AR REGEX => ... ,
+			DEPENDENCIES => ...,
+			DEPENDENCIES => x.objects,
+			PRE_BUILD => sub extract_object_files => %OBJECT_FILES,
+			PRE_BUILD => sub extract_flags => %FLAGS,
+			BUILD => "%COMMAND %FILE_TO_BUILD %OBJECT_FILES %FLAGS" ;
+
+	- files are created in a builder (like anything else), a builder is provided with pbs
+		- see PBSLib/Builders/Objects
+		- builder can be configured for what sections to create
+			- builder takes arguments
+			- have a predefined specialized  REH for the one taking .o and .object
+		- an error is generated if a node, which does not belong to any section, is found 
+	
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

@@ -1,0 +1,71 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'User_overrides',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- done by manipulating a whole Pbsfile not nodes
+	- the user override is a normal pbsfile
+
+	- the user override can be run before or after the main pbsfile
+
+	- it is possible to give a directory to pbs where pbsfiles are searched for
+		the files are listed in a \'flat\' structure by integrating the pbsfile path
+		in its name. eg: path_path_pbsfile. this allows to give pbsfiles without
+		having to generate the corresponding directories
+		
+	- the overriding pbsfile can load the overriden pbsfile with pbsuse
+		the overriden pbsfile must be made available by pbs
+
+	- which pbsfile is overriden is given via a regular expression
+
+	- a warning is displayed when an override is done
+
+	- example of overrides
+		- override a file location
+		- change a file type configuration
+			- change locally and globally
+		- change a specific file configuration
+		- change rules
+
+		
+	- \'pbsuse\' is given a comment that is logged to help see that the pbsfile is overriden
+		add this to the best practices
+		
+	- the override-overriden name tuple should be used by pbs for the config history, etc ...
+	
+	- (NKH bad idea) it is possible to write a single file that contains multiple overrides
+		path/path/pbsfil1
+			content of pbsfile1 inline
+			
+		path/2/path2/path3/pbsfile
+			content of pbsfile2 inline
+	
+	- PBS can generate a textual representation of the overridden pbsfile for review
+
+	- The internal datastructure is tagged to reflect the origin of the 
+		pbsfile (used when running under the debugger)
+
+	- The pbsfile location and override should be implemented in a plugin to allow Build systems 
+		authors to do whatever they want, if the information returned by the
+		plugin differs from the standard information, a log entry is generated
+		as well as an information notice
+
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

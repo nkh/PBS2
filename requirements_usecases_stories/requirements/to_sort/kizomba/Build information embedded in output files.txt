@@ -1,0 +1,48 @@
+
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['374, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'] ,
+CREATORS => [qkolgri],
+
+CATEGORIES => [],
+NAME => 'Build information embedded in output files',
+
+DESCRIPTION => 'Build information can be embedded in the output files',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+Information about the build can be built into the software and extracted using a postmortem memory dump tool. The build information that is of interest is:
+- System Description
+...
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Build information embedded in output files can be used:
+- to support debugging debugging tools.
+
+There are a lot of configuration flags detailing which functionality and software modules are included in the build. With a modularized platform and expanded product portfolio built from the same code base, the configuration demand will probably be increased.
+
+One of the tasks performed at CPO CoreSW is analyzing memory dumps from customers. It would be very useful if information about the build configuration could be generated and built into the software image. In that case a postmortem memory dump tool could extract this information from SW image in Flash memory along with the RAM memory contents when catching a memory dump on a crash.
+
+When the memory dump or dump analysis is sent back to EMP it will be very useful to be able to determine the configuration used when building and maybe also which delivery was used.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 3, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 3,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	 'Supported object file formats'
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

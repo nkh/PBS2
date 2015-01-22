@@ -1,0 +1,37 @@
+{
+TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME => "Test: given a dependency graph. if pbs is given targetS to build and thos targets are not in the" ,
+
+DESCRIPTION => "Test: given a dependency graph. if pbs is given targetS to build and thos targets are not in the",
+
+LONG_DESCRIPTION => <<"EOD",
+	same order as they would be in the build sequence, do we build them in the proper order
+	and as effectively as possible? does it also work properly in distributed or parallel builds?
+	
+EOD
+
+RATIONALE => <<"EOD",
+
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}
+

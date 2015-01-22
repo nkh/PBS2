@@ -1,0 +1,38 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => "Development environment" ,
+
+DESCRIPTION => "It shall be possible to install the development environment
+automatically",
+
+LONG_DESCRIPTION => <<"EOD",
+
+EOD
+
+RATIONALE => <<"EOD",
+No hidden knowledge of how to setup the environment.
+No missing tool.
+Ease and speed of setting a up a development machine zhen a new developer is
+added to the development group or a developer changes machine
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => 4, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION=> 2,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => 'nadim khemir',
+REVIEWED => 0,
+}

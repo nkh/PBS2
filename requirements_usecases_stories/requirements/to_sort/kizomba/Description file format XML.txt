@@ -1,0 +1,30 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'99, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+'Interface/Input/Expected System Description',
+],
+'NAME' => 'Description file format XML',
+'DESCRIPTION' => 'The format of the description files is XML.',
+'LONG_DESCRIPTION' => 'The format of the description files is XML.
+',
+'RATIONALE' => 'The 1551 file is ancient and cryptic, it is difficult to cook our own tools.
+XML schemas provide the possibility to semantically validate the input (beyond the basic syntax constraint imposed by XML itself). There are free editors available to simplify the construction of schemas. E.g., for XSD schemas: http://www.liquid-technologies.com/Product_XmlStudio.aspx)
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => ['XML schema for validation'],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

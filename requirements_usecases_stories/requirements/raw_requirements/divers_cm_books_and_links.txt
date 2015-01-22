@@ -1,0 +1,29 @@
+http://www.buildmeister.com/viewarticle.php?id=9
+
+http://www.onjava.com/pub/a/onjava/2003/12/17/ant_bestpractices.html
+
+http://msdn2.microsoft.com/en-us/library/wea2sca5.aspx
+
+http://pragprog.com/starter_kit
+
+http://www.scmpatterns.com/book/SCMPatterns-RefCard.pdf
+
+http://www.cmcrossroads.com/magazine.html
+
+http://www.cmcrossroads.com/bradapp/acme/branching/#StreamedLines
+
+http://www.methodsandtools.com/archive/archive.php?id=12
+
+The Buildmeister's Guide - Achieving Agile Software Delivery
+
+The Buildmeister's Guide - How to design and implement the right
+software build and release process for your environment 
+Product Details
+
+
+*       Paperback: 132 pages
+*       Publisher: Lulu.com; First edition (October 7, 2006)
+*       Language: English
+*       ISBN-10: 184728373X
+*       ISBN-13: 978-1847283733
+*       Product Dimensions: 8.8 x 5.9 x 0.5 inche

@@ -1,0 +1,33 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ABSTRACTION_LEVEL' => 'system',
+'ORIGINS' => [
+'364, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+'Interface/Input/Input channels/UI',
+],
+'NAME' => 'Eclipse interface',
+'DESCRIPTION' => 'The build system is fully operable from the Eclipse development platform.',
+'LONG_DESCRIPTION' => 'The build system is fully operable from the Eclipse development platform.
+',
+'RATIONALE' => 'Eclipse is the prescribed development environment.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => 
+	[
+	'Build structure change triggers an event to the controlling IDE',
+	],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

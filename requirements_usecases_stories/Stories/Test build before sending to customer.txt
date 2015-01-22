@@ -1,0 +1,53 @@
+{
+'UUID' => undef,
+'TYPE' => 'user story',
+'ORIGINS' => [
+'242, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'Test build before sending to customer',
+'DESCRIPTION' => 'Test build before sending to customer.',
+'LONG_DESCRIPTION' => 'The build system shall support the task specified below, remedy the specific problems, and reach the specified performance targets.
+== Actor
+Integration & Delivery Engineer (I&D)
+== Goal
+Verify building of customer package and customer patch.
+==Trigger
+A packed official build is ready to be sent to customer
+== Precondition
+LSC and ESC (when applicable) zip files are available.
+== Success flow
+1. The I&D Engineer unpacks the files in the official builds on local computer
+2. The I&D Engineer starts official builds for the build sets in the customer package.
+3. The system compiles and links the build sets using Electric Accelerator on the official cluster, taking the sources from local computer. PROBLEM: Takes too long time.
+4. The I&D Engineer invokes PatchMan which creates a delta between the old product and the updated product (takes two zip files and checks differences and packs the difference into a zip (which becomes smaller)
+5. The I&D Engineer takes the old source and unpacks the delta contents.
+6. The I&D Engineer starts an incremental build to ensure that the delta package works.
+== Alternate flows:
+1. Not done. The files already available on local cluster are reused (from use case "official build and packaging").
+3. The system compiles and links the build sets using Electric Accelerator on the official cluster, taking the sources from local cluster. 
+4-5. Not done for SEMC
+== Performance target
+3: [___] minutes for each build set [Oct 2007: Best case: 2 h, Too many in parallel renders problems]
+',
+'RATIONALE' => 'An official, full build is made to make sure that the final package can be built.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => 
+[
+'Generate incremental patch',
+'Quality assurance tool extensions',
+],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

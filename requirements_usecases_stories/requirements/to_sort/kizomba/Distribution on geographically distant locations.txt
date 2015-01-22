@@ -1,0 +1,40 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => [] ,
+CREATORS => ['qkolgri'],
+
+CATEGORIES => [],
+NAME => 'Distribution on geographically distant locations',
+
+DESCRIPTION => 'The build system distribution can be distributed on geographically distant locations',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+Parts of the build can be distributed on geographically distant locations, whereas local build resources are used towards the end of the build.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+By distributing a build not only to local computers the benefits of distribution is further improved, see parent requirement.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+Allow at least two computers that are available for distribution to be located in different, observe:
+- build processes running on the two computers.
+- the log contains both participated computers
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 4,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => [],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

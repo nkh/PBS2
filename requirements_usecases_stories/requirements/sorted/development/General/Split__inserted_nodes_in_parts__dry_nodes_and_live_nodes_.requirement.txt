@@ -1,0 +1,33 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Split $inserted_nodes in parts (dry nodes and live nodes)',
+
+DESCRIPTION => 'Split $inserted_nodes in parts (dry nodes and live nodes)',
+
+LONG_DESCRIPTION => <<'EOD',
+	=> there is no reason to go through all the nodes to find out which ones are live (warp 1.8)
+	=> can be done by an object (same interface as hash + query members) or two variables
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

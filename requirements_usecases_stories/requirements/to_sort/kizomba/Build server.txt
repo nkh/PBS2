@@ -1,0 +1,63 @@
+
+{
+UUID => undef ,
+TYPE => 'requirement',
+ABSTRACTION_LEVEL => 'system',
+
+ORIGINS => 
+	[
+	'2/1056-LXA 119 387, System Requirements for SDE, Rev PB5',
+	qw(
+	SDE.FR-23
+	SDE.FR-24
+	SDE.FR-25
+	SDE.FR-26
+	SDE.FR-27
+	SDE.FR-28
+	SDE.FR-29
+	SDE.FR-30
+	SDE.FR-31
+	)] ,
+
+CREATORS => ['QKOLGRI', 'ENADKHE'],
+
+CATEGORIES => ['Interface/System interaction with user'],
+NAME => 'Build server',
+
+DESCRIPTION => 'A build server can schedule builds to be executed in a controlled environment.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+A service that can schedule builds to be executed in a controlled environment.
+- Builds are performed on a build cluster.
+- The service provides a web interface.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Users need to be able to build in a controlled environment without modifying their environment.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 2, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS =>
+	[
+	'Build server user interface',
+	'IR 56852 Checking if the build was started from a valid server',
+	'IR 143962 "Off Build fails during snapshot because some files have not synched in CC but jobs are still dispatched"',
+	'IR 152860 "Missing 1551 files because CC VOB has not synced should stop official builds before dispatching jobs"',
+	'IR 88798 "Change SDE Build server to not generate revision lists as default"',
+	'IR 56576 "Build server: Do not count source lines"',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

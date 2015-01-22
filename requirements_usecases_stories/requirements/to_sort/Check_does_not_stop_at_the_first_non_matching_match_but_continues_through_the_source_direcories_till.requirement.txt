@@ -1,0 +1,38 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => "Check does not stop at the first non matching match but continues through the source direcories till" ,
+
+DESCRIPTION => "Check does not stop at the first non matching match but continues through the source direcories till",
+
+LONG_DESCRIPTION => <<"EOD",
+	all candidates are checked
+	check can be a user defined sub
+	maybe possible to use this mechanism for layered delivery (see below)
+	
+EOD
+
+RATIONALE => <<"EOD",
+
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}
+

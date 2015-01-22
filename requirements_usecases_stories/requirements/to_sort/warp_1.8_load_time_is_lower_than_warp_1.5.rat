@@ -1,0 +1,33 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'warp_1.8_load_time_is_lower_than_warp_1.5',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	W1.8 only contains md5, this could be applied to a two step W1.5 load
+	=> we only need to regenerate the nodes that are going to be rebuild
+		we need the ~tree~ to be up side down to not regenerate all
+		nodes
+		is node regeneration random as of PBS 1?
+
+
+	! we removed that to allow tests to be generic
+	=> added to --display_warp_file_name
+	
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

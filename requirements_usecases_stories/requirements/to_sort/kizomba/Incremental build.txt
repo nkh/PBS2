@@ -1,0 +1,40 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'65, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'Incremental build',
+'DESCRIPTION' => 'There is support for incremental build, which uses a "last build state" to perform an optimized build based on the changes since the last build.',
+'LONG_DESCRIPTION' => 'There is support for incremental build, which uses a "last build state" to perform an optimized build based on the changes since the last build.
+
+Note:
+SDE parses ESI files for incremental build, which is unnecessary.
+While making an incremental build, the SDE (e.g., Eclipse) checks all the files for changes instead of rebuilding only the file(s) that has been changed. A tool called quickmake (https://eforge.ericsson.se/static/quicktools/home/) is used but it does not help in generating the .exe for a Win32 build. It would be quite useful if it can help in generating the .exe file
+',
+'RATIONALE' => 'Build time can be heavily reduced. A good build tool and process should not perform needless and redundant time-consuming work on unchanged sources each time the build runs. In other words, it should only do the work required to apply the results of the source modifications to the build artifacts.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => 3,
+'DISSATISFACTION' => 3,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => 
+	[
+	'Generate an artefacts cache representing the current system', 
+	'Reuse automatically generated files between targets',
+	'Reuse of locally available built artifacts',
+	'Reuse of locally available sources',
+	'Reuse of remotely available built artifacts',
+	'System Description parse reuse',
+	],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

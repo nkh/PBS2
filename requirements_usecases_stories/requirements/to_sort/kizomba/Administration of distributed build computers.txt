@@ -1,0 +1,45 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'119, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+'120, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+'IR 61142 - Increase maximum number of simultaneous jobs on a build server'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'Administration of distributed build computers',
+'DESCRIPTION' => 'Build nodes (BN) are categorized and administered in build node groups (BNG).',
+'LONG_DESCRIPTION' => 'Build nodes (BN) are categorized and administered in build node groups (BNG).
+The following administration tasks are supported:
+- Multiple-select of BNs and BNGs
+- Add one BNG
+- Rename one BNG
+- Delete BNG(s)
+- Add BN(s) to a BNG. A BN can only belong to one BNG.
+- Remove BN(s) from BNG. Removed BN(s) will be "orphaned"
+- Add BNG(s) to another BNG. A BNG cannot be added to itself. Circular dependencies or closed chains are not allowed.
+- Remove BNG(s) from BNG
+- Make BN(s) active (allow it to be used as a BN). It is possible to override a parent BNG activation status.
+- Make BN(s) inactive. It is possible to override a parent BNG activation status.
+- Make BNG(s) active. All inherited BNGs and BNs will become active.
+- Make BNG(s) inactive. All inherited node groups and nodes will become inactive.
+- Display all build node groups & build nodes, their heritage and their status.
+',
+'RATIONALE' => 'Ensure scalability. 
+Enables the physical networking details (ethernet configuration) to be taken into account.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

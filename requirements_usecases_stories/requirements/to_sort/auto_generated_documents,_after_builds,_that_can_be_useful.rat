@@ -1,0 +1,35 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'auto_generated_documents,_after_builds,_that_can_be_useful',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- configuration statistics
+		- number of locks
+		- number of forces
+		- number of parent overrides
+		- number of configuration variable accessed
+		- ...
+	- number of files
+	- number of pbsfiles
+	- size of the system
+	- used resources (time, build node, ...)
+	- ...
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

@@ -1,0 +1,36 @@
+{
+TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME => "Bulk loading of pbsfiles in specific packages is possible. this could aact as a pbsfile cache" ,
+
+DESCRIPTION => "Bulk loading of pbsfiles in specific packages is possible. this could aact as a pbsfile cache",
+
+LONG_DESCRIPTION => <<"EOD",
+	Loading the pbsfile in "generic" modules and keep them available for the next pbs run is also a solution
+	
+EOD
+
+RATIONALE => <<"EOD",
+
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}
+

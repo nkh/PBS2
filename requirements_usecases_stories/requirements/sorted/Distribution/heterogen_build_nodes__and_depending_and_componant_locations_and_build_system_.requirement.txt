@@ -1,0 +1,32 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'heterogen build nodes (and depending and componant locations and build system)',
+
+DESCRIPTION => 'heterogen build nodes (and depending and componant locations and build system)',
+
+LONG_DESCRIPTION => <<'EOD',
+ distributed pbs on heterogen architerctures
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

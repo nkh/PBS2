@@ -1,0 +1,38 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'MD5 plugin',
+
+DESCRIPTION => 'MD5 plugin',
+
+LONG_DESCRIPTION => <<'EOD',
+It should be possible to replace MD5 by a user defined plugin.
+
+  * IE mats file timestamp
+
+
+
+
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

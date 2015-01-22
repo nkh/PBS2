@@ -1,0 +1,41 @@
+{
+TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME => "keep building",
+
+DESCRIPTION => "",
+
+LONG_DESCRIPTION => <<"EOD",
+in the current version, if a node fails, the build is interrupted. if the
+--no_stop option is given, the build continues but the probability of further
+build failing is very high. The new system removes all the dependant of the
+failed node and keeps all other  making it highly probable the builds can
+continue as long as possible. It also doesn't drown the user in false build
+failures.
+EOD
+
+RATIONALE => <<"EOD",
+Higher noise/signal ratio making it easier for the user to follow the build.
+failed elements don't stop the whole build. specially valuable in nightly or
+shared builds.
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => 5, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 3,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => ['NKH'],
+REVIEWED => 0,
+}

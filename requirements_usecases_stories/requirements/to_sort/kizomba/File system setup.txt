@@ -1,0 +1,44 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => [] ,
+CREATORS => ['qkolgri'],
+
+CATEGORIES => ['Environment/External tools/File system usage'],
+NAME => 'File system setup',
+
+DESCRIPTION => 'Set up a file system to access computer files through the local computer.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+Set up a file system the build system on the local computer access computer files:
+- use a Configuration Management Database if present.
+- use the current file system otherwise.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Let the build system be independent of which means are used to access files. This allows for great flexibility for arrangement of local builds, build servers and distributed builds as well as the user's actual build environment.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 3, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 4,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'IR 80636 "object files created during compilation cause PC disk fragmentation issues"',
+	'IR 72182 "check if target file is writable for Win32"',
+	'IR 123402 "File name length MOD 2048 0 = problems"',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

@@ -1,0 +1,27 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'301, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+'Support/EMP'
+],
+'NAME' => 'Product description change process',
+'DESCRIPTION' => 'There is a visible and enforced process for who can make changes to a product description, who are informed about the changes made, and how the changes are communicated.',
+'LONG_DESCRIPTION' => 'There is a visible and enforced process for who can make changes to a product description, who are informed about the changes made, and how the changes are communicated.
+',
+'RATIONALE' => 'Avoid changes that slip in without anyone knowledge',
+'FIT_CRITERIA' => 'a non authorized change generates an error. An authorized change generates a mail to the build system administrator.',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

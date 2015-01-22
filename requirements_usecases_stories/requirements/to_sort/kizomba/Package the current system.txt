@@ -1,0 +1,48 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+ABSTRACTION_LEVEL => 'system',
+
+ORIGINS => ['Kizomba project'],
+CREATORS => ['qkolgri'],
+
+CATEGORIES => ['Build system roll-out/Release packaging/EMP specific'],
+NAME => 'Package the current system',
+
+DESCRIPTION => 'Pack the generated current system for release to a client or user.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+Pack the generated current system for release to a client or user.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Handling of a packaged deliverable is easier if one or a few files comprise the whole release.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'Automate the creation of release packages',
+	'All the release versions of the build system are packaged together',
+	'Install a self-contained system',
+	'A node is associated with a packaging type',
+	'Validate packaging information',
+	'Create multiple packages',
+	'Support files larger than 2 Gigabytes',
+	'Generate a compressed archive',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

@@ -1,0 +1,36 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Discriminate linking',
+
+DESCRIPTION => 'Discriminate linking',
+
+LONG_DESCRIPTION => <<'EOD',
+We link to nodes without verifying their config. This should be user controllable.
+
+How do hndle linking to the same node with multiple config?
+
+
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

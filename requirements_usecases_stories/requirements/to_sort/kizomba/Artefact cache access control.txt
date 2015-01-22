@@ -1,0 +1,23 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'Kizomba project'
+],
+'CREATORS' => ['enadkhe'],
+'CATEGORIES' => [],
+'NAME' => 'Artefact cache access control',
+'DESCRIPTION' => 'A secure mechanism allows to control who accesses the
+content of a cache (caches may be distributed)',
+'LONG_DESCRIPTION' => '',
+'RATIONALE' => 'Cache may contain information that is not to be shared',
+'FIT_CRITERIA' => 'Accessing a cache without access credentials fails',
+'SATISFACTION' => 2,
+'DISSATISFACTION' => 4,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

@@ -1,0 +1,34 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => '_ parallel C depending',
+
+DESCRIPTION => '_ parallel C depending',
+
+LONG_DESCRIPTION => <<'EOD',
+	it it possible to build the dependency graph without C depend, depend each C
+	file separately and parallely then merge each C file dependencies back into
+	the dependency graph
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

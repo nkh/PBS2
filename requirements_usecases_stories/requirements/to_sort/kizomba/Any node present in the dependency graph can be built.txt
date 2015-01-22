@@ -1,0 +1,31 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+
+'ORIGINS' => ['SDE.FR-44, 2/1056-LXA 119 387, System Requirements for SDE, Rev PB5'],
+'CREATORS' => ['ENADKHE'],
+'CATEGORIES' => [],
+'NAME' => 'Any node present in the dependency graph can be built',
+'DESCRIPTION' => '',
+'LONG_DESCRIPTION' => <<EOT,
+The build system is generic and can build any node in a dependency graph.
+
+Any node can be chosen as the build target.
+EOT
+
+'RATIONALE' => 'Possibility to iteratively develop a part of a system without having to build the whole system.
+the user wants to build a single node without caring about rebuilding the whole system (e.g.: compile a single object file for source verification)
+',
+'FIT_CRITERIA' => 'build a node that is not a top target',
+'SATISFACTION' => 2,
+'DISSATISFACTION' => 5,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => 
+	[
+	],
+	
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

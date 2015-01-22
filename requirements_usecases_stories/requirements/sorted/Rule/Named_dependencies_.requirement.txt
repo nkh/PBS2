@@ -1,0 +1,51 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Named dependencies:',
+
+DESCRIPTION => 'Named dependencies:',
+
+LONG_DESCRIPTION => <<'EOD',
+	allow naming of a dependency so it can be refered with %name
+	allow grouping of dependencies so it can be refered with %group. there two possibile input. single named to be added into a group
+	or directly a group and variation of:
+		AddRule A => node:group x, node_not_in_group, node:group x
+		AddRule A => @dependencies:group x, node_not_in_group
+		
+	yet another solution is to have the naming done in a rule element
+		AddRule A => @dependencies, node_not_in_group
+			GROUP_DEPENDENCIES : @dependencies => GROUP_X 
+	or
+		AddRule A => TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAMED(GROUP_X => @dependencies), node_not_in_group
+	or
+		AddRule A => @dependencies, node_not_in_group
+			NAMING => sub{}
+			
+	if Pbsfiles are part of the dependency list, the Pbsfile will appear in the %dependency_list which might
+	not be what we want.
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

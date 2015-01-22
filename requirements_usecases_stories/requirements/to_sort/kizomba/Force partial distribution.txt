@@ -1,0 +1,52 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['123, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'] ,
+CREATORS => ['ejerrus'],
+
+CATEGORIES => [],
+NAME => 'Force partial distribution',
+
+DESCRIPTION => 'It is possible to specify the parts of a system that shall be distributed.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+It is possible to specify the parts of a system that shall be reused for distribution. Parts not specified are rebuilt when necessary.
+
+The parts to reuse can be specified to apply for:
+- the whole build
+- specific parts of the system
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+* The build system should be distributed, similar to the build cluster at EMP, but with the exception that all developers (not only integrators) can be a part of the build cluster. Most of the time when developing platform software, the CPU is idling on most machines (writing code, writing word documents, FIDO,  etc). By distributing build jobs over all of EMP:s development workstations, the build time can be drastically reduced since CPU time is distributed evenly over a large number of computers. Today's build times are too long (especially high up in the platform, e.g. CoreApps).
+
+* The build system should only build object files that never have been built before. A centralized object file database should save all object files ever created. This may require a lot of disk space, but it will save compile time (making the linking stage the longest of the build process, which makes the build time minimal in practice). Technically this can be achieved by running the following steps:
+1) Based on a specified c-file that should be compiled, flatten the source code to a temporary file by using the pre-processor of the compiler (one file containing the contents of all included header files and the contents of the c-file)
+
+2) Generate a hash value based on the content of the temporary file (SHA hash value is one good example). Look up the hash value in the central database. 
+
+a) If the hash value is found, copy the associated object file from the server to the local build directory. Skip building this particular file and go to the next c-file to be handled an repeat the steps.
+b) If the hash value is not found in the database, compile the file and create a database entry with the hash value and the newly build object file. Then go to the next c-file and repeat the steps.
+
+I have heard that SEMC is using something similar in their build system. This will make the development process at EMP a lot more efficient. Even though modularization of the platform is done in the R15 project, I still believe these features will improve a lot.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+parts that are specified as being locally build are build locally and their build is logged.
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

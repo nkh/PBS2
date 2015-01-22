@@ -1,0 +1,44 @@
+{
+TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME => "The build system allows to add, modify, remove plugins, rules, debugging hooks. We need" ,
+
+DESCRIPTION => "The build system allows to add, modify, remove plugins, rules, debugging hooks. We need",
+
+LONG_DESCRIPTION => <<"EOD",
+	a system to log and visualize all the user modifications
+	 
+	eg: plugins
+
+
+	eg: rules
+		it is possible to display what rules are used and a diff between the parent rules 
+		and the current rules. a diff between rules used for the same componenet in different variants is also wished for
+		
+	eg debug hooks
+EOD
+
+RATIONALE => <<"EOD",
+
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}
+

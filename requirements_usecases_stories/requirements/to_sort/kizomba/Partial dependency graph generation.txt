@@ -1,0 +1,57 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'Kizomba project'
+],
+'CREATORS' => ['enadkhe'],
+'CATEGORIES' => [],
+'NAME' => 'Partial dependency graph generation',
+'DESCRIPTION' => '',
+'LONG_DESCRIPTION' => <<EOT,
+When generating the dependency graph corresponding to the expected system, the expected system may consists of non related sub-systems.
+
+The creation of the dependency graph can stop as soon as the build target's sub system is depended. Depending the other sub-system will 
+no add any necessary information.
+
+<pre>
+                        .----------------------.
+                        | expected system root |
+                        '----------------------'
+                                    |
+                                    |
+ .------------------------------.   |
+ | No need to depend this part  |   |
+ | of the expected system       |   |
+ |                              |   |
+ |         .--------------.     |   |       .--------------.
+ |    .----| sub-system A |<--------'------>| sub-system B |
+ |    v    '--------------'     |           '--------------'
+ |  .---.                       |                   |
+ |  | x |                       |                   v
+ |  '---'                       |              .--------.
+ |                              |          .---| TARGET |---.
+ |                              |          |   '--------'   |
+ '------------------------------'          |                |
+                                           v                v
+                                    .------------.   .------------.
+                                    | dependency |   | dependency |
+                                    '------------'   '------------'
+</pre>
+
+EOT
+
+'RATIONALE' => '',
+'FIT_CRITERIA' => '',
+'SATISFACTION' => 'undef',
+'DISSATISFACTION' => 'undef',
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => 
+	[
+	'Partial dependency graph cache',
+	],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

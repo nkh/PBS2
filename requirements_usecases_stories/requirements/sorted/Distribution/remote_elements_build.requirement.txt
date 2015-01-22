@@ -1,0 +1,40 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'remote_element_build',
+
+DESCRIPTION => 'PBS should easily support the build of elements on remote systems',
+
+LONG_DESCRIPTION => <<'EOD',
+
+building on other systems can be a good solution if:
+	the remote system has more cpu power
+		note that this is good for a first build but not for incrementatl buils
+		
+	the remote system has access to ressources the current system doesn\\\\\\\'t
+	
+	the remote system is the repository for files that can not be placed on the current system (IP, etc..)
+	
+	the remote system may have the elements already build
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

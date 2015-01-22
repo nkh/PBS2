@@ -1,0 +1,84 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Pbsfile cache:',
+
+DESCRIPTION => 'Pbsfile cache:',
+
+LONG_DESCRIPTION => <<'EOD',
+	     .------------------------------.
+             |  PBS ROOT, package 1 cache   |
+             \\\\\\\'------------------------------\\\\\\\'
+                             |
+                +------------+---------------+
+                V                            |
+             .----.          .---------------|------------------------------------.
+             | A  |          |               | .--------------------------------. |
+             \\\\\\\'----\\\\\\\'          |               | | Other dependencies than nodes  | |
+                |            |               | \\\\\\\'--------------------------------\\\\\\\' |
+                |            |               V                  ^                 |
+                |            |            .----.                |                 |
+        +-------+-------+    |            | B  |----------------+                 |
+        |       |       |    |            \\\\\\\'----\\\\\\\'                                  |
+        V       V       V    |               |                                    |
+     .----.  .----.  .----.  |       +------ |--------+                           |
+ +-- |DA1 |  |DA2 |  |DA3 |  |       V       |        V                           |
+ |   \\\\\\\'----\\\\\\\'  \\\\\\\'----\\\\\\\'  \\\\\\\'----\\\\\\\'  |    .----.     |     .----.                         |
+ |                           |    |DB1 |     |     |DB3 |---------------+         |
+ |     Local dependecies     |    \\\\\\\'----\\\\\\\'     |     \\\\\\\'----\\\\\\\'               |         |
+ |                           |               |                          |         |
+ |                           |               |                          |         |
+ |                           |  .------------|-----------.              |         |
+ |                           |  |            V           |              |         |
+ |                           |  |         .----.         |              |         |
+ |                           |  |         | C  |         |     .--------|------.  |
+ |                           |  |         \\\\\\\'----\\\\\\\'         |     |        V   P4C|  |
+ |                           |  |            |           |     |      .-.      |  |
+ |                           |  |    +-------+-------+   |     |      \\\\\\\'-\\\\\\\'      |  |
+ |                           |  |    |       |       |   |     |       |       |  |
+ |                           |  |    V       V       V   |     |  +----+----+  |  |
+ |    Do not forget links    |  | .----.  .----.  .----. |     |  V    V    V  |  |
+ +------------------------------->|DC1 |  |DC2 |  |DC3 | |     | .-.  .-.  .-. |  |
+                             |  | \\\\\\\'----\\\\\\\'  \\\\\\\'----\\\\\\\'  \\\\\\\'----\\\\\\\' |     | \\\\\\\'-\\\\\\\'  \\\\\\\'-\\\\\\\'  \\\\\\\'-\\\\\\\' |  |
+                             |  |                        |     \\\\\\\'---------------\\\\\\\'  |
+                             |  .------------------------.                        |
+                             |  |    package 3 cache     |                        |
+                             |  \\\\\\\'------------------------\\\\\\\'                        |
+                             |                                                    |
+                             .----------------------------------------------------.
+                             |        package 2 cache, includes sub caches        |
+                             \\\\\\\'----------------------------------------------------\\\\\\\'
+
+	This effectively means having a tree (graph?) of obsfile caches that we can use to buid
+	the dependency graph. if a pbsfile cache is valid, we can merge the nodes it contains into
+	the dependency graph as we do with C dependencies caches.
+	
+	if a pbsfile cache is invalid, we rebuild the cache and trigger all parents. We must
+	remember to check linked nodes when using this type of cache.
+
+	isn\\\\\\\'t building the cache from the bottom up close to eliminating from a warp cache?
+	
+	build md5 cache  while the files are \\\\\\\'hot\\\\\\\'
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

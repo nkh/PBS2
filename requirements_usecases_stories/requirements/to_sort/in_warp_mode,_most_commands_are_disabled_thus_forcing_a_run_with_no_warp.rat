@@ -1,0 +1,37 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'in_warp_mode,_most_commands_are_disabled_thus_forcing_a_run_with_no_warp',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- when building a big project this might entails long wait times. A
+	solution is to run heterogen mode where the modules to be debugged are
+	run without warp and the rest of the system run in warp
+
+	- this also means that multiple warp modes can be mixed
+
+	=> debugging the modules in a sand box with just the project config as
+	input is another solution
+
+
+.objects generation is too lengthy for big projects
+	- distribute the generation and keep sub levels .obects MD5 as well as
+	current level files MD5
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

@@ -1,0 +1,35 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'node_synchronization_should_be_done_by_a_node_builder',
+
+DESCRIPTION => '',
+
+LONG_DESCRIPTION => <<'EOD',
+
+check if SynchronizeAfterBuild can be implemented in a more streamlined manner
+
+best is through a rule instead for a special handling
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

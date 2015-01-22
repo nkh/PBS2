@@ -1,0 +1,32 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Depend and build: first time rebuild because the depeder changed and the object file digest contains it\'s md5. it doesn\'t matter if the',
+
+DESCRIPTION => 'Depend and build: first time rebuild because the depeder changed and the object file digest contains it\'s md5. it doesn\'t matter if the',
+
+LONG_DESCRIPTION => <<'EOD',
+	depender rebuild it. it might be possible to fix that by removing the digest
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

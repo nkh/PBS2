@@ -1,0 +1,36 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+
+'ORIGINS' => 
+	[
+	'SR 131, CME3 System Requirements Specification (1/1056-CRH 109 891 Uen)',
+	],
+
+'CREATORS' => ['enadkhe'],
+'CATEGORIES' => ['Build libraries/Common rules'],
+'NAME' => 'Generate report showing all files contained in a build',
+
+'DESCRIPTION' => 'It is possible to generate a report showing all files contained in a build',
+'LONG_DESCRIPTION' => '
+It is possible to generate a report showing all files contained in a build. This is based on an CME3 requirement, 
+"all files contained in a build" has to be further defined as it can be any of the following (not limited to):
+	all input files
+	all output files
+	temporary files
+	all regenerated files
+	...
+',
+
+'RATIONALE' => 'Build reports are needed by the current process. Build reports allow for a high level analysis of the build output. enadkhe: analysis should be automated.',
+
+'FIT_CRITERIA' => '',
+'SATISFACTION' => 'undef',
+'DISSATISFACTION' => 'undef',
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

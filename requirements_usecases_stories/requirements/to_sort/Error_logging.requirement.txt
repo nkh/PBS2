@@ -1,0 +1,39 @@
+{
+TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME => "Error logging" ,
+
+DESCRIPTION => "",
+
+LONG_DESCRIPTION => <<"EOD",
+When an error occures:
+        give a reasonable diagnostic
+        log the error in the general log and in a file that  only contains the log information for that error
+        display the file name in the diagnostic
+        a build error hook could automatically send the error the support team
+
+EOD
+
+RATIONALE => <<"EOD",
+
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}

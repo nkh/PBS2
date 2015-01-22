@@ -1,0 +1,35 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Output:',
+
+DESCRIPTION => 'Output:',
+
+LONG_DESCRIPTION => <<'EOD',
+	use terminal width for output so "**" doesn\\\\\\\'t warp.
+	
+	displaying the amount of files checked for md5 seems to take 50% cpu. If so, make that an option
+		warp 1.5 displays amount, warp 1.8 does not. make that the same.
+		
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

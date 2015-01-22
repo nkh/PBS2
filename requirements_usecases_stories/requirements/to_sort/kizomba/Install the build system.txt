@@ -1,0 +1,48 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+ABSTRACTION_LEVEL => 'system',
+
+ORIGINS => ['Kizomba project'],
+CREATORS => ['qkolgri'],
+
+CATEGORIES => ['Build system roll-out/Setup'],
+NAME => 'Install the build system',
+
+DESCRIPTION => 'Through an automated procedure install the build system in a computer system so that it can be executed.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+The build system will most likely not be a single executable file, therefore some kind of installation support is needed to facilitate the installation. Installation may comprise several scenarios that complicates the installation:
+- No previous installation.
+- Upgrade a previous installation.
+- Multiple versions of the build system are present.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'Available Build system versions are installable from a web server',
+	'The user can decide in which location in the file system the build system is installed',
+	'Build system updates',
+	'Uninstall the build system',
+	'Generate a compressed archive',
+	'Desktop integration',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

@@ -1,0 +1,31 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'81, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [],
+'NAME' => 'Reuse of locally available sources',
+'DESCRIPTION' => 'The build tool reduces network file transfers by reusing sources that have already been used and are already available locally to the build tool.',
+'LONG_DESCRIPTION' => 'The build tool reduces network file transfers by reusing sources that have already been used and are already available locally to the build tool.
+The build tool ensures that old versions of updated sources are not erroneously reused.
+Build time is reduced up to an order of magnitude, compared to not reusing the files.
+',
+'RATIONALE' => 'Reduce unnecessary copying and distribution of files through the network and between different systems.
+Reduced the time for a new/fresh/full build of a product. For example, the current build cluster re-copies all files, no matter if they are changed or not.
+Use libraries for reuse.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => 3,
+'DISSATISFACTION' => 3,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

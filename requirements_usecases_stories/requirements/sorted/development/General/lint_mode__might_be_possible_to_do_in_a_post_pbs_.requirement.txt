@@ -1,0 +1,35 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'lint mode (might be possible to do in a post pbs)',
+
+DESCRIPTION => 'lint mode (might be possible to do in a post pbs)',
+
+LONG_DESCRIPTION => <<'EOD',
+	display which pbsused modules didn\\\\\\\'t have a matching rule
+	modules without rules defined
+	modules with too many rules defined
+	modules that override configs
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

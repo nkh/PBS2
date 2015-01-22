@@ -1,0 +1,28 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'local_nodes_are_nodes_which_must_exist_locally_even_if_they_are_up_to_date_on_a_remote_repository',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- REH LOCAL post build, makes sure they are local, much nicer than the extra rule in pbs1
+	- file system that contains urls and fetches the node if necessary, the md5 of the node is 
+		kept in the files system so it can fail if the current file on the remote system has
+		been modified
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

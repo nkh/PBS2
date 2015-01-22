@@ -1,0 +1,35 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ABSTRACTION_LEVEL' => 'system',
+'ORIGINS' => [
+'380, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+'IR 60217, FIDO, 2008-06-09',
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+'Environment/Network'
+],
+'NAME' => 'Off-site building',
+'DESCRIPTION' => 'The build system allows building with limited or no network connection.',
+'LONG_DESCRIPTION' => 'The build system allows building with limited or no network connection to allow off site building.
+',
+'RATIONALE' => 'When working \'in the field\' with customer support or other activities off-site we sometimes want to build our code disconnected from the network. In these cases it should be able to configure and use the build system over a slow VPN connection or with no network connectivity at all. Off-line builds will off course mean extracting all the source code locally, but there should be a possibility to \'disconnect\' a build in a controlled way, preferably also to make \'disconnect\' of a local-source build that was configured for connected build.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => 3,
+'DISSATISFACTION' => 3,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' =>
+	[
+	'Network performance',
+	'Reuse of locally available sources'
+	],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

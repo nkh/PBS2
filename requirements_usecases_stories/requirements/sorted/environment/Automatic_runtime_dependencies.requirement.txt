@@ -1,0 +1,32 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Automatic runtime dependencies',
+
+DESCRIPTION => 'Automatic runtime dependencies',
+
+LONG_DESCRIPTION => <<'EOD',
+  * Can we use inotify to know what files have been opened when we run a test and become dependent on those files?
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

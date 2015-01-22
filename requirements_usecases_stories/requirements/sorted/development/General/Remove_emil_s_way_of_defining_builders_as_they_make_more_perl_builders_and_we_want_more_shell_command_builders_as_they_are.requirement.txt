@@ -1,0 +1,32 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Remove emil\'s way of defining builders as they make more perl builders and we want more shell command builders as they are',
+
+DESCRIPTION => 'Remove emil\'s way of defining builders as they make more perl builders and we want more shell command builders as they are',
+
+LONG_DESCRIPTION => <<'EOD',
+	already possible to distribute.
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

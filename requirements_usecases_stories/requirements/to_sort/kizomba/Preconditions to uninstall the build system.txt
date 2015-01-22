@@ -1,0 +1,40 @@
+{
+TYPE => 'requirement',
+ORIGINS => ['IR 90217, FIDO, 2008-06-09'] ,
+UUID => undef ,
+NAME => 'Preconditions to uninstall the build system' ,
+
+CATEGORIES => [],
+
+DESCRIPTION => 'Check preconditions before the build system is uninstalled.',
+
+LONG_DESCRIPTION => <<"EOD",
+Check the following preconditions before the build system is uninstalled:
+- Check if any Build System component is running.
+- Check if the GUI controlling the build system is running.
+- Encourage the end user to close down running previous Build System instances.
+EOD
+
+RATIONALE => <<"EOD",
+If the build system is reinstalled during a build the build may fail and even worse unpredictable results may follow.
+EOD
+
+FIT_CRITERIA => <<"EOD",
+EOD
+
+SATISFACTION => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+IMPLEMENTATION_STATE => 0,
+
+DOCUMENTATION_LINKS => [],
+
+SUB_REQUIREMENTS => [],
+RELATED_REQUIREMENTS => 
+	[
+	],
+
+CREATORS => ['ENADKHE','QKOLGRI'],
+REVIEWED => 0,
+
+IMPLEMENTATION_PRIORITY => X,
+}

@@ -1,0 +1,41 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+
+'ORIGINS' => [
+'228, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+'Support/EMP',
+],
+'NAME' => 'Tool used in undocumented ways',
+'DESCRIPTION' => 'Due to the flexibility of the tool, it is today unknown how SDE is used (Oct, 2007).',
+'LONG_DESCRIPTION' => 'Due to the flexibility of the tool, it is today unknown how SDE is used (Oct, 2007).
+Instead of supporting the organization and provide a build system that is capable of performing as the organization requires, undocumented and unsupported ways to use the tool has been allowed. To what extent the tool is
+used in undocumented ways is unknown.
+Since the tool is used in ways that it was not intended to do, it has evolved in an uncontrolled manner. 
+This means that tool maintenance has been forced to maintain a product that they have not development. Design and extension has been made by other people in the organization, with a forced acceptance by tool maintenance.
+The effect is highly problematic and cost-inefficient maintenance. Unknown loopholes has been exploited, and the organization has forced tool maintenance to support these loopholes, degenerating SDE and made it increasingly expensive to try to support future needs.
+== Example
+Users make SDE generate things in the INI section of a make file. The make file is run several times, which makes the user actions executed several times. The user expected execution one time, but SDE was not designed to allow it in that way.
+',
+'RATIONALE' => 'It is not known how the tool is used today (Oct 2007).
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => 
+[
+'Build system police',
+'Process and product description ownership',
+],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

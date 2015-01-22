@@ -1,0 +1,33 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+
+'ORIGINS' => [
+'292, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'Configuration variable dependency visualization',
+'DESCRIPTION' => 'A dependency graph can be generated for a build, showing the dependencies of all configuration variables used in a product description.',
+'LONG_DESCRIPTION' => 'A dependency graph can be generated for a build, showing the dependencies of all configuration variables used in a product description.
+
+The system can display what variables are available for configuration (i.e., declared) within:
+- a specified hierarchy of System Description files
+- a specified System Description file
+',
+'RATIONALE' => 'Support trouble shooting and debugging of description files.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

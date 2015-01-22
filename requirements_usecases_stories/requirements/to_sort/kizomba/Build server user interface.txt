@@ -1,0 +1,54 @@
+
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => 
+	['SDE.FR-96, SDE.FR-97, SDE.FR-98, SDE.FR-99, 2/1056-LXA 119 387, System Requirements for SDE, Rev PB5',
+	 '363, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'] ,
+
+CREATORS => ['QKOLGRI', 'ENADKHE'],
+
+CATEGORIES => [],
+NAME => 'Build server user interface',
+
+DESCRIPTION => 'The user can control and view builds through an HTTP build server interface',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The distributed builds interface is available through HTTP.
+
+Through the interface the user:
+- controls the builds functionality.
+- receives information from the build functionality.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Users need some means to access the build server. HTTP offers a platform independent interface.
+
+The build job form is enhanced. The interface could be more dynamic, automatically fetching information (list of variants, list of build sets) that the user does not need to fill in.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 3, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'IR 54143: Additional SDE and external commands button does not appear in lower res than 800x600',
+	'IR 55844: Add short-cut key for "Syntax check"',
+	'IR 60097: Unnecessary to be forced to use /new on private build server jobs',
+	'IR 106071: Add an option to generate file list in product.xml that does not map files to variants',
+	'SDE_User_Guide 9.6.4 Stepping through compilation errors',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

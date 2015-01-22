@@ -1,0 +1,39 @@
+{
+TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME => "For massive builds, loading of pbsfiles in parallel may go faster" ,
+
+DESCRIPTION => "For massive builds, loading of pbsfiles in parallel may go faster",
+
+LONG_DESCRIPTION => <<"EOD",
+	the top targets (relocatable) can be depended. this is a kind of stem cell pbsfiles just waiting to 
+		become something. cache the blanks and share them with other nodes.
+		
+	the result of a pbsfile run must be retargetable
+
+EOD
+
+RATIONALE => <<"EOD",
+
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}
+

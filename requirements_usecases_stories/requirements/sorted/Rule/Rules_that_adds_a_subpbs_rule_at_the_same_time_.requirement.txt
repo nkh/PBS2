@@ -1,0 +1,46 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Rules that adds a subpbs rule at the same time:',
+
+DESCRIPTION => 'Rules that adds a subpbs rule at the same time:',
+
+LONG_DESCRIPTION => <<'EOD',
+	=> no because too much magic and we want to see the subpbs rule
+	AddRule [VIRTUAL], \\\\\\\'all\\\\\\\', [ \\\\\\\'all\\\\\\\' => SubPbsDependency(\\\\\\\'QixApplication/qix.app\\\\\\\')	]
+		=> BuildOk();
+
+	sub SubPbsDependency
+	{
+	my ($dependency) = @_ ;
+	
+	my ($package, $file_name, $line) = caller() ;
+	my ($basename, $path, $ext) = File::Basename::fileparse($dependency, (\\\'\\\\..*\\\')) ;
+	
+	
+	AddSubpbsRule("$dependency @ $file_name, $line"  , $dependency , "$path/Pbsfile.pl" , "$dependency @ $file_name, $line") ; 
+	
+	return($dependency) ;
+	}
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

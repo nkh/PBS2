@@ -1,0 +1,44 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ABSTRACTION_LEVEL' => 'system',
+
+'ORIGINS' => 
+	[
+	'Kizomba',
+	],
+
+'CREATORS' => ['enadkhe', ], 
+'CATEGORIES' => ['Interface/Output/Report'],
+
+'NAME' => 'Generate user defined reports',
+
+'DESCRIPTION' => 'The build system provides a mechanism to allow user defined reports to be generated',
+'LONG_DESCRIPTION' => '
+The build system provides a mechanism to allow user defined reports to be generated.
+
+The build system also provides the information pertinent to the build to the user report generator.
+',
+
+'RATIONALE' => '
+Depending on who uses the build system, different types of reports are needed.
+It is more efficient to have a mechanism to handle reports defined by the users that force the build system
+team to implement all the needed reports.
+',
+
+'FIT_CRITERIA' => 'Generate a user defined report based on information only available to the build system',
+
+'SATISFACTION' => 4,
+'DISSATISFACTION' => 2,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => 
+	[
+	'Structured output data',
+	'Generate report showing all files contained in a build',
+	],
+	
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

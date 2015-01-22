@@ -1,0 +1,32 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Give target or node name and follow it from birth to build (generate document)',
+
+DESCRIPTION => 'Give target or node name and follow it from birth to build (generate document)',
+
+LONG_DESCRIPTION => <<'EOD',
+	=> generate this from the output/ dependency tree
+	
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

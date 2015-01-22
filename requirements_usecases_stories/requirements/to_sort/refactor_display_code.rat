@@ -1,0 +1,33 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'refactor_display_code',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	** Depending [PBS/0] **
+	Depending \'./virtual\' .
+	   ** Depending [some_package/1] **                                                                 
+	
+		=> ** Depending \'./virtual\' [some_package/1] **                                                                 
+			=> would be to verbose!
+		
+		=> PrintInfo("=> Depending ...) should be moved to PBS::Depend::CreateDependencyTree
+			from DefaultBuild
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

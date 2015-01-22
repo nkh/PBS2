@@ -1,0 +1,46 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Trigger filter',
+
+DESCRIPTION => 'Trigger filter',
+
+LONG_DESCRIPTION => <<'EOD',
+The user has no power over the triggering PBS does (IE  check the MD5). Should we be able to control it in the rules?
+
+OBS! a //user_trigger_sub// exists in pbs but it is not controled by the user.
+
+<code>
+
+AddRule \\\\\\\'name\\\\\\\', []
+  => Trigger(something defined by the user)
+  => Builder() ;
+
+</code>
+
+  * Are TriggerFilters additive?
+  * Do we need to control the order (as for POST_DEPEND rules)
+  * User changes of the triggerring state MUST but flagged as warnings.
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

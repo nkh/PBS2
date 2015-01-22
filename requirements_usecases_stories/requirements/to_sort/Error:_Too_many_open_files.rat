@@ -1,0 +1,29 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Error:_Too_many_open_files',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	happends when *building* the nodes
+		hit OS limit => close unneeded files!
+		
+	Can\'t redirect <main::STDERR> - Inappropriate ioctl for device at /usr/lib64/perl5/site_perl/5.8.8/IO/CaptureOutput.pm line 39
+	
+		
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

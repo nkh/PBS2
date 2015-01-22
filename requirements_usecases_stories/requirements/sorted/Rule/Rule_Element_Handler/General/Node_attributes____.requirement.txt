@@ -1,0 +1,82 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Node attributes ///',
+
+DESCRIPTION => 'Node attributes ///',
+
+LONG_DESCRIPTION => <<'EOD',
+  * it should be possible to attach attributes to nodes
+    * through rules
+          AddRule 
+            TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => \\\\\\\'*.c\\\\\\\',
+            ATTRIBUTE => {TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => $anyvalue},
+            ATTRIBUTE => ...
+
+        Note that node attributes ressemble configuration variables :
+            * Can we reuse the config module?
+            * shall we have a warning system (lock, overridde, ...) 
+
+    * through name
+         my @source_file =
+               (
+               \\\\\\\'name\\\\\\\',
+               \\\\\\\'name2 :: attribute1 = something, attribute2= "something else"\\\\\\\',
+               \\\\\\\'name3\\\\\\\',
+               ) ;
+
+Above is nice but forces us to parsing and other unwanted chores.
+
+         my @source_file =
+               (
+               {TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => name},
+               {TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => name2, ATTRIBUTES => {attribute1 => $something, attribute2 => "something else"}},
+               {TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => name3},
+               ) ;
+
+Is powerfull but _SO_ heavy
+
+The following must be answered:
+
+  * when are attributes used and by whom
+  * can we have an internal format simple enough so we can write it in the pbsfiles
+
+
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

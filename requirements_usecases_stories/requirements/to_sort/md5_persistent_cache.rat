@@ -1,0 +1,36 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'md5_persistent_cache',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- in warp mode, node md5 is computed or the watch server insures that the nodes have not been modified
+		- watch server mechanism works because we register a specific build
+	- in warp 0, the watch server is not used
+
+	- keeping a md5 persistent cache, which also uses watches to invalidate it\'s data, would
+		allow any build to use the cache not only those that have already registered themselves in the watch server
+
+	- the md5 cache can be queried for multiple md5 simultaneously
+		- md5 computation can be done in parallel
+		- md5 computation can be done on multipe computer simultaneously
+
+	- the cache can be filled from the SCM system avoiding the computation
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

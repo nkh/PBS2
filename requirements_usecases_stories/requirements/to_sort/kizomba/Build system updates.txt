@@ -1,0 +1,41 @@
+{
+TYPE => 'requirement',
+ORIGINS => ['SDE FR-9, SDE FR-10, SDE FR-11, SDE FR-12, 2/1056-LXA 119 387, System Requirements for SDE, Rev PB5'],
+CREATORS => ['EJERRUS'],
+UUID => undef ,
+NAME => 'Build system updates' ,
+
+CATEGORIES => [],
+
+DESCRIPTION => 'Update the Build System software tools and subsystems.',
+
+LONG_DESCRIPTION => <<"EOD",
+Update the Build system software tools and subsystems.
+EOD
+
+RATIONALE => <<"EOD",
+It must be possible to update the Build system software and subsystems via an automated process.
+EOD
+
+FIT_CRITERIA => <<"EOD",
+EOD
+
+SATISFACTION => 5, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+IMPLEMENTATION_STATE => 0,
+
+DOCUMENTATION_LINKS => [],
+
+RELATED_REQUIREMENTS => [],
+
+SUB_REQUIREMENTS => 
+	[
+	'Automated installation of required tool versions',
+	'Manual installation',
+	'Partially automated installation',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_PRIORITY => X,
+}

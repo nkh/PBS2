@@ -1,0 +1,51 @@
+{
+TYPE => 'use case',
+ORIGINS => ['Developer Builds, 1050-FCP 105 9167, Build Service Use Case Scenarios, PA2'],
+CREATORS => ['qkolgri'],
+
+NAME => 'Private build failed',
+DESCRIPTION => 'Actions to take when a private build failed.',
+
+ACTORS_INTERESTS =>
+	{
+	'Developer' => 'Build the developer\'s subsystem.',
+	},
+
+PRECONDITIONS =>
+	[
+	'A private build failed.',
+	],
+
+RELATED_REQUIREMENTS => undef,
+
+STEPS =>
+	ordered
+	(
+	'Analyze the build failure' =>
+		{
+		HANDLED_IN =>
+			ordered
+			(
+			'Automatic build retry' => {},
+			'Manually analyze the build failure' =>
+				{
+				EXPECTED_RESULT =>
+					{
+					'Build failed due to erroneous sources.' => {},
+					'Build failed due to the build system or the build environment.' =>
+						{
+						HANDLED_IN => 
+							{
+							'Private build' => {},
+							},
+						},
+					},
+				},
+			),
+		},
+	),
+
+SUB_REQUIREMENTS =>
+	[
+	],
+}

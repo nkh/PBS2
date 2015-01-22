@@ -1,0 +1,49 @@
+
+{
+UUID => undef ,
+TYPE => 'requirement',
+ABSTRACTION_LEVEL => 'system',
+
+ORIGINS => 
+	[
+	'Kizomba project',
+	] ,
+
+CREATORS => ['QKOLGRI'],
+
+CATEGORIES => [
+	'Interface/Output/General',
+	'Interface/System interaction with user',
+],
+
+NAME => 'No direct graphical user interface',
+
+DESCRIPTION => 'No direct graphical user interface from build system core components.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+Data in graphical user interfaces are handled through the build system interface channels. In other words, the build system core components do not provide any graphical user interface.
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+All user output and interaction shall be predictable. Therefore let the entity that handles a specific graphical user interface control the information flow.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS =>
+	[
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

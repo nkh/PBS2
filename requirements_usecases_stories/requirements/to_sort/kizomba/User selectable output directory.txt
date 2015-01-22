@@ -1,0 +1,64 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [],
+'CREATORS' => ['enadkhe'],
+
+'CATEGORIES' => [],
+'NAME' => 'User selectable output directory',
+
+'DESCRIPTION' => '',
+'LONG_DESCRIPTION' => '
+Let the user select where artifacts are located after their creation
+
+cases:
+- generation of a header file (needed for further depending)
+- collecting libraries for delivery
+- temporary files that should be separated for other files in the build
+
+Design/implementation notes:
+--------------------------
+enadkhe:
+although the requirement makes sense, it is important to work on providing solution that fix the problems the user have at the design level
+of the build system and the build rules not only providing a practical solution for a current problem instead for eliminating the problem.
+
+- generation of a header file (needed for further depending)
+	putting the generated header file under the pbs root equal to generating it somewhere then moving it.
+	generation of files that are further used during the dependency step is a complicated matter. No fast solution can make it easy.
+	
+- collecting libraries for delivery
+	"collecting libraries" is itself an artifact (a virtual one). the information can either be collected recursively and made available
+	or the artifact could query the build system itself
+
+- temporary files that should be separated for other files in the build
+	this can be implemented in form of post-build rules
+	it may be possible to locate the temporary files by making them targets in the temporary path
+	tools generating the temporary files may be configurable
+	it is possible to do this automatically with a delta between pre and post directories contents
+
+qkolgri/enadkhe:
+It is possible to require that all or some of the artifacts used or produced by the build (generated files, logs, ...) are made available on the developer\'s machine:
+- copy made immediately after each node is built
+- copy made on demand
+- mount remote file systems
+',
+'RATIONALE' => '
+- generation of a header file (needed for further depending):
+	no need to keep include path up-to-date when a single path exists
+	
+- collecting libraries for delivery:
+	no need to search for the libraries
+	
+- temporary files that should be separated for other files in the build:
+	lower noise level in the output directories
+',
+'FIT_CRITERIA' => '',
+'SATISFACTION' => 'undef',
+'DISSATISFACTION' => 'undef',
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

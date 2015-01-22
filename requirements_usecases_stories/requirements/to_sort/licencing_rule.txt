@@ -1,0 +1,97 @@
+It is possible to declare the licencing type of nodes
+	AddRule:
+		TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME => 'rule name,
+		REGEX => qr//,
+		LICENCING => 'EMP' ;
+
+only a single licencing type is allowed
+
+	AddRule:
+		TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME => 'rule name,
+		REGEX => qr/a/,
+		LICENCING => 'EMP' ;
+
+	AddRule:
+		TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME => 'rule name,
+		REGEX => qr/./,
+		LICENCING => 'GPL' ;
+		
+	This would lead to node 'a' having two licences (is this something we want)
+	
+	The above rules would generate an error:
+	
+		Licencing ERROR:
+			node 'a' was given multiple licensing schemes
+				'GPL' at rule ....
+				'EMP' at rule ...
+		
+licencing types are checked for validity (can't use a non declared type)
+	AddRule:
+		TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME => 'rule name,
+		REGEX => qr/./,
+		LICENCING => 'GPL' ;
+		
+	The above rules would generate an error:
+	
+		Licencing ERROR:
+			node 'a' was given an invalid licencing scheme
+				'GPL' at rule ....
+				
+			Allowed licensing schemes are:
+			
+				'EMP'
+				'whatnot'
+
+licencing information is available for review
+
+	for my $node (@all_nodes)
+		{
+		my @licences = $node->GetAttribute('licencing') ;
+		
+		...
+		}
+		
+licencing can only be set by authorized persons
+
+	PbsUse 'GetLicence' ;
+	
+	AddRule:
+		TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME => 'rule name,
+		REGEX => qr/./,
+		LICENCING => GetLicence() ;
+		
+	sub GetLicence
+	{
+	return \&get_licence ;
+	}
+	
+	sub get_licence
+	{
+	my ($node, $config) = @_ ;
+	...
+	}
+	
+	LICENCING
+	{
+	my $licencing_monitor = @_ ;
+	
+	later ...
+	
+	$node->{LICENCESING} = $licencing_monitor->($node, $config, ...)
+	}
+	

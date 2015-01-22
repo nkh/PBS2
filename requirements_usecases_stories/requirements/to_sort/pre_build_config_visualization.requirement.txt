@@ -1,0 +1,45 @@
+{
+TYPE => q{requirement},
+UUID => undef,
+ORIGINS => [],
+NAME => "pre build config visualization" ,
+
+DESCRIPTION => "pre build config visualization",
+
+LONG_DESCRIPTION => <<"EOD",
+	the portage system displays a diff of the current USE_FLAGS and the flags defined in the package (-pv)
+	
+	the diff shows:
+			differences between the package possible config and USE_FLAGS
+			differences between the build package (if any) and the USE_flags
+
+	Check
+		emerge
+		apt
+		yum
+		...
+EOD
+
+RATIONALE => <<"EOD",
+
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}
+

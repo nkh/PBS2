@@ -1,0 +1,36 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Monitor_disk,_memory,_..._usage_and_report_it_using_a_user_defined_process',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	- eg, if a disk is getting full, send a mail and abort the build
+		- use rules to implement this functionality
+	
+	- we do not want to check resources for every node, maybe for every module but the modules are build
+		after all the nodes are build
+		- while traversing the graph to generate the build sequence, we can push "module" modes to build in the dependency tree
+			- this, of course goes against the principle of pbs where nodes are depended
+		- we can add the \'check\' as the first dependency to a module, that works as long as we don build in parallel
+			if we want that to work in parallel, all the module dependencies must depend on the \'check\'
+
+	- we want to cluster the build step like we cluster the depend step
+		- this may limit the parallelization but we can always parallelize within the cluster
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

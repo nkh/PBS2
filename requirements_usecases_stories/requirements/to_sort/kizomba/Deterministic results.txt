@@ -1,0 +1,30 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'273, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1', 'SDE Build system dependency is not consistent, FIDO 192260',
+'296, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'Deterministic results',
+'DESCRIPTION' => 'A build is 100% deterministic. I.E. A build generates the same output every time it is executed for the same user input.',
+'LONG_DESCRIPTION' => 'A build is 100% deterministic. I.E. A build generates the same output every time it is executed for the same user input.
+',
+'RATIONALE' => '1) Builds fail for no reason. After cleaning all intermediate files, build succeeds.
+2) Java pre-processing of .jpp files are not always triggered, resulting in that no .java files are generated and the build fails.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => 5,
+'DISSATISFACTION' => 4,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

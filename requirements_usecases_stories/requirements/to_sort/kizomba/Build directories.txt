@@ -1,0 +1,46 @@
+
+{
+UUID => undef ,
+TYPE => 'requirement',
+
+ORIGINS => ['SDE.FR-45, 2/1056-LXA 119 387, System Requirements for SDE, Rev PB5', 'DefBuildRoot, Chapter 15.1 and 6.2, 1/198 17-LXA 119 387, SDE User Guide, Rev PA12'] ,
+CREATORS => ['qkolgri'],
+
+CATEGORIES => [],
+NAME => 'Build directories',
+
+DESCRIPTION => 'The path to the build directory structure can be specified as a run-time option.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+The build directory to the build directory structure can be specified as a run-time option as an absolute path or relative path as well?
+The default build directory is named out_"user name".
+The default build directory is located under the user's current directory.
+
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+Allow builds to be placed at desired locations rather than to be decided based on where a build is executed and/or who or what started the build.
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+Start a build without specifying the build directory. A directory structure shall be created where the base directory is named out_"user name" and is located under the user's current directory.
+
+Start a build specifying the build directory as an absolute path. A directory structure shall be created where specified.
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'User selectable output directory',
+	'<SDE.FR-45> Directories needed to store build nodes are automatically created',
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

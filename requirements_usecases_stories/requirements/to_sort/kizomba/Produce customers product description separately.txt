@@ -1,0 +1,33 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => [
+'386, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+],
+'NAME' => 'Produce customers product description separately',
+'DESCRIPTION' => 'The process and product descriptions that are sent to customer can be generated separately without building other artifacts.',
+'LONG_DESCRIPTION' => 'The process and product descriptions that are sent to customer can be generated separately without building other artifacts.
+The process and product descriptions can be generated on a product level or on a module level.
+
+Note:
+ENADKHE, QKOLGRI: This can also be applied to generation of delta documentation for OPA
+
+',
+'RATIONALE' => 'The module owner controls how the 1551_xxx.cfg will look after packing. The module owner can check for potential packing errors at an earlier stage.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

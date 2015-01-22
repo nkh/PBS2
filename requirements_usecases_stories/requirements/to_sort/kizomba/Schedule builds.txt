@@ -1,0 +1,48 @@
+{
+UUID => undef ,
+TYPE => 'requirement',
+ABSTRACTION_LEVEL => 'system',
+
+ORIGINS => ['160, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1',
+            'IR 56474 "Official build server should be aware of clearcase backup periods'] ,
+CREATORS => ['qkolgri'],
+
+CATEGORIES => ['Build tool/System creation/Build'],
+NAME => 'Schedule builds',
+
+DESCRIPTION => 'The Build System is able to schedule builds.',
+
+LONG_DESCRIPTION => <<"END_OF_LONG_DESCRIPTION",
+END_OF_LONG_DESCRIPTION
+
+RATIONALE => <<"END_OF_RATIONAL",
+By scheduling build jobs:
+- The workload peaks on the computer network and the build computer(s) can be evened out.
+- Regular automatic builds can be run, e.g. nightly builds to ensure the system builds correctly.
+- Automation of weekly building and regression testing for the individual developer supports the developer in following a prescribed process and quality goals.
+- Planned down time for dependent subsystems can be managed (i.e ClearCase downtime during backups).
+END_OF_RATIONAL
+
+FIT_CRITERIA => <<"END_OF_LONG_FIT_CRITERIA",
+END_OF_LONG_FIT_CRITERIA
+
+SATISFACTION => 5, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 5,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+DOCUMENTATION_LINKS =>[],
+
+RELATED_REQUIREMENTS =>[],
+
+SUB_REQUIREMENTS => 
+	[
+	'Set the build start time',
+	'Specify priority for a specific build',
+	'Specify priority for teams/groups',
+	'Schedule distributed builds'
+	],
+
+REVIEWED => 0,
+
+IMPLEMENTATION_STATE => 0,
+IMPLEMENTATION_PRIORITY => undef,
+}

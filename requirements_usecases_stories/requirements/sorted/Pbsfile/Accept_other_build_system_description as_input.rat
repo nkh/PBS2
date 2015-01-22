@@ -1,0 +1,38 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_from_PBS1.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'Accept_other_build_system_description as_input',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '
+
+	- VC projects
+	- makefiles
+	
+also accept description in other programming languages
+	- pbsfiles written in other languages
+		- java
+		- ruby
+		- python
+		- Json
+		- XML
+	
+	user can register translators from a format/language to the cannonic input format
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

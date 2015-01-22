@@ -1,0 +1,56 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ABSTRACTION_LEVEL' => 'system', # 'architecture', 'system', 'module', 'none'
+'ORIGINS' => [],
+
+'CREATORS' => ['nadim'],
+
+'CATEGORIES' => [ ],
+NAME => 'triggering_dependencies_rebuild_to_same_artifact',
+
+'ACTORS' => [ ],
+'DESCRIPTION' => '',
+
+'LONG_DESCRIPTION' => '
+
+if a node triggers, all its parent node are triggered too
+
+but sometimes the triggering node results in the same artifact being re-build
+
+by checking at the parent build time if the artifacts has not changed, we can avoid rebuilding it
+
+
+This is handled by a pre-build type REH
+
+this replaces PBS ! check_dependencies at build time
+
+We must keep the previous dependency node digest to compare it with the new one
+or the dependency rebuild succeeds with a OK_NOT_CHANGED
+
+
+' ,
+
+'RATIONALE' => 'no need to build artifacts that do not need to be build',
+
+'FIT_CRITERIA' => '',
+
+'SATISFACTION' => 'undef', # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+'DISSATISFACTION' => 'undef', # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+'DOCUMENTATION_LINKS' => 
+	[
+	],
+
+'RELATED_REQUIREMENTS' => 
+	[
+	],
+
+'SUB_REQUIREMENTS' => 
+	[
+	],
+
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

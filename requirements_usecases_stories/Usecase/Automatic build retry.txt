@@ -1,0 +1,56 @@
+{
+TYPE => 'use case',
+ORIGINS => ['Kizomba project'],
+CREATORS => ['qkolgri'],
+
+NAME => 'Automatic build retry',
+DESCRIPTION => 'Take predetermined actions on failure that is automatically detected and analyzed.',
+
+ACTORS_INTERESTS =>
+	{
+	'Build initiator' => 'Continue with the build.'
+	},
+
+PRECONDITIONS =>
+	[
+	'A build failed due to the build system or the build environment.',
+	],
+
+RELATED_REQUIREMENTS => undef,
+
+STEPS =>
+	ordered
+	(
+	'The build system detects the build failure and finds a remedy.' => 
+		{
+		EXCEPTIONS =>
+			{
+			'failed official build' =>
+				ordered
+				(
+				'Remove the build artifacts' => {},
+				'Official build' =>
+					{
+					HANDLED_IN => 
+						{
+						'Official build' => {},
+						},
+					},
+				),
+				
+			'failed developer build' =>
+				{	
+				HANDLED_IN => 
+					{
+					'Private build' => {},
+					},
+				},
+			},
+		},
+	),
+
+SUB_REQUIREMENTS =>
+	[
+	'The build system is reliable',
+	],
+}

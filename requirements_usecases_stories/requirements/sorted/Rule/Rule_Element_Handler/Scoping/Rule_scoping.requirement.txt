@@ -1,0 +1,43 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'Rule scoping',
+
+DESCRIPTION => 'Rule scoping',
+
+LONG_DESCRIPTION => <<'EOD',
+
+Depender runs as:
+	input: name or node
+	
+	run all REH registred as "pre insertion" (ex if)
+	create node
+	run all REH registred as "post insertion" (ex rule scoping)
+	scope = get rule scope
+	run rule grep{scope} rules
+	
+does rule scoping evoluate under the rule run? IE is it only the first rule scoping that is applied 
+or do we modify the rule scoping on the run
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

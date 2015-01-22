@@ -1,0 +1,35 @@
+ {
+  'UUID' => undef,
+  'TYPE' => 'requirement',
+  'ABSTRACTION_LEVEL' => 'system',
+  'ORIGINS' => [
+    'requirements_for_PBS2.txt'
+  ],
+  'CREATORS' => [],
+  'CATEGORIES' => [],
+  'NAME' => 'in_example_hello2,_after_build_and_warp_generation_(in_windows)',
+  'DESCRIPTION' => '',
+  'LONG_DESCRIPTION' => '	it is possible to remove world.o.pbs.md5 and world.c.depend without
+		rebuilding
+		
+	where is worl.c.depend comming from?
+	why can we remove it and not rebuild
+		=> when using warp, the c.depend file is integrated in the
+		warp (thorugh the dg). We don\'t need the c dependencies file!
+		- document this 
+
+	- document why removing digests is not a problem when using warpr
+		=> because warp is a gigantic digest
+
+',
+  'RATIONALE' => '',
+  'FIT_CRITERIA' => '',
+  'SATISFACTION' => 'undef',
+  'DISSATISFACTION' => 'undef',
+  'DOCUMENTATION_LINKS' => [],
+  'RELATED_REQUIREMENTS' => [],
+  'SUB_REQUIREMENTS' => [],
+  'REVIEWED' => 0,
+  'IMPLEMENTATION_STATE' => undef,
+  'IMPLEMENTATION_PRIORITY' => undef
+};

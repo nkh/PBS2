@@ -1,0 +1,40 @@
+
+{
+TYPE => 'requirement', # or 'use_case'
+
+ORIGINS => ['IR 54305 extracted from FIDO 2008-06-09 (EGUSJEN)'] ,
+UUID => undef,
+NAME => 'Forbid Clearcase usage' ,
+
+CATEGORIES => [],
+
+DESCRIPTION => 'Clearcase is not used directly from the build system',
+
+LONG_DESCRIPTION => <<"EOD",
+The EMP CM process forbids the direct usage of clearcase. 
+
+The build system disable the use of clearcase in user rules.
+
+The build system implementation does not use clearcase directly.
+EOD
+
+RATIONALE => <<"EOD",
+Configuration management at EMP is done through CME. Using clearcase directly interferes with CME.
+EOD
+
+FIT_CRITERIA => <<"EOD",
+Run rules using clearcase; those rules fail.
+EOD
+
+SATISFACTION => 5, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 3,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+IMPLEMENTATION_STATE => undef,
+
+DOCUMENTATION_LINKS => [],
+SUB_REQUIREMENTS => [],
+
+CREATORS => ['ENADKHE', 'QKOLGRI'],
+REVIEWED => 0,
+
+IMPLEMENTATION_PRIORITY => undef,
+}

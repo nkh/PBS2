@@ -1,0 +1,50 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ABSTRACTION_LEVEL' => 'system', # 'architecture', 'system', 'module', 'none'
+'ORIGINS' => [],
+
+'CREATORS' => ['nadim'],
+
+'CATEGORIES' => [ ],
+NAME => 'Source_node_builders',
+
+'ACTORS' => [ ],
+'DESCRIPTION' => '
+
+Do C files need to be build?
+
+We adopted a builder that does nothing in PBS1 to have a consistent triggering system. And
+nodes that trigger need to be build.
+
+it is sufficient to check the node digest for nodes that are marked as a being source code
+
+or should the REH_IS_SOURCE also register a "final" no-op builder?
+
+
+',
+
+'LONG_DESCRIPTION' => '' ,
+
+'RATIONALE' => 'Very important, please fill',
+'FIT_CRITERIA' => '',
+
+'SATISFACTION' => 'undef', # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+'DISSATISFACTION' => 'undef', # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+'DOCUMENTATION_LINKS' => 
+	[
+	],
+
+'RELATED_REQUIREMENTS' => 
+	[
+	],
+
+'SUB_REQUIREMENTS' => 
+	[
+	],
+
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

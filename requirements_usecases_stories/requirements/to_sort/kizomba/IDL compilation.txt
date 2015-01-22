@@ -1,0 +1,32 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ORIGINS' => ['FIDO, 2008-06-09'],
+'CREATORS' => ['qkolgri'],
+CATEGORIES => [],
+'NAME' => 'IDL compilation',
+
+'DESCRIPTION' => 'IDL compilation.',
+
+'LONG_DESCRIPTION' => '',
+
+'RATIONALE' => '',
+
+'FIT_CRITERIA' => '',
+'SATISFACTION' => 'undef',
+'DISSATISFACTION' => 'undef',
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' =>
+	[
+	'IR 31242 "Possibility to compile idl files"',
+	'IR 63858 "Problems compiling the .idl files without admin rights"',
+	'IR 52401 "Problems with make file: unnecessary rebuilds of all components costs a lot of time" - re-idl:s idl files',
+	'IR 64511 "Unnecessary re-idl when using the preprocessor - IDL-compiler is run unnecessarily',
+	'IR 64511 "Unnecessary re-idl when using the preprocessor" - IDL-compiler is run unnecessarily',
+	'IR 81823 "Problem with build order for IDL file in SDE"',
+	],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

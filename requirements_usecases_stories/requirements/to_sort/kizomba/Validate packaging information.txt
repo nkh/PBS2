@@ -1,0 +1,37 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+
+'ORIGINS' => [
+'385, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+'Build libraries/EMP specific libraries'
+],
+'NAME' => 'Validate packaging information',
+'DESCRIPTION' => 'When a product description is checked in into the SCM tool,
+it is compared to the previous version. If there are changes to the list of forbidden files (files that are under no circumstances allowed to be sent to customer), the user is asked to add a comment on why the changes have been made.',
+'LONG_DESCRIPTION' => 'When a product description is checked in into the SCM tool, it is compared to the previous version. If there are changes to the list of forbidden files (files that are under no circumstances allowed to be sent to customer), the user is asked to add a comment on why the changes have been made.
+',
+'RATIONALE' => 'During the pack-process a very important step is to verify that no forbidden files are part of the packed platform.
+Design/Implementation Notes
+Preferably these comments should be saved in a new comment-field to make them easy/possible to find.
+
+Design/Implementation Notes
+the build system can fail a build if not all nodes have a correct packaging information.
+
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => [],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};

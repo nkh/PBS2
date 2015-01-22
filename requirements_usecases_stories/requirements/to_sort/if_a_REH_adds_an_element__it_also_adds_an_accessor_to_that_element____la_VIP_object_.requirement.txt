@@ -1,0 +1,37 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => "if a REH adds an element, it also adds an accessor to that element (à la VIP object)" ,
+
+DESCRIPTION => "if a REH adds an element, it also adds an accessor to that element (à la VIP object)",
+
+LONG_DESCRIPTION => <<"EOD",
+	a front end coud query the node for it's capabilities and offer an interface to the user
+	accessors must have documentation and help
+	
+EOD
+
+RATIONALE => <<"EOD",
+
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+}
+

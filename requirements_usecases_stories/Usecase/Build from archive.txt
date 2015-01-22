@@ -1,0 +1,33 @@
+{
+TYPE => 'use case',
+ORIGINS => ['Packing, 1050-FCP 105 9167, Build Service Use Case Scenarios, PA2'],
+CREATORS => ['qkolgri'],
+
+NAME => 'Build from archive',
+DESCRIPTION => 'Unpack software and intermediate build artefacts and then do a private build.',
+
+ACTORS_INTERESTS =>
+	{
+	'Build initiator' => 'Verify the archive can be unpacked and built.'
+	},
+
+PRECONDITIONS =>
+	[
+	'An archive file is available.',
+	],
+
+RELATED_REQUIREMENTS => undef,
+
+STEPS =>
+	ordered
+	(
+	'Set up a formally defined build environment.' => {},
+	'Unpack the archive.' => {},
+	'Parse System Description files.' => {},
+	'Build required nodes in the expected system.' => {},
+	),
+
+SUB_REQUIREMENTS =>
+	[
+	],
+}

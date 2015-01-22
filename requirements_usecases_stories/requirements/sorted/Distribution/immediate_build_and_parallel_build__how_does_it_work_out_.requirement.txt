@@ -1,0 +1,33 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'immediate build and parallel build, how does it work out?',
+
+DESCRIPTION => 'immediate build and parallel build, how does it work out?',
+
+LONG_DESCRIPTION => <<'EOD',
+	=> shouldn\\\\\\\'t have anything to do with each other as immediate build is done
+	during \\\\\\\'depend\\\\\\\' and \\\\\\\'depend\\\\\\\' is not parallel (yet)
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

@@ -1,0 +1,34 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+NAME => 'think about a more flexible %something expansion in command lines',
+
+DESCRIPTION => 'think about a more flexible %something expansion in command lines',
+
+LONG_DESCRIPTION => <<'EOD',
+	=> pbsrun scope would be better than global scope
+	=> rule scope is even better
+	=> named dependency!
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+}

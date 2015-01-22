@@ -1,0 +1,38 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ABSTRACTION_LEVEL' => 'system',
+'ORIGINS' => [
+'381, 1056-FCP 103 8434, Build 2010 Requirements Snapshot, Rev PA1'
+],
+'CREATORS' => [
+'ejerrus'
+],
+'CATEGORIES' => [
+'Interface/Programmatic interface'
+],
+'NAME' => 'Automation API',
+
+'DESCRIPTION' => 'The build tool provides an API that makes all its features open to external programs.',
+'LONG_DESCRIPTION' => 'The build tool provides an API that makes all its features open to external programs.
+',
+'RATIONALE' => 'Must be possible to be operable from MoseS, FIDO, CME, SDK Tools.
+',
+'FIT_CRITERIA' => '
+',
+'SATISFACTION' => undef,
+'DISSATISFACTION' => undef,
+'DOCUMENTATION_LINKS' => [],
+'RELATED_REQUIREMENTS' => [],
+'SUB_REQUIREMENTS' => 
+	[
+	'Separated parsing',
+	'Distributed builds programmatic interface',
+	'Access information after the system description is loaded and parsed',
+	'Get description of the expected system',
+	'Provide information on available functionality',
+	],
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => 0,
+'IMPLEMENTATION_PRIORITY' => undef
+};
