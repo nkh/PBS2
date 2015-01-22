@@ -1,1 +1,0 @@
-remove need for 'verify.pl' by integrating all the tests in the build system code

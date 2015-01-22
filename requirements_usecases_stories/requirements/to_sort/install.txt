@@ -1,4 +1,0 @@
-build system install
-	as perl modules ( for the build system developers)
-	as a single executable with no or little dependencies
-	with the same mehanism as the other tools used

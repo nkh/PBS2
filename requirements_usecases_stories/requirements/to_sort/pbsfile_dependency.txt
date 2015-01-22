@@ -1,8 +1,0 @@
-Don't remember what I meant!!!
-	Pbsfile:  pf2 pf3
-		REH
-		REH
-		CONFIG???
-		
-		
-	It is possible to send  config to subpbs that is specific for a target

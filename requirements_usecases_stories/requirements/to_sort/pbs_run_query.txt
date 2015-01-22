@@ -3,7 +3,7 @@ TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
 CATEGORIES => [],
-NAME =>  run query"# ,
+NAME =>  "pbs run query" ,
 
 DESCRIPTION => "",
 

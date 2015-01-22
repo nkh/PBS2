@@ -1,7 +1,0 @@
-
-each node is build in an onion fs, each node gets it own onion layer thus even two nodes that are build in the same path
-will no influence each other
-
-debugging a node makes the nodes layer available to the user
-
-if the top layer is also per node, we get all the file access to the fs, build tools, configs, ...

@@ -221,7 +221,10 @@ my $master_category =
 		{
 		'_DEFINITION' => 'Interaction of the build system within a network',
 		},
-		
+'Filesystem usage' => 
+		{
+		'_DEFINITION' => 'File systems resources used by the system'
+		},		
 	'External tools' => 
 		{
 		'_DEFINITION' => 'External tools including CM systems, compilers, build tools, documentation generators etc',
@@ -382,15 +385,7 @@ unless(defined $package)
 	{
 	my ($missing_definitions, $number_of_categories) = (0, 0) ;
 
-	print DumpTree $master_category, 'Category structure:', DISPLAY_ADDRESS => 0, USE_ASCII => 1 , NO_NO_ELEMENTS => 1, FILTER => \&display_filter ;
-
-	print <<EOT ;
-
-number of categories = $number_of_categories
-missing definitions = $missing_definitions
-EOT
-
-	sub display_filter
+	my $display_filter = sub
 		{
 		my $tree = shift ;
 
@@ -415,7 +410,16 @@ EOT
 			{
 			return('SCALAR', 1) ; # prune
 			}	
-		}	
+		} ;
+		
+	print DumpTree $master_category, 'Category structure:', DISPLAY_ADDRESS => 0, USE_ASCII => 1 , NO_NO_ELEMENTS => 1, FILTER => $display_filter ;
+
+	print <<EOT ;
+
+number of categories = $number_of_categories
+missing definitions = $missing_definitions
+EOT
+
 	}
 
 $master_category = $master_category ; # leave this be, nkh

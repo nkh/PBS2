@@ -9,7 +9,7 @@
   'CATEGORIES' => [],
   'NAME' => 'Digest_entries_can_be_added_by_REH,_REH_is_also_responsible_for_checking_it',
   'DESCRIPTION' => '',
-  'LONG_DESCRIPTION' => '
+  'LONG_DESCRIPTION' => <<'EOLD',
 
 REH_ADD_DIGEST_COMMENT => ''
 
@@ -21,7 +21,7 @@ REH_DIGEST_ENTRY =>
 	CHECK => \&sub,
 	}
 
-',
+EOLD
   'RATIONALE' => '',
   'FIT_CRITERIA' => '',
   'SATISFACTION' => 'undef',
