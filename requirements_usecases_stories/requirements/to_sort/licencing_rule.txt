@@ -98,5 +98,8 @@ NAME => 'rule name,
 	later ...
 	
 	$node->{LICENCESING} = $licencing_monitor->($node, $config, ...)
-	}
+	SUB_REQUIREMENTS => [],
+IMPLEMENTATION_PRIORITY => undef,
+IMPLEMENTATION_STATE => undef,
+}
 	

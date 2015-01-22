@@ -34,4 +34,6 @@ SUB_REQUIREMENTS =>
 	'Build logs',
 	'Structured output data',
 	],
+IMPLEMENTATION_PRIORITY => undef,
+IMPLEMENTATION_STATE => undef,
 }

@@ -58,4 +58,7 @@ A system to easilly define installation directories (Ian style)
 		install_subdir:
 			{
 			type_lib => $INSTALL_ROOT/x/y/
-			}
+			SUB_REQUIREMENTS => [],
+IMPLEMENTATION_PRIORITY => undef,
+IMPLEMENTATION_STATE => undef,
+}
