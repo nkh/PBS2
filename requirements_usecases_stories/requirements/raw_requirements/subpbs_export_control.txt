@@ -1,0 +1,129 @@
+SUBPBS EXPORT CONTROL
+	mod_rules definition
+
+	# mod_rules library defines an implicit rule that merges sub dependencies 
+	# paths to the dependent module
+
+	# two types of paths are handles, the paths used during build and
+	# the pathes exported to the level above
+
+	*.mod:
+		PRE_BUILD:  *.mod.include_path += sub_module.include_path for all sub modules
+		PRE_BUILD:  *.mod.export.include_path += sub_module.export.include_path for all sub modules
+		
+	# maybe only *.mod.export.* should be exported upwards, other
+	# variables are kept local, in that case three mod_rules libs should be defined
+	# mod_rules_all = mod_rules_local + mod_rules_export
+	# allowing the module author to use only the functionality he needs
+
+	----------------------------------
+
+	use mod_rules # Y.mod includes will be automatically available
+
+	X.mod : 
+		dependencies: Y.mod
+		...
+		
+	Y.mod: is sub module
+
+	----------------------------------
+
+	use mod_rules # Z.mod includes will be automatically available
+
+	Y.mod : 
+		dependencies: Z.mod
+		..
+		
+	Z.mod: is sub module
+
+	Y.mod: 
+		dependencies: dependency_1 dependency_2
+		build: Y.mod.include_paths => config(CFLAGS)
+		build: Y.mod.lib => "CC dependency_xxx ..."
+		
+		
+	# it is possible to handle the attributes with rules
+	# the above rules becomes
+
+	Y.mod: 
+		dependencies: dependency_1 dependency_2
+		SET_ATTRIBUT Y.mod.include_paths
+		build: Y.mod.lib => "CC dependency_xxx ..."
+		
+	Y.mod.include_paths: 
+		build: self => config(CFLAGS)
+
+	----------------------------------
+
+	# note, no implicit sub module include path merge
+
+	Z.mod : AA.mod BB.mod
+	AA.mod: is sub module
+
+	# it is possible to finely control the export
+
+	Z.mod: dependency_1 dependency_2
+		build: Z.mod.export.include_paths => 
+				union
+					(
+					config(CFLAGS), # package wide config
+					Z.config(xxx) # node config
+					"specific_path" # named include (should be relative to Z.mod)
+					difference
+						(
+						union(AA.mod.include_paths, BB.mod.include_paths),
+						union(something, something),
+						)
+					)
+
+
+
+	graphical representation:
+
+		    .-------------------.
+		    |         X         |
+		    |-------------------|------------------------------.
+		    | use mod_rules_all |                              |
+		    '-------------------'                              |
+			      |                                        |
+			      v                                        |
+		    .-------------------.                              |
+		    |         Y         |                              |
+		    |-------------------|------------------------------.
+		    | use mod_rules_all |                              v
+		    '-------------------'                .--------------------------.
+			      |                          |      mod_rules_all       |
+			      v                          |--------------------------|
+	.------------------------------------------.     | use mod_rule_path        |
+	|                    Z                     |     | use mod_rule_export_path |
+	|------------------------------------------|     '--------------------------'
+	| #controls which paths it exports         |           .----------.
+	|                                          |           |          |
+	| build: Z.mod.export.include_paths =>     |           v          |
+	|   union                                  |  .----------------.  |
+	|   (                                      |  | mod_rules_path |  |
+	|   # package wide config                  |  |----------------|  |
+	|   config(CFLAGS),                        |  '----------------'  |
+	|                                          |                      v
+	|   # node config                          |          .-----------------------.
+	|   Z.config(xxx)                          |          | mod_rules_path_export |
+	|                                          |          |-----------------------|
+	|   # named include (relative to Z.mod?)   |          '-----------------------'
+	|   "specific_path"                        |
+	|                                          |
+	|   difference                             |
+	|     (                                    |
+	|     union(AA.mod.export.include_paths,), |
+	|     union(something, something),         |
+	|     )                                    |
+	|   )                                      |
+	'------------------------------------------'
+		     .------------------.
+		     |                  |
+		     |                  |
+		     |                  |
+		     v                  v
+		  .----.             .----.
+		  | AA |             | BB |
+		  '----'             '----'
+

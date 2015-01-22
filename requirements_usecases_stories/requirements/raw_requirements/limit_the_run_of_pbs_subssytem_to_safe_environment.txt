@@ -1,0 +1,23 @@
+It is possible to specify where part of a system is run and what
+is given back to the caller.
+
+
+by "what is given back to the caller" we mean
+
+pbs: A -> B (in sub pbs)
+
+sub pbs: B -> C -> D
+	but the dependencies and information that are to be secured are not
+	send back to be integrated to the global dependency graph. Instead,
+	a proxy is added to the DG
+
+
+Use case:
+	a group handling code with IP may need he code to be conpile in a
+	secure environment (or access to the code is not allowed for the caller)
+	
+	
+	
+	
+Note that this is different from guarantying that a local build is equivqlent to
+an official build

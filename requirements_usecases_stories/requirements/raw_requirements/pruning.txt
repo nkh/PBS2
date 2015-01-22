@@ -1,0 +1,11 @@
+limit the size of the output directories
+	output directories can be used by multiple projects
+	output directories can be used by other projects as input directory
+	
+	
+late delivery
+	the system where only the top node in subpbs is delivered locally)
+	can also do auto-prune (???)
+	
+	
+	

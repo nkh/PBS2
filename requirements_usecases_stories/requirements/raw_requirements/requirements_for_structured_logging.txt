@@ -1,0 +1,167 @@
+
+                                                               _.-----._  
+                                                             .-         -.
+                                                             |-_       _-|
+     _.-----._          _.-----._                            |  ~-----~  |
+   .-         -.      .-         -.                          |           |
+   |-_       _-|      |-_       _-|             .------------------.   _.'
+   |  ~-----~  |      |  ~-----~  |             |.----------------.|--"   
+  structured data  non structured data          || transform      ||
+   `._       _.'      `._       _.'             |'----------------'|
+      "-----"            "-----"                |.----------------.|
+         |             .----------.             || filter         ||
+         |             | importer |             |'----------------'|
+         |             '----------'             '------------------'
+         |                   |                            |
+         '--------------.    |    .-----------------------'
+                        |    |    |        ajax/soap
+                        |    |    |
+                        |    |    |
+                        |    |    |
+                        v    v    v
+                    .------------------.
+                    |.----------------.|
+.------------.      || display engine ||
+| filters DB |----->|'----------------'|
+'------------'      |.----------------.|          .---------------------.
+.--------------.    || transform      ||--------->| Gui (web interface) |
+| local filter |--->|'----------------'|          '---------------------'
+'--------------'    |.----------------.|
+                    || filter         ||
+                    |'----------------'|
+                    '------------------'
+                              |
+          .---------.         |         .---------------.
+          | session |<--------'-------->| static output |
+          '---------'                   '---------------'
+
+
+
+logs data can be gathered from multiple sources
+	URL
+	path
+	live data
+	syslog
+	POST
+	...
+
+non parseable log data is set in a structure and maked with the type non parseable
+	non parseable data can be filtered out from the view
+
+filters, transformers, dislpay filters can be
+	regexes
+	sub routines
+	external programs output
+
+log visualisation can be configured without changing amy calls to the logging API
+	EG: by reading _external_ configuration
+
+amount of data logged can be reduced by external configuration
+	NKH: although I believe that this should be done by the visualisation layer and 
+	ALL data should Always be logged
+
+Data can be lzop'ed on the fly
+	while logging
+	while merging
+	while displaying
+
+log data can be consolidated by merging them (virtually)
+
+each log is unique
+	data comming from other logs are identified with a uniq id
+
+log data can be delivered by agents which may apply filtering, transformation
+	the filtering and transformation is either asked for or automatically applied by the provider
+
+log data aquired from a provider is cached locally
+	checking if the data has changed or entries have been added can be checked with the provider	
+
+there can be a global data (raw or filtered/transformed) cache accessible on the local network (memcached)
+
+an application displays data filtered, transformed and visualisation filters applied
+	the application is a server, it's interface a web browser
+	the application loads the minimal amount of data and doesn't require the whole log data to be local
+	the application uses ajax to communicate with the serve if possible
+
+the application can replicate itself to a new user directory
+	it can also replicate the log data
+		this can also be used to populate the local cache
+	via ssh
+	via http download
+
+visualisation can
+	highlight the contents base on the data or the data type
+	add adornments
+	remove data from the view
+
+it is possible to HTML POST data to the visualisation program as a log data source
+
+the user can add filtration/ transformation and visualisation plugins in his view
+	
+the user filtration/ transformation and visualisation plugins can be saved to a session
+
+when a session is re-loaded
+	it can handle a missing log source
+	it can handle a log source that has changed size
+
+a session can be save and accessible through the web interface, the session is either 
+	- applied to a specific log/ sets of logs
+	- asks the user for a log/ set of logs, thus filtering/transforming/displaying in a specifi predefined way
+
+filters can be applied depending on
+	the data itself
+	the location (path) of the data
+	the time the data was generated
+	if other filters have been applied
+	...
+
+data is time stamped to allow the consolidation of distributed logs
+
+the application keeps a graph of the session elements in time allowing the user to go back to an earlier point in the session
+	different "branches" in the session can be merged to creat a new session point
+
+the application can show filtered log data with a user definable context
+	a la grep -C
+
+logs have to be computer readable specifically avoiding add-hoq parsing
+
+logs data can be altered, in memory, before presenting it to a user
+
+non computer readable logs are parsed in their totality and re-written in a structured form
+	users can write 
+
+log data can be filtered, transformed, and rendered to a static output
+	in a html page
+	text on a terminal
+	in text fromat, containing all the information needed to recreate the text
+
+log data can be filtered, transformed, and displayed through the call to a tool
+	no user interaction is needed
+	
+
+filters, transformation, and display can be saved as a single unit that can be applied to another log data
+	a session
+
+structured log data can be typed
+
+typed log data can have filter, transformation, and visualisation attached to them
+	via lookup in a local or central repository
+	directly in the data
+
+multiple flter, transformation, visualisation can be attached to a structured data
+	the user can choose which one to apply
+
+application log in a structured way via an API to the log engine
+
+applications can use the log visualiser to generate a static output the will display
+	giving log data and filters as arguments, or a session as argument
+
+references
+	http://journal.paul.querna.org/articles/2011/12/26/log-for-machines-in-json/
+	http://www.moonlit-software.com/logfaces/web/features/index.php
+	http://www.cloudera.com/resource/hadoop-world-2010-flume-reliable-streaming-log-collection-jon-hsieh-cloudera/
+	https://github.com/cloudera/flume/wiki
+	http://static.usenix.org/event/lisa04/tech/full_papers/rouillard/rouillard.pdf
+	
+
+

@@ -1,0 +1,22 @@
+It is possible to defined rules in an external file and limit their usage to
+	a certain security/access level. 
+	
+Automation:
+	can be achieved by creating temporary certificates
+	the certificates could be limited to a specific pbsfile
+	
+
+Ex:
+
+build system 1
+	define config
+	include rules ( can only include them here )
+	...
+	define rules ( can only be run by users with specific clearance)
+	
+	use sub build system 2
+	
+	
+	
+build system 2
+	.....

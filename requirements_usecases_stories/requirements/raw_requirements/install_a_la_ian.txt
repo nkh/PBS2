@@ -1,0 +1,64 @@
+A system to easilly define installation directories (Ian style)
+	install
+		installable_target: all 
+		install_types: 'type_exe' 'type_lib' # can also install any node that is  tagged as installable
+		
+		install_prefix: '/usr'
+		# or
+		install_prefix: 
+			{
+				'*' => '/usr',
+				'type_exe' => '/usr/bin', 
+				'type_lib' => '/usr/lib', 
+			}
+		
+		builder => do_the_install_a_la_ian
+
+	all
+		dep: exe
+
+	exe
+		dep: exe.o src/lib
+		build_cmd
+		installable_as_type: ['type_exe', 'type_bin']
+		
+	src/lib
+		dep: a.o, subdir/b.o
+		build_cmd
+		installable_as_type: 'type_lib'
+
+
+	src/subdir/b.o
+		subpbs: B.pl
+		CONFIG => {$installable_package_path => xxx}
+
+	----------------subpbs B.pl ----------------
+
+	*
+		installable_as_type: ['*']
+		install_subdir: 'x/y/'
+
+	src/subdir/b.o
+		dep: b.c
+
+
+	----------------subpbs B.pl ----------------
+
+	$installable_package_path = 
+
+	src/subdir/b.o
+		dep: b.c
+		
+		install_a_la_ian => {type_lib => $INSTALL_ROOT/x/y/}
+		
+		
+		installable_as_type: ['type_lib', 'type_abc']
+		install_subdir: 'x/y/'
+		# or
+		install_subdir:
+			{
+			type_lib => $INSTALL_ROOT/x/y/
+			SUB_REQUIREMENTS => [],
+IMPLEMENTATION_PRIORITY => undef,
+IMPLEMENTATION_STATE => undef,
+}
