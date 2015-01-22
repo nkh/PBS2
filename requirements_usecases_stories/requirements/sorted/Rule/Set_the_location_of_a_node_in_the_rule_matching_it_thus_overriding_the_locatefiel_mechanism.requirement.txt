@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Set the location of a node in the rule matching it thus overriding the locatefiel mechanism',
 
 DESCRIPTION => 'Set the location of a node in the rule matching it thus overriding the locatefiel mechanism',

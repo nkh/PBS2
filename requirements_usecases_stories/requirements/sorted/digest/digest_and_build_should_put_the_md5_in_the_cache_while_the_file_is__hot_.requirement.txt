@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'digest and build should put the md5 in the cache while the file is \'hot\'',
 
 DESCRIPTION => 'digest and build should put the md5 in the cache while the file is \'hot\'',

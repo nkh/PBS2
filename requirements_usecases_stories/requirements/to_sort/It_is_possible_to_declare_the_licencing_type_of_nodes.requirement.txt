@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "It is possible to declare the licencing type of nodes" ,
 
 DESCRIPTION => "It is possible to declare the licencing type of nodes",
@@ -11,6 +12,7 @@ LONG_DESCRIPTION => <<"EOD",
 		TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'rule name,
 		REGEX => qr//,
 		LICENCING => 'EMP' ;

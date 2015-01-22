@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Bug: sometimes a parallel build dies without error reported" ,
 
 DESCRIPTION => "Bug: sometimes a parallel build dies without error reported",

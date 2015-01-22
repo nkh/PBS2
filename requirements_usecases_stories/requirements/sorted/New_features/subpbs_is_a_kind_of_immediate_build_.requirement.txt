@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'subpbs is a kind of immediate build:',
 
 DESCRIPTION => 'subpbs is a kind of immediate build:',

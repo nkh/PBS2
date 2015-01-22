@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'node config should keep the package config and only store its config delta instead',
 
 DESCRIPTION => 'node config should keep the package config and only store its config delta instead',

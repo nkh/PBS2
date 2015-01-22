@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'conditional rule elements:',
 
 DESCRIPTION => 'conditional rule elements:',

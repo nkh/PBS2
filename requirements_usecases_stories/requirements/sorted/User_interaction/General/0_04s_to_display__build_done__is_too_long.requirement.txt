@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => '0.04s to display "build done" is too long',
 
 DESCRIPTION => '0.04s to display "build done" is too long',

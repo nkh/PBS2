@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Graph display is an important tool, we also want to see how nodes get into the graph (pbsfiles, rules, ...',
 
 DESCRIPTION => 'Graph display is an important tool, we also want to see how nodes get into the graph (pbsfiles, rules, ...',

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'automatic synchronization of PBS nodes FS',
 
 DESCRIPTION => 'automatic synchronization of PBS nodes FS',

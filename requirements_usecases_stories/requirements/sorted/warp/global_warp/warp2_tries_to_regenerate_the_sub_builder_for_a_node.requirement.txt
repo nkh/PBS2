@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'warp2 tries to regenerate the sub builder for a node',
 
 DESCRIPTION => 'warp2 tries to regenerate the sub builder for a node',

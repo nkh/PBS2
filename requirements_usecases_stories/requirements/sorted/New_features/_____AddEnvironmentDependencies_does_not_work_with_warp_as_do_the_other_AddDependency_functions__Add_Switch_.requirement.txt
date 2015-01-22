@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => '^^^^ AddEnvironmentDependencies does not work with warp as do the other AddDependency functions (Add Switch)',
 
 DESCRIPTION => '^^^^ AddEnvironmentDependencies does not work with warp as do the other AddDependency functions (Add Switch)',

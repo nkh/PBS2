@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "there is a standard way to define which files will be pbsus'ed in subpbses" ,
 
 DESCRIPTION => "there is a standard way to define which files will be pbsus'ed in subpbses",

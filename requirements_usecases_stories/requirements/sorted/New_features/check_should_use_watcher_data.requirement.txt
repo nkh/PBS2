@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'check should use watcher data',
 
 DESCRIPTION => 'check should use watcher data',

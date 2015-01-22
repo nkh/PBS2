@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "documetation generation in pbs generates a pod with a section that describes the errors in the pod." ,
 
 DESCRIPTION => "documetation generation in pbs generates a pod with a section that describes the errors in the pod.",

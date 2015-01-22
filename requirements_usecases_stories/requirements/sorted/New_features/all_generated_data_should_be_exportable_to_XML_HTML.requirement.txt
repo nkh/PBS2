@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'all generated data should be exportable to XML/HTML',
 
 DESCRIPTION => 'all generated data should be exportable to XML/HTML',

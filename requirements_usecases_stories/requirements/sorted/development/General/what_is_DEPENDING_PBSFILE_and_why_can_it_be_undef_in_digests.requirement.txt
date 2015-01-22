@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'what is DEPENDING_PBSFILE and why can it be undef in digests',
 
 DESCRIPTION => 'what is DEPENDING_PBSFILE and why can it be undef in digests',

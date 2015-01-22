@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "god object structure is not effective if a node or node group isto be serialized to a pbs build node" ,
 
 DESCRIPTION => "god object structure is not effective if a node or node group isto be serialized to a pbs build node",

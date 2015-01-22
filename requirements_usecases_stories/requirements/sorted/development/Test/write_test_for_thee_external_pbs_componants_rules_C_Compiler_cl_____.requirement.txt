@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'write test for thee external pbs componants rules/C Compiler/cl ....',
 
 DESCRIPTION => 'write test for thee external pbs componants rules/C Compiler/cl ....',

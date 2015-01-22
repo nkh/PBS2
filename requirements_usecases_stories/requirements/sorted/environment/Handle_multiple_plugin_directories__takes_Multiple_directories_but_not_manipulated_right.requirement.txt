@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Handle multiple plugin directories: takes Multiple directories but not manipulated right',
 
 DESCRIPTION => 'Handle multiple plugin directories: takes Multiple directories but not manipulated right',

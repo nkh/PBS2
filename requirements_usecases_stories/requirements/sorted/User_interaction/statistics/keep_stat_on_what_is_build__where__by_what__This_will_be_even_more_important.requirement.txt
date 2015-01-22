@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'keep stat on what is build, where, by what. This will be even more important',
 
 DESCRIPTION => 'keep stat on what is build, where, by what. This will be even more important',

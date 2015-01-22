@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'make watch server protocole more light weight',
 
 DESCRIPTION => 'make watch server protocole more light weight',

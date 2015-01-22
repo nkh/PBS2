@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Warp 1.8 node warp naming:',
 
 DESCRIPTION => 'Warp 1.8 node warp naming:',

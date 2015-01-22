@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Global optimizations of builds (note the S in builds)" ,
 
 DESCRIPTION => "Global optimizations of builds (note the S in builds)",

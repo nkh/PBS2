@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Generate documentation of pbs internals" ,
 
 DESCRIPTION => "Generate documentation of pbs internals",

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Ignoring Builder from rule: #10 \'eca_subdirs\'.',
 
 DESCRIPTION => 'Ignoring Builder from rule: #10 \'eca_subdirs\'.',

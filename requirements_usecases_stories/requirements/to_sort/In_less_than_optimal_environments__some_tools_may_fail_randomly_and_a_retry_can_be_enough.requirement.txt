@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "In less than optimal environments, some tools may fail randomly and a retry can be enough" ,
 
 DESCRIPTION => "In less than optimal environments, some tools may fail randomly and a retry can be enough",

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Intercontinental build',
 
 DESCRIPTION => 'Intercontinental build',

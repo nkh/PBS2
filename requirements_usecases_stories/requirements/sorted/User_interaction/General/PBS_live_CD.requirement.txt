@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'PBS live CD',
 
 DESCRIPTION => 'PBS live CD',

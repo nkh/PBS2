@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'change name from triggered to matched in dependers',
 
 DESCRIPTION => 'change name from triggered to matched in dependers',

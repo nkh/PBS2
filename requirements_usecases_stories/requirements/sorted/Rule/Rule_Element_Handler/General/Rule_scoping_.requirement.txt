@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Rule scoping:',
 
 DESCRIPTION => 'Rule scoping:',
@@ -14,12 +15,14 @@ LONG_DESCRIPTION => <<'EOD',
 		TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME =>
 		SCOPED_RULES => [\\\\\\\'name\\\\\\\', \\\\\\\'name2],
 		...
 		or SCOPE_TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => \\\\\\\'name\\\\\\\'
 		
 		or negative scope, IE disabling specific rules. this is very usefull for conditional rules where a node might be 

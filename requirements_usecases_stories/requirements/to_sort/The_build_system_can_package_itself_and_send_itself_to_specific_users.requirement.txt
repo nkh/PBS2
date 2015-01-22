@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "The build system can package itself and send itself to specific users" ,
 
 DESCRIPTION => "The build system can package itself and send itself to specific users",

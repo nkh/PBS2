@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "if a pbsfile is loaded jsut to find out how to rebuild a node, a cache could be used to optimize away the loading" ,
 
 DESCRIPTION => "if a pbsfile is loaded jsut to find out how to rebuild a node, a cache could be used to optimize away the loading",

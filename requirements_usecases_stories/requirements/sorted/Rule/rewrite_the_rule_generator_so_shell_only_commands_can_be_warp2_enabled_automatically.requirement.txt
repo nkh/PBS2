@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'rewrite the rule generator so shell only commands can be warp2 enabled automatically',
 
 DESCRIPTION => 'rewrite the rule generator so shell only commands can be warp2 enabled automatically',

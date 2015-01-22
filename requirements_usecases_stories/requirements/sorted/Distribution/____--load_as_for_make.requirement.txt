@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => '... --load as for make',
 
 DESCRIPTION => '... --load as for make',

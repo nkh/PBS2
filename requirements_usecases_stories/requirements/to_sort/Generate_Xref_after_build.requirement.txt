@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Generate Xref after build" ,
 
 DESCRIPTION => "Generate Xref after build",

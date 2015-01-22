@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'watch server http interface',
 
 DESCRIPTION => 'watch server http interface',

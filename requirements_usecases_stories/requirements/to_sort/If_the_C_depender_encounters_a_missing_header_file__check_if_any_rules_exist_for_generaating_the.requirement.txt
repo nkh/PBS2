@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "If the C depender encounters a missing header file, check if any rules exist for generaating the" ,
 
 DESCRIPTION => "If the C depender encounters a missing header file, check if any rules exist for generaating the",

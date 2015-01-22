@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'node_specific_build_server',
 
 DESCRIPTION => 'it shall be possible to explicitely set the build server for a

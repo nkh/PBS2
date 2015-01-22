@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => '^ C dependencies cache doesn\'t rebuild ancestors properly',
 
 DESCRIPTION => '^ C dependencies cache doesn\'t rebuild ancestors properly',

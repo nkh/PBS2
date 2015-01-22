@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "After MW is implemented, implement a mechanism that automatically merges/groups microwarps together" ,
 
 DESCRIPTION => "After MW is implemented, implement a mechanism that automatically merges/groups microwarps together",

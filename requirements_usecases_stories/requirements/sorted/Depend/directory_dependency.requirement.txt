@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'directory_dependency',
 
 DESCRIPTION => 'group all the files in a directory as a single dependency',

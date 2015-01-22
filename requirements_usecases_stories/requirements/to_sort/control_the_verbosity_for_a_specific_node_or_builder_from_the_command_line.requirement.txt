@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "control the verbosity for a specific node or builder from the command line" ,
 
 DESCRIPTION => "control the verbosity for a specific node or builder from the command line",

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Terminal output can be controlled per Pbsfile loading or node" ,
 
 DESCRIPTION => "Terminal output can be controlled per Pbsfile loading or node",

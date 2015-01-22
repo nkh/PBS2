@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Automatic lookup of binary repository when the build system is given a version controlled" ,
 
 DESCRIPTION => "Automatic lookup of binary repository when the build system is given a version controlled",

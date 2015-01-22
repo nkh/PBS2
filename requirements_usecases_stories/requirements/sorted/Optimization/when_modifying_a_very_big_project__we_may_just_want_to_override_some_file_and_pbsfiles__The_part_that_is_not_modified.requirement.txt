@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'when modifying a very big project, we may just want to override some file and pbsfiles. The part that is not modified',
 
 DESCRIPTION => 'when modifying a very big project, we may just want to override some file and pbsfiles. The part that is not modified',

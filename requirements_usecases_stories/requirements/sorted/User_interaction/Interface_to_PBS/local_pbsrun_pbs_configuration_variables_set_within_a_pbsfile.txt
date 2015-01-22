@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "local_pbsrun_pbs_configuration_variables_set_within_a_pbsfile" ,
 
 DESCRIPTION => "local_pbsrun_pbs_configuration_variables_set_within_a_pbsfile",

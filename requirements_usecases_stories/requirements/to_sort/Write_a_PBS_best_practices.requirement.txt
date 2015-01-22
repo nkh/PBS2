@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Write a PBS best practices" ,
 
 DESCRIPTION => "Write a PBS best practices",

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Interaction with nodes',
 
 DESCRIPTION => 'Interaction with nodes',

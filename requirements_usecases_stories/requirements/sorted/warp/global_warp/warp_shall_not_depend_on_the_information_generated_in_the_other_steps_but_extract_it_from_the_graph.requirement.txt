@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'warp shall not depend on the information generated in the other steps but extract it from the graph',
 
 DESCRIPTION => 'warp shall not depend on the information generated in the other steps but extract it from the graph',

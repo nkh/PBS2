@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'SDE allows the replacement of nodes in the graph. How can we handle this in a configuration?',
 
 DESCRIPTION => 'SDE allows the replacement of nodes in the graph. How can we handle this in a configuration?',

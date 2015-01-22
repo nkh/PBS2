@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => '... Defered build: build only what is needed to work now but Q the less important nodes (ex doc)',
 
 DESCRIPTION => '... Defered build: build only what is needed to work now but Q the less important nodes (ex doc)',

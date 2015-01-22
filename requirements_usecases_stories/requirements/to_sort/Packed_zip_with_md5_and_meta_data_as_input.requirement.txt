@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Packed zip with md5 and meta data as input" ,
 
 DESCRIPTION => "Packed zip with md5 and meta data as input",

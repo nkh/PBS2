@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'node_detriggering',
 
 DESCRIPTION => 'nodes building to the same functional content shall

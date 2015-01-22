@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => '-e $file (in Check) could be replaced by a md5 check that would most likely be in the cache',
 
 DESCRIPTION => '-e $file (in Check) could be replaced by a md5 check that would most likely be in the cache',

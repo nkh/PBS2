@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Data gathering API" ,
 
 DESCRIPTION => "There shall be a data gathering API",

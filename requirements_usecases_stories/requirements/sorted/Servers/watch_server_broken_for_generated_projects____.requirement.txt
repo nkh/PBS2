@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'watch server broken for generated projects !!?',
 
 DESCRIPTION => 'watch server broken for generated projects !!?',

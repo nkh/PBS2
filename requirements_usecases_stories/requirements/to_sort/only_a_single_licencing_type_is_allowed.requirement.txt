@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "only a single licencing type is allowed" ,
 
 DESCRIPTION => "only a single licencing type is allowed",
@@ -11,6 +12,7 @@ LONG_DESCRIPTION => <<"EOD",
 		TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'rule name,
 		REGEX => qr/a/,
 		LICENCING => 'EMP' ;
@@ -19,6 +21,7 @@ NAME => 'rule name,
 		TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'rule name,
 		REGEX => qr/./,
 		LICENCING => 'GPL' ;

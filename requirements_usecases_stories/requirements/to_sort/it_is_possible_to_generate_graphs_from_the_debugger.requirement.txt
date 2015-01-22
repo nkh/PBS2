@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "it is possible to generate graphs from the debugger" ,
 
 DESCRIPTION => "it is possible to generate graphs from the debugger",

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'parallel_md5',
 
 DESCRIPTION => 'run md5 computation in parallel',

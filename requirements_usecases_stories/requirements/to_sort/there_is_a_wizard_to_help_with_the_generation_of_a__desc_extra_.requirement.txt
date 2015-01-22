@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "there is a wizard to help with the generation of a 'desc.extra'" ,
 
 DESCRIPTION => "there is a wizard to help with the generation of a 'desc.extra'",

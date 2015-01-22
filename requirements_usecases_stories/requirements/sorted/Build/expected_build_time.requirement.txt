@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'expected_build_time',
 
 DESCRIPTION => 'a rebuild should display the expected build time based on

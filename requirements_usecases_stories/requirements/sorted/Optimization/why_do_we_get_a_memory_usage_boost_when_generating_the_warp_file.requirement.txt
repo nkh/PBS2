@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'why do we get a memory usage boost when generating the warp file',
 
 DESCRIPTION => 'why do we get a memory usage boost when generating the warp file',

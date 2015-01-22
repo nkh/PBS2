@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'system libraries should also be dependencies',
 
 DESCRIPTION => 'system libraries should also be dependencies',

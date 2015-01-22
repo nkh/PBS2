@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'timing/stat info: have an option to name the file where the info should be saved',
 
 DESCRIPTION => 'timing/stat info: have an option to name the file where the info should be saved',

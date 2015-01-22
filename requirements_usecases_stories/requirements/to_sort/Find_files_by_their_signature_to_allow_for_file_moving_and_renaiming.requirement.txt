@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Find files by their signature to allow for file moving and renaiming" ,
 
 DESCRIPTION => "Find files by their signature to allow for file moving and renaiming",

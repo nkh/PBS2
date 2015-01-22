@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Either handle  or reduce long path names" ,
 
 DESCRIPTION => "Either handle  or reduce long path names",

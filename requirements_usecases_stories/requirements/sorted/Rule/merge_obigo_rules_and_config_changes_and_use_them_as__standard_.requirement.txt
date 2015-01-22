@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'merge obigo rules and config changes and use them as standard',
 
 DESCRIPTION => 'merge obigo rules and config changes and use them as standard',

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'add possibility to register plugins (specially EvaluateShellCommand) per node',
 
 DESCRIPTION => 'add possibility to register plugins (specially EvaluateShellCommand) per node',

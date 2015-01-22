@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'single run variant builds',
 
 DESCRIPTION => 'single run variant builds',

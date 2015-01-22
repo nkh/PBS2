@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'use $node->GetLocatedPath() to implements locate cache',
 
 DESCRIPTION => 'use $node->GetLocatedPath() to implements locate cache',

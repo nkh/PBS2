@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'lint mode (might be possible to do in a post pbs)',
 
 DESCRIPTION => 'lint mode (might be possible to do in a post pbs)',

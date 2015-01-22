@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'gtg_gm 1+ seems to crash GraphViz when used with gtg_p',
 
 DESCRIPTION => 'gtg_gm 1+ seems to crash GraphViz when used with gtg_p',

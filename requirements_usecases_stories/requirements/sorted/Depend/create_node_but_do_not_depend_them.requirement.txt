@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'create node but do not depend them',
 
 DESCRIPTION => 'create node but do not depend them',

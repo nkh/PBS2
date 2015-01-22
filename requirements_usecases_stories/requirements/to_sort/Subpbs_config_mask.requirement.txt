@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Subpbs config mask" ,
 
 DESCRIPTION => "Subpbs config mask",

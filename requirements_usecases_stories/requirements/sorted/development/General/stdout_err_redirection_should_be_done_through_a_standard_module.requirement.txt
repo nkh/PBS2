@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'stdout/err redirection should be done through a standard module',
 
 DESCRIPTION => 'stdout/err redirection should be done through a standard module',

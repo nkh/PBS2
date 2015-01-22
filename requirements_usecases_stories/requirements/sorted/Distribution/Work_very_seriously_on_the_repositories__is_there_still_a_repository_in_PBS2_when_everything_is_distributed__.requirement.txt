@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Work very seriously on the repositories (is there still a repository in PBS2 when everything is distributed?)',
 
 DESCRIPTION => 'Work very seriously on the repositories (is there still a repository in PBS2 when everything is distributed?)',

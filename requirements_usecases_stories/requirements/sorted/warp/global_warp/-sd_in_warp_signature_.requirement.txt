@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => '-sd in warp signature?',
 
 DESCRIPTION => '-sd in warp signature?',

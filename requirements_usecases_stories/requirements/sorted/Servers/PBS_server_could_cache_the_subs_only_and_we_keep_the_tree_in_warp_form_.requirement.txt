@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'PBS server could cache the subs only and we keep the tree in warp form.',
 
 DESCRIPTION => 'PBS server could cache the subs only and we keep the tree in warp form.',

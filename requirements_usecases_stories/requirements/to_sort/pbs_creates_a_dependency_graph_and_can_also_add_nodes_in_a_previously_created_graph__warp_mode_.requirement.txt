@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "pbs creates a dependency graph and can also add nodes in a previously created graph (warp mode)" ,
 
 DESCRIPTION => "pbs creates a dependency graph and can also add nodes in a previously created graph (warp mode)",

@@ -3,6 +3,7 @@ It is possible to declare the licencing type of nodes
 		TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'rule name,
 		REGEX => qr//,
 		LICENCING => 'EMP' ;
@@ -13,6 +14,7 @@ only a single licencing type is allowed
 		TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'rule name,
 		REGEX => qr/a/,
 		LICENCING => 'EMP' ;
@@ -21,6 +23,7 @@ NAME => 'rule name,
 		TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'rule name,
 		REGEX => qr/./,
 		LICENCING => 'GPL' ;
@@ -39,6 +42,7 @@ licencing types are checked for validity (can't use a non declared type)
 		TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'rule name,
 		REGEX => qr/./,
 		LICENCING => 'GPL' ;
@@ -71,6 +75,7 @@ licencing can only be set by authorized persons
 		TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'rule name,
 		REGEX => qr/./,
 		LICENCING => GetLicence() ;

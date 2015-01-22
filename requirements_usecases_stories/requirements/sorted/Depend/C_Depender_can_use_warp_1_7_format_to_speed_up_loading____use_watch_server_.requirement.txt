@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'C Depender can use warp 1.7 format to speed up loading (+ use watch server)',
 
 DESCRIPTION => 'C Depender can use warp 1.7 format to speed up loading (+ use watch server)',

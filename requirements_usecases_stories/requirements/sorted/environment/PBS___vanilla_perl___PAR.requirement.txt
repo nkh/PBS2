@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'PBS + vanilla perl + PAR',
 
 DESCRIPTION => 'PBS + vanilla perl + PAR',

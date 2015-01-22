@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Warp signature should depend on all the configs not only a choosen few',
 
 DESCRIPTION => 'Warp signature should depend on all the configs not only a choosen few',

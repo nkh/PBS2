@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'lint all module, pass them through the verification modules from CPAN',
 
 DESCRIPTION => 'lint all module, pass them through the verification modules from CPAN',

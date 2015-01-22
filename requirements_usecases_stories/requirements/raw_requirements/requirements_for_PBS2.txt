@@ -434,6 +434,7 @@ many to one dependency in a single rule
 		AR 
 			UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => ...
 			REGEX => A
 			REGEX => B
@@ -648,6 +649,7 @@ Idea: Variables are assigned through rules
 	AR
 		UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => the_variable
 		VALUE => 42
 
@@ -700,6 +702,7 @@ a reference to a REH is inlined when used
 	REH
 		UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => the_name_that_references_the_reh
 		something => ...
 		something_else => ...
@@ -904,6 +907,7 @@ Temporary environment changes in Rules
 	AR
 		UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => '',
 		OTHER_REH => ...,
 		ENV => {xxx => 1, yyy => get_config()}
@@ -912,6 +916,7 @@ NAME => '',
 	AR
 		UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => '',
 		SCOPED_ENV =>
 			{
@@ -923,6 +928,7 @@ NAME => '',
 	AR
 		UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => '',
 		DUMP_ENV => {log = 1, ...},
 
@@ -934,6 +940,7 @@ Formatting
 		AR
 			UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => '',
 			REH => {...},
 			...
@@ -943,6 +950,7 @@ NAME => '',
 		
 		UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => '',
 		REH => {...},
 		...

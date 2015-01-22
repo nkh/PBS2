@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'it shall be possible to trigger nodes, branches from the gui (simulate modifications)',
 
 DESCRIPTION => 'it shall be possible to trigger nodes, branches from the gui (simulate modifications)',

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'timing by pbsfile (keep stats, depth, time, parent, node to depend)',
 
 DESCRIPTION => 'timing by pbsfile (keep stats, depth, time, parent, node to depend)',

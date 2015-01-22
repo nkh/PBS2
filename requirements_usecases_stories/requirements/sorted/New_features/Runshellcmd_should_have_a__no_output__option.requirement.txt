@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Runshellcmd should have a \'no output\' option',
 
 DESCRIPTION => 'Runshellcmd should have a \'no output\' option',

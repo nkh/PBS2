@@ -4,6 +4,7 @@ ORIGINS => ['nadim'],
 CREATORS => ['qkolgri'],
 
 UUID => undef,
+CATEGORIES => [],
 NAME => 'automatically analyze build error',
 
 DESCRIPTION => 'Automatically analyze the build errors and suggest solutions.',

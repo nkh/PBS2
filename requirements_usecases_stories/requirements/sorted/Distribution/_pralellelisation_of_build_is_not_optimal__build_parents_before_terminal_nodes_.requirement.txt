@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => '_pralellelisation of build is not optimal, build parents before terminal nodes.',
 
 DESCRIPTION => '_pralellelisation of build is not optimal, build parents before terminal nodes.',

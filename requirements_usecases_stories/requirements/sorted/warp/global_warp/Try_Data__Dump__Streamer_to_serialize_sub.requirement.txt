@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Try Data::Dump::Streamer to serialize sub',
 
 DESCRIPTION => 'Try Data::Dump::Streamer to serialize sub',

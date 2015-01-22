@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'always_generate_a_build_buffer',
 
 DESCRIPTION => 'always generate a build buffer',

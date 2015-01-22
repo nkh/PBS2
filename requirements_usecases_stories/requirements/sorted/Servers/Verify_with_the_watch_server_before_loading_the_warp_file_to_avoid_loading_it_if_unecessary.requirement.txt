@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Verify with the watch server before loading the warp file to avoid loading it if unecessary',
 
 DESCRIPTION => 'Verify with the watch server before loading the warp file to avoid loading it if unecessary',

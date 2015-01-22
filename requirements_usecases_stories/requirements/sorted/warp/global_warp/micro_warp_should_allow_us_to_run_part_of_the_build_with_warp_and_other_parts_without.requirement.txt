@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'micro warp should allow us to run part of the build with warp and other parts without',
 
 DESCRIPTION => 'micro warp should allow us to run part of the build with warp and other parts without',

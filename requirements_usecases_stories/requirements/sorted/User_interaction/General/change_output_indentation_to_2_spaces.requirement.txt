@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'change output indentation to 2 spaces',
 
 DESCRIPTION => 'change output indentation to 2 spaces',

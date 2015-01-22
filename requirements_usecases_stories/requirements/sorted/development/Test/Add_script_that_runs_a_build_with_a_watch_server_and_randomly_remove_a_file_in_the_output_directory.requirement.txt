@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Add script that runs a build with a watch server and randomly remove a file in the output directory',
 
 DESCRIPTION => 'Add script that runs a build with a watch server and randomly remove a file in the output directory',

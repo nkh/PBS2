@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'extra arguments to depender should be passed as a ref to @',
 
 DESCRIPTION => 'extra arguments to depender should be passed as a ref to @',

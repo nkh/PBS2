@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => '-gtg_html: insertion rule looks weird!',
 
 DESCRIPTION => '-gtg_html: insertion rule looks weird!',

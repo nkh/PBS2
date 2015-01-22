@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'web interface to pbs2',
 
 DESCRIPTION => 'web interface to pbs2',

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'At check or just after, a 30 MB memory usage boost appears???',
 
 DESCRIPTION => 'At check or just after, a 30 MB memory usage boost appears???',

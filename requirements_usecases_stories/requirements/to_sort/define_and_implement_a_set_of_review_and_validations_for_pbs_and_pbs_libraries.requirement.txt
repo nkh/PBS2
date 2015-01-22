@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "define and implement a set of review and validations for pbs and pbs libraries" ,
 
 DESCRIPTION => "define and implement a set of review and validations for pbs and pbs libraries",

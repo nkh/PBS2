@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'display files left to check instead for rotor',
 
 DESCRIPTION => 'display files left to check instead for rotor',

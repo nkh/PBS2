@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'explain creators and what they should do',
 
 DESCRIPTION => 'explain creators and what they should do',

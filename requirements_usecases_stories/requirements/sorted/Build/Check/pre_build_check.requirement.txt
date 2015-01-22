@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Actions may take place long after a build start" ,
 
 DESCRIPTION => "Actions may take place long after a build start",

@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Pbs accepts multiple target@toot" ,
 
 DESCRIPTION => "Pbs accepts multiple target@toot",

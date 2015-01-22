@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "rules can save information in the warp files and digests" ,
 
 DESCRIPTION => "rules can save information in the warp files and digests",

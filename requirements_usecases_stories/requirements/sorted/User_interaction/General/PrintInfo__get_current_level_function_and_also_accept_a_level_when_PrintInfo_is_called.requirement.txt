@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'PrintInfo: get current level function and also accept a level when PrintInfo is called',
 
 DESCRIPTION => 'PrintInfo: get current level function and also accept a level when PrintInfo is called',

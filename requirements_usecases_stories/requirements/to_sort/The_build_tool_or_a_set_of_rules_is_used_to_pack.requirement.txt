@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "The build tool or a set of rules is used to pack" ,
 
 DESCRIPTION => "The build tool or a set of rules is used to pack",

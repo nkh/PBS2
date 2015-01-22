@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Cache time varies on node/build type" ,
 
 DESCRIPTION => "Cache time varies on node/build type",

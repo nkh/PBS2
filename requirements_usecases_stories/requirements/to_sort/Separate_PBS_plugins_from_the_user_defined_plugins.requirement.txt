@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Separate PBS plugins from the user defined plugins" ,
 
 DESCRIPTION => "Separate PBS plugins from the user defined plugins",

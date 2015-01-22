@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Creator/Immediate build/incomplete dependencies:',
 
 DESCRIPTION => 'Creator/Immediate build/incomplete dependencies:',

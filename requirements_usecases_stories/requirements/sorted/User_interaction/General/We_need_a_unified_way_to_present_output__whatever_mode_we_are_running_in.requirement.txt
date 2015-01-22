@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'We need a unified way to present output, whatever mode we are running in',
 
 DESCRIPTION => 'We need a unified way to present output, whatever mode we are running in',

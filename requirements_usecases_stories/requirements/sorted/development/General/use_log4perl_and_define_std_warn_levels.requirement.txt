@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'use log4perl and define std warn levels',
 
 DESCRIPTION => 'use log4perl and define std warn levels',

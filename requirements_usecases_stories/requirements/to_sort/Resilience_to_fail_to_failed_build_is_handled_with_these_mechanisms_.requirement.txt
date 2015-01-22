@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Resilience to fail to failed build is handled with these mechanisms:" ,
 
 DESCRIPTION => "Resilience to fail to failed build is handled with these mechanisms:",

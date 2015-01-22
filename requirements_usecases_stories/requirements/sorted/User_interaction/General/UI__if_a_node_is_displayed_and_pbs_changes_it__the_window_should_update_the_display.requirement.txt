@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'UI, if a node is displayed and pbs changes it, the window should update the display',
 
 DESCRIPTION => 'UI, if a node is displayed and pbs changes it, the window should update the display',

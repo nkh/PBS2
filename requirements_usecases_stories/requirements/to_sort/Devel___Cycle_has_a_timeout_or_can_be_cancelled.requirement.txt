@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Devel:: Cycle has a timeout or can be cancelled" ,
 
 DESCRIPTION => "Devel:: Cycle has a timeout or can be cancelled",

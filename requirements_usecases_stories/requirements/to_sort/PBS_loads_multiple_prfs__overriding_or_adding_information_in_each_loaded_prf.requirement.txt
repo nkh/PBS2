@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "PBS loads multiple prfs, overriding or adding information in each loaded prf" ,
 
 DESCRIPTION => "PBS loads multiple prfs, overriding or adding information in each loaded prf",

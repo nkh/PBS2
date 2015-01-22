@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Persistant rule elements:',
 
 DESCRIPTION => 'Persistant rule elements:',

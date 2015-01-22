@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Config equality checking is for any perl data not only scalar variables" ,
 
 DESCRIPTION => "Config equality checking is for any perl data not only scalar variables",

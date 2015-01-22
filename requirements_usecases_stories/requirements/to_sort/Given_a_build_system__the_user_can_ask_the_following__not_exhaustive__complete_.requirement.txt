@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Given a build system, the user can ask the following (not exhaustive, complete)" ,
 
 DESCRIPTION => "Given a build system, the user can ask the following (not exhaustive, complete)",

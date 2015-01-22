@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Fetchers',
 
 DESCRIPTION => 'a mechanism to fetch data',

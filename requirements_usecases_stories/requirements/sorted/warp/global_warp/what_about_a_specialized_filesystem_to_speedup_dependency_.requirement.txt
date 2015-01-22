@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'what about a specialized filesystem to speedup dependency?',
 
 DESCRIPTION => 'what about a specialized filesystem to speedup dependency?',

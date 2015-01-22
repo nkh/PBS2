@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Reduce memory usage (2 GB is too little with 50_000 nodes)',
 
 DESCRIPTION => 'Reduce memory usage (2 GB is too little with 50_000 nodes)',

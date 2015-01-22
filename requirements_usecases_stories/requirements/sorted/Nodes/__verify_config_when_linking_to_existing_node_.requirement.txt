@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => '_ verify config when linking to existing node?',
 
 DESCRIPTION => '_ verify config when linking to existing node?',

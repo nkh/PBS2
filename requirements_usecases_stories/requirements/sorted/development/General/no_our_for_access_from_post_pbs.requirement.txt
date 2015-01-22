@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'no our for access from post pbs',
 
 DESCRIPTION => 'no our for access from post pbs',

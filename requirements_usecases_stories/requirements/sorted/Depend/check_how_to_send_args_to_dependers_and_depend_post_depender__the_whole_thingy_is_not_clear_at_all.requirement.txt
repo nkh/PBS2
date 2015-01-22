@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'check how to send args to dependers and depend post depender, the whole thingy is not clear at all',
 
 DESCRIPTION => 'check how to send args to dependers and depend post depender, the whole thingy is not clear at all',

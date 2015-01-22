@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'language simplified should also handle a plugin to make it possible to add, say, $build_directory, ...',
 
 DESCRIPTION => 'language simplified should also handle a plugin to make it possible to add, say, $build_directory, ...',

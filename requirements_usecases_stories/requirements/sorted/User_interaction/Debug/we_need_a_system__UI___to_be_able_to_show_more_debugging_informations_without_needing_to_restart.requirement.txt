@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'we need a system (UI?) to be able to show more debugging informations without needing to restart',
 
 DESCRIPTION => 'we need a system (UI?) to be able to show more debugging informations without needing to restart',

@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "run an updatedb like for the distributed pbs nodes" ,
 
 DESCRIPTION => "run an updatedb like for the distributed pbs nodes",

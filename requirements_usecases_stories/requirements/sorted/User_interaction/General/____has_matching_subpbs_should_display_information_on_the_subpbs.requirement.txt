@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => '... has matching subpbs should display information on the subpbs',
 
 DESCRIPTION => '... has matching subpbs should display information on the subpbs',

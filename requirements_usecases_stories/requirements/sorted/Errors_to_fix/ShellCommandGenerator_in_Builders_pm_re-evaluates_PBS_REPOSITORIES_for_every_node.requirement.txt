@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'ShellCommandGenerator in Builders.pm re-evaluates PBS_REPOSITORIES for every node',
 
 DESCRIPTION => 'ShellCommandGenerator in Builders.pm re-evaluates PBS_REPOSITORIES for every node',

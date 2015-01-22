@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'save_configs and load_config',
 
 DESCRIPTION => 'save_configs and load_config',

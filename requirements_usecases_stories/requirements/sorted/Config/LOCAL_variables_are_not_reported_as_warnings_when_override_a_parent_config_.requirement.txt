@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'LOCAL variables are not reported as warnings when override a parent config!',
 
 DESCRIPTION => 'LOCAL variables are not reported as warnings when override a parent config!',

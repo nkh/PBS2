@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "rules can load information from digests/warp" ,
 
 DESCRIPTION => "rules can load information from digests/warp",

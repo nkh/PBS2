@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'make all switches act on a specific PBS load package only',
 
 DESCRIPTION => 'make all switches act on a specific PBS load package only',

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => '#C Depender and builder should fall back to the normal C depending if no corresponding object file is found in the graph',
 
 DESCRIPTION => '#C Depender and builder should fall back to the normal C depending if no corresponding object file is found in the graph',

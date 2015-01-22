@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => '_ We rebuild too much! when C_depender changes, we should rebuild only if the dependencies change md5.',
 
 DESCRIPTION => '_ We rebuild too much! when C_depender changes, we should rebuild only if the dependencies change md5.',

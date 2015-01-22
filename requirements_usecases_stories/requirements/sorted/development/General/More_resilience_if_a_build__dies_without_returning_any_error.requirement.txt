@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'More resilience if a build  dies without returning any error',
 
 DESCRIPTION => 'More resilience if a build  dies without returning any error',

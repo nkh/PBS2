@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Extract info from pbsfile and generate a graph (overview)',
 
 DESCRIPTION => 'Extract info from pbsfile and generate a graph (overview)',

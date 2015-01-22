@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "RSS in PBS to let users know what is new in the build, libs, ..." ,
 
 DESCRIPTION => "RSS in PBS to let users know what is new in the build, libs, ...",

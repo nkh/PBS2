@@ -3,6 +3,7 @@ TYPE => 'requirement',
 
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Rule arguments and Node subs',
 
 DESCRIPTION => 'Rule arguments and Node subs',

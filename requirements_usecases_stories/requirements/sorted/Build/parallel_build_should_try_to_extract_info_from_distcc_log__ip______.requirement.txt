@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'parallel build should try to extract info from distcc log (ip, ...)',
 
 DESCRIPTION => 'parallel build should try to extract info from distcc log (ip, ...)',

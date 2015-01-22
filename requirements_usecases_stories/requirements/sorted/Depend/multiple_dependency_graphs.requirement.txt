@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'multiple_dependency_graphs',
 
 DESCRIPTION => 'handle multiple dependency graph i a single pbs run',

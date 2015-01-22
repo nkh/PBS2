@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "this may be a nice utility / test" ,
 
 DESCRIPTION => "this may be a nice utility / test",

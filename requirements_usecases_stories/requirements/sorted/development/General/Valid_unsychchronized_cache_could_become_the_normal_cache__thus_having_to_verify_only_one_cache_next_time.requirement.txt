@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Valid unsychchronized cache could become the normal cache, thus having to verify only one cache next time',
 
 DESCRIPTION => 'Valid unsychchronized cache could become the normal cache, thus having to verify only one cache next time',

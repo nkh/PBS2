@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'it should be possible to generate an executable pbs with all the dependencies the project have so pbs and the project can be delivered together',
 
 DESCRIPTION => 'it should be possible to generate an executable pbs with all the dependencies the project have so pbs and the project can be delivered together',

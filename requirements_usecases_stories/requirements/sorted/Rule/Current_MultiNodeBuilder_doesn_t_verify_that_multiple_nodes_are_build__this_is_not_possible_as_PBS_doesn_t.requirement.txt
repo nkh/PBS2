@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Current MultiNodeBuilder doesn\'t verify that multiple nodes are build. this is not possible as PBS doesn\'t',
 
 DESCRIPTION => 'Current MultiNodeBuilder doesn\'t verify that multiple nodes are build. this is not possible as PBS doesn\'t',

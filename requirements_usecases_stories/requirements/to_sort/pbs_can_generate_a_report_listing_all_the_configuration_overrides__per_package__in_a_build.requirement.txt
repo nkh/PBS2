@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "pbs can generate a report listing all the configuration overrides, per package, in a build" ,
 
 DESCRIPTION => "pbs can generate a report listing all the configuration overrides, per package, in a build",

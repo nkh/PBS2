@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME =>  "configuration history in log" ,
 
 DESCRIPTION => "",

@@ -48,6 +48,7 @@ REH aliases
 	
 PBS2 prototype has two special REHs, UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME and REGEX
 	REGEX should be a phase and match any REH
 	Name is the only thing that we really need, a rul without matcher is OK, but we should warn
@@ -280,6 +281,7 @@ Breakpoints as REH
 		AddRule
 			UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'insertion breakpoint test',
 			MATCHES => '.',
 			BREAKPOINT =>
@@ -423,6 +425,7 @@ Node rule scoping vs node typing
 				MATCHES =>
 				MATCHES_UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAMED
 			
 			
@@ -708,6 +711,7 @@ resource specific for a group of nodes
 		AddRule
 			UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => resource,
 			COMMENT => resource for all node in the package, declare within rule for private/scoped usage
 			IMMEDIATE_BUILD => 1, #if needed during depend otherwith will be created at build time

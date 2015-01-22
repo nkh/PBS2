@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Add the delete random files in the out directory to the PBS distro',
 
 DESCRIPTION => 'Add the delete random files in the out directory to the PBS distro',

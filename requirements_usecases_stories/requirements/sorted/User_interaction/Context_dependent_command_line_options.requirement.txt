@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Context dependent command line options." ,
 
 DESCRIPTION => "It shall be possible to define user option at the sub depend level",

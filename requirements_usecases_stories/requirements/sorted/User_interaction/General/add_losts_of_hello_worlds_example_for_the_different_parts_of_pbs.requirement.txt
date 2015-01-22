@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'add losts of hello worlds example for the different parts of pbs',
 
 DESCRIPTION => 'add losts of hello worlds example for the different parts of pbs',

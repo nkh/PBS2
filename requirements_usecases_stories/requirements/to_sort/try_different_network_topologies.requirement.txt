@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "try different network topologies" ,
 
 DESCRIPTION => "try different network topologies",

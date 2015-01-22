@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'debug application to show what is live in the pbs2 deamon (list; search; sort) and eventually',
 
 DESCRIPTION => 'debug application to show what is live in the pbs2 deamon (list; search; sort) and eventually',

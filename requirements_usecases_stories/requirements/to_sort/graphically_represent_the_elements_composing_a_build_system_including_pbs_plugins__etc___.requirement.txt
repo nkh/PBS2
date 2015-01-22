@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "graphically represent the elements composing a build system including pbs plugins, etc..." ,
 
 DESCRIPTION => "graphically represent the elements composing a build system including pbs plugins, etc...",

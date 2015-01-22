@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Support for remote build scheduling via XML-RPC, DBus, avahi.',
 
 DESCRIPTION => 'Support for remote build scheduling via XML-RPC, DBus, avahi.',

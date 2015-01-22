@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "a maintenance process description is developed in parallel with the build system" ,
 
 DESCRIPTION => "a maintenance process description is developed in parallel with the build system",

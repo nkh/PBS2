@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "support Rational Test RealTime" ,
 
 DESCRIPTION => "support Rational Test RealTime",

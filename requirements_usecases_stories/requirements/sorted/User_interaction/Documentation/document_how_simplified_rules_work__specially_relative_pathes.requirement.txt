@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'document how simplified rules work, specially relative pathes',
 
 DESCRIPTION => 'document how simplified rules work, specially relative pathes',

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Rules that adds a subpbs rule at the same time:',
 
 DESCRIPTION => 'Rules that adds a subpbs rule at the same time:',

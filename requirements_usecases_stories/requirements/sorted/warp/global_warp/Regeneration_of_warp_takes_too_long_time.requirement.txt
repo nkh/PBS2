@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Regeneration of warp takes too long time',
 
 DESCRIPTION => 'Regeneration of warp takes too long time',

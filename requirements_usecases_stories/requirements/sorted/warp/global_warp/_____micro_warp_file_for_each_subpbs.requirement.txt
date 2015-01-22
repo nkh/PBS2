@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => '...? micro warp file for each subpbs',
 
 DESCRIPTION => '...? micro warp file for each subpbs',

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'node_build_distribution',
 
 DESCRIPTION => 'if a node does not define a ditributor, it shall be able to

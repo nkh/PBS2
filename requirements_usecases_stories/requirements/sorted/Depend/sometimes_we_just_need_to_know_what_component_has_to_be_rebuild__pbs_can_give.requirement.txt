@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'sometimes we just need to know what component has to be rebuild, pbs can give',
 
 DESCRIPTION => 'sometimes we just need to know what component has to be rebuild, pbs can give',

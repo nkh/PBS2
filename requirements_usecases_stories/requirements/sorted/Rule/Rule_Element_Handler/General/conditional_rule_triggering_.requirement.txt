@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'conditional rule triggering:',
 
 DESCRIPTION => 'conditional rule triggering:',

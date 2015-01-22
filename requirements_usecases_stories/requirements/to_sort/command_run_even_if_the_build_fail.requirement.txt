@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "command run even if the build fail" ,
 
 DESCRIPTION => "command run even if the build fail",

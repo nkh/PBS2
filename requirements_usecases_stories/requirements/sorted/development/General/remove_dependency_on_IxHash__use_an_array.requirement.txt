@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'remove dependency on IxHash, use an array',
 
 DESCRIPTION => 'remove dependency on IxHash, use an array',

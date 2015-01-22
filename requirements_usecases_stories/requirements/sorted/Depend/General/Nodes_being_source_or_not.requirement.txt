@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Nodes being source or not',
 
 DESCRIPTION => 'Nodes being source or not',

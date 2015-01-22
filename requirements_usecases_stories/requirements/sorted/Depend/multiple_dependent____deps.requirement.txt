@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'multiple dependent => deps',
 
 DESCRIPTION => 'multiple dependent => deps',

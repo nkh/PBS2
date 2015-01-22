@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'verify arguments to AdddRule and other front end functions',
 
 DESCRIPTION => 'verify arguments to AdddRule and other front end functions',

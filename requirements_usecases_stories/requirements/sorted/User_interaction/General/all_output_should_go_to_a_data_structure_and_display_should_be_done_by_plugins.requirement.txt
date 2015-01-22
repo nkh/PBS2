@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'all output should go to a data structure and display should be done by plugins',
 
 DESCRIPTION => 'all output should go to a data structure and display should be done by plugins',

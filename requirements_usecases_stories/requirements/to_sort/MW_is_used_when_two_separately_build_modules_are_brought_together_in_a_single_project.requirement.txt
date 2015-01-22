@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "MW is used when two separately build modules are brought together in a single project" ,
 
 DESCRIPTION => "MW is used when two separately build modules are brought together in a single project",

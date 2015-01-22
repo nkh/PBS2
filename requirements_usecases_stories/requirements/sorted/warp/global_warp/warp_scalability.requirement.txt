@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'warp_scalability',
 
 DESCRIPTION => 'warp should scale up as pbs (500_000 nodes)',

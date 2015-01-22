@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "rule definition and/or configuration definition can be disable on a file basis" ,
 
 DESCRIPTION => "rule definition and/or configuration definition can be disable on a file basis",

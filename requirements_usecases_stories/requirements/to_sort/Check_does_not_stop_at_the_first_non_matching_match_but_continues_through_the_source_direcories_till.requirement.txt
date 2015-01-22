@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Check does not stop at the first non matching match but continues through the source direcories till" ,
 
 DESCRIPTION => "Check does not stop at the first non matching match but continues through the source direcories till",

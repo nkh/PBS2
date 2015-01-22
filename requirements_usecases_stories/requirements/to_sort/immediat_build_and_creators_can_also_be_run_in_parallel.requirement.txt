@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "immediat build and creators can also be run in parallel" ,
 
 DESCRIPTION => "immediat build and creators can also be run in parallel",

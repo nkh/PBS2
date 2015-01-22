@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "a simple mechanis,m to allow for user Setup() functions in a subpbs definition" ,
 
 DESCRIPTION => "a simple mechanis,m to allow for user Setup() functions in a subpbs definition",

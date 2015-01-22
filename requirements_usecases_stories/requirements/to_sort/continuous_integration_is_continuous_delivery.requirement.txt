@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "continuous integration is continuous delivery" ,
 
 DESCRIPTION => "continuous integration is continuous delivery",

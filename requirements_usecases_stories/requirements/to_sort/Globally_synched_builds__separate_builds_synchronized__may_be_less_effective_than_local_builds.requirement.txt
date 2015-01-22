@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Globally synched builds (separate builds synchronized) may be less effective than local builds" ,
 
 DESCRIPTION => "Globally synched builds (separate builds synchronized) may be less effective than local builds",

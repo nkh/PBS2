@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Build buffers are distributed in the same file structures as the nodes" ,
 
 DESCRIPTION => "Build buffers are distributed in the same file structures as the nodes",

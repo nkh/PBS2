@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Warp3. Look at the warp tree like a build sequence instead for like a dependency tree. The build sequence becoming PBS',
 
 DESCRIPTION => 'Warp3. Look at the warp tree like a build sequence instead for like a dependency tree. The build sequence becoming PBS',

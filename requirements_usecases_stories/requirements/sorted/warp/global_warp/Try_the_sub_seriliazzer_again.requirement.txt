@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Try the sub seriliazzer again',
 
 DESCRIPTION => 'Try the sub seriliazzer again',

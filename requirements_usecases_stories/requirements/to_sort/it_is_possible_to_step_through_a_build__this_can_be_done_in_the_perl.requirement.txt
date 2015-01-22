@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "it is possible to step through a build. this can be done in the perl" ,
 
 DESCRIPTION => "it is possible to step through a build. this can be done in the perl",

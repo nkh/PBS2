@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => '-tnd doesn\'t show more than 2 levels depth',
 
 DESCRIPTION => '-tnd doesn\'t show more than 2 levels depth',
@@ -14,6 +15,7 @@ LONG_DESCRIPTION => <<'EOD',
 	|- __BUILD_TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME = /mnt/mirror/devel/perl_modules/PerlBuildSystem/Pbsfiles/hello2/world/world.c  [S3]
 	|- __CHECKED = 1  [S4]
 	|- __CONFIG  [H5]
@@ -24,6 +26,7 @@ NAME = /mnt/mirror/devel/perl_modules/PerlBuildSystem/Pbsfiles/hello2/world/worl
 	|- __FIXED_BUILD_TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME = /mnt/mirror/devel/perl_modules/PerlBuildSystem/Pbsfiles/hello2/world/world.c  [S10]
 	|- __HAS_DIGEST = 0  [S11]
 	|- __INSERTED_AT  [H12]
@@ -33,12 +36,14 @@ NAME = /mnt/mirror/devel/perl_modules/PerlBuildSystem/Pbsfiles/hello2/world/worl
 	|- __TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME = ./world/world.c  [S16]
 	|- __PACKAGE = world_world_o_world_world_pl  [S17]
 	`- __PBS_CONFIG  [H18]
 	   `- __RULE_TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME = world/world.o | ./world/world.pl  [S19]
 
 EOD

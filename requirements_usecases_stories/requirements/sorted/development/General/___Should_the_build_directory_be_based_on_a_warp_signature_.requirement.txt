@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => '...Should the build directory be based on a warp signature?',
 
 DESCRIPTION => '...Should the build directory be based on a warp signature?',

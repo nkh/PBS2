@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "rules can define a digest generator as well as a warp element generator" ,
 
 DESCRIPTION => "rules can define a digest generator as well as a warp element generator",

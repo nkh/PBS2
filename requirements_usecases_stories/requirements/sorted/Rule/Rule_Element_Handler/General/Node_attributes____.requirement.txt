@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Node attributes ///',
 
 DESCRIPTION => 'Node attributes ///',
@@ -13,10 +14,12 @@ LONG_DESCRIPTION => <<'EOD',
             TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => \\\\\\\'*.c\\\\\\\',
             ATTRIBUTE => {TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => $anyvalue},
             ATTRIBUTE => ...
 
@@ -39,14 +42,17 @@ Above is nice but forces us to parsing and other unwanted chores.
                {TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => name},
                {TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => name2, ATTRIBUTES => {attribute1 => $something, attribute2 => "something else"}},
                {TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => name3},
                ) ;
 

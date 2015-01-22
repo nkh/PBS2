@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Are the pbsfiles watched?',
 
 DESCRIPTION => 'Are the pbsfiles watched?',

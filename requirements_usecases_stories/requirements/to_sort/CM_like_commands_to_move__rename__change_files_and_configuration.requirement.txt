@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "CM like commands to move, rename, change files and configuration" ,
 
 DESCRIPTION => "CM like commands to move, rename, change files and configuration",

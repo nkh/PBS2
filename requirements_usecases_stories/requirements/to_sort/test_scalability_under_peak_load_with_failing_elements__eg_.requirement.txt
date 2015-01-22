@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "test scalability under peak load with failing elements, eg:" ,
 
 DESCRIPTION => "test scalability under peak load with failing elements, eg:",

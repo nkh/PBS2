@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => '_ INHERITANCE of PBS_CONFIG and CONFIG should be done through reference and override instead for copy',
 
 DESCRIPTION => '_ INHERITANCE of PBS_CONFIG and CONFIG should be done through reference and override instead for copy',

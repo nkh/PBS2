@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'virtual should have digests when they ie depend on variables',
 
 DESCRIPTION => 'virtual should have digests when they ie depend on variables',

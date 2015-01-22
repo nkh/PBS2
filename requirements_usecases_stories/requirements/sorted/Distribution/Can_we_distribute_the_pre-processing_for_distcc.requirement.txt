@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Can we distribute the pre-processing for distcc',
 
 DESCRIPTION => 'Can we distribute the pre-processing for distcc',

@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "source directory can be defined for a sub directory only" ,
 
 DESCRIPTION => "source directory can be defined for a sub directory only",

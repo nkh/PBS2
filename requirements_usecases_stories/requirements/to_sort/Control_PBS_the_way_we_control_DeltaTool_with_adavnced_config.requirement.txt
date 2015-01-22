@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Control PBS the way we control DeltaTool with adavnced config" ,
 
 DESCRIPTION => "Control PBS the way we control DeltaTool with adavnced config",

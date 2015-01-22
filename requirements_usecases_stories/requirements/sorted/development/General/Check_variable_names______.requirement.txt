@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Check variable names .....',
 
 DESCRIPTION => 'Check variable names .....',

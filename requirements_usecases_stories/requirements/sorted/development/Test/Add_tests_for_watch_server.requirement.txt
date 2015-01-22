@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Add tests for watch server',
 
 DESCRIPTION => 'Add tests for watch server',

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'have a swapping policy for the objects live in pbs2 deamon',
 
 DESCRIPTION => 'have a swapping policy for the objects live in pbs2 deamon',

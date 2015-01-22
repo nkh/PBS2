@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "The --help switch shows the switches grouped by categories" ,
 
 DESCRIPTION => "The --help switch shows the switches grouped by categories",

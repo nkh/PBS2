@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'the scheck step could be optimized by using info from the watch server. When running in warp mode',
 
 DESCRIPTION => 'the scheck step could be optimized by using info from the watch server. When running in warp mode',

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'in PBS2 give the config switches the same name and case internaly and externaly',
 
 DESCRIPTION => 'in PBS2 give the config switches the same name and case internaly and externaly',

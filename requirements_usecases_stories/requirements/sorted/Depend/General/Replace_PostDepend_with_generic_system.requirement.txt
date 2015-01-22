@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Replace PostDepend with generic system',
 
 DESCRIPTION => 'Replace PostDepend with generic system',

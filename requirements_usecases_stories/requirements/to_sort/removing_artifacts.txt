@@ -20,6 +20,7 @@ artifact removal
 		TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME =>
 		DEPS =>
 		BUILD =>

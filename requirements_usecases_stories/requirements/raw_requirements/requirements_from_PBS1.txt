@@ -144,6 +144,7 @@ Give an example of how the user can generate a graph (visual, structure, list, .
 			add_rule 
 				UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => statistic
 				REGEX => 
 				DEPENDENTS => project
@@ -154,6 +155,7 @@ NAME => statistic
 			add_rule
 				UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME, REGEX, SUBPBS => ;
 
 Attributes can be associated to, and retrieved from node
@@ -307,6 +309,7 @@ Rules accept named dependencies
 		- %DEPENDENCY_LIST becomes %DEPENDENY_ALL
 		- named dependencies are accessed with %DEPENDENCY_UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME
 
 Allow %VARIABLES to be written lower case
@@ -338,6 +341,7 @@ If pbs mechanism element , like EXPANDER above, can be node specific
 
 REH UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME_DEPENDENCIES
 	- given all the dependencies and sorts them into named dependencies before EXPANDER is called
 
@@ -384,6 +388,7 @@ Warp file contains full path to pbsfiles and pbs liraries
 
 warp 1.8 file contains a full path to BUILD_UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME
 	- makes it impossible to relocate the warp file
 	
@@ -649,6 +654,7 @@ Command line expansion is done by user definable plugin
 	%FILE_TO_BUILD_PATH
 	%FILE_TO_BUILD_UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME
 	%FILE_TO_BUILD_EXT
 
@@ -822,6 +828,7 @@ Rules application order
 
 REH CHECK_SUB_RULES_SET and SUB_RULES_UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAMES
 	- mechanisms to scope rules and verify that they exist in the pbsfile scope
 	- sub rules are defined in the same compilation unit
@@ -991,9 +998,11 @@ REH_COMMAND supports (non limiting)
 	- FILE_TO_BUILD_PATH
 	- FILE_TO_BUILD_UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME
 	- FILE_TO_BUILD_BASEUUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME
 	- FILE_TO_BUILD_NO_EXT
 	- FILE_TO_BUILD

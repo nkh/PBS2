@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'when running -j and doing a lot of depending, forking occures',
 
 DESCRIPTION => 'when running -j and doing a lot of depending, forking occures',

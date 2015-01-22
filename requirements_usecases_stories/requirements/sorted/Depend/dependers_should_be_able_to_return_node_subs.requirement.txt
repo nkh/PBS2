@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'dependers should be able to return node subs',
 
 DESCRIPTION => 'dependers should be able to return node subs',

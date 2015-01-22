@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'some of the display_warp_* switches don\'t works',
 
 DESCRIPTION => 'some of the display_warp_* switches don\'t works',

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'locate source should be cached + it seems that locate is called a bit too often',
 
 DESCRIPTION => 'locate source should be cached + it seems that locate is called a bit too often',

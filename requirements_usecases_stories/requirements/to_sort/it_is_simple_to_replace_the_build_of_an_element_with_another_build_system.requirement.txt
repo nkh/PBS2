@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "it is simple to replace the build of an element with another build system" ,
 
 DESCRIPTION => "it is simple to replace the build of an element with another build system",

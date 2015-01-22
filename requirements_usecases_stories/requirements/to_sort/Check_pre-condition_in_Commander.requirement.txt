@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Check pre-condition in Commander" ,
 
 DESCRIPTION => "Check pre-condition in Commander",

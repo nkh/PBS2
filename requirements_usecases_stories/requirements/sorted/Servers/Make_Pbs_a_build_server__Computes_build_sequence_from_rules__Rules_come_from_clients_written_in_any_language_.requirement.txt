@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Make Pbs a build server. Computes build sequence from rules. Rules come from clients written in any language.',
 
 DESCRIPTION => 'Make Pbs a build server. Computes build sequence from rules. Rules come from clients written in any language.',

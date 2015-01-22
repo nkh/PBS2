@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "remove need for 'verify.pl' by integrating all the tests in the build system code" ,
 
 DESCRIPTION => "remove need for 'verify.pl' by integrating all the tests in the build system code",

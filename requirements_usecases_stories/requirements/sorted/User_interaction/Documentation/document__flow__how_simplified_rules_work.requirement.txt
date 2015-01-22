@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'document (flow) how simplified rules work',
 
 DESCRIPTION => 'document (flow) how simplified rules work',

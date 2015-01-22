@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'through some  ctags and  gcc/xml, we could guess our way through a pbs file',
 
 DESCRIPTION => 'through some  ctags and  gcc/xml, we could guess our way through a pbs file',

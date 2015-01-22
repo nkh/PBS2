@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Add information to node information dump',
 
 DESCRIPTION => 'Add information to node information dump',

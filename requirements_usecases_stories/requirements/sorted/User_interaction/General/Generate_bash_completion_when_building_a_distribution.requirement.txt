@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Generate bash completion when building a distribution',
 
 DESCRIPTION => 'Generate bash completion when building a distribution',

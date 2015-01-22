@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'no globals in packages or subs (is there a pragma for that?)',
 
 DESCRIPTION => 'no globals in packages or subs (is there a pragma for that?)',

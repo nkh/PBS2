@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => '_builders using shell commands only should automatically generate warp2 stubs',
 
 DESCRIPTION => '_builders using shell commands only should automatically generate warp2 stubs',

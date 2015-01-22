@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'output format should use tree like glyphs',
 
 DESCRIPTION => 'output format should use tree like glyphs',

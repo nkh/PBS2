@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "QUERY_WITHOUT_BUILDING" ,
 
 DESCRIPTION => "QUERY_WITHOUT_BUILDING",

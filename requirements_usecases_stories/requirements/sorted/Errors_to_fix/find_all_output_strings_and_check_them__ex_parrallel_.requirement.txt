@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'find all output strings and check them (ex parrallel)',
 
 DESCRIPTION => 'find all output strings and check them (ex parrallel)',

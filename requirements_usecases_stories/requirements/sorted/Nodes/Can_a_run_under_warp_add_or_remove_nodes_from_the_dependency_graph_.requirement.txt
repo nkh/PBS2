@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Can a run under warp add or remove nodes from the dependency graph?',
 
 DESCRIPTION => 'Can a run under warp add or remove nodes from the dependency graph?',

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Find a system to keep files in the fs cache',
 
 DESCRIPTION => 'Find a system to keep files in the fs cache',

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Change ImportTrigger(file) to Import(file, Trigger) ;',
 
 DESCRIPTION => 'Change ImportTrigger(file) to Import(file, Trigger) ;',

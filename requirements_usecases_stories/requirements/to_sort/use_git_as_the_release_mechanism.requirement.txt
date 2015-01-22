@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "use git as the release mechanism" ,
 
 DESCRIPTION => "use git as the release mechanism",

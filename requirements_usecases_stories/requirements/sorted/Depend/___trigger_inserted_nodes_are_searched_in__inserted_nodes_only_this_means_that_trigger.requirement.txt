@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => '...trigger inserted nodes are searched in $inserted_nodes only this means that trigger',
 
 DESCRIPTION => '...trigger inserted nodes are searched in $inserted_nodes only this means that trigger',

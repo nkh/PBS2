@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "any pbs config variable can be set on:" ,
 
 DESCRIPTION => "any pbs config variable can be set on:",

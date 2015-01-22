@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'pbs_scalability',
 
 DESCRIPTION => 'pbs should scale up to 500_000 nodes',

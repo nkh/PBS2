@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'pbs UI should also interface with the pbs server',
 
 DESCRIPTION => 'pbs UI should also interface with the pbs server',

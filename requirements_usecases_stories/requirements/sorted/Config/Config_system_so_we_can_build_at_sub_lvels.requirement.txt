@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Config system so we can build at sub lvels',
 
 DESCRIPTION => 'Config system so we can build at sub lvels',

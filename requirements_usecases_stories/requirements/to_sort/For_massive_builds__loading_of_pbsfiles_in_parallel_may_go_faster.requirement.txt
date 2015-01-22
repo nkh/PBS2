@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "For massive builds, loading of pbsfiles in parallel may go faster" ,
 
 DESCRIPTION => "For massive builds, loading of pbsfiles in parallel may go faster",

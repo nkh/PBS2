@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'libraries are normal dependencies and should not only be part of the config',
 
 DESCRIPTION => 'libraries are normal dependencies and should not only be part of the config',

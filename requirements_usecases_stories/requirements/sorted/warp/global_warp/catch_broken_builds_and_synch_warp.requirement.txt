@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'catch broken builds and synch warp',
 
 DESCRIPTION => 'catch broken builds and synch warp',

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'nodes that are inserted in the build sequence can be build immediatly if',
 
 DESCRIPTION => 'nodes that are inserted in the build sequence can be build immediatly if',

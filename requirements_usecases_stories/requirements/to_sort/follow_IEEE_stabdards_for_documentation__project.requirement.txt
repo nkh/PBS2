@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "follow IEEE stabdards for documentation, project" ,
 
 DESCRIPTION => "follow IEEE stabdards for documentation, project",

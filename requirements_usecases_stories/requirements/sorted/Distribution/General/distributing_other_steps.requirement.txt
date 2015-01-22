@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'distributing other steps',
 
 DESCRIPTION => 'distributing other steps',

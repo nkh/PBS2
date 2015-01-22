@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'time/profile all major steps',
 
 DESCRIPTION => 'time/profile all major steps',

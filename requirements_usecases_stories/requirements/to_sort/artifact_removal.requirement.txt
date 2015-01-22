@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "artifact removal" ,
 
 DESCRIPTION => "artifact removal",
@@ -28,6 +29,7 @@ LONG_DESCRIPTION => <<"EOD",
 		TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME =>
 		DEPS =>
 		BUILD =>

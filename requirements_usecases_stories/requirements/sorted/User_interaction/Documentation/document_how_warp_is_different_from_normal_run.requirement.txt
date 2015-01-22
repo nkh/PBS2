@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'document how warp is different from normal run',
 
 DESCRIPTION => 'document how warp is different from normal run',

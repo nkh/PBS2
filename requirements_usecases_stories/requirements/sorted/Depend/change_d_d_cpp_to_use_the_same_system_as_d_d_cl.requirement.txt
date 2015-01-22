@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'change d:d;cpp to use the same system as d:d:cl',
 
 DESCRIPTION => 'change d:d;cpp to use the same system as d:d:cl',

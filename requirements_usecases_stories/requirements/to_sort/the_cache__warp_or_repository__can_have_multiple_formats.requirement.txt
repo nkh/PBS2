@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "the cache, warp or repository, can have multiple formats" ,
 
 DESCRIPTION => "the cache, warp or repository, can have multiple formats",

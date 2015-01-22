@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "support Parrot to support front ends in other laguages" ,
 
 DESCRIPTION => "support Parrot to support front ends in other laguages",

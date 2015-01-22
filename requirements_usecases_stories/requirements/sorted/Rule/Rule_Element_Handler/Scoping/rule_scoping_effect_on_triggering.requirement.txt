@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'rule scoping effect on triggering',
 
 DESCRIPTION => 'rule scoping effect on triggering',

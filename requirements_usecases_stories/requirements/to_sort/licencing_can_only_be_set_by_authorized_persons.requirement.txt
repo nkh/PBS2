@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "licencing can only be set by authorized persons" ,
 
 DESCRIPTION => "licencing can only be set by authorized persons",
@@ -13,6 +14,7 @@ LONG_DESCRIPTION => <<"EOD",
 		TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'rule name,
 		REGEX => qr/./,
 		LICENCING => GetLicence() ;

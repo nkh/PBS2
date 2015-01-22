@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "External events could trigger pre-emptive actions from pbs" ,
 
 DESCRIPTION => "External events could trigger pre-emptive actions from pbs",

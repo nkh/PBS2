@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "if the different variable configuration for a node are known or can be extracted, all possible combinations" ,
 
 DESCRIPTION => "if the different variable configuration for a node are known or can be extracted, all possible combinations",

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'add pbs packages for',
 
 DESCRIPTION => 'add pbs packages for',

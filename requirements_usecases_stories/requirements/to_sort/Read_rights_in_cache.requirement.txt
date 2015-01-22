@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Read rights in cache" ,
 
 DESCRIPTION => "Read rights in cache",

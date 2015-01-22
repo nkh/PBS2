@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'remote_element_build',
 
 DESCRIPTION => 'PBS should easily support the build of elements on remote systems',

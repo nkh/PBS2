@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "multiple Build buffers for the same node and build are handled" ,
 
 DESCRIPTION => "multiple Build buffers for the same node and build are handled",

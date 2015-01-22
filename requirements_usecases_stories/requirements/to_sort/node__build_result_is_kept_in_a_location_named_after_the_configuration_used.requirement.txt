@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "node  build result is kept in a location named after the configuration used" ,
 
 DESCRIPTION => "node  build result is kept in a location named after the configuration used",

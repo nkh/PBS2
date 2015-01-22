@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'keep_error_codes',
 
 DESCRIPTION => 'rror codes from external commands or builders shall be kept',

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'pbs as a server:',
 
 DESCRIPTION => 'pbs as a server:',

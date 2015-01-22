@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Allow multiple instance of the same node:',
 
 DESCRIPTION => 'Allow multiple instance of the same node:',

@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "nodes in warp MUST have digest" ,
 
 DESCRIPTION => "nodes in warp MUST have digest",

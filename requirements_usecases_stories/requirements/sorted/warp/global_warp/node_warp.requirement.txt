@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Node warp',
 
 DESCRIPTION => 'it may be possible to generate node warp information after the node is depended or build instead for doing that en-block',

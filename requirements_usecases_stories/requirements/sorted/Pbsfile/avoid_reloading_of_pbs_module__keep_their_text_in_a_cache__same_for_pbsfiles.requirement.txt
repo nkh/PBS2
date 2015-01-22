@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'avoid reloading of pbs module, keep their text in a cache, same for pbsfiles',
 
 DESCRIPTION => 'avoid reloading of pbs module, keep their text in a cache, same for pbsfiles',

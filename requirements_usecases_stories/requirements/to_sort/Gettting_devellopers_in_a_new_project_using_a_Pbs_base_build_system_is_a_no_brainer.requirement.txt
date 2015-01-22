@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Gettting devellopers in a new project using a Pbs base build system is a no brainer" ,
 
 DESCRIPTION => "Gettting devellopers in a new project using a Pbs base build system is a no brainer",

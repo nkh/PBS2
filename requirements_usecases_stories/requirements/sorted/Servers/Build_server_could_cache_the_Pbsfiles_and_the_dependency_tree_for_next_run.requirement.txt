@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Build server could cache the Pbsfiles and the dependency tree for next run',
 
 DESCRIPTION => 'Build server could cache the Pbsfiles and the dependency tree for next run',

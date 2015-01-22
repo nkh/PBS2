@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'compute a warp signature and add it to the output directory name',
 
 DESCRIPTION => 'compute a warp signature and add it to the output directory name',

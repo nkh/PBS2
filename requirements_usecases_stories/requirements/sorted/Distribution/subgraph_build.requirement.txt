@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'subgraph_build',
 
 DESCRIPTION => 'subgraphs shall be build on the same build server',

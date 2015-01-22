@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'how do we handle nodes with lots of dependencies but we just want some of those',
 
 DESCRIPTION => 'how do we handle nodes with lots of dependencies but we just want some of those',
@@ -12,6 +13,7 @@ LONG_DESCRIPTION => <<'EOD',
 	=> named dependencies, later %DEPENDENCY_TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME
 		[X => \\\\\\\'Y.c:name=>Y\\\\\\\', Z.c] => \\\\\\\'%commamd %DEPENDENCY_LIST -o %DEPENDENCY_Y\\\\\\\'
 		

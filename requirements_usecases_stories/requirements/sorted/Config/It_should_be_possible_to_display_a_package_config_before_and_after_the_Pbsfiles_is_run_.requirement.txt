@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'It should be possible to display a package config before and after the Pbsfiles is run.',
 
 DESCRIPTION => 'It should be possible to display a package config before and after the Pbsfiles is run.',

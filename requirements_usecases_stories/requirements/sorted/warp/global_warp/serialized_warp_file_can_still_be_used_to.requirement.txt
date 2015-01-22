@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'serialized warp file can still be used to',
 
 DESCRIPTION => 'serialized warp file can still be used to',

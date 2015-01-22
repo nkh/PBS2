@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'AddConfigVariableDependency and AddVariable Dependency should be inlined with the rule',
 
 DESCRIPTION => 'AddConfigVariableDependency and AddVariable Dependency should be inlined with the rule',
@@ -10,10 +11,12 @@ LONG_DESCRIPTION => <<'EOD',
 	=> AR [dependent => \\\\\\\'file\\\\\\\', ..., VariableDependency(\\\\\\\'TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME\\\\\\\' => 123), ConfigDependency(\\\\\\\'CFLAGS\\\\\\\')]
 		Builder("%XX ............ %TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME %CFLAGS")
 	most build systems handle this by remembering the command line. This stops working when using
 		source directories as the sources can come from different locations. It also doesn\\\\\\\'t work
@@ -21,6 +24,7 @@ NAME %CFLAGS")
 		trivial to call VariableDependency(\\\\\\\'TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME\\\\\\\' => 123), ConfigDependency(\\\\\\\'CFLAGS\\\\\\\') from a 
 		sub builder to add the variable dependency to the node being build
 		This in turn means that sub adding node dependency should be members of the node class

@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "the maintainer can specify switches and modules to use (including shipping a" ,
 
 DESCRIPTION => "the maintainer can specify switches and modules to use (including shipping a",

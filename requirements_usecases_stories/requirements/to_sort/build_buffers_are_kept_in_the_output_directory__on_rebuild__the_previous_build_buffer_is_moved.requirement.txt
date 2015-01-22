@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "build buffers are kept in the output_directory, on rebuild, the previous build buffer is moved" ,
 
 DESCRIPTION => "build buffers are kept in the output_directory, on rebuild, the previous build buffer is moved",

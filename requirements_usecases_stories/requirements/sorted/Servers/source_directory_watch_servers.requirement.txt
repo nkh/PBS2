@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'source directory watch servers',
 
 DESCRIPTION => 'source directory watch servers',

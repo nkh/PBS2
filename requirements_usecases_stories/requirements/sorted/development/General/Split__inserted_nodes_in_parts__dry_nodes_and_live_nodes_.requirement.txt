@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Split $inserted_nodes in parts (dry nodes and live nodes)',
 
 DESCRIPTION => 'Split $inserted_nodes in parts (dry nodes and live nodes)',

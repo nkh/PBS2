@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Rewrite the Graphviz/movies module',
 
 DESCRIPTION => 'Rewrite the Graphviz/movies module',

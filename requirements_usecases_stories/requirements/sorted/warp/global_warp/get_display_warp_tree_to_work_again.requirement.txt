@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'get display warp tree to work again',
 
 DESCRIPTION => 'get display warp tree to work again',

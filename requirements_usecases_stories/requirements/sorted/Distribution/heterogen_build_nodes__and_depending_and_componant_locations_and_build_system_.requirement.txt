@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'heterogen build nodes (and depending and componant locations and build system)',
 
 DESCRIPTION => 'heterogen build nodes (and depending and componant locations and build system)',

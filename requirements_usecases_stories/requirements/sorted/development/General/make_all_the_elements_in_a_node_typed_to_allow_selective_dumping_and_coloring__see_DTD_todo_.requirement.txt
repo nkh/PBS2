@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'make all the elements in a node typed to allow selective dumping and coloring (see DTD todo)',
 
 DESCRIPTION => 'make all the elements in a node typed to allow selective dumping and coloring (see DTD todo)',

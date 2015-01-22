@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'watch server, check with multiple pbs session, with and without common files',
 
 DESCRIPTION => 'watch server, check with multiple pbs session, with and without common files',

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'check if $C_dependencies_cache and $Creator_dependencies_cache shouldn\'t be flushed',
 
 DESCRIPTION => 'check if $C_dependencies_cache and $Creator_dependencies_cache shouldn\'t be flushed',

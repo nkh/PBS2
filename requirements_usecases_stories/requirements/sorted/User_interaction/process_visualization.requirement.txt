@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'process_visiualization',
 
 DESCRIPTION => 'The build system shall document the process for nodes',

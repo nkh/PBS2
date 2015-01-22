@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'keep md5 in the watch server so we can reconstruct the md5 cache without computing any md5',
 
 DESCRIPTION => 'keep md5 in the watch server so we can reconstruct the md5 cache without computing any md5',

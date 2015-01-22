@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'make subpbs definiton format better and allow a sub to define subpbs',
 
 DESCRIPTION => 'make subpbs definiton format better and allow a sub to define subpbs',

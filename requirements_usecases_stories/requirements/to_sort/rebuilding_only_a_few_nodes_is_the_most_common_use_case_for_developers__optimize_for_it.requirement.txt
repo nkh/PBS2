@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "rebuilding only a few nodes is the most common use case for developers. optimize for it" ,
 
 DESCRIPTION => "rebuilding only a few nodes is the most common use case for developers. optimize for it",

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'use a DB to store the dependency graph?',
 
 DESCRIPTION => 'use a DB to store the dependency graph?',

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'shall we dump the node config as a comment in the node digest?',
 
 DESCRIPTION => 'shall we dump the node config as a comment in the node digest?',

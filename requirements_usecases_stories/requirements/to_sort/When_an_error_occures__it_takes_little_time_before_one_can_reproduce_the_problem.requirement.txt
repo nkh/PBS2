@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "When an error occures, it takes little time before one can reproduce the problem" ,
 
 DESCRIPTION => "When an error occures, it takes little time before one can reproduce the problem",

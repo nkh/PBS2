@@ -60,6 +60,7 @@ IMMEDIATE_BUILD, creator and an interresting use case:
 	AddRule
 		UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME               => 'c depends on trace',
 		REGEX              => '*.c',
 		BEFORE_RULE        => 'C_DEPENDER',
@@ -70,6 +71,7 @@ NAME               => 'c depends on trace',
 	AddRule 
 		UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME        => 'trace depends on c', 
 		REGEX       => '*/world.trace',
 		DEPENDENCY  => ''*.c'',
@@ -307,6 +309,7 @@ Named dependencies:
 	or
 		AddRule A => UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAMED(GROUP_X => @dependencies), node_not_in_group
 	or
 		AddRule A => @dependencies, node_not_in_group
@@ -926,11 +929,13 @@ Rule scoping:
 	AddRule
 		UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME =>
 		SCOPED_RULES => ['name', 'name2],
 		...
 		or SCOPE_UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'name'
 		
 		or negative scope, IE disabling specific rules. this is very usefull for conditional rules where a node might be 

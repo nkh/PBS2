@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Keep Build time and other information in the node digest" ,
 
 DESCRIPTION => "Keep Build time and other information in the node digest",

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Rule Element Handlers',
 
 DESCRIPTION => 'Elements used to define a rule',

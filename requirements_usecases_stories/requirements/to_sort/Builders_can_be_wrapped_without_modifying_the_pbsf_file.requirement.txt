@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Builders can be wrapped without modifying the pbsf file" ,
 
 DESCRIPTION => "Builders can be wrapped without modifying the pbsf file",

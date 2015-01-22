@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'META_NODE 1',
 
 DESCRIPTION => 'META_NODE 1',

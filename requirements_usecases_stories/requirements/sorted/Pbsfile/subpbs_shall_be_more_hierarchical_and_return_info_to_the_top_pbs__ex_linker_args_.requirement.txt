@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'subpbs shall be more hierarchical and return info to the top pbs (ex linker args)',
 
 DESCRIPTION => 'subpbs shall be more hierarchical and return info to the top pbs (ex linker args)',

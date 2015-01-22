@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Give target or node name and follow it from birth to build (generate document)',
 
 DESCRIPTION => 'Give target or node name and follow it from birth to build (generate document)',

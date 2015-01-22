@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Check the header file override problem',
 
 DESCRIPTION => 'Check the header file override problem',

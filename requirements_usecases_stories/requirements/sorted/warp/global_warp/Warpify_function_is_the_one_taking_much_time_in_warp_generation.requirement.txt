@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Warpify function is the one taking much time in warp generation',
 
 DESCRIPTION => 'Warpify function is the one taking much time in warp generation',

@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "REH that generate subs are evaluated on demand" ,
 
 DESCRIPTION => "REH that generate subs are evaluated on demand",

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => '#include "xxx.h", node should be display as "./xxx.h" in a dynamic system view',
 
 DESCRIPTION => '#include "xxx.h", node should be display as "./xxx.h" in a dynamic system view',

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'peer to peer distribution of object files and other objects',
 
 DESCRIPTION => 'peer to peer distribution of object files and other objects',

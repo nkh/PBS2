@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Changes to the build system (buisiness rules) are automatically logged" ,
 
 DESCRIPTION => "Changes to the build system (buisiness rules) are automatically logged",

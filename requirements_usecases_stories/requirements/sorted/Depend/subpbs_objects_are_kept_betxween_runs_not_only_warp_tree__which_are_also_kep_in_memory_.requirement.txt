@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'subpbs objects are kept betxween runs not only warp tree (which are also kep in memory)',
 
 DESCRIPTION => 'subpbs objects are kept betxween runs not only warp tree (which are also kep in memory)',

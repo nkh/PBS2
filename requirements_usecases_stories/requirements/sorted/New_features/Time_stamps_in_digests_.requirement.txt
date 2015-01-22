@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Time stamps in digests:',
 
 DESCRIPTION => 'Time stamps in digests:',

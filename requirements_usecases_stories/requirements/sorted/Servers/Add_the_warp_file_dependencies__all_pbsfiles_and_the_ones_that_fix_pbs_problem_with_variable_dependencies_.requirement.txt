@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Add the warp file dependencies (all pbsfiles and the ones that fix pbs problem with variable dependencies)',
 
 DESCRIPTION => 'Add the warp file dependencies (all pbsfiles and the ones that fix pbs problem with variable dependencies)',

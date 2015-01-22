@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "build buffers are named after the node and the build time" ,
 
 DESCRIPTION => "build buffers are named after the node and the build time",

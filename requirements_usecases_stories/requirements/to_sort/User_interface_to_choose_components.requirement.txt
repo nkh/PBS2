@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "User interface to choose components" ,
 
 DESCRIPTION => "User interface to choose components",

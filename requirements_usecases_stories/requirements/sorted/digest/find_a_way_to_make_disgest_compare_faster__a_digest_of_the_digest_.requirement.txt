@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'find a way to make disgest compare faster. a digest of the digest?',
 
 DESCRIPTION => 'find a way to make disgest compare faster. a digest of the digest?',

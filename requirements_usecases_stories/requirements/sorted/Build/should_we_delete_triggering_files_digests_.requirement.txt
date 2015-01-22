@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'should we delete triggering files digests?',
 
 DESCRIPTION => 'should we delete triggering files digests?',

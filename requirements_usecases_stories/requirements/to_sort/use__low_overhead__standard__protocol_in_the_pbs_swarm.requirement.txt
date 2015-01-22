@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "use  low overhead, standard, protocol in the pbs swarm" ,
 
 DESCRIPTION => "use  low overhead, standard, protocol in the pbs swarm",

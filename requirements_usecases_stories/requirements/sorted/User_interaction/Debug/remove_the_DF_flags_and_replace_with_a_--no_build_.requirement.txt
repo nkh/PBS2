@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'remove the DF flags and replace with a --no_build?',
 
 DESCRIPTION => 'remove the DF flags and replace with a --no_build?',

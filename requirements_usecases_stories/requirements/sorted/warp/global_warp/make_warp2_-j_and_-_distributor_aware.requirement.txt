@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'make warp2 -j and - distributor aware',
 
 DESCRIPTION => 'make warp2 -j and - distributor aware',

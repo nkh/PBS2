@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Examples of REH',
 
 DESCRIPTION => 'Examples of REH',
@@ -89,6 +90,7 @@ more from if.pl example
 	TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAMESPACE
 	
 	depend_in_parallel

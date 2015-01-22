@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => '^Add creator for C files',
 
 DESCRIPTION => '^Add creator for C files',

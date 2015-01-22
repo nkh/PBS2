@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'creator creator => easy to write, avoid writting dependers',
 
 DESCRIPTION => 'creator creator => easy to write, avoid writting dependers',

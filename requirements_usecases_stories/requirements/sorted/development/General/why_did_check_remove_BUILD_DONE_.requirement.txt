@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'why did check remove BUILD_DONE?',
 
 DESCRIPTION => 'why did check remove BUILD_DONE?',

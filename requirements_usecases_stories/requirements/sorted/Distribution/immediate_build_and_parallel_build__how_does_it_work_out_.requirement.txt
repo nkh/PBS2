@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'immediate build and parallel build, how does it work out?',
 
 DESCRIPTION => 'immediate build and parallel build, how does it work out?',

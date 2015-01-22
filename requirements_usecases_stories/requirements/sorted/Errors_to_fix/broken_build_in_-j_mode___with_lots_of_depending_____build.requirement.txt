@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'broken build in -j mode  (with lots of depending) => build',
 
 DESCRIPTION => 'broken build in -j mode  (with lots of depending) => build',

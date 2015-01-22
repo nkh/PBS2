@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "good interface for the user and the pbs nodes administrators means good feed back" ,
 
 DESCRIPTION => "good interface for the user and the pbs nodes administrators means good feed back",

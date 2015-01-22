@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'how to find Pbsfile and emil\'s bug report',
 
 DESCRIPTION => 'how to find Pbsfile and emil\'s bug report',

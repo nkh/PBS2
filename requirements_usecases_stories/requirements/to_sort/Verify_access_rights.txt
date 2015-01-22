@@ -6,6 +6,7 @@ CREATORS => ['qkolgri'],
 ABSTRACTION_LEVEL => 'system',
 
 UUID => undef,
+CATEGORIES => [],
 NAME => 'Verify access rights',
 DESCRIPTION => 'Document forbidden usage due to access control.',
 

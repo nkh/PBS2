@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'identical rules, and other objects  should be shared between different builds (even remote ones)',
 
 DESCRIPTION => 'identical rules, and other objects  should be shared between different builds (even remote ones)',

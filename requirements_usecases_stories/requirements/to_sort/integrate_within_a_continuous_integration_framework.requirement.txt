@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "integrate within a continuous integration framework" ,
 
 DESCRIPTION => "integrate within a continuous integration framework",

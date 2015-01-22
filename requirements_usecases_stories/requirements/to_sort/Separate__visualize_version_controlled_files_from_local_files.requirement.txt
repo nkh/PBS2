@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Separate/ visualize version controlled files from local files" ,
 
 DESCRIPTION => "Separate/ visualize version controlled files from local files",

@@ -157,6 +157,7 @@ RegisterRuleHandler
 	TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAMESPACE
 	)
 

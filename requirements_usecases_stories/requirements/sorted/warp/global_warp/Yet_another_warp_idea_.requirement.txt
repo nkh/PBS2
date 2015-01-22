@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Yet another warp idea!',
 
 DESCRIPTION => 'Yet another warp idea!',

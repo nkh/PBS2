@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'check config when linking??',
 
 DESCRIPTION => 'check config when linking??',

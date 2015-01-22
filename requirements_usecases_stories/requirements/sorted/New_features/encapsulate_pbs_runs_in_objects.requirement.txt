@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'encapsulate pbs runs in objects',
 
 DESCRIPTION => 'encapsulate pbs runs in objects',

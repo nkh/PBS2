@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "distributed repository matching" ,
 
 DESCRIPTION => "distributed repository matching",

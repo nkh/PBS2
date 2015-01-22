@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'find a way to build with light weight processes',
 
 DESCRIPTION => 'find a way to build with light weight processes',

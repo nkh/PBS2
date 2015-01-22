@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'discrepancy between added and watched files?',
 
 DESCRIPTION => 'discrepancy between added and watched files?',

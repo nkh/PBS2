@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Use in memory compression (try to have a global dictionary to get real effective compression)',
 
 DESCRIPTION => 'Use in memory compression (try to have a global dictionary to get real effective compression)',

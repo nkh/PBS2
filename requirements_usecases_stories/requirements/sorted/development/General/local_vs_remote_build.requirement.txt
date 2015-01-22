@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'local vs remote build',
 
 DESCRIPTION => 'local vs remote build',

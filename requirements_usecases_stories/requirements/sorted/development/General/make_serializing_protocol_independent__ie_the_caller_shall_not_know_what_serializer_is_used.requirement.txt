@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'make serializing protocol independent, ie the caller shall not know what serializer is used',
 
 DESCRIPTION => 'make serializing protocol independent, ie the caller shall not know what serializer is used',

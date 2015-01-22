@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'No builder failed message should include node name',
 
 DESCRIPTION => 'No builder failed message should include node name',

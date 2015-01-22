@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Should all the nodes depend on all the loaded plugins?',
 
 DESCRIPTION => 'Should all the nodes depend on all the loaded plugins?',

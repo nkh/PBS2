@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'What happends when we want to give -Mcpu xx to the compiler?',
 
 DESCRIPTION => 'What happends when we want to give -Mcpu xx to the compiler?',

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Node_attributes',
 
 DESCRIPTION => 'a REH that allows setting a user defined attrbute to a node',

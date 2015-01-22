@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'keep in the node if has been \'touched\' by the pbs run',
 
 DESCRIPTION => 'keep in the node if has been \'touched\' by the pbs run',

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Distributed and parallel linking',
 
 DESCRIPTION => 'Distributed and parallel linking',

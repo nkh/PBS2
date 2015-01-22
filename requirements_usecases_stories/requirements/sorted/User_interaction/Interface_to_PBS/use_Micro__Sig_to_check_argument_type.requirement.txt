@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'use Micro::Sig to check argument type',
 
 DESCRIPTION => 'use Micro::Sig to check argument type',

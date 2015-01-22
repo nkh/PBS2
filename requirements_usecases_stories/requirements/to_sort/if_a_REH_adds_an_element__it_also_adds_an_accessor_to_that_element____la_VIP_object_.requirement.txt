@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "if a REH adds an element, it also adds an accessor to that element (à la VIP object)" ,
 
 DESCRIPTION => "if a REH adds an element, it also adds an accessor to that element (à la VIP object)",

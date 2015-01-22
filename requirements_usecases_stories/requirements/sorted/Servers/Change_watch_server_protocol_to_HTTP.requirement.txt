@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Change watch server protocol to HTTP',
 
 DESCRIPTION => 'Change watch server protocol to HTTP',

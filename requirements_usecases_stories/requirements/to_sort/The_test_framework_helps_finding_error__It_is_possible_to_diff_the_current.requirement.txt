@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "The test framework helps finding error. It is possible to diff the current" ,
 
 DESCRIPTION => "The test framework helps finding error. It is possible to diff the current",

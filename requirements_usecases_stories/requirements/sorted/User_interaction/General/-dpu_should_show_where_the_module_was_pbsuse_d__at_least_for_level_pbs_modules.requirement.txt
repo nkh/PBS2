@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => '-dpu should show where the module was pbsuse\'d (at least for level pbs modules)',
 
 DESCRIPTION => '-dpu should show where the module was pbsuse\'d (at least for level pbs modules)',

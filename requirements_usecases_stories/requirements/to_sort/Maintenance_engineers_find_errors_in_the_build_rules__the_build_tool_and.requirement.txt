@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Maintenance engineers find errors in the build rules, the build tool and" ,
 
 DESCRIPTION => "Maintenance engineers find errors in the build rules, the build tool and",

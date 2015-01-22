@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'PBS accepts cyclic dependencies in source files (IE c, h)',
 
 DESCRIPTION => 'PBS accepts cyclic dependencies in source files (IE c, h)',

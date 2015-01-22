@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'most of digests contents is for pbs modules!',
 
 DESCRIPTION => 'most of digests contents is for pbs modules!',

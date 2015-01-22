@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'simulation',
 
 DESCRIPTION => 'it shall be possible to simulate a build',

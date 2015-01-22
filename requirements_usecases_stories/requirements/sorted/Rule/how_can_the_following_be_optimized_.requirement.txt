@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'how can the following be optimized?',
 
 DESCRIPTION => 'how can the following be optimized?',

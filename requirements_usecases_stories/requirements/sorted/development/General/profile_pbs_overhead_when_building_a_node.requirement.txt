@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'profile pbs overhead when building a node',
 
 DESCRIPTION => 'profile pbs overhead when building a node',

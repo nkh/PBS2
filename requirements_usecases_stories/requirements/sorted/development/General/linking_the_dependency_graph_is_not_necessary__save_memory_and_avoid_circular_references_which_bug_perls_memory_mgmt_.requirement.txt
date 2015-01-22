@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'linking the dependency graph is not necessary (save memory and avoid circular references which bug perls memory mgmt)',
 
 DESCRIPTION => 'linking the dependency graph is not necessary (save memory and avoid circular references which bug perls memory mgmt)',

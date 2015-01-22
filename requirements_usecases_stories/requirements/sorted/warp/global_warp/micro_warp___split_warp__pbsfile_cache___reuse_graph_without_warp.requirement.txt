@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'micro warp = split warp, pbsfile cache = reuse graph without warp',
 
 DESCRIPTION => 'micro warp = split warp, pbsfile cache = reuse graph without warp',

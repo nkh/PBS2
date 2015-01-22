@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => '_ redirect stdout/err to file even when not using -j',
 
 DESCRIPTION => '_ redirect stdout/err to file even when not using -j',

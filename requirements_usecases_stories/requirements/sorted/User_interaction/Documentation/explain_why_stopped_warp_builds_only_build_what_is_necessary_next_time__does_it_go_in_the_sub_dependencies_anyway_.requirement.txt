@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'explain why stopped warp builds only build what is necessary next time (does it go in the sub dependencies anyway)',
 
 DESCRIPTION => 'explain why stopped warp builds only build what is necessary next time (does it go in the sub dependencies anyway)',

@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "licencing types are checked for validity (can't use a non declared type)" ,
 
 DESCRIPTION => "licencing types are checked for validity (can't use a non declared type)",
@@ -11,6 +12,7 @@ LONG_DESCRIPTION => <<"EOD",
 		TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'rule name,
 		REGEX => qr/./,
 		LICENCING => 'GPL' ;

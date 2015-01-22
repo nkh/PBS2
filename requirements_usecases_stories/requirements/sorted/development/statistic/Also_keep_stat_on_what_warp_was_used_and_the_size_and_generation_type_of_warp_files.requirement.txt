@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Also keep stat on what warp was used and the size and generation type of warp files',
 
 DESCRIPTION => 'Also keep stat on what warp was used and the size and generation type of warp files',

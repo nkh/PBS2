@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'statistic to show time spend by pbsfile instead for glkobal PBS run',
 
 DESCRIPTION => 'statistic to show time spend by pbsfile instead for glkobal PBS run',

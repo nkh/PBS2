@@ -2,11 +2,13 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Plugin FileWatchClient has a peculiar way of finding out what a node __BUILD_NAME is',
 
 DESCRIPTION => 'Plugin FileWatchClient has a peculiar way of finding out what a node __BUILD_TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME is',
 
 LONG_DESCRIPTION => <<'EOD',

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'C depender should evaluate -I pathes to reduce . and ..',
 
 DESCRIPTION => 'C depender should evaluate -I pathes to reduce . and ..',

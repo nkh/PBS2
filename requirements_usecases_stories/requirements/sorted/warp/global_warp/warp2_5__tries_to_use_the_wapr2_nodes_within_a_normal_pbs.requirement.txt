@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'warp2.5, tries to use the wapr2 nodes within a normal pbs',
 
 DESCRIPTION => 'warp2.5, tries to use the wapr2 nodes within a normal pbs',

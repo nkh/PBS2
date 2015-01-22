@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'use watch server data in check',
 
 DESCRIPTION => 'use watch server data in check',

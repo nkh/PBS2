@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'ispell all documents',
 
 DESCRIPTION => 'ispell all documents',

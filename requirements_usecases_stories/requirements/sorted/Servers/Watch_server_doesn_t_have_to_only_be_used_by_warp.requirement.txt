@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Watch server doesn\'t have to only be used by warp',
 
 DESCRIPTION => 'Watch server doesn\'t have to only be used by warp',

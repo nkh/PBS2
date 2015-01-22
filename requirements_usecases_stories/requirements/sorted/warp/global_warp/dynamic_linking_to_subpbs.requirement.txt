@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'dynamic linking to subpbs',
 
 DESCRIPTION => 'dynamic linking to subpbs',

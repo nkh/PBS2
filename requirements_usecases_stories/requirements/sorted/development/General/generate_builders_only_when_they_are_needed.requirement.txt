@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'generate builders only when they are needed',
 
 DESCRIPTION => 'generate builders only when they are needed',

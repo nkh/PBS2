@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Can we distribute the dependency step',
 
 DESCRIPTION => 'Can we distribute the dependency step',

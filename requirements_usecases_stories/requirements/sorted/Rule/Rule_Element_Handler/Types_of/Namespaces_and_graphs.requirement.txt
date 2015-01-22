@@ -3,6 +3,7 @@ TYPE => 'requirement',
 
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Namespaces and graphs',
 
 DESCRIPTION => 'Namespaces and graphs',

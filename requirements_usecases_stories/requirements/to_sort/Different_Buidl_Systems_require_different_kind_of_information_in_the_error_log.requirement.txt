@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Different Buidl Systems require different kind of information in the error log" ,
 
 DESCRIPTION => "Different Buidl Systems require different kind of information in the error log",

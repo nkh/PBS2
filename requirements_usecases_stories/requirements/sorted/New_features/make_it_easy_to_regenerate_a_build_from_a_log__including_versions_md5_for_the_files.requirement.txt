@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'make it easy to regenerate a build from a log, including versions/md5 for the files',
 
 DESCRIPTION => 'make it easy to regenerate a build from a log, including versions/md5 for the files',

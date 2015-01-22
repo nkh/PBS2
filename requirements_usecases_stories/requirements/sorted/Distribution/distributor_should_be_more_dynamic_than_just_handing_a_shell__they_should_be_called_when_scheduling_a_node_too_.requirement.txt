@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'distributor should be more dynamic than just handing a shell, they should be called when scheduling a node too.',
 
 DESCRIPTION => 'distributor should be more dynamic than just handing a shell, they should be called when scheduling a node too.',

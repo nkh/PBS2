@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'centralized config',
 
 DESCRIPTION => 'Allow users to configure a project in a centralized location',

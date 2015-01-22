@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'PBS internal functionality:',
 
 DESCRIPTION => 'PBS internal functionality:',

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'remove __private constructs from the code',
 
 DESCRIPTION => 'remove __private constructs from the code',

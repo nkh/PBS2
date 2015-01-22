@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'integrate_testing',
 
 DESCRIPTION => 'examples of how testing could be implemented should be given',

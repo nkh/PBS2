@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'use standard protocole for watch server, soap, whatnot',
 
 DESCRIPTION => 'use standard protocole for watch server, soap, whatnot',

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Build time should show clock time and builder time as they differ in parallel mode',
 
 DESCRIPTION => 'Build time should show clock time and builder time as they differ in parallel mode',

@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "keep build run status in node digests" ,
 
 DESCRIPTION => "keep build run status in node digests",

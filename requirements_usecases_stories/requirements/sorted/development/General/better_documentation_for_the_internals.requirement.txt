@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'better documentation for the internals',
 
 DESCRIPTION => 'better documentation for the internals',

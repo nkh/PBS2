@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'all elements to AddRule should be typed to allow giving them in different orders',
 
 DESCRIPTION => 'all elements to AddRule should be typed to allow giving them in different orders',

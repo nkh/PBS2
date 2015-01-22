@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'make debugging work again, add a debugger to pbs and give examples',
 
 DESCRIPTION => 'make debugging work again, add a debugger to pbs and give examples',

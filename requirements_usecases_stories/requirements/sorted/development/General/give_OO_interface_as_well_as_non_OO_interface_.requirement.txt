@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'give OO interface as well as non OO interface:',
 
 DESCRIPTION => 'give OO interface as well as non OO interface:',

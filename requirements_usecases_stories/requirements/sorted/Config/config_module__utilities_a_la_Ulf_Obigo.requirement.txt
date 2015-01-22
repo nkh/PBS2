@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'config module/ utilities a la Ulf Obigo',
 
 DESCRIPTION => 'config module/ utilities a la Ulf Obigo',

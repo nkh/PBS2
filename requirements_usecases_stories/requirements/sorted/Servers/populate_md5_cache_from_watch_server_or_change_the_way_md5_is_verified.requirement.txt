@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'populate md5 cache from watch server or change the way md5 is verified',
 
 DESCRIPTION => 'populate md5 cache from watch server or change the way md5 is verified',

@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Compatibility between tools and between modules is checked:" ,
 
 DESCRIPTION => "Compatibility between tools and between modules is checked:",

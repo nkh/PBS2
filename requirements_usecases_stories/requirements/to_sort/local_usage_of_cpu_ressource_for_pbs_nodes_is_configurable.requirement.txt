@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "local usage of cpu ressource for pbs nodes is configurable" ,
 
 DESCRIPTION => "local usage of cpu ressource for pbs nodes is configurable",

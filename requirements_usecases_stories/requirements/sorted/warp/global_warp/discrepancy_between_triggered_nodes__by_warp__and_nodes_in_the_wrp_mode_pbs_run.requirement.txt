@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'discrepancy between triggered nodes (by warp) and nodes in the wrp mode pbs run',
 
 DESCRIPTION => 'discrepancy between triggered nodes (by warp) and nodes in the wrp mode pbs run',

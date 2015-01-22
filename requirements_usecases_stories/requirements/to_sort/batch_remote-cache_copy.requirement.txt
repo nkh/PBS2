@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "batch remote-cache copy" ,
 
 DESCRIPTION => "batch remote-cache copy",

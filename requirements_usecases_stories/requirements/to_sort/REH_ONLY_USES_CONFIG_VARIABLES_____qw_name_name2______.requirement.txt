@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "REH ONLY_USES_CONFIG_VARIABLES => [qw(name name2 ...)]" ,
 
 DESCRIPTION => "REH ONLY_USES_CONFIG_VARIABLES => [qw(name name2 ...)]",

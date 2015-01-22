@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'with new run projects, forking, the way it is implemented today, uses too much memory',
 
 DESCRIPTION => 'with new run projects, forking, the way it is implemented today, uses too much memory',

@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "save warp at node build time" ,
 
 DESCRIPTION => "save warp at node build time",

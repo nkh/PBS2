@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'each pbs step shall be usable and testable separately',
 
 DESCRIPTION => 'each pbs step shall be usable and testable separately',

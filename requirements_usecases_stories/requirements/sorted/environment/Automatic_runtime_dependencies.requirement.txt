@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Automatic runtime dependencies',
 
 DESCRIPTION => 'Automatic runtime dependencies',

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'generate a list of the shell commands (and perl sub stubs) that are needed to:',
 
 DESCRIPTION => 'generate a list of the shell commands (and perl sub stubs) that are needed to:',

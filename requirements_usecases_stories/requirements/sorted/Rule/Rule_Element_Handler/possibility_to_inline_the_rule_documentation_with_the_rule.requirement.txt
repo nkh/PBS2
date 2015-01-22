@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'possibility to inline the rule documentation with the rule',
 
 DESCRIPTION => 'possibility to inline the rule documentation with the rule',

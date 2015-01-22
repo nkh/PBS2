@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "REH document, in the node, that they have accessed it or modified it" ,
 
 DESCRIPTION => "REH document, in the node, that they have accessed it or modified it",

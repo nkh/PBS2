@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "logging_of_used_functionality" ,
 
 DESCRIPTION => "logging_of_used_functionality",

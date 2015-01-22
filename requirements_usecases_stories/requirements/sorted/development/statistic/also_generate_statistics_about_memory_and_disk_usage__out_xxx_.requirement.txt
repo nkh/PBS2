@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'also generate statistics about memory and disk usage (out_xxx)',
 
 DESCRIPTION => 'also generate statistics about memory and disk usage (out_xxx)',

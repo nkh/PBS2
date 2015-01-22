@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Work on the optimizations made (commented out) in Check.pm',
 
 DESCRIPTION => 'Work on the optimizations made (commented out) in Check.pm',

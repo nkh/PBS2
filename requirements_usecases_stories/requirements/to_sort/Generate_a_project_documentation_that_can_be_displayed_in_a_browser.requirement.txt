@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Generate a project documentation that can be displayed in a browser" ,
 
 DESCRIPTION => "Generate a project documentation that can be displayed in a browser",

@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Clearcase specific, The build tool is used to automatically setup view through the --sd switch" ,
 
 DESCRIPTION => "Clearcase specific, The build tool is used to automatically setup view through the --sd switch",

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'C depender is too slow!',
 
 DESCRIPTION => 'C depender is too slow!',

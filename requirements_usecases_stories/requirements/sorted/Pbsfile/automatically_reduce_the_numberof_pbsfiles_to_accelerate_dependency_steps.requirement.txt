@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'automatically reduce the numberof pbsfiles to accelerate dependency steps',
 
 DESCRIPTION => 'automatically reduce the numberof pbsfiles to accelerate dependency steps',

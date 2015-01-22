@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'depend and check unification',
 
 DESCRIPTION => 'depend and check unification',

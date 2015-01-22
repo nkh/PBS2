@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'merge sequential and parallel build code',
 
 DESCRIPTION => 'merge sequential and parallel build code',

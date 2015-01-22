@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Quad core cpu',
 
 DESCRIPTION => 'Quad core cpu:',

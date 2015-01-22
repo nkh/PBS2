@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Named dependencies:',
 
 DESCRIPTION => 'Named dependencies:',
@@ -20,6 +21,7 @@ LONG_DESCRIPTION => <<'EOD',
 		AddRule A => TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAMED(GROUP_X => @dependencies), node_not_in_group
 	or
 		AddRule A => @dependencies, node_not_in_group

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Perl subs time: 1306.51 s. is wrong when using -j',
 
 DESCRIPTION => 'Perl subs time: 1306.51 s. is wrong when using -j',

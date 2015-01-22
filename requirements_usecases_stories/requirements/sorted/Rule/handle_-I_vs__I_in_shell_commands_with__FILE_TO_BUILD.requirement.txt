@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'handle -I vs /I in shell commands with %FILE_TO_BUILD',
 
 DESCRIPTION => 'handle -I vs /I in shell commands with %FILE_TO_BUILD',

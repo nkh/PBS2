@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'set node{BUILD_DONE} = "message" and display is when building the node',
 
 DESCRIPTION => 'set node{BUILD_DONE} = "message" and display is when building the node',

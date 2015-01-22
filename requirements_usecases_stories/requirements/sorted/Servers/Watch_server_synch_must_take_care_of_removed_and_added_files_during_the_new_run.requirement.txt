@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Watch server synch must take care of removed and added files during the new run',
 
 DESCRIPTION => 'Watch server synch must take care of removed and added files during the new run',

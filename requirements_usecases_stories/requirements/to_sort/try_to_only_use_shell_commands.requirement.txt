@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "try to only use shell commands" ,
 
 DESCRIPTION => "try to only use shell commands",

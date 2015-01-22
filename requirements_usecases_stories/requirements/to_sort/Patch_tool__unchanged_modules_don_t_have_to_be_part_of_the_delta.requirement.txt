@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Patch tool: unchanged modules don't have to be part of the delta" ,
 
 DESCRIPTION => "Patch tool: unchanged modules don't have to be part of the delta",

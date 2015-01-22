@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "optimize the the build distribution by choosing the node closest the the system to build" ,
 
 DESCRIPTION => "optimize the the build distribution by choosing the node closest the the system to build",

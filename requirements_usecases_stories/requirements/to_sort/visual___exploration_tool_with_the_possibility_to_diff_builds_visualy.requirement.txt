@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "visual / exploration tool with the possibility to diff builds visualy" ,
 
 DESCRIPTION => "visual / exploration tool with the possibility to diff builds visualy",

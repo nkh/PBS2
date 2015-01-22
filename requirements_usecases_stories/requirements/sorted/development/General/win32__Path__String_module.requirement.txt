@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'win32::Path::String module',
 
 DESCRIPTION => 'win32::Path::String module',

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Graphical statistic reports" ,
 
 DESCRIPTION => "Statistics associated with the system should be represented

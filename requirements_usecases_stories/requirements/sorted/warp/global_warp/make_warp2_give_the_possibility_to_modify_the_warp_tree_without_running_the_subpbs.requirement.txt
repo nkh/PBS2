@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'make warp2 give the possibility to modify the warp tree without running the subpbs',
 
 DESCRIPTION => 'make warp2 give the possibility to modify the warp tree without running the subpbs',

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'possibility to add docs to the rules and extract them',
 
 DESCRIPTION => 'possibility to add docs to the rules and extract them',

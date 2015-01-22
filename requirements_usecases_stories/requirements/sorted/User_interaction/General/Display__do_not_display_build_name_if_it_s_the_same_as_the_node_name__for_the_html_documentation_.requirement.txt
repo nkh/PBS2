@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Display: do not display build name if it\'s the same as the node name (for the html documentation)',
 
 DESCRIPTION => 'Display: do not display build name if it\'s the same as the node name (for the html documentation)',

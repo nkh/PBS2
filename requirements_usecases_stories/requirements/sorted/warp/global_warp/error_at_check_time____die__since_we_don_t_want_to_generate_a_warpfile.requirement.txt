@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'error at check time => die, since we don\'t want to generate a warpfile',
 
 DESCRIPTION => 'error at check time => die, since we don\'t want to generate a warpfile',

@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "The build system allows to add, modify, remove plugins, rules, debugging hooks. We need" ,
 
 DESCRIPTION => "The build system allows to add, modify, remove plugins, rules, debugging hooks. We need",

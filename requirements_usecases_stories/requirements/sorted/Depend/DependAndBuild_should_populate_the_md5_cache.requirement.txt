@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'DependAndBuild should populate the md5 cache',
 
 DESCRIPTION => 'DependAndBuild should populate the md5 cache',

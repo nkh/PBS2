@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'how do we make distributed nodes local or find them when we need to link  with them?',
 
 DESCRIPTION => 'how do we make distributed nodes local or find them when we need to link  with them?',

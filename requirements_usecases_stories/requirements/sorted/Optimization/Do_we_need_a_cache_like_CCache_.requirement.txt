@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Do we need a cache like CCache?',
 
 DESCRIPTION => 'Do we need a cache like CCache?',

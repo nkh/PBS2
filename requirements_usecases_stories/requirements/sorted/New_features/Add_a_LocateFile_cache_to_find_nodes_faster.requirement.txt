@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Add a LocateFile cache to find nodes faster',
 
 DESCRIPTION => 'Add a LocateFile cache to find nodes faster',

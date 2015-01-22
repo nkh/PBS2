@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Nightly build/ test example',
 
 DESCRIPTION => 'Nightly build/ test example',

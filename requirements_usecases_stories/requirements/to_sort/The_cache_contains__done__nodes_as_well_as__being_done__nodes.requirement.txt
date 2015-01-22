@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "The cache contains 'done' nodes as well as 'being done' nodes" ,
 
 DESCRIPTION => "The cache contains 'done' nodes as well as 'being done' nodes",

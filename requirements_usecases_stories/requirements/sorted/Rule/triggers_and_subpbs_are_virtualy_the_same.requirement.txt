@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'triggers and subpbs are virtualy the same',
 
 DESCRIPTION => 'triggers and subpbs are virtualy the same',

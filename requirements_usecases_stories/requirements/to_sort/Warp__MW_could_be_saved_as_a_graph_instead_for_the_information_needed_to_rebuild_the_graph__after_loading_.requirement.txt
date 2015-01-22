@@ -2,6 +2,7 @@
 TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Warp, MW could be saved as a graph instead for the information needed to rebuild the graph. after loading," ,
 
 DESCRIPTION => "Warp, MW could be saved as a graph instead for the information needed to rebuild the graph. after loading,",

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'gtk project manager (look at maketool too)',
 
 DESCRIPTION => 'gtk project manager (look at maketool too)',

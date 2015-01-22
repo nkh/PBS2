@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Add tests for the new way to handle switches (removal of env variables)',
 
 DESCRIPTION => 'Add tests for the new way to handle switches (removal of env variables)',

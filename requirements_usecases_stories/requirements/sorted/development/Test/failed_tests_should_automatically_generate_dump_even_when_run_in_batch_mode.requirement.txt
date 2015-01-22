@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'failed tests should automatically generate dump even when run in batch mode',
 
 DESCRIPTION => 'failed tests should automatically generate dump even when run in batch mode',

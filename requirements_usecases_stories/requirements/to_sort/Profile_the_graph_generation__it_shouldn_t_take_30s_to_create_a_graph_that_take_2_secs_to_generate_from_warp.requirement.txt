@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => "Profile the graph generation, it shouldn't take 30s to create a graph that take 2 secs to generate from warp" ,
 
 DESCRIPTION => "Profile the graph generation, it shouldn't take 30s to create a graph that take 2 secs to generate from warp",

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'find a pre_processor within a module',
 
 DESCRIPTION => 'find a pre_processor within a module',

@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CATEGORIES => [],
 NAME => 'Build buffer',
 
 DESCRIPTION => 'keep build buffers in the output directory',
