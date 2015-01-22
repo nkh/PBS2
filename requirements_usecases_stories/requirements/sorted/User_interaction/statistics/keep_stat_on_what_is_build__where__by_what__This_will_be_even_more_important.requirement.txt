@@ -1,6 +1,7 @@
 {
 TYPE => "requirement",
 UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAME => 'keep stat on what is build, where, by what. This will be even more important',

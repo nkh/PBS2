@@ -1,6 +1,7 @@
 {
 TYPE => "requirement",
 UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAME => 'Rule scoping:',
@@ -14,6 +15,7 @@ LONG_DESCRIPTION => <<'EOD',
 	AddRule
 		TYPE => "requirement",
 UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAME =>
@@ -21,6 +23,7 @@ NAME =>
 		...
 		or SCOPE_TYPE => "requirement",
 UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAME => \\\\\\\'name\\\\\\\'

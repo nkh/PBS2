@@ -1,6 +1,7 @@
 {
 TYPE => "requirement",
 UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAME => 'Remove spurious references to full path C files introduced by depender',

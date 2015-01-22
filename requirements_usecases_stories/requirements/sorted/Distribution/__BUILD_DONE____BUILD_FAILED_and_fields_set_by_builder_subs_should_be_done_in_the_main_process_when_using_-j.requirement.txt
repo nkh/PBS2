@@ -1,6 +1,7 @@
 {
 TYPE => "requirement",
 UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAME => '__BUILD_DONE, __BUILD_FAILED and fields set by builder subs should be done in the main process when using -j',

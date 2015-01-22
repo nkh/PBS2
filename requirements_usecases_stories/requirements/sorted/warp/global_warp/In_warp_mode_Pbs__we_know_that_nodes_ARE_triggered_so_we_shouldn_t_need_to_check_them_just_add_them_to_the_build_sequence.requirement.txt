@@ -1,6 +1,7 @@
 {
 TYPE => "requirement",
 UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAME => 'In warp mode Pbs, we know that nodes ARE triggered so we shouldn\'t need to check them just add them to the build sequence',

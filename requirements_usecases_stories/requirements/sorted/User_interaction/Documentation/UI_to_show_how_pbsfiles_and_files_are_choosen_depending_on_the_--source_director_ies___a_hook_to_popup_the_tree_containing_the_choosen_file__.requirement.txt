@@ -1,6 +1,7 @@
 {
 TYPE => "requirement",
 UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAME => 'UI to show how pbsfiles and files are choosen depending on the --source_director(ies) (a hook to popup the tree containing the choosen file?)',

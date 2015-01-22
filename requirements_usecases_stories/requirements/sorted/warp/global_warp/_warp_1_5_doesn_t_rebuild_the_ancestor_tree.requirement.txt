@@ -2,6 +2,7 @@
 TYPE => 'requirement',
 
 UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAME => 'warp 1.5 doesn\'t rebuild the ancestor tree',

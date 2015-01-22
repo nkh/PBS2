@@ -156,6 +156,7 @@ RegisterRuleHandler
 	config add => [CFLAGS_INCLUDE => 'hi'],
 	TYPE => q{requirement},
 UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAMESPACE

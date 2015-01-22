@@ -1,6 +1,7 @@
 {
 TYPE => "requirement",
 UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAME => 'how do we handle nodes with lots of dependencies but we just want some of those',
@@ -12,6 +13,7 @@ LONG_DESCRIPTION => <<'EOD',
 	=> node sub, extra function, rule registrated EvaluateCommandLine, ...
 	=> named dependencies, later %DEPENDENCY_TYPE => "requirement",
 UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAME

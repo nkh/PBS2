@@ -1,6 +1,7 @@
 {
 TYPE => "requirement",
 UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAME => 'it should be possible to generate an executable pbs with all the dependencies the project have so pbs and the project can be delivered together',

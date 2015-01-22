@@ -1,6 +1,7 @@
 {
 TYPE => "requirement",
 UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAME => 'AddConfigVariableDependency and AddVariable Dependency should be inlined with the rule',
@@ -10,11 +11,13 @@ DESCRIPTION => 'AddConfigVariableDependency and AddVariable Dependency should be
 LONG_DESCRIPTION => <<'EOD',
 	=> AR [dependent => \\\\\\\'file\\\\\\\', ..., VariableDependency(\\\\\\\'TYPE => "requirement",
 UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAME\\\\\\\' => 123), ConfigDependency(\\\\\\\'CFLAGS\\\\\\\')]
 		Builder("%XX ............ %TYPE => "requirement",
 UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAME %CFLAGS")
@@ -23,6 +26,7 @@ NAME %CFLAGS")
 		when the builder is a sub instead for a shell command. This also means that it should be
 		trivial to call VariableDependency(\\\\\\\'TYPE => "requirement",
 UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAME\\\\\\\' => 123), ConfigDependency(\\\\\\\'CFLAGS\\\\\\\') from a 

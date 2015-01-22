@@ -1,6 +1,7 @@
 {
 TYPE => "requirement",
 UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAME => 'Warp2. Generate a "perfect" monolitic build system for the configuration at hand. (we still run rules)',

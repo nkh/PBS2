@@ -1,6 +1,7 @@
 {
 TYPE => "requirement",
 UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAME => 'Examples of REH',
@@ -89,6 +90,7 @@ more from if.pl example
 	config add => [CFLAGS_INCLUDE => \\\\\\\'hi\\\\\\\'],
 	TYPE => "requirement",
 UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAMESPACE

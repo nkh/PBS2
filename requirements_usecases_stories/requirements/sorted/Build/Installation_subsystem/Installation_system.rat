@@ -1,12 +1,11 @@
 {
 UUID => undef,
 ABSTRACTION_LEVEL => "system",
-ORIGIN => ['Ian Kumlien'],
+ORIGINS => ['Ian Kumlien'],
 CREATORS => ['nadim'],
 
 TYPE => "requirement",
 
-ORIGINS => [],
 NAME => "Installation_system" ,
 CATEGORIES => [''],
 
@@ -206,10 +205,6 @@ SUB_REQUIREMENTS =>
 RELATED_REQUIREMENTS => 
 	[
 	],
-		
-LINKS =>
-	[
-	], 
 		
 REVIEWED => 0,
 IMPLEMENTATION_PRIORITY => undef,

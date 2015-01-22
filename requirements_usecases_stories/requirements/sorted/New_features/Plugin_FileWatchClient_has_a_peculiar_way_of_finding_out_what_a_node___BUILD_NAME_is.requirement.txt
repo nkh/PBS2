@@ -1,12 +1,14 @@
 {
 TYPE => "requirement",
 UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAME => 'Plugin FileWatchClient has a peculiar way of finding out what a node __BUILD_NAME is',
 
 DESCRIPTION => 'Plugin FileWatchClient has a peculiar way of finding out what a node __BUILD_TYPE => "requirement",
 UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAME is',

@@ -2,6 +2,7 @@ It is possible to declare the licencing type of nodes
 	AddRule:
 		TYPE => q{requirement},
 UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAME => 'rule name,
@@ -13,6 +14,7 @@ only a single licencing type is allowed
 	AddRule:
 		TYPE => q{requirement},
 UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAME => 'rule name,
@@ -22,6 +24,7 @@ NAME => 'rule name,
 	AddRule:
 		TYPE => q{requirement},
 UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAME => 'rule name,
@@ -41,6 +44,7 @@ licencing types are checked for validity (can't use a non declared type)
 	AddRule:
 		TYPE => q{requirement},
 UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAME => 'rule name,
@@ -74,6 +78,7 @@ licencing can only be set by authorized persons
 	AddRule:
 		TYPE => q{requirement},
 UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAME => 'rule name,

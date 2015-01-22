@@ -1,6 +1,7 @@
 {
 TYPE => "requirement",
 UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAME => 'Depend and build: first time rebuild because the depeder changed and the object file digest contains it\'s md5. it doesn\'t matter if the',

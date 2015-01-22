@@ -1,19 +1,13 @@
 #!/bin/bash
 
-#~ - CREATOR = non standard requirement field 
-#~ - DISATISFACTION = non standard requirement field 
-#~ - LINKS = non standard requirement field 
-#~ - RELATED_TO = non standard requirement field 
-
-#~ - missing_keys 
-#~ - CATEGORIES = 1 
- #~ CREATORS = 1 
-#~ - DISSATISFACTION = 1 
-#~ - IMPLEMENTATION_PRIORITY = 1 
-#~ - IMPLEMENTATION_STATE = 1 
-#~ - ORIGINS = 1 
-#~ - SUB_REQUIREMENTS = 1 
-#~ - UUID = 1 
-
+# replace occurences per line
 
 find -type f | xargs grep -s -L XYZ | xargs perl -pi -e "s{(\b|\')(NAME\'?)}{XYZ => [],\n\1\2} ;"
+
+
+#slurp file 
+
+find -type f | xargs grep -s -L IMPLEMENTATION_STATE | xargs perl -n0777 -pi -e "s{(\}\s*)\Z}{IMPLEMENTATION_STATE => undef,\n\1}m ;"
+
+
+

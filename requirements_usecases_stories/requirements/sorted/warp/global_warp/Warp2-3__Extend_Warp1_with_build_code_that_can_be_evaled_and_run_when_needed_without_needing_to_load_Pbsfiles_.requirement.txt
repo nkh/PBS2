@@ -1,6 +1,7 @@
 {
 TYPE => "requirement",
 UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAME => 'Warp2-3. Extend Warp1 with build code that can be evaled and run when needed without needing to load Pbsfiles.',

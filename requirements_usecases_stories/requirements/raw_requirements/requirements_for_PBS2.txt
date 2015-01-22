@@ -433,6 +433,7 @@ many to one dependency in a single rule
 	example
 		AR 
 			UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAME => ...
@@ -648,6 +649,7 @@ name
 Idea: Variables are assigned through rules
 	AR
 		UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAME => the_variable
@@ -701,6 +703,7 @@ Multi dimensional tree is related to tree merging and tree diff
 a reference to a REH is inlined when used
 	REH
 		UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAME => the_name_that_references_the_reh
@@ -906,6 +909,7 @@ Temporary environment changes in Rules
 
 	AR
 		UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAME => '',
@@ -915,6 +919,7 @@ NAME => '',
 
 	AR
 		UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAME => '',
@@ -927,6 +932,7 @@ NAME => '',
 
 	AR
 		UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAME => '',
@@ -939,6 +945,7 @@ Formatting
 	- Remove the need to call AddRule
 		AR
 			UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAME => '',
@@ -949,6 +956,7 @@ NAME => '',
 		becomes:
 		
 		UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAME => '',

@@ -1,6 +1,7 @@
 {
 TYPE => "requirement",
 UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAME => 'Emil: Precompiled headers are not used when building from vcproj files. Check q05a\\build\\PBS\\PBSLib\\Rules\\cl_pch.pm.',

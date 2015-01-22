@@ -1,6 +1,7 @@
 {
 TYPE => "requirement",
 UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAME => 'time how much time is spend in the depender and how much is spend in pbs (digest generation, merging , ...)',
