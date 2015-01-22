@@ -1,6 +1,7 @@
 {
 TYPE => "requirement",
 UUID => undef,
+CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
 NAME => "Adaptive build run patch" ,
@@ -72,7 +73,6 @@ DOCUMENTATION_LINKS =>
 	[
 	], 
 		
-CREATORS => undef,
 REVIEWED => 0,
 SUB_REQUIREMENTS => [],
 IMPLEMENTATION_PRIORITY => undef,
