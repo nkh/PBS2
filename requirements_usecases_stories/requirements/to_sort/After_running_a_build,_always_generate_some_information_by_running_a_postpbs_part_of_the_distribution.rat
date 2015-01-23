@@ -5,24 +5,36 @@
   'ORIGINS' => [
     'requirements_for_PBS2.txt'
   ],
-  'CREATORS' => [],
+  'CREATORS' => ['nadim'],
   'CATEGORIES' => [],
   'NAME' => 'After_running_a_build,_always_generate_some_information_by_running_a_postpbs_part_of_the_distribution',
   'DESCRIPTION' => '',
-  'LONG_DESCRIPTION' => '	- how much was build
+  'LONG_DESCRIPTION' => '
+	- how much was build
 	- where to find help for the error (IE: build logs)
 	- data about the pbs run
 		- size of the dependency graph
 		- ...
 	- ...
 
+
+	this can also be achieved by generating a log all the time, the difference is that some intelligence 
+	can be embedded in the postpbs
+
+	with the introduction of virtual pbs node and a node build exception mechanism, it is possible to add the
+	postpbs run to the top node
+		it should possible to run multipl postpbs
+
 ',
-  'RATIONALE' => '',
-  'FIT_CRITERIA' => '',
-  'SATISFACTION' => 'undef',
+  'RATIONALE' => 'Adding debug lags to a rebuild may prove les effcient than the information provided by runnng a post_pbs',
+  'FIT_CRITERIA' => '
+
+	postpbs run in a failed build
+',
+  'SATISFACTION' => 5,
   'DISSATISFACTION' => 'undef',
   'DOCUMENTATION_LINKS' => [],
-  'RELATED_REQUIREMENTS' => [],
+  'RELATED_REQUIREMENTS' => ['virtual pbs nodes', 'node build exception', 'possibility to run multiple postpbs'],
   'SUB_REQUIREMENTS' => [],
   'REVIEWED' => 0,
   'IMPLEMENTATION_STATE' => undef,

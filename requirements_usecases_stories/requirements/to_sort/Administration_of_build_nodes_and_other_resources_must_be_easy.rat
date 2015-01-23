@@ -5,8 +5,8 @@
   'ORIGINS' => [
     'requirements_from_PBS1.txt'
   ],
-  'CREATORS' => [],
-  'CATEGORIES' => [],
+  'CREATORS' => ['nadim'],
+  'CATEGORIES' => ['Environment/Build cluster'],
   'NAME' => 'Administration_of_build_nodes_and_other_resources_must_be_easy',
   'DESCRIPTION' => '',
   'LONG_DESCRIPTION' => '
@@ -21,7 +21,7 @@
 		- ...
 
 ',
-  'RATIONALE' => '',
+  'RATIONALE' => 'Administrating and maintaining a build cluster needs tools to be efficient',
   'FIT_CRITERIA' => '',
   'SATISFACTION' => 'undef',
   'DISSATISFACTION' => 'undef',

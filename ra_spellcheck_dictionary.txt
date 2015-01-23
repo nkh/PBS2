@@ -1,3 +1,13 @@
+PBSLib
+PBS
+lib
+postpbs
+REH
+eg
+EOLD
+config
+filesystem
+gcc
 pbs
 pbsfile
 subpbs

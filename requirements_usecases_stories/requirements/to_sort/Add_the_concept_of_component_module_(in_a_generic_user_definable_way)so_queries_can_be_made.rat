@@ -5,8 +5,8 @@
   'ORIGINS' => [
     'requirements_for_PBS2.txt'
   ],
-  'CREATORS' => [],
-  'CATEGORIES' => [],
+  'CREATORS' => ['nadim'],
+  'CATEGORIES' => ['Interface/Input/Expected System Description'],
   'NAME' => 'Add_the_concept_of_\'component_module\'_(in_a_generic_user_definable_way)so_queries_can_be_made',
   'DESCRIPTION' => '',
   'LONG_DESCRIPTION' => <<'EOLD',
@@ -29,7 +29,7 @@ OK, so what?
 	 sub get node_component_types()
 	 sub get node_sub_graph_nodes
 
-this can be useful to make statistiques by type in a post pbs
+this can be useful to make statistics by type in a post pbs
 
 use case: what statistics?
 

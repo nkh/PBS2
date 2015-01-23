@@ -6,12 +6,12 @@
     'requirements_for_PBS2.txt'
   ],
   'CREATORS' => ['nadim'],
-  'CATEGORIES' => [],
+  'CATEGORIES' => ['Build tool/Output/Build tool artefacts/cache', 'Build libraries/Extra internal commands'],
   'NAME' => 'Add_the_build_address_to_node_digests',
   'DESCRIPTION' => '',
   'LONG_DESCRIPTION' => <<'EOLD',
 
-eg: nodes_xx@root_node or better node_xx@config and keep the config somewhere in the warp directory
+eg: nodes_xx@root_node or better node_xx@config and keep a link to its config somewhere in the warp directory
   
   add information about how a node got created and depended in the node's digest
   
@@ -30,7 +30,10 @@ EOLD
   'SATISFACTION' => 'undef',
   'DISSATISFACTION' => 'undef',
   'DOCUMENTATION_LINKS' => [],
-  'RELATED_REQUIREMENTS' => [],
+  'RELATED_REQUIREMENTS' => 
+	[
+	'Digest_entries_can_be_added_by_REH,_REH_is_also_responsible_for_checking_it',
+	],
   'SUB_REQUIREMENTS' => [],
   'REVIEWED' => 0,
   'IMPLEMENTATION_STATE' => undef,

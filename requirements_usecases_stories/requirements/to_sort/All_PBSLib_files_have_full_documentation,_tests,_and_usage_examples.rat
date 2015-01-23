@@ -5,16 +5,26 @@
   'ORIGINS' => [
     'requirements_from_PBS1.txt'
   ],
-  'CREATORS' => [],
-  'CATEGORIES' => [],
+  'CREATORS' => ['nadim'],
+  'CATEGORIES' => ['Build libraries/Development'],
   'NAME' => 'All_PBSLib_files_have_full_documentation,_tests,_and_usage_examples',
   'DESCRIPTION' => '',
   'LONG_DESCRIPTION' => '	
+
+	it is possible to run the test for the lirary individually with prove
+	libraries are checked for coverage
+
+	after a pbrun it is possible to run the tests for the librries and fail the build if the librairies fail their tests
+		need to be in that order to know what libraries to test
+
+	documentaton is checked for existence and errors
+
+	documentation must define usage examples or be a cookbook that can be tested
 ',
-  'RATIONALE' => '',
+  'RATIONALE' => 'make library development and maintenance higher quality',
   'FIT_CRITERIA' => '',
-  'SATISFACTION' => 'undef',
-  'DISSATISFACTION' => 'undef',
+  'SATISFACTION' => 3
+  'DISSATISFACTION' => 0,
   'DOCUMENTATION_LINKS' => [],
   'RELATED_REQUIREMENTS' => [],
   'SUB_REQUIREMENTS' => [],
