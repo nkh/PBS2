@@ -3,11 +3,109 @@ TYPE => q{requirement},
 UUID => undef,
 ORIGINS => [],
 CATEGORIES => [],
-NAME => "follow IEEE stabdards for documentation, project" ,
+CREATORS => ['nadim'],
+NAME => "follow IEEE standards for documentation, project" ,
 
 DESCRIPTION => "follow IEEE stabdards for documentation, project",
 
 LONG_DESCRIPTION => <<"EOD",
+
+example from sbt
+    Getting Started
+        Welcome!
+        Setup
+        Hello, World
+        Directory structure
+        Running
+        .sbt Build Definition
+        Scopes
+        More Kinds of Setting
+        Library Dependencies
+        .scala Build Definition
+        Using Plugins
+        Multi-Project Builds
+        Custom Settings and Tasks
+        Getting Started Summary
+    Detailed Topics
+        Artifacts
+        Best Practices
+        Classpaths, sources, and resources
+        Command Line Reference
+        Compiler Plugin Support
+        Console Project
+        Cross-building
+        Dependency Management Flow
+        Forking
+        Global Settings
+        Interacting with the Configuration System
+        Java Sources
+        Launcher Specification
+        Library Management
+        Local Scala
+        Macro Projects
+        Mapping Files
+        Migrating from 0.7 to 0.10+
+        Parallel Execution
+        Parsing and tab completion
+        Paths
+        External Processes
+        Proxy Repositories
+        Publishing
+        Resolvers
+        Running Project Code
+        Scripts, REPL, and Dependencies
+        Setup Notes
+        Task Inputs/Dependencies
+        Tasks
+        Testing
+        Triggered Execution
+        Understanding Incremental Recompilation
+        Update Report
+    Examples
+        Advanced Command Example
+        Advanced Configurations Example
+        Full Configuration Example
+        External Builds
+        Basic Definition Examples
+    How to...
+        Index with Examples
+        Generating files
+        Inspect the build
+        Interactive mode
+        Configure and use logging
+        Project metadata
+        Configure packaging
+        Running commands
+        Configure and use Scala
+        Triggered execution
+    Frequently Asked Questions
+        Project Information
+        0.7 to 0.10+ Migration
+        Usage
+        Build definitions
+        Extending sbt
+        Errors
+        Dependency Management
+    Community
+        Credits
+        Community Plugins
+        Deploying to Sonatype
+        Nightly Builds
+        Changes
+        Opportunites
+    Extending sbt
+        Build Loaders
+        State and actions
+        Creating Command Line Applications Using sbt
+        Commands
+        Input Tasks
+        Plugins
+        Plugins Best Practices
+        Settings Core
+    Index
+        Values and Types
+        Methods
+
 
 EOD
 
@@ -19,7 +117,7 @@ FIT_CRITERIA => <<"EOD",
 
 EOD
 
-SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
 DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
 
 RELATED_REQUIREMENTS => 
@@ -30,7 +128,6 @@ DOCUMENTATION_LINKS =>
 	[
 	], 
 		
-CREATORS => undef,
 REVIEWED => 0,
 SUB_REQUIREMENTS => [],
 IMPLEMENTATION_PRIORITY => undef,

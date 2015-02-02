@@ -1,0 +1,64 @@
+{
+'UUID' => undef,
+'TYPE' => 'requirement',
+'ABSTRACTION_LEVEL' => 'system', # 'architecture', 'system', 'module', 'none'
+'ORIGINS' => [],
+
+'CREATORS' => ['nadim'],
+
+'CATEGORIES' => ['Environment/Build cluster' ],
+NAME => 'Working with a global build cache',
+
+'DESCRIPTION' => '',
+'LONG_DESCRIPTION' => <<'EOLD',
+
+make build artefacts and their digests available to other builds
+
+it is possible to point pbs directly at a binary repository (the out_directory) but that means
+having a knowledge of where that repository resides, the repository also has to be local
+
+
+From discc page at https://ccache.samba.org/manual.html
+Features
+
+    Keeps statistics on hits/misses.
+
+    Automatic cache size management.
+
+    Can cache compilations that generate warnings.
+
+    Easy installation.
+
+    Low overhead.
+
+    Optionally uses hard links where possible to avoid copies.
+
+    Optionally compresses files in the cache to reduce disk space.
+
+	
+EOLD
+
+'RATIONALE' => 'share build results with other developers',
+'FIT_CRITERIA' => '',
+
+'SATISFACTION' => 5, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+'DISSATISFACTION' => 3, # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+'DOCUMENTATION_LINKS' => 
+	[
+	],
+
+'RELATED_REQUIREMENTS' => 
+	[
+	],
+
+'SUB_REQUIREMENTS' => 
+	[
+	'sub graph are merged from previous builds',
+	'Working with global graph cache',
+	],
+
+'REVIEWED' => 0,
+'IMPLEMENTATION_STATE' => undef,
+'IMPLEMENTATION_PRIORITY' => undef
+};

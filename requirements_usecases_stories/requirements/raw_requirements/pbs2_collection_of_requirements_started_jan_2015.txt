@@ -1,3 +1,44 @@
+build system can clone it self securely
+	https://www.gnu.org/software/pexec/pexec.1.html
+
+	cloning is done via ssh or a uer defined protocole
+	cloning is done in parallel
+	cloning copies the tools it needs to clone or/and run on a remote computer
+
+	multiple clones can co-exist on remote computer
+
+build with remote binary repository
+	use case
+		- a customer receives our company source code but makes modifications that we are not ble to see
+		- a patner develops a third party codec but doesn't have access to our code
+		- we develop a component with another party for a customer 
+
+		at any of the locations, it is possible to build the expected system with all the components
+
+		it is possible to specify a specific version of the remote component or the latest version
+			the local build keeps track of whch versions are used
+
+		it is possible to share some source code and binaries
+			eg: header files are shared
+
+		binaries can be at any level in the source tree
+
+		multiple occurences of share code/ binaris can happen in the tree
+
+		'tagging' nodes to be remote is done in a configuration file used in the pbsfile or directly in the pbsfile
+
+		remote node can be build differently by the remote system
+			eg: the remote system builds the node with debugging information:
+
+
+installation of components to build via secure keys
+	the build system has rules that enable or disabl the build of some components of the system based on their availability
+		and/or the availability of the crypto keys for the component on the current machine
+			local crypto keys can be on a server that is configured for the build system to query
+			if verification of the crypro keys is how the system decides to build, access to a remote build server is needed
+
+		if local keys are available but source is not available, the build system downloads the needed module code
+
 
 HTTP server to synch sub graphs between build
 	gt dependency graphs

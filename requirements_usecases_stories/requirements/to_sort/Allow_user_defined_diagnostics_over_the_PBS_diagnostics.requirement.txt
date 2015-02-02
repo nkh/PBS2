@@ -1,8 +1,5 @@
 {
 TYPE => q{requirement},
-UUID => undef,
-ORIGINS => [],
-CATEGORIES => [],
 NAME => "Allow user defined diagnostics over the PBS diagnostics" ,
 
 DESCRIPTION => "Allow user defined diagnostics over the PBS diagnostics",
@@ -32,8 +29,5 @@ DOCUMENTATION_LINKS =>
 		
 CREATORS => undef,
 REVIEWED => 0,
-SUB_REQUIREMENTS => [],
-IMPLEMENTATION_PRIORITY => undef,
-IMPLEMENTATION_STATE => undef,
 }
 
