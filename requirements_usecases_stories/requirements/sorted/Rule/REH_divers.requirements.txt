@@ -1,0 +1,48 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+CATEGORIES => [],
+NAME => "REH help" ,
+
+DESCRIPTION => "REH display useful information",
+
+LONG_DESCRIPTION => <<"EOD",
+
+the REH declaration contains
+	an example of the usage
+	declaration of the arguments
+
+
+it is possible to programatically extract the usage without having to look at the declaration
+
+EOD
+
+RATIONALE => <<"EOD",
+User needs to be helped using REH
+
+when a node triggers a rule/REH, we may need to understand what eh effect of the REH is
+
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => 4, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 2,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => undef,
+REVIEWED => 0,
+SUB_REQUIREMENTS => [],
+IMPLEMENTATION_PRIORITY => undef,
+IMPLEMENTATION_STATE => undef,
+}

@@ -1,3 +1,15 @@
+
+REH to declare generated files
+	eg: 
+		rule
+			matches => X
+			...
+			Build => ...
+			Build_Generates_extra => X2
+
+	as a side effect of generating X, the build system also generates X2, no one is dependent on X2 and no rule lists it, we need  a mechanism to make it clea where X2 comes from and what to do with it.
+
+
 build system can clone it self securely
 	https://www.gnu.org/software/pexec/pexec.1.html
 
@@ -6,6 +18,17 @@ build system can clone it self securely
 	cloning copies the tools it needs to clone or/and run on a remote computer
 
 	multiple clones can co-exist on remote computer
+		it is possible to know what other clones are running on the remote
+		communication, queries, is possible with remote clones
+
+	cloning is done afer the expected capacity of the remote is checked
+
+	debugging of remote clones that have dies
+
+	cleaning up of remotes that hav been waiting for weeks, ...
+
+	example of clone
+		virtual machine fork, just the delta 
 
 build with remote binary repository
 	use case

@@ -7,7 +7,7 @@
   ],
   'CREATORS' => ['nadim'],
   'CATEGORIES' => ['Interface/Input/Expected System Description'],
-  'NAME' => 'Add_the_concept_of_\'component_module\'_(in_a_generic_user_definable_way)so_queries_can_be_made',
+  'NAME' => 'Add_the_concept_of_component_module_(in_a_generic_user_definable_way)so_queries_can_be_made',
   'DESCRIPTION' => '',
   'LONG_DESCRIPTION' => <<'EOLD',
    Add_the_concept_of_\'component_module\'so_queries_can_be_made',
