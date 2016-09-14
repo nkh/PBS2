@@ -4,14 +4,14 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => '-dcdi should have another option that doesn\'t show the file name but displays',
+NAME => 'query which component has to be rebuild',
 
-DESCRIPTION => '-dcdi should have another option that doesn\'t show the file name but displays',
+DESCRIPTION => 'sometimes we just need to know what component has to be rebuild, pbs can give',
 
 LONG_DESCRIPTION => <<'EOD',
-	statististics about C depending on one or two line (use /r or curses)
-		=> # file, # cached, #unsynchronised, #valid, time doing that
-			=> above per package and total
+	sometimes we just need to know what component has to be rebuild, pbs can give	
+	us a list of files but doesn't understand the concept component. Can this
+	be achieved?
 
 EOD
 

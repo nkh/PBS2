@@ -4,11 +4,15 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'through some  ctags and  gcc/xml, we could guess our way through a pbs file',
+NAME => 'dcdi should have another option',
 
-DESCRIPTION => 'through some  ctags and  gcc/xml, we could guess our way through a pbs file',
+DESCRIPTION => 'dcdi should have another option',
 
 LONG_DESCRIPTION => <<'EOD',
+	-dcdi should have another option that doesn\'t show the file name but display
+	statistics about C depending on one or two line (use /r or curses)
+		=> # file, # cached, #un-synchronised, #valid, time doing that
+			=> above per package and total
 
 EOD
 

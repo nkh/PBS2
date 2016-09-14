@@ -4,9 +4,9 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'support windows from the begioning (path:independent module)',
+NAME => 'support windows',
 
-DESCRIPTION => 'support windows from the begioning (path:independent module)',
+DESCRIPTION => 'support windows from the begining (path:independent module)',
 
 LONG_DESCRIPTION => <<'EOD',
 
