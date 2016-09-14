@@ -4,15 +4,16 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'Builders subs:',
+NAME => 'Builders subs',
 
-DESCRIPTION => 'Builders subs:',
+DESCRIPTION => 'Builders subs',
 
 LONG_DESCRIPTION => <<'EOD',
-	some just generate \\\\\\\'advanced\\\\\\\' shell commands. keeping those shell commands is better than keeping serialized
+
+	some just generate 'advanced' shell commands. keeping those shell commands is better than keeping serialized
 	builder subs. builders should return the shell command and pbs should run it.
 	
-	if we can aserialize builder subs and those only need file to build and the dependency list, we can distribute the build without
+	if we can serialize builder subs and those only need file to build and the dependency list, we can distribute the build without
 	distributing the dependency graph (like remote shells do today).it is possible to check if the generated script only uses
 	file_to_build and dependency_list, though time consuming (could be done after pbs run).
 	

@@ -3,7 +3,7 @@ TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
 CATEGORIES => [],
-NAME => "Actions may take place long after a build start" ,
+NAME => "pre build check" ,
 
 DESCRIPTION => "Actions may take place long after a build start",
 
@@ -31,7 +31,7 @@ FIT_CRITERIA => <<"EOD",
 
 EOD
 
-SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
 DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
 
 RELATED_REQUIREMENTS => 

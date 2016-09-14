@@ -7,9 +7,8 @@
 'CREATORS' => ['nadim'],
 
 'CATEGORIES' => [ ],
-NAME => 'Alway_generate_a_manifest',
+NAME => 'Always_generate_a_manifest',
 
-'ACTORS' => [ ],
 'DESCRIPTION' => '',
 
 'LONG_DESCRIPTION' => '
@@ -18,11 +17,11 @@ use case:
 	a library is generated but we do not know how or from which input
 
 
-Alaways generate a manifest for all the running processes which lists
+Always generate a manifest for all the running processes which lists
 	- input
 		- dependencies
 			- a tree diagram 
-				- optionaly more than a lvel of dependencies
+				- optionally more than a level of dependencies
 		- build information
 			- rule, builder, ...
 		- configuration
@@ -36,7 +35,7 @@ how do we make the manifest available/obvious
 	- 
 
 
-should source have digest to listits depndents?
+should source have digest to list its dependents?
 
 ' ,
 

@@ -7,7 +7,7 @@
   ],
   'CREATORS' => [],
   'CATEGORIES' => [],
-  'NAME' => 'check_fails_for_source_that_doe_not_exist',
+  'NAME' => 'check_fails_for_source_that_does_not_exist',
   'DESCRIPTION' => '',
   'LONG_DESCRIPTION' => '	
 		
@@ -15,7 +15,7 @@ if a node is a source and it is not located by the build system, the build will 
 
 failing at check time is better than to wait till the node is scheduled for build
 
-A warning is displayed zhen the node is encountered
+A warning is displayed when the node is encountered
 
 multiple fails_to_be found errors can happen before the build system fails, but always fails before the 
 build step
