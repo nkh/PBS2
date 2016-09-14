@@ -4,14 +4,12 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'configs as nodes:',
+NAME => 'PBS runtime information',
 
-DESCRIPTION => 'configs as nodes:',
+DESCRIPTION => 'PBS runtime information',
 
 LONG_DESCRIPTION => <<'EOD',
-	if configs were nodes, we could use the same triggering mechanism as \\\\\\\'normal\\\\\\\' nodes. 
-	to reduce memory footprint, we plan to move nodes to an external storage (DB). handling config as nodes would allow us to move
-	config to external storage too.
+	it should not be store in  bit in a pbs run object itself part of the pbs config
 	
 EOD
 

@@ -4,9 +4,9 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'LOCAL variables are not reported as warnings when override a parent config!',
+NAME => 'parallel build should try to extract info from distcc log',
 
-DESCRIPTION => 'LOCAL variables are not reported as warnings when override a parent config!',
+DESCRIPTION => 'parallel build should try to extract info from distcc log',
 
 LONG_DESCRIPTION => <<'EOD',
 

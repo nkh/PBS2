@@ -4,12 +4,11 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'Node attribute inheritence:',
+NAME => 'LOCAL variables are not reported as warnings when override a parent config',
 
-DESCRIPTION => 'Node attribute inheritence:',
+DESCRIPTION => 'LOCAL variables are not reported as warnings when override a parent config!',
 
 LONG_DESCRIPTION => <<'EOD',
-	do nodes inherit from their parents? is a node config inherited from the package or from the parent node?
 
 EOD
 

@@ -4,40 +4,40 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'trigger control:',
+NAME => 'trigger control',
 
 DESCRIPTION => 'trigger control:',
 
 LONG_DESCRIPTION => <<'EOD',
-	it should be possible to trigger a node or stop the triggerring of a node.
+	it should be possible to trigger a node or stop the triggering of a node.
 	
 	IE: a lib is dependent on a c node that depends on header file. if the header file is modified, the C node is
-	triggered as is the lib. The change in the header file may not gnerate a different object file but the object
-	file itself might be different because of header or dates incorporated in it(VC has this problem). The lib 
+	triggered as is the lib. The change in the header file may not generate a different object file but the object
+	file itself might be different because of header or dates incorporated in it(Visual C has this problem). The lib 
 	should not be rebuild and trigger its dependents either.
 	
 	the simplest would be to have an intermediate node:
-		lib -> n.intemediate_that_does_not_trigger_if_c_file_text_segment_is_identical -> n.c -> n.h
+		lib -> n.intermediate_that_does_not_trigger_if_c_file_text_segment_is_identical -> n.c -> n.h
 		
 		
 	the trigger control should be part of the rule
 	
 	AddRule
 		Regex 
-		UserTrigger => sub(),
+		User_Trigger => sub(),
 		...
 	
 	
 	Builders are passed a list a dependencies and a list of triggering dependencies. when the builder is called, the triggering
 	dependencies have been rebuild. if all the triggering dependencies have been rebuild to the same value, the node
-	being build doesn\\\\\\\'t need to be rebuild. This is what pbs does when "verify dependencies at build time"  is active. Maybe 
+	being build doesn't need to be rebuild. This is what pbs does when "verify dependencies at build time"  is active. Maybe 
 	this information should be passed to the builder or made available in the dependency nodes (by a rule element). Hmm,
 	why do we pass the "triggered dependencies" when the builder could find it out for itself? remove that information and
 	make a sub to extract the information if needed.
 
 
-	if the information about the node triggering itself is not needed (IE, we don\\\\\\\'t need to display triggered by delf, doesn\\\\\\\'t exist),
-	we do not need to verify a node\\\\\\\'s digest if any of it\\\\\\\'s dependencies has triggered. This is only interresting when lots of nodes
+	if the information about the node triggering itself is not needed (IE, we don't need to display triggered by default, doesn't exist),
+	we do not need to verify a node's digest if any of it's dependencies has triggered. This is only interesting when lots of nodes
 	are triggering or a ground node (IE header included everywhere) has been changed, verifying 100 digests takes almost no time.
 	
 EOD

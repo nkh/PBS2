@@ -3,13 +3,13 @@ TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
 CATEGORIES => [],
-NAME => "adjustable node build schedule" ,
+NAME => "adjustable node build scheduling" ,
 
 DESCRIPTION => "",
 
 LONG_DESCRIPTION => <<"EOD",
-the user can give a higher priority to a node. wether the build is done in
-parralel or sequential, the selected node should be build as soon as possible
+the user can give a higher priority to a node. whether the build is done in
+parallel or sequential, the selected node should be build as soon as possible
 
 Warn about the priority boost when applied
 log the change
@@ -29,8 +29,8 @@ FIT_CRITERIA => <<"EOD",
 the node is placed higher up in the build sequence
 EOD
 
-SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
-DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
 
 RELATED_REQUIREMENTS => 
 	[
@@ -40,7 +40,7 @@ DOCUMENTATION_LINKS =>
 	[
 	], 
 		
-CREATORS => 'NKH',
+CREATORS => ['NKH'],
 REVIEWED => 0,
 SUB_REQUIREMENTS => [],
 IMPLEMENTATION_PRIORITY => undef,

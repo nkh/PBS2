@@ -4,13 +4,12 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'PBS runtime information:',
+NAME => 'should we delete triggering files digests',
 
-DESCRIPTION => 'PBS runtime information:',
+DESCRIPTION => 'should we delete triggering files digests?',
 
 LONG_DESCRIPTION => <<'EOD',
-	it should not be store in  bit in a pbs run object itself part of the pbs config
-	
+
 EOD
 
 RATIONALE => <<'EOD',

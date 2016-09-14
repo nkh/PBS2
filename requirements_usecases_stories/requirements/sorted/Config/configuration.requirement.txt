@@ -4,11 +4,16 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'should we delete triggering files digests?',
+NAME => 'configuration',
 
-DESCRIPTION => 'should we delete triggering files digests?',
+DESCRIPTION => 'configuration:',
 
 LONG_DESCRIPTION => <<'EOD',
+	Nodes should get their config from their parent node not from the package. if a parent config is not to be inherited,
+	it should be declared LOCAL
+	
+	integrate the two part project configuration we that at TheBigO. one part is config and it is loaded only once, the other
+	part is the rules to load at each pbsfile run
 
 EOD
 

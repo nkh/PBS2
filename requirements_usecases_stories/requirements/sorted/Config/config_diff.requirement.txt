@@ -4,13 +4,14 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'add/replace :silent_not_exists with :original_definition => warn if not true',
+NAME => 'config diff',
 
-DESCRIPTION => 'add/replace :silent_not_exists with :original_definition => warn if not true',
+DESCRIPTION => 'config diff',
 
 LONG_DESCRIPTION => <<'EOD',
- config hooks ?
- 
+	if we use Config::Hierarchical, we get the possibility to diff configs, this could be nice to have in generated graph instead for just saying
+	if the config are different or not. if there are many differences, we might need a \\\\\\\'clickable\\\\\\\' graph.
+
 EOD
 
 RATIONALE => <<'EOD',

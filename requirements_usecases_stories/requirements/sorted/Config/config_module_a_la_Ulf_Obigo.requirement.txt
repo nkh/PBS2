@@ -4,9 +4,9 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'parallel build should try to extract info from distcc log (ip, ...)',
+NAME => 'config module a la Ulf Obigo',
 
-DESCRIPTION => 'parallel build should try to extract info from distcc log (ip, ...)',
+DESCRIPTION => 'config module/ utilities a la Ulf Obigo',
 
 LONG_DESCRIPTION => <<'EOD',
 
