@@ -4,9 +4,9 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'check if $C_dependencies_cache and $Creator_dependencies_cache shouldn\'t be flushed',
+NAME => 'C dependencies cache does not rebuild ancestors properly',
 
-DESCRIPTION => 'check if $C_dependencies_cache and $Creator_dependencies_cache shouldn\'t be flushed',
+DESCRIPTION => 'C dependencies cache does nott rebuild ancestors properly',
 
 LONG_DESCRIPTION => <<'EOD',
 

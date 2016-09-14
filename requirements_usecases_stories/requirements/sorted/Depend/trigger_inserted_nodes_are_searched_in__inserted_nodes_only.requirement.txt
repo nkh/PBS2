@@ -4,15 +4,16 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => '...trigger inserted nodes are searched in $inserted_nodes only this means that trigger',
+NAME => 'trigger inserted nodes are searched in inserted_nodes only',
 
-DESCRIPTION => '...trigger inserted nodes are searched in $inserted_nodes only this means that trigger',
+DESCRIPTION => 'trigger inserted nodes are searched in $inserted_nodes only',
 
 LONG_DESCRIPTION => <<'EOD',
-	inserted nodes from a sub pbs with LOCAL_NODES will NOT be found!
+	insertedtrigger inserted nodes are searched in $inserted_nodes only this means that trigger
+	nodes from a sub pbs with LOCAL_NODES will NOT be found!
 	=> keep all the LOCAL_$inserted_nodes in a list
 		this would make it easy to know how many nodes we really have in the tree
-		warp 1.1 wouldn\\\'t neet to traverse a tree (hmmm, how do we rebuild multiple trees ?)
+		warp 1.1 wouldn't need to traverse a tree (how do we rebuild multiple trees ?)
 		The original $inserted nodes should be in the list too
 		PBS could push $inserted nodes in the list when is is not defined .?
 

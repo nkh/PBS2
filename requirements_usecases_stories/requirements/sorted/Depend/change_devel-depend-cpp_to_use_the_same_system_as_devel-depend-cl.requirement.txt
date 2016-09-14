@@ -4,13 +4,11 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => '? how de we handle [\'./inc/file\' => \'file\'] so it works ?',
+NAME => 'change devel-depend-cpp to use the same system as devel-depend-cl',
 
-DESCRIPTION => '? how de we handle [\'./inc/file\' => \'file\'] so it works ?',
+DESCRIPTION => 'change devel-depend-cpp to use the same system as devel-depend-cl',
 
 LONG_DESCRIPTION => <<'EOD',
-	=> use TARGET PATH
-	=> use real depender
 
 EOD
 
