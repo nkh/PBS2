@@ -3,7 +3,7 @@ TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
 CATEGORIES => [],
-NAME => "Blocking parallelization" ,
+NAME => "blocking parallelization" ,
 
 DESCRIPTION => "",
 
@@ -12,12 +12,12 @@ LONG_DESCRIPTION => <<"EOD",
 It is possible to block parallelization for a subsystem. all the nodes in the
 sub system are build sequentially.
 
-A mechanism to allow administration of resources, eg resources that can't be
-used more than X times simulteanously.
+A mechanism to allow administration of resources, EG: resources that can't be
+used more than X times simultaneously.
 
 
 This was added after discussion with magnus about Clear commander resource
-managment.
+management.
 
 EOD
 
@@ -26,11 +26,11 @@ Not all sub tools can be run in parallel
 EOD
 
 FIT_CRITERIA => <<"EOD",
-test with a tool that can't be parallellized or can only have X simultaneous intances
+test with a tool that can't be parallelized or can only have X simultaneous instances
 EOD
 
-SATISFACTION => 3, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
-DISSATISFACTION => 2,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+SATISFACTION => 3, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 2,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
 
 RELATED_REQUIREMENTS => 
 	[
@@ -40,7 +40,7 @@ DOCUMENTATION_LINKS =>
 	[
 	], 
 		
-CREATORS => 'nadim khemir',
+CREATORS => ['nadim khemir'],
 REVIEWED => 0,
 SUB_REQUIREMENTS => [],
 IMPLEMENTATION_PRIORITY => undef,

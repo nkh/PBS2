@@ -4,11 +4,12 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'distributor should be more dynamic than just handing a shell, they should be called when scheduling a node too.',
+NAME => 'heterogeneous build nodes',
 
-DESCRIPTION => 'distributor should be more dynamic than just handing a shell, they should be called when scheduling a node too.',
+DESCRIPTION => 'heterogeneous build nodes (and depending and component locations and build system)',
 
 LONG_DESCRIPTION => <<'EOD',
+ distributed pbs on heterogeneous architectures
 
 EOD
 

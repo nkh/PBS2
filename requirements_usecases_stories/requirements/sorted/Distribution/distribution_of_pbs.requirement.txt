@@ -4,18 +4,18 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'distribution of pbs (see also distribution of dependency step above)',
+NAME => 'distribution of pbs',
 
 DESCRIPTION => 'distribution of pbs (see also distribution of dependency step above)',
 
 LONG_DESCRIPTION => <<'EOD',
 	if each pbs runs in its own process (box if really distributed), the master pbs will keep
-	a list of inserted nodes and which pbs has insrted it. the pbses will generate their build sequence
+	a list of inserted nodes and which pbs has inserted it. the pbs runs will generate their build sequence
 	and let the master find out which nodes are going to be build where. some nodes must be transformed -by the master) 
-	from "normal" nodes into synchronization nodes, their builder being replaced or exampanded:
-		- on the box where the node is to be build, copy the generatedfile and send a synch signal
+	from "normal" nodes into synchronization nodes, their builder being replaced or expanded:
+		- on the box where the node is to be build, copy the generated file and send a synchronization signal
 		 (to all pbses needing it) after the build is done.
-		- on the boxes where the node is not build, replace  the builder by  a builder ttha waits for  the signal above
+		- on the boxes where the node is not build, replace  the builder by  a builder that waits for  the signal above
 		- how shall this replacement be done? post build and pre build sub, which have the advantage of not
 		modifying how pbs works
 	

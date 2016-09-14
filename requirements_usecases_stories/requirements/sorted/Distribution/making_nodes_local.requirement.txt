@@ -4,12 +4,11 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'heterogen build nodes (and depending and componant locations and build system)',
+NAME => 'making distributed nodes local',
 
-DESCRIPTION => 'heterogen build nodes (and depending and componant locations and build system)',
+DESCRIPTION => 'how do we make distributed nodes local or find them when we need to link  with them?',
 
 LONG_DESCRIPTION => <<'EOD',
- distributed pbs on heterogen architerctures
 
 EOD
 
