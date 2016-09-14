@@ -4,14 +4,14 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'should it be possible to hint the parallel builder to NOT build some node in parallel?',
+NAME => 'hint parallel builder',
 
 DESCRIPTION => 'should it be possible to hint the parallel builder to NOT build some node in parallel?',
 
 LONG_DESCRIPTION => <<'EOD',
 	=> like build them first
 	=> in which order?
-	=> AddRule \\\\\\\'\\\\\\\', [xyz] => Builder, BuildGroup(\\\\\\\'name\\\\\\\', priority_for_node) ;
+	=> AddRule '', [name] => Builder, BuildGroup('name', priority_for_node) ;
 	=> can build groups be virtual nodes
 
 EOD

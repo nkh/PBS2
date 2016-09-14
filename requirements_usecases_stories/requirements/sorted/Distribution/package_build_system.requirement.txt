@@ -4,13 +4,12 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'broken build in -j mode  (with lots of depending) => build',
+NAME => 'package build system',
 
-DESCRIPTION => 'broken build in -j mode  (with lots of depending) => build',
+DESCRIPTION => 'package PBS + perl + build system + source so it can be distributed.',
 
 LONG_DESCRIPTION => <<'EOD',
-	=> run with warp 1.7 => found unsynched C chaches
-	
+
 EOD
 
 RATIONALE => <<'EOD',

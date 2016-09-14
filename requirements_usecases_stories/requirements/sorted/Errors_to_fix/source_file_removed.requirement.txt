@@ -4,12 +4,15 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'Work on the optimizations made (commented out) in Check.pm',
+NAME => 'source file removed',
 
-DESCRIPTION => 'Work on the optimizations made (commented out) in Check.pm',
+DESCRIPTION => "C file was removed when it couldn't be depended",
 
 LONG_DESCRIPTION => <<'EOD',
+	made an error in the include path, forgot -I
 
+	verify if node is source before removal
+	remove nothing, can create clutter, when regeneration will override	
 EOD
 
 RATIONALE => <<'EOD',

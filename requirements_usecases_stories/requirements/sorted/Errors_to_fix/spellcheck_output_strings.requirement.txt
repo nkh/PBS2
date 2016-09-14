@@ -4,12 +4,12 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'some of the display_warp_* switches don\'t works',
+NAME => 'spellcheck output strings',
 
-DESCRIPTION => 'some of the display_warp_* switches don\'t works',
+DESCRIPTION => 'find all output strings and check them (ex parrallel)',
 
 LONG_DESCRIPTION => <<'EOD',
-
+	
 EOD
 
 RATIONALE => <<'EOD',

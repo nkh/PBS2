@@ -4,13 +4,11 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'immediate build and parallel build, how does it work out?',
+NAME => 'optimize parallelization of build',
 
-DESCRIPTION => 'immediate build and parallel build, how does it work out?',
+DESCRIPTION => 'parallelization of build is not optimal, build parents before terminal nodes.',
 
 LONG_DESCRIPTION => <<'EOD',
-	=> shouldn\\\\\\\'t have anything to do with each other as immediate build is done
-	during \\\\\\\'depend\\\\\\\' and \\\\\\\'depend\\\\\\\' is not parallel (yet)
 
 EOD
 

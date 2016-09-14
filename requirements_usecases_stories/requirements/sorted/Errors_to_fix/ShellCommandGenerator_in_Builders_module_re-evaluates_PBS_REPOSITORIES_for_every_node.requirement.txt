@@ -4,14 +4,16 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'ShellCommandGenerator in Builders.pm re-evaluates PBS_REPOSITORIES for every node',
+NAME => 'ShellCommandGenerator in Builders module re-evaluates PBS_REPOSITORIES for every node',
 
 DESCRIPTION => 'ShellCommandGenerator in Builders.pm re-evaluates PBS_REPOSITORIES for every node',
 
 LONG_DESCRIPTION => <<'EOD',
-	but BuilderFromStringOrArray doesn\\\\\\\'t! in any case the way to re-evaluate
-	PBS_REPOSITORIES modifies the config for all the nodes sharing the
-	pbs_config.
+	ShellCommandGenerator in Builders.pm re-evaluates PBS_REPOSITORIES for every node but
+	BuilderFromStringOrArray doesn't! 
+
+	in any case the way to re-evaluate PBS_REPOSITORIES modifies the config for all the nodes
+	sharing the pbs_config.
 
 	#what about the special %PBS_REPOSITORIES handling in Config.pm
 	

@@ -4,12 +4,13 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => '^when merging nodes in c_depender, shouldn\'t we set dependent too get ancestors properly?',
+NAME => 'immediate build and parallel build',
 
-DESCRIPTION => '^when merging nodes in c_depender, shouldn\'t we set dependent too get ancestors properly?',
+DESCRIPTION => 'immediate build and parallel build, how does it work out?',
 
 LONG_DESCRIPTION => <<'EOD',
-	=> yes, __DEPENDENCY_TO should be set or we get an error.
+	=> shouldn't have anything to do with each other as immediate build is done
+	during 'depend' and 'depend' is not parallel (yet)
 
 EOD
 
