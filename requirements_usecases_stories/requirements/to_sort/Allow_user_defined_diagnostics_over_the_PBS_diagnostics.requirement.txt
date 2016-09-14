@@ -1,23 +1,57 @@
 {
+UUID => undef, 
 TYPE => q{requirement},
-NAME => "Allow user defined diagnostics over the PBS diagnostics" ,
+NAME => "Allow_user_defined_diagnostics_over_the_PBS_diagnostics" ,
+
+ORIGINS => [],
+CREATORS => ['nadim',],
+CATEGORIES => ['/Interface/Output/Report',] , 
 
 DESCRIPTION => "Allow user defined diagnostics over the PBS diagnostics",
 
 LONG_DESCRIPTION => <<"EOD",
 
+Pbs displays a diagnostic message when an error occurs but it is very generic as
+it doesn't know anything about what is build.
+
+The user has the knowledge necessary to make the diagnostic message more helpful
+
+user defined diagnostics can be
+	supplements to the generic error messages
+		need a system to hook on the error message
+
+	node or module specific
+		IE node has not been depended
+		IE node has been linked
+		...
+
+		need a system to make the user defined message specific to a node/module
+
+		AddRule
+			REGEX => 'xml'
+			ON_ERROR => ....
+
+
 EOD
 
 RATIONALE => <<"EOD",
+
+the user has an understanding of the build while pbs can only automate it
 
 EOD
 
 FIT_CRITERIA => <<"EOD",
 
+all pbs diagnostics can be intercepted and augmented by user diagnostics
+
+element specific diagnostics
+
 EOD
 
-SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
-DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+SUB_REQUIREMENTS => ['REH ON_ERROR', 'list of all errors that pbs handle', 'intercept error'], 
+
+SATISFACTION => 5, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 2,  # [1-5] 1 = user does t really care .. 5 = user will be very displeased if not implemented
 
 RELATED_REQUIREMENTS => 
 	[
@@ -27,7 +61,8 @@ DOCUMENTATION_LINKS =>
 	[
 	], 
 		
-CREATORS => undef,
+IMPLEMENTATION_PRIORITY => undef, 
+IMPLEMENTATION_STATE => undef, 
 REVIEWED => 0,
 }
 

@@ -12,7 +12,7 @@ LONG_DESCRIPTION => <<'EOD',
 Continuous integration == Continuous release. This means 3rd part systems must also be integrated continuously. There might be security concerns so a system should be devised to allow 3rd parties to be part of the continuous integration without forcing them to release their code/build system.
 
 
-
+IE: work done at obigo to share binaries with 3rd party
 
 
 

@@ -4,14 +4,14 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => "Adaptive build run patch" ,
+NAME => "Adaptive_build_run_patch" ,
 
 DESCRIPTION => "Adaptive build run patch",
 
 LONG_DESCRIPTION => <<"EOD",
 	patch a build while it's being run
 	
-	the idea is tha while a build is done, a file for that specific build is changed
+	the idea is that while a build is done, a file for that specific build is changed
 	
 	find what in the dependency graph has changed and transform the running build
 	just for that change
@@ -62,8 +62,8 @@ FIT_CRITERIA => <<"EOD",
 
 EOD
 
-SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
-DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user does t really care .. 5 = user will be very displeased if not implemented
 
 RELATED_REQUIREMENTS => 
 	[
