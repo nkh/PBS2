@@ -4,7 +4,7 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'C dependencies:',
+NAME => 'C dependencies',
 
 DESCRIPTION => 'C dependencies:',
 
@@ -19,12 +19,12 @@ LONG_DESCRIPTION => <<'EOD',
 	
 	Time how much time is spend merging nodes and how much time is spend in OneAndOnlyOne sub
 	
-	if we don\\\\\\\'t merge the nodes, we should verify the digest directly and trigger if necessary
+	if we don't merge the nodes, we should verify the digest directly and trigger if necessary
 
-	if we are going to build and depend simulteanously, it would be good to have a generic mechanism that can be used
+	if we are going to build and depend simultaneously, it would be good to have a generic mechanism that can be used
 	for other types of nodes
 	
-	In version <30x unsynchronized caches were named specifically after the pbs run. this was changed to something more simple
+	In version <30x un-synchronized caches were named specifically after the pbs run. this was changed to something more simple
 	and reusable. why it was done the other way (which looks more strict and intelligent) is forgotten. Think about this, specially
 	in the case where we build debug and release code.
 	

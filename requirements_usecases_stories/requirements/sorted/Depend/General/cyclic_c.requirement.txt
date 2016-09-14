@@ -2,6 +2,7 @@
 TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
+CREATORS => ['NKH'],
 CATEGORIES => [],
 NAME => 'cyclic_c',
 
@@ -29,27 +30,27 @@ To be used as a subpbs only!
 # rule must be before built in dependency rule as BuiltIn namespace is first
 
 # note that adding the dependency this way is not good, it should be a dependency to the C file
-AddRuleTo \\\\\\\'BuiltIn\\\\\\\', \\\\\\\'object depends on trace\\\\\\\',
-	[\\\\\\\'*/*.o\\\\\\\' => \\\\\\\'world.trace\\\\\\\'] ;
+AddRuleTo \'BuiltIn\', \'object depends on trace\',
+	[\'*/*.o\' => \'world.trace\'] ;
 
 #even worse
-ExcludeFromDigestGeneration(\\\'trace\\\' => qr/trace$/) ;
+ExcludeFromDigestGeneration('trace' => qr/trace$/) ;
 
-PbsUse(\\\\\\\'Configs/Compilers/gcc\\\\\\\') ;
-PbsUse(\\\\\\\'Rules/C\\\\\\\') ;
+PbsUse(\'Configs/Compilers/gcc\') ;
+PbsUse(\'Rules/C\') ;
 
 # C depender wants to include .trace that is generated in out directory
-AddConfigTo(\\\\\\\'BuiltIn\\\\\\\', \\\\\\\'CFLAGS_INCLUDE:LOCAL\\\\\\\' => GetConfig(\\\\\\\'CFLAGS_INCLUDE\\\\\\\')  .  \\\\\\\' -I\\\\\\\' . GetBuildDirectory() . \\\\\\\'/world\\\\\\\' ) ;
+AddConfigTo(\'BuiltIn\', \'CFLAGS_INCLUDE:LOCAL\' => GetConfig(\'CFLAGS_INCLUDE\')  .  \' -I\' . GetBuildDirectory() . \'/world\' ) ;
 
 # use creator to generate the node before it is depended as part of the C file
-AddRule [CREATORS], \\\\\\\'trace depends on c\\\\\\\', 
-	[\\\\\\\'*/world.trace\\\\\\\' => \\\\\\\'*.c\\\\\\\'] ,
-	"echo \\\\\\\'#define true 1\\\\\\\' > %FILE_TO_BUILD" ;
+AddRule [CREATORS], \'trace depends on c\', 
+	[\'*/world.trace\' => \'*.c\'] ,
+	"echo \'#define true 1\' > %FILE_TO_BUILD" ;
 
 
 =pbs2
 
-PbsUse \\\\\\\'Rules/C\\\\\\\' ;
+PbsUse \'Rules/C\' ;
 
 AddRule
 	TYPE => "requirement",
@@ -61,22 +62,22 @@ NAMESPACE          => BUILT_IN,
 UUID => undef,
 ORIGINS => [],
 CATEGORIES => [],
-NAME               => \\\\\\\'c depends on trace\\\\\\\',
-	REGEX              => \\\\\\\'*.c\\\\\\\',
-	BEFORE_RULE        => \\\\\\\'C_DEPENDER\\\\\\\',
-	DEPENDENCY         => \\\\\\\'world.trace\\\\\\\',
+NAME               => \'c depends on trace\',
+	REGEX              => \'*.c\',
+	BEFORE_RULE        => \'C_DEPENDER\',
+	DEPENDENCY         => \'world.trace\',
 	IMMEDIATE_DEPEND   => 1,
-	Config_Add         => \\\\\\\'CFLAGS_INCLUDE => \\\\\\\'%DEPENDENCY_BUILD_DIRECTORIES\\\\\\\' ;
+	Config_Add         => \'CFLAGS_INCLUDE => \'%DEPENDENCY_BUILD_DIRECTORIES\' ;
 
 AddRule 
 	TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
 CATEGORIES => [],
-NAME        => \\\\\\\'trace depends on c\\\\\\\', 
-	REGEX       => \\\\\\\'*/world.trace\\\\\\\',
-	DEPENDENCY  => \\\\\\\'\\\\\\\'*.c\\\\\\\'\\\\\\\',
-	CREATORS     => "echo \\\\\\\'#define true 1\\\\\\\' > %FILE_TO_BUILD",
+NAME        => \'trace depends on c\', 
+	REGEX       => \'*/world.trace\',
+	DEPENDENCY  => \'\'*.c\'\',
+	CREATORS     => "echo \'#define true 1\' > %FILE_TO_BUILD",
 	BREAK_CYCLE => 1 ;
 
 =cut

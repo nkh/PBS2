@@ -4,14 +4,15 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'PBS accepts cyclic dependencies in source files (IE c, h)',
+NAME => 'Should all the nodes depend on all the loaded plugins',
 
-DESCRIPTION => 'PBS accepts cyclic dependencies in source files (IE c, h)',
+DESCRIPTION => 'Should all the nodes depend on all the loaded plugins?',
 
 LONG_DESCRIPTION => <<'EOD',
-	this should work only if a swith is set instead for being default
-	when the dependency is in C file cache, no warning is displayed when
-		the cache is used (OK but let\\\\\\\'s spammer the little buggers)
+	* difficult with sub ref plugins, we need a sub md5
+	=> at least those changing the build like shell command evaluation plugins
+	YES! all of them
+	=> should also depend on pbs install
 	
 EOD
 

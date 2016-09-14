@@ -4,12 +4,12 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'depend/check parallelization',
+NAME => 'depend check parallelization',
 
-DESCRIPTION => 'depend/check parallelization',
+DESCRIPTION => 'depend and check parallelization',
 
 LONG_DESCRIPTION => <<'EOD',
-parallelisation of activities should be possible during depend/check
+parallelization of activities should be possible during depend/check
 
 EOD
 

@@ -4,13 +4,17 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'Depend and build: first time rebuild because the depeder changed and the object file digest contains it\'s md5. it doesn\'t matter if the',
+NAME => 'Add check when linking nodes',
 
-DESCRIPTION => 'Depend and build: first time rebuild because the depeder changed and the object file digest contains it\'s md5. it doesn\'t matter if the',
+DESCRIPTION => 'Add check when linking nodes:',
 
 LONG_DESCRIPTION => <<'EOD',
-	depender rebuild it. it might be possible to fix that by removing the digest
-
+	related to "Allow multiple instance of the same node
+	
+	we need to verify if the linked node is compatible with the node linking with it. Since PBS can\\\\\\\'t know how
+	to decide if the node is linkable, this should be done by a user configurable sub. This should be done through a rule element
+	
+	
 EOD
 
 RATIONALE => <<'EOD',
