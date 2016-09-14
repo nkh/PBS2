@@ -4,15 +4,11 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'Distribution via distcc:',
+NAME => '--load as for make',
 
-DESCRIPTION => 'Distribution via distcc:',
+DESCRIPTION => '--load as for make',
 
 LONG_DESCRIPTION => <<'EOD',
-	when gettig close to the end of the build, we want to remove slow machines
-
-	when only slow boxes are left building, kill the builds and build
-	with fast nodes or locally
 
 EOD
 

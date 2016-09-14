@@ -4,13 +4,13 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => '.objects can use blob format',
+NAME => 'objects container can use blob format',
 
 DESCRIPTION => '.objects can use blob format',
 
 LONG_DESCRIPTION => <<'EOD',
 	=> faster
-	!!! we don\\\\\\\'t need to merge object files if we use a db
+	we don't need to merge object files if we use a db
 	building large .object files (140 KB) takes 0.7s
 		=> we need to be able to generate some statistics about any builder (with type , name)
 

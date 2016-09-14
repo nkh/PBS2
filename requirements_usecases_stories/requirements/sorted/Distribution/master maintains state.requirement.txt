@@ -4,14 +4,14 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => '__BUILD_DONE, __BUILD_FAILED and fields set by builder subs should be done in the main process when using -j',
+NAME => 'build state maintained by master',
 
 DESCRIPTION => '__BUILD_DONE, __BUILD_FAILED and fields set by builder subs should be done in the main process when using -j',
 
 LONG_DESCRIPTION => <<'EOD',
 	maybe we should have a generic protocol ,between the worker and controller, to set attributes
-	when re-written pbs OO, the node members could be remapped to a write data remotely
-	the protocole is needed for warp2 as only the builder can return a list od subs or shell commands
+	when re-written pbs , the node members could be remapped to a write data remotely
+	the protocol is needed for warp2 as only the builder can return a list od subs or shell commands
 	#-j 2 -warp needs 2 runs before doing nothing => because of missing __BUILD_DONE
 
 EOD
