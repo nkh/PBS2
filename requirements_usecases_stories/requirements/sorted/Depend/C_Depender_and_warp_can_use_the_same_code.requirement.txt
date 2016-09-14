@@ -4,16 +4,17 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'C depender should evaluate -I pathes to reduce . and ..',
+NAME => 'C_Depender and warp can use the same code',
 
-DESCRIPTION => 'C depender should evaluate -I pathes to reduce . and ..',
+DESCRIPTION => 'C_Depender and warp could be the same code',
 
 LONG_DESCRIPTION => <<'EOD',
 
+C_depender manages a set of files which are serialized and de-serialized in the same way warp does
 EOD
 
 RATIONALE => <<'EOD',
-
+redundant code
 EOD
 
 FIT_CRITERIA => <<'EOD',

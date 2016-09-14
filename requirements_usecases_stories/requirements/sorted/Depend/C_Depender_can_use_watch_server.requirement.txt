@@ -4,16 +4,18 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'C_Depender and warp 1.5 dewarpifier could be the same code',
+NAME => 'C Depender can use watch server',
 
-DESCRIPTION => 'C_Depender and warp 1.5 dewarpifier could be the same code',
+DESCRIPTION => 'C Depender can use watch server',
 
 LONG_DESCRIPTION => <<'EOD',
+
+C depender computes md5 for its nodes, make it use the watch server instead
 
 EOD
 
 RATIONALE => <<'EOD',
-
+faster digest computation
 EOD
 
 FIT_CRITERIA => <<'EOD',

@@ -4,12 +4,14 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'C Depender can use warp 1.7 format to speed up loading (+ use watch server)',
+NAME => 'Automatically find dependencies',
 
-DESCRIPTION => 'C Depender can use warp 1.7 format to speed up loading (+ use watch server)',
+DESCRIPTION => 'Automatically find dependencies',
 
 LONG_DESCRIPTION => <<'EOD',
-
+	=> if a file is a dependency, it will be accesses when building it. It should be
+	possible to find  which files are opened through filesystem notification or bsd accounting 
+	
 EOD
 
 RATIONALE => <<'EOD',

@@ -1,19 +1,23 @@
+# Violations:
+# |- errors 
+# |  `- 0 = NAME field and file name mismatch: C_depender_should_evaluate_-I_paths 
+# `- spellchecking_errors 
+#    |- depender = 2 
+#    `- pathes = 2 
+# 
+# Do not modify the violation text above, it will be automatically removed.
 {
 TYPE => "requirement",
 UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'C depender is too slow!',
+NAME => 'C depender should evaluate -I',
 
-DESCRIPTION => 'C depender is too slow!',
+DESCRIPTION => 'C depender should evaluate -I pathes to reduce . and ..',
 
 LONG_DESCRIPTION => <<'EOD',
-	make it faster
-	ignore the depend step if the object file is going to be generated anyhow
-		build and depend (not \\\\\\\'depend and build\\\\\\\')
-	can we glue this as a post build command or a node sub/attribute?
-	
+
 EOD
 
 RATIONALE => <<'EOD',
