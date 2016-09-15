@@ -4,21 +4,16 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'Creator/Immediate build/incomplete dependencies:',
+NAME => 'Front end in other languages',
 
-DESCRIPTION => 'Creator/Immediate build/incomplete dependencies:',
+DESCRIPTION => 'Front end in other languages: python, ruby, ... ?',
 
 LONG_DESCRIPTION => <<'EOD',
-	use case :
-		3 generated files
-		C files depends on a a generated H file
-		H file itself depends on generated H file 
-		
-		
+
 EOD
 
 RATIONALE => <<'EOD',
-
+facilitate use of pbs for people using other languages
 EOD
 
 FIT_CRITERIA => <<'EOD',

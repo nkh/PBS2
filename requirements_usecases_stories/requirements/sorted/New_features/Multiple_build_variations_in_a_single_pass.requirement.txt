@@ -4,11 +4,14 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'Multiplatform builds (variations) on a single pass',
+NAME => 'Multiple build variations in a single pass',
 
-DESCRIPTION => 'Multiplatform builds (variations) on a single pass',
+DESCRIPTION => 'Multiple build variations in a single pass',
 
 LONG_DESCRIPTION => <<'EOD',
+
+
+Needs a multi dimentional graph
 
 EOD
 

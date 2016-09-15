@@ -4,20 +4,18 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'PBS granularity:',
+NAME => 'PBS granularity',
 
-DESCRIPTION => 'PBS granularity:',
+DESCRIPTION => 'PBS granularity',
 
 LONG_DESCRIPTION => <<'EOD',
 	some of the granularity we already have or plan for PBS:
 		C dependency cache
 		subpbs
-		microwarp
+		micro-warp
 		
 	we could also use rules as a granularity. if a pbs is modified, only rules that are modified trigger the nodes they listed.
-	if a node\\\\\\\'s triggering rules are not modified, we can reuse the node withuot running the rules. We have to be carefull with
-	dependers written in perl as they might use config variables that are difficult to control. we could make the dependers depend
-	on their access to config variables though
+	if a node's triggering rules are not modified, we can reuse the node without running the rules. We have to be careful with dependers written in perl as they might use config variables that are difficult to control. we could make the dependers depend on their access to config variables though
 	
 EOD
 

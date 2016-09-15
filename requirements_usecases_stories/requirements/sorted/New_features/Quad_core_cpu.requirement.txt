@@ -4,13 +4,13 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'Add a (almost)random source node modifier to check if the build should be remade',
+NAME => 'Quad core cpu',
 
-DESCRIPTION => 'Add a (almost)random source node modifier to check if the build should be remade',
+DESCRIPTION => 'Quad core cpu',
 
 LONG_DESCRIPTION => <<'EOD',
-	ex C and H files can be easilly modified without modfying what they define
-	
+	new, multi-core, architectures offer new way to design PBS due to shared memory etc...
+
 EOD
 
 RATIONALE => <<'EOD',

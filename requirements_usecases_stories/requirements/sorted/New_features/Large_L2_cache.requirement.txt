@@ -4,11 +4,12 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'Front end in other languages: python, ruby, ... ?',
+NAME => 'Large L2 cache',
 
-DESCRIPTION => 'Front end in other languages: python, ruby, ... ?',
+DESCRIPTION => 'Large L2 cache',
 
 LONG_DESCRIPTION => <<'EOD',
+	L2 cache is so large that it is worth trying to keep PBS recuring code in it or even use a small external component/server.
 
 EOD
 

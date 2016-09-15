@@ -4,21 +4,16 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => '-tnd doesn\'t show more than 2 levels depth',
+NAME => '-tnd does not show more than 2 levels depth',
 
-DESCRIPTION => '-tnd doesn\'t show more than 2 levels depth',
+DESCRIPTION => '-tnd does not show more than 2 levels depth',
 
 LONG_DESCRIPTION => <<'EOD',
 	Processed 3 Pbsfiles.
-	Tree for \\\\\\\'./world/world.c\\\\\\\':
+	Tree for './world/world.c':
 	|- __ALTERNATE_SOURCE_DIRECTORY = /mnt/mirror/devel/perl_modules/PerlBuildSystem/Pbsfiles/hello2  [S1]
 	|- __BUILD_DONE = node was up to date  [S2]
 	|- __BUILD_TYPE => "requirement",
-UUID => undef,
-CREATORS => [],
-ORIGINS => [],
-CATEGORIES => [],
-NAME = /mnt/mirror/devel/perl_modules/PerlBuildSystem/Pbsfiles/hello2/world/world.c  [S3]
 	|- __CHECKED = 1  [S4]
 	|- __CONFIG  [H5]
 	|- __DEPENDED = 1  [S6]
@@ -26,30 +21,15 @@ NAME = /mnt/mirror/devel/perl_modules/PerlBuildSystem/Pbsfiles/hello2/world/worl
 	|- __DEPENDENCY_TO  [H8]
 	|- __DEPENDING_PBSFILE = 4fe63bb26549e4c3fa73da49d27c0702  [S9]
 	|- __FIXED_BUILD_TYPE => "requirement",
-UUID => undef,
-CREATORS => [],
-ORIGINS => [],
-CATEGORIES => [],
-NAME = /mnt/mirror/devel/perl_modules/PerlBuildSystem/Pbsfiles/hello2/world/world.c  [S10]
 	|- __HAS_DIGEST = 0  [S11]
 	|- __INSERTED_AT  [H12]
 	|- __LOAD_PACKAGE = PBS::Runs::world_world_o_world_world_pl_1  [S13]
 	|- __MATCHING_RULES  [A14]
 	|  `- 0  [H15]
 	|- __TYPE => "requirement",
-UUID => undef,
-CREATORS => [],
-ORIGINS => [],
-CATEGORIES => [],
-NAME = ./world/world.c  [S16]
 	|- __PACKAGE = world_world_o_world_world_pl  [S17]
 	`- __PBS_CONFIG  [H18]
 	   `- __RULE_TYPE => "requirement",
-UUID => undef,
-CREATORS => [],
-ORIGINS => [],
-CATEGORIES => [],
-NAME = world/world.o | ./world/world.pl  [S19]
 
 EOD
 

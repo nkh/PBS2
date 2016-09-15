@@ -4,13 +4,16 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'Quad core cpu',
+NAME => 'Patch',
 
-DESCRIPTION => 'Quad core cpu:',
+DESCRIPTION => 'Patch',
 
 LONG_DESCRIPTION => <<'EOD',
-	new, multi core, architecteures offer new way to design PBS due to shared memeory etc...
-
+	we want to use the build system to know what files to
+	send to a customer. normaly, the rebuild nodes are the ones to be send (though a real patch would
+	be better). we want to send as few files as possible.
+	
+	
 EOD
 
 RATIONALE => <<'EOD',
@@ -25,7 +28,7 @@ SATISFACTION => undef,
 
 DISSATISFACTION => undef,
 
-RELATED_REQUIREMENTS => [],
+RELATED_REQUIREMENTS => ['trigger control'], 
 
 DOCUMENTATION_LINKS => [],
 

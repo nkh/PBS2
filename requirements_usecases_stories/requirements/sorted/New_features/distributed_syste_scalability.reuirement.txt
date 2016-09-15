@@ -3,9 +3,9 @@ TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
 CATEGORIES => [],
-NAME => "A distributed system scales up to 500_000 nodes and 25_000 pbsfile and 2_000 of pbs nodes" ,
+NAME => "distributed system scalability" ,
 
-DESCRIPTION => "A distributed pbs scales up to 500_000 nodes, 25_000 pbsfile and 2_000 of pbs nodes",
+DESCRIPTION => "A distributed pbs scales up to 500 000 nodes, 25 000 pbsfile and 2 000 pbs nodes",
 
 LONG_DESCRIPTION => <<"EOD",
 
