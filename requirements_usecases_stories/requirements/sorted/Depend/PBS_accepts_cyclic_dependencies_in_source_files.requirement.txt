@@ -33,7 +33,7 @@ DOCUMENTATION_LINKS => [],
 
 REVIEWED => 0,
 
-SUB_REQUIREMENTS => [],
+SUB_REQUIREMENTS => ['java project can depend on each other in a cyclic fashion'],
 IMPLEMENTATION_PRIORITY => undef,
 IMPLEMENTATION_STATE => undef,
 }

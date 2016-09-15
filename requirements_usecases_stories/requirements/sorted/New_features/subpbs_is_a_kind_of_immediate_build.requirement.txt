@@ -4,9 +4,9 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'subpbs is a kind of immediate build:',
+NAME => 'subpbs is a kind of immediate build',
 
-DESCRIPTION => 'subpbs is a kind of immediate build:',
+DESCRIPTION => 'subpbs is a kind of immediate build',
 
 LONG_DESCRIPTION => <<'EOD',
 	AddRule

@@ -4,9 +4,9 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => './configure support',
+NAME => 'AddEnvironmentDependencies not working with warp',
 
-DESCRIPTION => './configure support',
+DESCRIPTION => 'AddEnvironmentDependencies does not work with warp as do the other AddDependency functions (Add Switch)',
 
 LONG_DESCRIPTION => <<'EOD',
 
@@ -20,9 +20,9 @@ FIT_CRITERIA => <<'EOD',
 
 EOD
 
-SATISFACTION => undef,
+SATISFACTION => 5,
 
-DISSATISFACTION => undef,
+DISSATISFACTION => 5,
 
 RELATED_REQUIREMENTS => [],
 

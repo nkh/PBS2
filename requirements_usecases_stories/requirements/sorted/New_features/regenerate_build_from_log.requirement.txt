@@ -4,11 +4,13 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'all generated data should be exportable to XML/HTML',
+NAME => 'regenerate build from log',
 
-DESCRIPTION => 'all generated data should be exportable to XML/HTML',
+DESCRIPTION => 'regenerate a build from a log, including versions/md5 for the files',
 
 LONG_DESCRIPTION => <<'EOD',
+	having the md5 for the files doesn't help if we can't find the files anymore
+	maybe we should make a tar ball with the files and the build system instead
 
 EOD
 

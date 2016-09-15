@@ -4,9 +4,9 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'defining subpbs with a sub (planed in version 2) allows us to:',
+NAME => '',
 
-DESCRIPTION => 'defining subpbs with a sub (planed in version 2) allows us to:',
+DESCRIPTION => 'defining subpbs with a sub',
 
 LONG_DESCRIPTION => <<'EOD',
 	give a sub that checks the type of the node to generate and create
@@ -16,7 +16,7 @@ LONG_DESCRIPTION => <<'EOD',
 	use pbsfile if it exists
 	if given --generate_missing_pbsfile, ask if a real
 		pbsfile should be generated. practical if the virtual
-		generated pbsfile doesn4t fit (ex dirs or files to ignore, more configs)
+		generated pbsfile doesn't fit (ex directories or files to ignore, more configs)
   
 EOD
 

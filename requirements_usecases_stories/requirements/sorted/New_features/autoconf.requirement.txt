@@ -10,6 +10,8 @@ DESCRIPTION => 'autoconf',
 
 LONG_DESCRIPTION => <<'EOD',
 support or emulate autoconf
+	generate a define list from the autoconf generate header file
+	=> check autoconf perl module
 EOD
 
 RATIONALE => <<'EOD',

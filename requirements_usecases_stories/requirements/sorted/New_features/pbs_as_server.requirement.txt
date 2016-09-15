@@ -4,16 +4,16 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'pbs as a server:',
+NAME => 'pbs as server',
 
-DESCRIPTION => 'pbs as a server:',
+DESCRIPTION => 'pbs as server',
 
 LONG_DESCRIPTION => <<'EOD',
 after a run, pbs stays in memory and keeps the graph in memory too
 
-differenc schemes keeping different parts of PBS in memery should be looked at
+difference schemes keeping different parts of PBS in memory should be looked at
 
-"swapping out" eleemnts as memory gets low is a good idea too.
+"swapping out" elements as memory gets low is a good idea too.
 
 EOD
 

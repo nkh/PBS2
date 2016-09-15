@@ -4,9 +4,9 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'optimization:',
+NAME => 'optimization',
 
-DESCRIPTION => 'optimization:',
+DESCRIPTION => 'optimization',
 
 LONG_DESCRIPTION => <<'EOD',
 	when a node triggers, pbsfiles are reloaded to find what builder to use. if the pbs file is not modified, the rules matching
