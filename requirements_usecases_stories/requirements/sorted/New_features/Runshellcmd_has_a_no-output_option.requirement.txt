@@ -4,9 +4,9 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'Runshellcmd should have a \'no output\' option',
+NAME => 'Runshellcmd has a no-output option',
 
-DESCRIPTION => 'Runshellcmd should have a \'no output\' option',
+DESCRIPTION => 'Runshellcmd has a no-output option',
 
 LONG_DESCRIPTION => <<'EOD',
 
@@ -14,6 +14,8 @@ it should also be possible to redirect the output in a file.
 EOD
 
 RATIONALE => <<'EOD',
+
+No output till output is a necessity or asked for
 
 EOD
 
@@ -25,7 +27,7 @@ SATISFACTION => undef,
 
 DISSATISFACTION => undef,
 
-RELATED_REQUIREMENTS => [],
+RELATED_REQUIREMENTS => ["Build buffers"],
 
 DOCUMENTATION_LINKS => [],
 
