@@ -4,13 +4,12 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'start using and accepting URLs to file (prepare for distribution)',
+NAME => 'locate cache',
 
-DESCRIPTION => 'start using and accepting URLs to file (prepare for distribution)',
+DESCRIPTION => 'use $node->GetLocatedPath() to implements locate cache',
 
 LONG_DESCRIPTION => <<'EOD',
-	this is also good for the warp server
-	
+
 EOD
 
 RATIONALE => <<'EOD',

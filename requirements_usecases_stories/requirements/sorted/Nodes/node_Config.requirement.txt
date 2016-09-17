@@ -4,27 +4,27 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'node Config:',
+NAME => 'node Config',
 
-DESCRIPTION => 'node Config:',
+DESCRIPTION => 'node Config',
 
 LONG_DESCRIPTION => <<'EOD',
 	since a node can have its own config (via node subs), we should have a switch to display the difference between 
-	the node\\\\\\\'s config and the package config. the node object itself shuold do this diff. Accept any config to diff with
-	instead for taking the package\\\\\\\'s config.
+	the node's config and the package config. the node object itself should do this diff. Accept any config to diff with
+	instead for taking the package's config.
 
-	adding, removing, restricting, veifying config variables for a node should be done by specialized rule element
+	adding, removing, restricting, verifying config variables for a node should be done by specialized rule element
 	
-	the package config and pbs config shall be made available through the node config, the node rule elements can\\\\\\\'t access the
+	the package config and pbs config shall be made available through the node config, the node rule elements can't access the
 	config in another way, this would let us modify the configs for a single node:
 	
 	# here the package config says CC = cl and the pbs config says BUILD_DIRECTORY = out_A
 	
 	AddRule
 		...
-		SetConfig => [CC => \\\\\\\'gcc\\\\\\\', BUILD_DIRECTORY => \\\\\\\'OUT_B\\\\\\\']
+		SetConfig => [CC => 'gcc', BUILD_DIRECTORY => 'OUT_B']
 		
-	the above means that ground functionality build in pbs (IE \\\\\\\'locate\\\\\\\') should be move to the node class or it should get
+	the above means that ground functionality build in pbs (IE 'locate') should be move to the node class or it should get
 	its config from the node.
 	
 	Also, having the whole config in the node might make it easier to log the config for all nodes

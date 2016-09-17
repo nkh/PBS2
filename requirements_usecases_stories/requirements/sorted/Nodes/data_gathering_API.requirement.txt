@@ -3,7 +3,7 @@ TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
 CATEGORIES => [],
-NAME => "Data gathering API" ,
+NAME => "data gathering API" ,
 
 DESCRIPTION => "There shall be a data gathering API",
 
@@ -38,8 +38,8 @@ FIT_CRITERIA => <<"EOD",
 
 EOD
 
-SATISFACTION => 3, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
-DISSATISFACTION=> 1,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+SATISFACTION => 3, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION=> 1,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
 
 RELATED_REQUIREMENTS => 
 	[
@@ -49,7 +49,7 @@ DOCUMENTATION_LINKS =>
 	[
 	], 
 		
-CREATORS => 'nadim khemir',
+CREATORS => ['nadim khemir'],
 REVIEWED => 0,
 SUB_REQUIREMENTS => [],
 IMPLEMENTATION_PRIORITY => undef,

@@ -4,12 +4,14 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'keep in the node if has been \'touched\' by the pbs run',
+NAME => 'Virtual nodes',
 
-DESCRIPTION => 'keep in the node if has been \'touched\' by the pbs run',
+DESCRIPTION => 'Virtual nodes',
 
 LONG_DESCRIPTION => <<'EOD',
-
+	Check with Anders why virtual nodes should have a digest.
+	Virtual is node attribute, this should be set through a node sub
+	
 EOD
 
 RATIONALE => <<'EOD',

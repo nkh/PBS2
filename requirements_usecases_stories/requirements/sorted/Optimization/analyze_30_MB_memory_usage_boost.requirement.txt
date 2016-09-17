@@ -4,18 +4,12 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'node grouping:',
+NAME => 'analyze 30 MB memory usage boost',
 
-DESCRIPTION => 'node grouping:',
+DESCRIPTION => 'At check or just after, a 30 MB memory usage boost appears???',
 
 LONG_DESCRIPTION => <<'EOD',
-	two nodes are grouped in a single node. this allows us to handle commands that generate multiple node
-	IE Java.
-	
-	AddRule
-		REGEX => [qr//, qr//],
-		BUILDER => ...
-		
+
 EOD
 
 RATIONALE => <<'EOD',

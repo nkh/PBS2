@@ -4,12 +4,13 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => '_ verify config when linking to existing node?',
+NAME => 'accept URLs as path',
 
-DESCRIPTION => '_ verify config when linking to existing node?',
+DESCRIPTION => 'start using and accepting URLs to file (prepare for distribution)',
 
 LONG_DESCRIPTION => <<'EOD',
-
+	this is also good for the warp server
+	
 EOD
 
 RATIONALE => <<'EOD',
