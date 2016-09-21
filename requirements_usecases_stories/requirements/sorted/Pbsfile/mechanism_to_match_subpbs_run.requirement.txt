@@ -1,0 +1,69 @@
+{
+TYPE => "requirement",
+UUID => undef,
+ORIGINS => [],
+CATEGORIES => [],
+NAME => "mechanism to match subpbs run" ,
+
+DESCRIPTION => "mechanism to match subpbs run",
+
+LONG_DESCRIPTION => <<"EOD",
+
+we run the pbsfile code then the rules for nodes
+
+if the pbsfile run was a node, the user could match it
+	in PBS1 psrun config as inherited by node, this would 
+	prevent it, except if the inserted nodes are children to the pbs run
+		this would make config inheritance work but setup would not
+		as it need to be done before the nodes are depended build
+		and we can' have the psrun node parent and child of the nodes
+
+
+          .---------.
+          | pbsrun1 |
+          '---------'
+               |                  .------.
+               '----------------->| root |
+                                  '------'
+          .---------.                 |
+          | pbsrun2 |                 |
+          '---------'                 v
+               |                .-----------.
+               '--------------->| dependent |
+                             .--|           |----.
+                             |  |           |    |
+                             |  '-----------'    |
+                             v                   v
+                         .------.            .------.
+                         | dep1 |            | dep2 |
+                         '------'            '------'
+
+
+EOD
+
+RATIONALE => <<"EOD",
+
+EOD
+
+FIT_CRITERIA => <<"EOD",
+
+EOD
+
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
+
+RELATED_REQUIREMENTS => 
+	[
+	],
+		
+DOCUMENTATION_LINKS =>
+	[
+	], 
+		
+CREATORS => ['nadim'],
+REVIEWED => 0,
+SUB_REQUIREMENTS => [],
+IMPLEMENTATION_PRIORITY => undef,
+IMPLEMENTATION_STATE => undef,
+}
+

@@ -1,3 +1,13 @@
+# Violations:
+# |- errors 
+# |  `- 0 = NAME field and file name mismatch: Accept_other_build_system_description as_input 
+# `- spellchecking_errors 
+#    |- cannonic = 0 
+#    |- Json = 1 
+#    |- makefiles = 1 
+#    `- VC = 1 
+# 
+# Do not modify the violation text above, it will be automatically removed.
  {
   'UUID' => undef,
   'TYPE' => 'requirement',
@@ -7,7 +17,7 @@
   ],
   'CREATORS' => [],
   'CATEGORIES' => [],
-  'NAME' => 'Accept_other_build_system_description as_input',
+  'NAME' => 'Accept other build system description as input',
   'DESCRIPTION' => '',
   'LONG_DESCRIPTION' => '
 
@@ -22,7 +32,7 @@ also accept description in other programming languages
 		- Json
 		- XML
 	
-	user can register translators from a format/language to the cannonic input format
+	user can register translators from a format/language to the canonic input format
 
 ',
   'RATIONALE' => '',

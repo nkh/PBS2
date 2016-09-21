@@ -4,12 +4,12 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'when modifying a very big project, we may just want to override some file and pbsfiles. The part that is not modified',
+NAME => 'reduce change impact on cache generation',
 
-DESCRIPTION => 'when modifying a very big project, we may just want to override some file and pbsfiles. The part that is not modified',
+DESCRIPTION => 'reduce change impact on cache generation',
 
 LONG_DESCRIPTION => <<'EOD',
-	is stilled checked and cache is regenerated for it. adding a --source_directory for the changed elements has an impact 
+	when modifying a very big project, we may just want to override some file and pbsfiles. The part that is not modified is stilled checked and cache is regenerated for it. adding a --source_directory for the changed elements has an impact 
 	on the whole project. still the whole project has to be verified as we can add and remove files at any time wothout
 	pbs knowledge. with micro warp and watch servers, this could be very fast anyhow. Anythin we can do to speedup thing?
 

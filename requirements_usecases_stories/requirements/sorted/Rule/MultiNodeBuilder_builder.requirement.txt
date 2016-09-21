@@ -4,11 +4,12 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'Current MultiNodeBuilder doesn\'t verify that multiple nodes are build. this is not possible as PBS doesn\'t',
+NAME => "MultiNodeBuilder builder",
 
-DESCRIPTION => 'Current MultiNodeBuilder doesn\'t verify that multiple nodes are build. this is not possible as PBS doesn\'t',
+DESCRIPTION => "MultiNodeBuilder builder",
 
 LONG_DESCRIPTION => <<'EOD',
+	Current MultiNodeBuilder doesn't verify that multiple nodes are build. this is not possible as PBS doesn't
 	accept multiple dependents (might be a good idea for PBS2). PBS would then have to remember what nodes
 	are to be build by that multiple node builder and guaranty that the nodes are build as well as generating
 	their digest.

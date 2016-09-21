@@ -1,0 +1,62 @@
+{
+TYPE => "requirement",
+UUID => undef,
+CREATORS => [],
+ORIGINS => [],
+CATEGORIES => [],
+NAME => 'subpbs run can return information to calling pbs run',
+
+DESCRIPTION => 'subpbs run can return information to calling pbs run',
+
+LONG_DESCRIPTION => <<'EOD',
+eg: linker args may be defined in lower level but needed at the top level
+
+best would be to have the information in a node which has a physical field and dependencies
+
+we need a mechanism to write into these "config-up' nodes and to extract the information and 
+put it on a command line
+
+	writing and reading from files is the simplest
+		a specific REH_BUILDER_WRITE_CONFIG_TO_FILE can be used
+
+	reading them
+		specific dependency, see .objects
+		%command_line_evaluation_connected_to_dependencies_node
+
+
+.objects had a merging mechanism but it would have been better to not merge but instead keep
+the paths and md5 and only merge when necessary
+	note that this makes it difficult to debug the variables
+		a node could be added at the level where debugging is needed and 
+		it can create the merged version at any level
+
+	what about a configuration object that can be dumped and queried, no different from
+	the downward configuration except that it keeps in synch with the generated 'config-up'
+	nodes, we need to keep those I believe
+
+check if there is something about linker args in the source
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+SUB_REQUIREMENTS => [],
+IMPLEMENTATION_PRIORITY => undef,
+IMPLEMENTATION_STATE => undef,
+}

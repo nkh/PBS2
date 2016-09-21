@@ -1,16 +1,24 @@
+# Violations:
+# |- errors 
+# |  `- 0 = NAME field and file name mismatch: Named_dependencies_ 
+# `- spellchecking_errors 
+#    |- possibile = 1 
+#    `- refered = 0 
+# 
+# Do not modify the violation text above, it will be automatically removed.
 {
 TYPE => "requirement",
 UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'Named dependencies:',
+NAME => 'Named dependencies',
 
-DESCRIPTION => 'Named dependencies:',
+DESCRIPTION => 'Named dependencies',
 
 LONG_DESCRIPTION => <<'EOD',
-	allow naming of a dependency so it can be refered with %name
-	allow grouping of dependencies so it can be refered with %group. there two possibile input. single named to be added into a group
+	allow naming of a dependency so it can be rt mv 'requirements/sorted/Pbsfile/a_simple_mechanis_m_to_allow_for_user_Setup___functions_in_a_subpbs_definition.requirement.txt' 'requirements/sorted/Pbsfile/mechanism_to_match_subpbs_run.requirement.txt'efered with %name
+	allow grouping of dependencies so it can be referred with %group. there two possible input. single named to be added into a group
 	or directly a group and variation of:
 		AddRule A => node:group x, node_not_in_group, node:group x
 		AddRule A => @dependencies:group x, node_not_in_group

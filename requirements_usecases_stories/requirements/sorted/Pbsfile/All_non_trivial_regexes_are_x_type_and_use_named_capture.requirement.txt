@@ -11,7 +11,7 @@ DESCRIPTION => "All non trivial regexes are x type and use named capture",
 
 LONG_DESCRIPTION => <<"EOD",
 
-To insure easy maintainability regex are checkedd for /x option, the complexity of the regex is also checked and 
+To insure easy maintainability regex are checked for /x option, the complexity of the regex is also checked and 
 the system fails if the complexity is too high
 
 EOD

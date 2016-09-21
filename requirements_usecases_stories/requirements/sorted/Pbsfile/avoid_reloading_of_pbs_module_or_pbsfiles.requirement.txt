@@ -4,9 +4,9 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'subpbs shall be more hierarchical and return info to the top pbs (ex linker args)',
+NAME => 'avoid reloading of pbs module or pbsfiles',
 
-DESCRIPTION => 'subpbs shall be more hierarchical and return info to the top pbs (ex linker args)',
+DESCRIPTION => 'avoid reloading of pbs module or pbsfiles',
 
 LONG_DESCRIPTION => <<'EOD',
 

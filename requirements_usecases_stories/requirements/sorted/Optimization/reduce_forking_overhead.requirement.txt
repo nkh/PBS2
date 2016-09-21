@@ -4,15 +4,19 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => '_ We rebuild too much! when C_depender changes, we should rebuild only if the dependencies change md5.',
+NAME => 'reduce forking overhead',
 
-DESCRIPTION => '_ We rebuild too much! when C_depender changes, we should rebuild only if the dependencies change md5.',
+DESCRIPTION => 'reduce forking overhead',
 
 LONG_DESCRIPTION => <<'EOD',
+	=> we could generate a warp tree and restart in warp after the depend step
+
 
 EOD
 
+ 
 RATIONALE => <<'EOD',
+memory is a limited resource 
 
 EOD
 

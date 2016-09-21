@@ -4,17 +4,38 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'when running -j and doing a lot of depending, forking occures',
+NAME => 'Replaced file existance check by md5 check',
 
-DESCRIPTION => 'when running -j and doing a lot of depending, forking occures',
+DESCRIPTION => '-e $file (in Check) could be replaced by a md5 check that would most likely be in the cache',
 
 LONG_DESCRIPTION => <<'EOD',
-	when the master process is big thus generating a lot of swap and eventually errors
-	=> run the depend with one process, generate a warp file => stop and restart in -j mode
-	
+
+case file exists
+	-e 
+	getmd5
+		-f
+
+
+case file ! -e
+
+
+VS
+
+case file exists
+	getmd5
+		-f
+	=> side effect is that file md5 is cached
+
+case file ! -e
+	getmd5
+		-f
+
+
 EOD
 
 RATIONALE => <<'EOD',
+
+reduce access to filesystem
 
 EOD
 

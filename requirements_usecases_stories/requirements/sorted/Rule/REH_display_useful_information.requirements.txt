@@ -3,7 +3,7 @@ TYPE => "requirement",
 UUID => undef,
 ORIGINS => [],
 CATEGORIES => [],
-NAME => "REH help" ,
+NAME => "REH display useful information" ,
 
 DESCRIPTION => "REH display useful information",
 
@@ -14,7 +14,7 @@ the REH declaration contains
 	declaration of the arguments
 
 
-it is possible to programatically extract the usage without having to look at the declaration
+it is possible to programaticaly extrat the usage without having to look at the declaration
 
 EOD
 
@@ -29,8 +29,8 @@ FIT_CRITERIA => <<"EOD",
 
 EOD
 
-SATISFACTION => 4, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
-DISSATISFACTION => 2,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+SATISFACTION => 4, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => 2,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
 
 RELATED_REQUIREMENTS => 
 	[
@@ -40,7 +40,7 @@ DOCUMENTATION_LINKS =>
 	[
 	], 
 		
-CREATORS => undef,
+CREATORS => ['nadim'],
 REVIEWED => 0,
 SUB_REQUIREMENTS => [],
 IMPLEMENTATION_PRIORITY => undef,
