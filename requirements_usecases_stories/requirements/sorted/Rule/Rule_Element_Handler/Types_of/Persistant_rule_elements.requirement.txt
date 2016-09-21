@@ -4,32 +4,31 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'Persistant rule elements:',
+NAME => 'Persistant rule elements',
 
-DESCRIPTION => 'Persistant rule elements:',
+DESCRIPTION => 'Persistant rule elements',
 
 LONG_DESCRIPTION => <<'EOD',
 	a rule element that registers itself as persistant:
-		RegisterRuleElement( ..., SOME_CHECK, PERSISTANT, \\\\\\\'called_at...|called_at...|...) ;
+		RegisterRuleElement( ..., SOME_CHECK, PERSISTANT, 'called_at...|called_at...|...) ;
 		
 		AddRule
-			Name => \\\\\\\'A\\\\\\\',
-			Regex => \\\\\\\'*.c\\\\\\\',
+			Name => 'A',
+			Regex => '*.c',
 			SOME_CHECK => 1 ;
 			
 		AddRule
-			Name => \\\\\\\'B\\\\\\\',
-			Regex => \\\\\\\'*.c\\\\\\\',
+			Name => 'B',
+			Regex => '*.c',
 			...
 			
-	SOME_CHECK is called as a rule lement when rule A is run _and_ when rule B is fired. called whenever the node in which it
-	is active matches a rule.
+	SOME_CHECK is called as a rule lement when rule A is run _and_ when rule B is fired. called whenever the node in which it is active matches a rule.
 
 	here are some use cases:
 		
 		Immediately depend a certain node when it is added to the node dependencies:
 			AddRule ...
-				PRE => [IMMEDIATE_DEPEND => \\\\\\\'*.trace\\\\\\\']
+				PRE => [IMMEDIATE_DEPEND => '*.trace']
 				
 			AddRule ...
 				Dependencies => [x, y, a.trace] ; # immediate_depend will see the trace file

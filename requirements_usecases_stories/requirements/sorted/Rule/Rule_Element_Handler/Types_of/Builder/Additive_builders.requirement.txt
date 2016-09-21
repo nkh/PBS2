@@ -4,9 +4,9 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'Additive builders:',
+NAME => 'Additive builders',
 
-DESCRIPTION => 'Additive builders:',
+DESCRIPTION => 'Additive builders',
 
 LONG_DESCRIPTION => <<'EOD',
 	we sometimes build nodes with multiple commands

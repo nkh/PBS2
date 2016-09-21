@@ -1,0 +1,71 @@
+{
+TYPE => "requirement",
+UUID => undef,
+CREATORS => [],
+ORIGINS => [],
+CATEGORIES => [],
+NAME => 'Rule scoping',
+
+DESCRIPTION => 'Rule scoping',
+
+LONG_DESCRIPTION => <<'EOD',
+	AddRule
+		SCOPE => global # or should rules have global scope by default?
+		
+	AddRule
+		TYPE => "requirement",
+		SCOPED_RULES => ['name', 'name2],
+		...
+		or SCOPE_TYPE => "requirement",
+		or negative scope, IE disabling specific rules. this is very useful for conditional rules where a node might be 
+		source or generated
+		
+	after matching a node with the above rule, only rules in the scoped rules or rules in the scope name are valid for the node.
+	
+	how de we fore a rule to match even if it scoped out? ALWAYS_IN_SCOPE => 1?
+	
+	scoped rules should be additive (or shall we warn/die if they are redefined). Additive rule scoping makes it possible to define:
+	
+	AddRule
+		Regex => ..
+		Dependencies =>
+		
+	and later define
+
+	AddRule
+		Regex => ..
+		SCOPED_RULES =>
+		
+	this make scoped rules optional, letting use use the rule system we have today and optionally optimizing it
+	at a later time. the scope defining rules can be in their own modules and drawn in with pbsuse
+		
+	When dumping matching information, scoping rules should be displayed. an option should make it possible
+	to dump what rules belong to the scope and which rules don't. in any case, this information should be 
+	accessible via a query in a post pbs.
+
+	Should the rule scoping also determine the order in which the rules are run? if so, a warning should be displayed if the rule order is changed.
+	
+EOD
+
+RATIONALE => <<'EOD',
+limit the rules in scope makes the system easier to understnd and running the automation system more efficient
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+SUB_REQUIREMENTS => [],
+IMPLEMENTATION_PRIORITY => undef,
+IMPLEMENTATION_STATE => undef,
+}

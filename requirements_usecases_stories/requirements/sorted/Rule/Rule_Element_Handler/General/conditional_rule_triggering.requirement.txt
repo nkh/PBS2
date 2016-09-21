@@ -4,9 +4,9 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'conditional rule triggering:',
+NAME => 'conditional rule triggering',
 
-DESCRIPTION => 'conditional rule triggering:',
+DESCRIPTION => 'conditional rule triggering',
 
 LONG_DESCRIPTION => <<'EOD',
 	when distributing application in source code and/or binary form, EMP modifies the build system files
@@ -26,10 +26,10 @@ LONG_DESCRIPTION => <<'EOD',
 			}
 		
 	
-	this is an interresting case as sometimes the object file has nodigest == is source
-	sometimes it\\\\\\\'s the c file that is a source.
+	this is an interesting case as sometimes the object file has no digest == is source
+	sometimes it's the c file that is a source.
 	
-	Also in the case the object file is source, we do not want the object from c rule to trigger. it\\\\\\\'s almost as if
+	Also in the case the object file is source, we do not want the object from c rule to trigger. it's almost as if
 	we want a system to NOT match. A negative rule. No_Match(node, rule to not match)
 	
 	
@@ -42,10 +42,7 @@ LONG_DESCRIPTION => <<'EOD',
 		Builder
 		...
 		
-	it should be possible to conditionaly match on config variables, specially config set in the inserting node. ex a node
-	has its compiler set to gcc when it is added to the dependencies, we have two rules to depend the previous node,
-	one when the compiler is gcc when it is not. we want the condition to detect what the inserting node had for setting.
-	also related is the fact that the depender runs before node subs that might alter the node config.
+	it should be possible to conditionally match on config variables, specially config set in the inserting node. ex a node	has its compiler set to gcc when it is added to the dependencies, we have two rules to depend the previous node, one when the compiler is gcc when it is not. we want the condition to detect what the inserting node had for setting.also related is the fact that the depender runs before node subs that might alter the node config.
 	
 	
 	*** when the compiler is changed for a node, we might need to change the depender

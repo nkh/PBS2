@@ -4,13 +4,13 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'Rules that adds a subpbs rule at the same time:',
+NAME => 'Rules that adds a subpbs rule at the same time',
 
-DESCRIPTION => 'Rules that adds a subpbs rule at the same time:',
+DESCRIPTION => 'Rules that adds a subpbs rule at the same time',
 
 LONG_DESCRIPTION => <<'EOD',
 	=> no because too much magic and we want to see the subpbs rule
-	AddRule [VIRTUAL], \\\\\\\'all\\\\\\\', [ \\\\\\\'all\\\\\\\' => SubPbsDependency(\\\\\\\'QixApplication/qix.app\\\\\\\')	]
+	AddRule [VIRTUAL], 'all', [ 'all' => SubPbsDependency('QixApplication/qix.app')	]
 		=> BuildOk();
 
 	sub SubPbsDependency
@@ -18,13 +18,16 @@ LONG_DESCRIPTION => <<'EOD',
 	my ($dependency) = @_ ;
 	
 	my ($package, $file_name, $line) = caller() ;
-	my ($basename, $path, $ext) = File::Basename::fileparse($dependency, (\\\'\\\\..*\\\')) ;
+	my ($basename, $path, $ext) = File::Basename::fileparse($dependency, ('..*')) ;
 	
 	
 	AddSubpbsRule("$dependency @ $file_name, $line"  , $dependency , "$path/Pbsfile.pl" , "$dependency @ $file_name, $line") ; 
 	
 	return($dependency) ;
 	}
+
+
+this may not be such a good idea as the rule matching the sub dependency gets hidden
 EOD
 
 RATIONALE => <<'EOD',
