@@ -4,12 +4,16 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'handle -I vs /I in shell commands with %FILE_TO_BUILD',
+NAME => 'flexible %SOMETHING evaluation',
 
-DESCRIPTION => 'handle -I vs /I in shell commands with %FILE_TO_BUILD',
+DESCRIPTION => 'flexible %SOMETHING evaluation',
 
 LONG_DESCRIPTION => <<'EOD',
-	
+
+	=> pbsrun scope would be better than global scope
+	=> rule scope is even better
+	=> named dependency should be written as %NAME on build command lines
+
 EOD
 
 RATIONALE => <<'EOD',
@@ -24,7 +28,7 @@ SATISFACTION => undef,
 
 DISSATISFACTION => undef,
 
-RELATED_REQUIREMENTS => [],
+RELATED_REQUIREMENTS => ['named dependencies'],
 
 DOCUMENTATION_LINKS => [],
 

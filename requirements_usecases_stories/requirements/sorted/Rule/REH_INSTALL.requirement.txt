@@ -4,12 +4,13 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'Copy rule element handler',
+NAME => 'REH_INSTALL',
 
-DESCRIPTION => 'Copy rule element handler',
+DESCRIPTION => 'REH_INSTALL',
 
 LONG_DESCRIPTION => <<'EOD',
-The copy rule element handler copies build result [DEF] to a specified destination. The handler provides the following:
+
+REH_INSTALL copies build result to a specified destination. The handler provides the following:
 - Copy build result to a destination:
 	- Parameter: Destination
 	- Parameter: Use source folder hierarchy on destination, on/off
@@ -20,6 +21,11 @@ The copy rule element handler copies build result [DEF] to a specified destinati
 - Compress before copying
 	- Parameter: on/off specifies if the build result is compressed or not
 	- Parameter: File name of the resulting compressed file
+
+
+why not generate the node directly in the right place with BUIL_DIR?
+why not have another rule depending on the build node
+how is this related to LOCAL nodes
 EOD
 
 RATIONALE => <<'EOD',

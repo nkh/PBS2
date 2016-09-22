@@ -4,7 +4,7 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'add possibility to register plugins (specially EvaluateShellCommand) per node',
+NAME => 'EvaluateShellCommand per node',
 
 DESCRIPTION => 'add possibility to register plugins (specially EvaluateShellCommand) per node',
 
@@ -13,7 +13,7 @@ LONG_DESCRIPTION => <<'EOD',
 EOD
 
 RATIONALE => <<'EOD',
-
+node locality, same as node config or scoped rules
 EOD
 
 FIT_CRITERIA => <<'EOD',

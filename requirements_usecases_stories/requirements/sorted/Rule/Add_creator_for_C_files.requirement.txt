@@ -1,0 +1,45 @@
+{
+TYPE => "requirement",
+UUID => undef,
+CREATORS => [],
+ORIGINS => [],
+CATEGORIES => [],
+NAME => 'Add creator for C files',
+
+DESCRIPTION => 'Add creator for C files',
+
+LONG_DESCRIPTION => <<'EOD',
+
+Generated C files need to be generated and depended
+
+I believe that this requierement tries to describe a mechanism that would do both at the same time
+
+but we have a mechanism to generate whatever type of file a builr rule, that can be completed with an
+IMMEDIATE BUILD attribute. Why would we need a creator for any type then?
+
+we also have a mechanism to depend C files
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+SUB_REQUIREMENTS => [],
+IMPLEMENTATION_PRIORITY => undef,
+IMPLEMENTATION_STATE => undef,
+}

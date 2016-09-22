@@ -1,0 +1,55 @@
+{
+TYPE => "requirement",
+UUID => undef,
+CREATORS => [],
+ORIGINS => [],
+CATEGORIES => [],
+NAME => 'handle LOCAL through normal rules',
+
+DESCRIPTION => 'can we handle [LOCAL] through normal rules?',
+
+LONG_DESCRIPTION => <<'EOD',
+
+if a node exists in a repository that is not the out_dir, it will not be copied to out_dir
+	the node path is used where it needs to be
+
+
+sometimes we really want the node to be local, eg: when debugging the debugger needs the node
+to read debug information, PBS1 LOCAL adds a node sub that does the copy, the other solution is to 
+rebuild everything, which is ridiculous as the results are already in the repository
+
+it is possible to use a rule where the node is full path and thus is guarantied to be placed at the 
+given path, that node can be made dependent on a node in the repository, and thus can provide for
+the copy mechanism
+
+the problem with LOCAL is that is it a special type of node that pbs knows about, when LOCALity is set
+pbs automatically adds the node sub to make the copy; it's a pbs specific code, REH provides a mechanism
+to add a build time sub, or modify the build_directory of the node. REH is a cleaner mechanism than a
+rule but does the same work as pbs does internaly with the LOCAL type, except that pbs knows nothing
+about it and handles the node, its rules and its REH in a generic maner
+
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+SUB_REQUIREMENTS => [],
+IMPLEMENTATION_PRIORITY => undef,
+IMPLEMENTATION_STATE => undef,
+}

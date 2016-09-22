@@ -7,10 +7,16 @@
   ],
   'CREATORS' => [],
   'CATEGORIES' => [],
-  'NAME' => 'Check_new_node_named',
+  'NAME' => 'Check_new_node_name',
   'DESCRIPTION' => '',
-  'LONG_DESCRIPTION' => '
-',
+  'LONG_DESCRIPTION' => <<'EOD',
+
+nodes are added by low level users who may use node names that are not allowed by the build system engineers, whena node is added, its name is checked
+
+
+if all graph manipulation was done through the pb-run node, it would be possible to add a REH to the pbs-run node that would check the new node names and attributes
+
+EOD
   'RATIONALE' => '',
   'FIT_CRITERIA' => '',
   'SATISFACTION' => 'undef',

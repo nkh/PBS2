@@ -4,12 +4,12 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'can we handle [LOCAL] through normal rules?',
+NAME => 'handle include path for different platforms',
 
-DESCRIPTION => 'can we handle [LOCAL] through normal rules?',
+DESCRIPTION => 'handle -I vs /I in shell commands with %FILE_TO_BUILD',
 
 LONG_DESCRIPTION => <<'EOD',
-
+	
 EOD
 
 RATIONALE => <<'EOD',
