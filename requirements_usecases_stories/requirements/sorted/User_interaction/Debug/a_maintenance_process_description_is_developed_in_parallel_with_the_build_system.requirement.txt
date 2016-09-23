@@ -8,7 +8,7 @@ NAME => "a maintenance process description is developed in parallel with the bui
 DESCRIPTION => "a maintenance process description is developed in parallel with the build system",
 
 LONG_DESCRIPTION => <<"EOD",
-	UC: the maintenance engineers can follow it ot fix problems
+	the maintenance engineers can follow to  fix problems
 
 EOD
 
@@ -20,8 +20,8 @@ FIT_CRITERIA => <<"EOD",
 
 EOD
 
-SATISFACTION => undef, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
-DISSATISFACTION => undef,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+SATISFACTION => undef, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION => undef,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
 
 RELATED_REQUIREMENTS => 
 	[
@@ -31,7 +31,7 @@ DOCUMENTATION_LINKS =>
 	[
 	], 
 		
-CREATORS => undef,
+CREATORS => [],
 REVIEWED => 0,
 SUB_REQUIREMENTS => [],
 IMPLEMENTATION_PRIORITY => undef,

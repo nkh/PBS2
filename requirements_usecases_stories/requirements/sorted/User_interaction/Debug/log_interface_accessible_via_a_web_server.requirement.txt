@@ -4,20 +4,22 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'possibility to list what nodes are triggered or have their md5 changed (global check override)',
+NAME => 'log interface accessible via a web server',
 
-DESCRIPTION => 'possibility to list what nodes are triggered or have their md5 changed (global check override)',
+DESCRIPTION => '',
 
 LONG_DESCRIPTION => <<'EOD',
-	this would allow us to test the system
-	same thingy we want in the ui except we do it by node and not in a file
-	
 
+the log is formatted in DHTML to allow the user to navigate it.
+
+the log in HTML format does not require a web server.
+
+the HTML is generated from a textual representation that is human readable
 
 EOD
 
 RATIONALE => <<'EOD',
-
+logs can be long, boring, and difficult to navigate 
 EOD
 
 FIT_CRITERIA => <<'EOD',
@@ -28,7 +30,7 @@ SATISFACTION => undef,
 
 DISSATISFACTION => undef,
 
-RELATED_REQUIREMENTS => [],
+RELATED_REQUIREMENTS => ['search log'],
 
 DOCUMENTATION_LINKS => [],
 

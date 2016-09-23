@@ -4,12 +4,14 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'it shall be possible to trigger nodes, branches from the gui (simulate modifications)',
+NAME => 'explain why stopped warp builds only build what is necessary next time',
 
-DESCRIPTION => 'it shall be possible to trigger nodes, branches from the gui (simulate modifications)',
+DESCRIPTION => '',
 
 LONG_DESCRIPTION => <<'EOD',
-	nodes that are build should be marked in the UI to see the result of the build
+	explain why and how
+
+	explain why warp is not generated before the whole depend is made and what mini warp will change
  
 EOD
 

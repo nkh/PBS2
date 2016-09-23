@@ -4,13 +4,15 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'explain why stopped warp builds only build what is necessary next time (does it go in the sub dependencies anyway)',
+NAME => 'output or log everything and have a run time filter filter the output',
 
-DESCRIPTION => 'explain why stopped warp builds only build what is necessary next time (does it go in the sub dependencies anyway)',
+DESCRIPTION => '',
 
 LONG_DESCRIPTION => <<'EOD',
-	this is good but how (:) why) does it work
- 
+
+very often the build system has to be re-tun after setting or unsetting a configuration to 
+modity the output
+
 EOD
 
 RATIONALE => <<'EOD',

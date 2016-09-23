@@ -4,12 +4,20 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'remove the DF flags and replace with a --no_build?',
+NAME => 'list nodes in the build sequence',
 
-DESCRIPTION => 'remove the DF flags and replace with a --no_build?',
+DESCRIPTION => '',
 
 LONG_DESCRIPTION => <<'EOD',
-	=> problem is with skipped build during depend + immediate build
+options control if we
+
+	list the name
+	list the build name
+	list if the node triggered itself or if sub dependencies did
+	
+	this can also help write simple tests based on the  the system
+	
+
 
 EOD
 

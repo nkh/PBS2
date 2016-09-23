@@ -4,11 +4,14 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => '-gtg_html: insertion rule looks weird!',
+NAME => 'remove the DEBUG_FLAG flags and replace with a --no_build',
 
-DESCRIPTION => '-gtg_html: insertion rule looks weird!',
+DESCRIPTION => '',
 
 LONG_DESCRIPTION => <<'EOD',
+	Any option which is a DEBUG_FLAG stops the build, we often end up adding a --force_build
+
+	--no_check and --no_build let us describe what we want in a better way
 
 EOD
 

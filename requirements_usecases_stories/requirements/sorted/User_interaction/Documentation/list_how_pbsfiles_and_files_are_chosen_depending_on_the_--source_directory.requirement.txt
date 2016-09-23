@@ -4,20 +4,19 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'log/ interface theough a web server ?',
+NAME => 'list how pbsfiles and files are chosen depending on the --source_directory',
 
-DESCRIPTION => 'log/ interface theough a web server ?',
+DESCRIPTION => '', 
 
 LONG_DESCRIPTION => <<'EOD',
 
-the log is formated in HTML to allow the user to navigate it.
-
-the log in HTML format does not require a web server.
+when multiple source directories (repositories) and build repositoties are available, it becomes
+difficult to to know what is coming from where
 
 EOD
 
 RATIONALE => <<'EOD',
-logs can be long, boring, and difficult to naviagete 
+
 EOD
 
 FIT_CRITERIA => <<'EOD',
@@ -28,7 +27,7 @@ SATISFACTION => undef,
 
 DISSATISFACTION => undef,
 
-RELATED_REQUIREMENTS => ['searcheable log'],
+RELATED_REQUIREMENTS => [],
 
 DOCUMENTATION_LINKS => [],
 
