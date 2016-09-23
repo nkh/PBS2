@@ -4,14 +4,13 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'PBS server could cache the subs only and we keep the tree in warp form.',
+NAME => 'Application to show and debug pbs2 deamon',
 
-DESCRIPTION => 'PBS server could cache the subs only and we keep the tree in warp form.',
+DESCRIPTION => '',
 
 LONG_DESCRIPTION => <<'EOD',
-	it should be possible to re-generate the subs if necessary
-	the warp file could keep a guid for the builder sub to facilitate finding it when needed
-
+	debug application to show what is live in the pbs2 deamon (list; search; sort) and eventually delete objects manually (hmm sounds much like normal processes! can we use system tools?)
+ 
 EOD
 
 RATIONALE => <<'EOD',

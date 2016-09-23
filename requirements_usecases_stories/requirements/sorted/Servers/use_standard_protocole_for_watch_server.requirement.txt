@@ -4,14 +4,18 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'Watch server:',
+NAME => 'use standard protocole for watch server',
 
-DESCRIPTION => 'Watch server:',
+DESCRIPTION => 'use standard protocole for watch server',
 
 LONG_DESCRIPTION => <<'EOD',
-	using watch server when none is running bails with a perl error
-	Registration to watch server should be uniq. use Warp signature + warp mode
-	
+avoid using a proprietary protocol
+
+the watch server should present a web based user interface
+
+queries to the watch server can be send with curl, wget, httpie
+
+
 EOD
 
 RATIONALE => <<'EOD',

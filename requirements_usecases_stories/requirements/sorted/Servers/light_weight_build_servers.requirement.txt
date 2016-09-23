@@ -4,13 +4,15 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'debug application to show what is live in the pbs2 deamon (list; search; sort) and eventually',
+NAME => 'light weight build servers',
 
-DESCRIPTION => 'debug application to show what is live in the pbs2 deamon (list; search; sort) and eventually',
+DESCRIPTION => 'reduce the build servers need for resources',
 
 LONG_DESCRIPTION => <<'EOD',
-	delete objects manually (hmm sounds much like normal processes! can we use system tools?
- 
+
+I a massively distributed system, which can get dynamic cloud resources eg, it makes sense to reduce the size of the
+servers that are only used to build nodes with shell commands to not have the whole build system in memory
+
 EOD
 
 RATIONALE => <<'EOD',

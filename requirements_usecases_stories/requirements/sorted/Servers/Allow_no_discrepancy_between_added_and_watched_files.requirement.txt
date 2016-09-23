@@ -4,11 +4,13 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'Make Pbs a build server. Computes build sequence from rules. Rules come from clients written in any language.',
+NAME => 'Allow no discrepancy between added and watched files',
 
-DESCRIPTION => 'Make Pbs a build server. Computes build sequence from rules. Rules come from clients written in any language.',
+DESCRIPTION => '',
 
 LONG_DESCRIPTION => <<'EOD',
+
+the watch server can fail at adding nodes, make sure the error is handled
 
 EOD
 

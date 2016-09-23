@@ -4,13 +4,17 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'Watch server doesn\'t have to only be used by warp',
+NAME => 'All files are watched',
 
-DESCRIPTION => 'Watch server doesn\'t have to only be used by warp',
+DESCRIPTION => '',
 
 LONG_DESCRIPTION => <<'EOD',
-	=> Watch server could also keep the md5 so they don\\\\\\\'t need to be computed for unmodified nodes
-
+watched node also include
+	pbsfile
+	warp files
+	the build system implementation
+	user defined tools
+		should be via REH_SOURCE and a setup rule
 EOD
 
 RATIONALE => <<'EOD',

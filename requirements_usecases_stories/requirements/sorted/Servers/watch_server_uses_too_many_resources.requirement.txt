@@ -4,16 +4,16 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'watch server scalability:',
+NAME => 'watch server uses too many resources',
 
-DESCRIPTION => 'watch server scalability:',
+DESCRIPTION => 'watch server scalability',
 
 LONG_DESCRIPTION => <<'EOD',
-	under linux, we don\\\\\\\'t need to watch all files since the directory
+	under linux, we don't need to watch all files since the directory
 		gets information about what node changed
 		
-	with big projects, storing the fukll path to the files is not efficient,
-		ex: 50_000 nodes * 60 chars = 3MB without perl overhead, this can be easilly reduced with a factor 10
+	with big projects, storing the fkll path to the files is not efficient,
+		ex: 50_000 nodes * 60 chars = 3MB without perl overhead, this can be easily reduced with a factor 10
 		30_000 is already enough for inotify to bail!
 
 EOD

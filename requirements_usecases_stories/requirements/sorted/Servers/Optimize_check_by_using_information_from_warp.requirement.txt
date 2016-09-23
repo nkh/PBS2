@@ -1,0 +1,65 @@
+{
+TYPE => "requirement",
+UUID => undef,
+CREATORS => [],
+ORIGINS => [],
+CATEGORIES => [],
+NAME => 'Optimize check by using information from warp',
+
+DESCRIPTION => 'Optimize check by using information from warp',
+
+LONG_DESCRIPTION => <<'EOD',
+	in warp mode
+		after depend, and with nodes needing rebuild
+
+		all the triggered nodes are to be rebuild
+			with the exception of nodes for which dependencies would rebuild to the same thing
+				see check before build option
+		
+	if the triggering is not due to a configuration change in a pbsfile which could 
+	reshape the graph. Changed in, EG header files
+
+	checking is not necessary and build sequence creation can be accelerated
+ 		some nodes are triggered though they have not changed, some dependency or 
+		sub dependency has triggered them, they only need to be rebuild if when their
+		dependencies or sub dependencies are rebuild with another digest
+
+		the build sequence itself is not necessary ; rather, it needs not be generated (except
+		for parallelization purpose), we need to build the nodes that need to be build, deepest
+		first, and then build the parents (if the node doesn't rebuild to the same thing). 
+
+		but how do we know which node is the deepest? warp cache contains that information
+
+		how do we know how to rebuild it? the warp cache ... has information on the pbs run
+		thus we can re run the pbs with the same config and top node, that would hand us the
+		builder we need. Also note that the same pbs run will probably give us the parents of
+		the changed node
+
+	this optimization only reduces the number of loaded pbsfiles if the nodes rebuild to the same
+	state at a certain point, otherwise it costs the same as a top down check.
+
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+SUB_REQUIREMENTS => [],
+IMPLEMENTATION_PRIORITY => undef,
+IMPLEMENTATION_STATE => undef,
+}
