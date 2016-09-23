@@ -4,15 +4,22 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'Add switch for only showing a nodes data without it\'s child nodes data.',
+NAME => 'follow node from birth to build',
 
-DESCRIPTION => 'Add switch for only showing a nodes data without it\'s child nodes data.',
+DESCRIPTION => 'Give node name and follow it from birth to build',
 
 LONG_DESCRIPTION => <<'EOD',
-	! good idea but not possible before we type the nodes or use ^__ for all non node fields
-	tying and blessing are orthognal but we still need to change all code that expects a HASH to a PBS::Node
-	? should we bless or tag
 
+	generate a document showing the life of the node
+
+	parents. children, rules, ...
+
+	configuration sed and the history of the configuration
+
+	all the output related to the node
+
+	generate dependency graph
+	
 EOD
 
 RATIONALE => <<'EOD',

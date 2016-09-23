@@ -1,0 +1,53 @@
+{
+TYPE => "requirement",
+UUID => undef,
+CREATORS => [],
+ORIGINS => [],
+CATEGORIES => [],
+NAME => 'Extract info from pbsfile and generate a graph',
+
+DESCRIPTION => 'Extract info from pbsfile and generate a graph',
+
+LONG_DESCRIPTION => <<'EOD',
+
+we can show statistics about the pbsfile
+	number of rules
+	config modification/creation
+
+we cn also trigger a rule, aka give it a matching node
+	this can be done by finding the nodes the user decared as top nodes
+		we can use a REH for that
+
+	or we can force the triggering this gives us a complexity per rule that we can 
+	use for statistics
+		depth
+		complexity
+		subpbs triggered
+		...
+
+attaching all the triggered tules can give us a graph
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+SUB_REQUIREMENTS => [],
+IMPLEMENTATION_PRIORITY => undef,
+IMPLEMENTATION_STATE => undef,
+}

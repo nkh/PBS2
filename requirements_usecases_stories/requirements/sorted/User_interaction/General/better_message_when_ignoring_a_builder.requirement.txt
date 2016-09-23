@@ -4,12 +4,14 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'Graph display is an important tool, we also want to see how nodes get into the graph (pbsfiles, rules, ...',
+NAME => 'better message when ignoring a builder',
 
-DESCRIPTION => 'Graph display is an important tool, we also want to see how nodes get into the graph (pbsfiles, rules, ...',
+DESCRIPTION => '',
 
 LONG_DESCRIPTION => <<'EOD',
-
+	Ignoring Builder from rule: #10 \'eca_subdirs\'
+		=> give more details in -dpb mode
+	
 EOD
 
 RATIONALE => <<'EOD',

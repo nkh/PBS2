@@ -1,0 +1,57 @@
+{
+TYPE => "requirement",
+UUID => undef,
+CREATORS => [],
+ORIGINS => [],
+CATEGORIES => [],
+NAME => '-tnd does not show more than 2 levels depth',
+
+DESCRIPTION => '-tnd does not show more than 2 levels depth',
+
+LONG_DESCRIPTION => <<'EOD',
+	Processed 3 Pbsfiles.
+	Tree for './world/world.c':
+	|- __ALTERNATE_SOURCE_DIRECTORY = /mnt/mirror/devel/perl_modules/PerlBuildSystem/Pbsfiles/hello2  [S1]
+	|- __BUILD_DONE = node was up to date  [S2]
+	|- __BUILD_TYPE => "requirement",
+	|- __CHECKED = 1  [S4]
+	|- __CONFIG  [H5]
+	|- __DEPENDED = 1  [S6]
+	|- __DEPENDED_AT = /mnt/mirror/devel/perl_modules/PerlBuildSystem/Pbsfiles/hello2/world/world.pl  [S7]
+	|- __DEPENDENCY_TO  [H8]
+	|- __DEPENDING_PBSFILE = 4fe63bb26549e4c3fa73da49d27c0702  [S9]
+	|- __FIXED_BUILD_TYPE => "requirement",
+	|- __HAS_DIGEST = 0  [S11]
+	|- __INSERTED_AT  [H12]
+	|- __LOAD_PACKAGE = PBS::Runs::world_world_o_world_world_pl_1  [S13]
+	|- __MATCHING_RULES  [A14]
+	|  `- 0  [H15]
+	|- __TYPE => "requirement",
+	|- __PACKAGE = world_world_o_world_world_pl  [S17]
+	`- __PBS_CONFIG  [H18]
+	   `- __RULE_TYPE => "requirement",
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+SUB_REQUIREMENTS => [],
+IMPLEMENTATION_PRIORITY => undef,
+IMPLEMENTATION_STATE => undef,
+}

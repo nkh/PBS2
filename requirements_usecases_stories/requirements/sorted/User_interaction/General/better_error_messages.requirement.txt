@@ -4,13 +4,18 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'Ignoring Builder from rule: #10 \'eca_subdirs\'.',
+NAME => 'better error messages',
 
-DESCRIPTION => 'Ignoring Builder from rule: #10 \'eca_subdirs\'.',
+DESCRIPTION => '',
 
 LONG_DESCRIPTION => <<'EOD',
-	=> give more details in dpb mode
-	
+
+have a standard format template all the messages follow
+
+664 C files dpended, 664 in the cache:  should also show how many where not in the cache
+node doesn't need to be build: doesnt say why
+
+
 EOD
 
 RATIONALE => <<'EOD',

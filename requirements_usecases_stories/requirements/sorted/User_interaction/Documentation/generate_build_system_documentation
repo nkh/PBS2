@@ -4,13 +4,18 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'Give target or node name and follow it from birth to build (generate document)',
+NAME => 'generate build system documentation',
 
-DESCRIPTION => 'Give target or node name and follow it from birth to build (generate document)',
+DESCRIPTION => '',
 
 LONG_DESCRIPTION => <<'EOD',
-	=> generate this from the output/ dependency tree
-	
+documentation for the build system is defined by the build system maintainer in rules
+
+a naming convention allow the build tool to call the build system and extract the documentation for the 
+whole build system.
+
+the documentation can be queried, sorted, or generated in any format by a rule that is part of the build tool
+ 
 EOD
 
 RATIONALE => <<'EOD',

@@ -4,9 +4,9 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'Display: do not display build name if it\'s the same as the node name (for the html documentation)',
+NAME => '-gtg_html: insertion rule looks weird!',
 
-DESCRIPTION => 'Display: do not display build name if it\'s the same as the node name (for the html documentation)',
+DESCRIPTION => '-gtg_html: insertion rule looks weird!',
 
 LONG_DESCRIPTION => <<'EOD',
 
