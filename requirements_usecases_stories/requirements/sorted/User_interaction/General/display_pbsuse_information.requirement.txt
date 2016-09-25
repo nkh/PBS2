@@ -1,0 +1,94 @@
+{
+TYPE => "requirement",
+UUID => undef,
+CREATORS => [],
+ORIGINS => [],
+CATEGORIES => [],
+NAME => 'display pbsuse information',
+
+DESCRIPTION => '',
+
+LONG_DESCRIPTION => <<'EOD',
+
+Below are current pbs1 pbsuse information.
+
+display path relative to PBSLib not root
+
+	PbsUse: '/home/nadim/perl5/lib/perl5/PBS/PBSLib/Builders/Objects.pm'
+	PbsUse: 'Builders/Objects.pm'
+
+display path relative to pbs root bnot root
+
+	called at ''/tmp/test/generated_pbs_project/pbsfile_3/pbsfile_4/pbsfile_5/pbsfile':43'
+	called at ''pbsfile_3/pbsfile_4/pbsfile_5/pbsfile':43'
+
+display load time on same line as the file name to reduce clutter
+	=> not possible as we show the lower level in between
+	a tree like display makes it clearer than the cluttered display we have in pbs1
+
+display the pbsuse information per pbsfile as a statistic
+	this fixes the clutter problem
+	we can still have an option to show when the files are pbsused
+	also see what the statistics could include below
+
+statistics hould display average load time per pbsused file
+	current is number of loads and total time
+
+statistics should display the total time spend loading pbsused file
+	current is TOTAL_LOADS
+
+statistics should sort entries based on the files that take the longest to load
+
+statistics should show the total time per loaded file and files included from it
+
+statistic should show the pbsuse hierarchy rather than a flat list of files
+
+statistics show pbsuse time vs pbsfile time
+
+make the pbsfile statistics available for post-pbs
+
+
+Pbs1:
+
+	PbsUse: '/home/nadim/perl5/lib/perl5/PBS/PBSLib/Builders/Objects.pm' called at ''/tmp/test/generated_pbs_project/pbsfile_3/pbsfile_4/pbsfile_5/pbsfile':43'
+	PbsUse: 'Builders/Objects.pm'
+	Time in PbsUse 'Builders/Objects.pm': 0.00 s.
+
+	'PbsUse' statistic:
+	├─ /home/nadim/perl5/lib/perl5/PBS/PBSLib/Builders/Objects.pm
+	│  ├─ LOADS = 4
+	│  └─ TOTAL_TIME = 0.001666
+	└─ TOTAL_LOADS = 24
+
+--dpu|display_pbsuse                             : displays which pbs module is loaded by a 'PbsUse'.
+--dpuv|display_pbsuse_verbose                    : displays which pbs module is loaded by a 'PbsUse' (full path) and where the the PbsUse call was made.
+--dput|display_pbsuse_time                       : displays the time spend in 'PbsUse' for each pbsfile.
+--dputa|display_pbsuse_time_all                  : displays the time spend in each pbsuse.
+--dpus|display_pbsuse_statistic                  : displays 'PbsUse' statistic.
+
+Add --dpu_stats_per_pbsfile
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+SUB_REQUIREMENTS => [],
+IMPLEMENTATION_PRIORITY => undef,
+IMPLEMENTATION_STATE => undef,
+}

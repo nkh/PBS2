@@ -1,0 +1,55 @@
+{
+TYPE => "requirement",
+UUID => undef,
+CREATORS => [],
+ORIGINS => [],
+CATEGORIES => [],
+NAME => 'gtg_html ideas',
+
+DESCRIPTION => '',
+
+LONG_DESCRIPTION => <<'EOD',
+
+user defined information are displayed in frame
+
+information displayed in the same format as in the terminal (same code)
+
+zoom and pan image
+
+time slider to show different time of the graph
+	back to previous state
+
+find node
+
+svg image
+
+click on edge goes to node
+
+over on edge says why it should be rebuild
+
+generated at the same time as the normal output
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+SUB_REQUIREMENTS => [],
+IMPLEMENTATION_PRIORITY => undef,
+IMPLEMENTATION_STATE => undef,
+}

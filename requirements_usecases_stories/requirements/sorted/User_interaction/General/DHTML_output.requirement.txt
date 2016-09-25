@@ -4,16 +4,17 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'Output:',
+NAME => 'DHTML output',
 
-DESCRIPTION => 'Output:',
+DESCRIPTION => 'DHTML output',
+
 
 LONG_DESCRIPTION => <<'EOD',
-	use terminal width for output so "**" doesn\\\\\\\'t warp.
-	
-	displaying the amount of files checked for md5 seems to take 50% cpu. If so, make that an option
-		warp 1.5 displays amount, warp 1.8 does not. make that the same.
-		
+
+see bcat and gotty
+
+generate output that can be viewed in a browser, particularely the trees are dumped in dhtml 
+
 EOD
 
 RATIONALE => <<'EOD',

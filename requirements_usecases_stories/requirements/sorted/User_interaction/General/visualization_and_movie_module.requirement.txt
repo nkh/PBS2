@@ -4,12 +4,21 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'Output.pm',
+NAME => 'visualization and movie module',
 
-DESCRIPTION => 'Output.pm',
+DESCRIPTION => '',
 
 LONG_DESCRIPTION => <<'EOD',
-output from PrintInfo and the like should use a tree like prefix
+Rewrite the Graphviz/movies module
+	is there something else we can use?
+		we can have multiple graphing plugins
+			graphviz
+			biofabric
+			...
+
+	as a post pbs or plugin
+
+	ttyrec as a live log?
 
 EOD
 

@@ -4,14 +4,12 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'Rewrite the Graphviz/movies module',
+NAME => 'display subpbs information when node has matching subpb',
 
-DESCRIPTION => 'Rewrite the Graphviz/movies module',
+DESCRIPTION => 'display subpbs information when node has matching subpb',
 
 LONG_DESCRIPTION => <<'EOD',
-	is there something else we can use?
-	as a post pbs
-	
+
 EOD
 
 RATIONALE => <<'EOD',
