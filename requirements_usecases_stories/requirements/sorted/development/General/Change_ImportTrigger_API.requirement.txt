@@ -4,9 +4,9 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'message "triggered by sub dependency" is not informative enough.',
+NAME => 'Change ImportTrigger API',
 
-DESCRIPTION => 'message "triggered by sub dependency" is not informative enough.',
+DESCRIPTION => 'Change ImportTrigger(file) to Import(file, Trigger, Trigger, ...) ;',
 
 LONG_DESCRIPTION => <<'EOD',
 

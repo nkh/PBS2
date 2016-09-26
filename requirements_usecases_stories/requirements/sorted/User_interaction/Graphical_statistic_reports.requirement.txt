@@ -9,7 +9,7 @@ DESCRIPTION => "Statistics associated with the system should be represented
 graphically",
 
 LONG_DESCRIPTION => <<"EOD",
-for each of the statists the system can generate, a graphical representation
+for each of the statistics the system can generate, a graphical representation
 should be generated. The generation system should be platform independent and
 callable directly for the build system.
 
@@ -17,15 +17,15 @@ EOD
 
 RATIONALE => <<"EOD",
 Make the statistics readily available in a format the build system engineer
-and her managment can use.
+and her management can use.
 EOD
 
 FIT_CRITERIA => <<"EOD",
 
 EOD
 
-SATISFACTION => 3, # [1-5] 1 = user does't really care .. 5 = user will be very satisfied if implemented
-DISSATISFACTION=> 2,  # [1-5] 1 = user does't really care .. 5 = user will be very displeased if not implemented
+SATISFACTION => 3, # [1-5] 1 = user doesn't really care .. 5 = user will be very satisfied if implemented
+DISSATISFACTION=> 2,  # [1-5] 1 = user doesn't really care .. 5 = user will be very displeased if not implemented
 
 RELATED_REQUIREMENTS => 
 	[
@@ -35,7 +35,7 @@ DOCUMENTATION_LINKS =>
 	[
 	], 
 		
-CREATORS => 'nadim khemir',
+CREATORS => ['nadim khemir'],
 REVIEWED => 0,
 SUB_REQUIREMENTS => [],
 IMPLEMENTATION_PRIORITY => undef,

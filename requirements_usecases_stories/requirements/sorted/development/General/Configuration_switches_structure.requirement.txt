@@ -4,14 +4,28 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'new options:',
+NAME => 'Configuration switches structure',
 
-DESCRIPTION => 'new options:',
+DESCRIPTION => '',
 
 LONG_DESCRIPTION => <<'EOD',
-	display if a source file or pbsfile is not from the first source directory or generic so we can define multiple \\\\\\\'acceptable\\\\\\\'
-	source directories. note that this could also be easily done in a post pbs.
-
+	Configuration switches are keept them in a structured format:
+	$switches =
+		[
+		{
+		short =>
+		long =>
+		Help =>
+		defined_at =>
+		include_in_warp_signature =>
+		},
+		{
+		...
+		}
+		]
+		
+	have a look at Getopt::Fancy
+	
 EOD
 
 RATIONALE => <<'EOD',

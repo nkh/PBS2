@@ -4,11 +4,21 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'Perl subs time: 1306.51 s. is wrong when using -j',
+NAME => 'options ordering and option UI',
 
-DESCRIPTION => 'Perl subs time: 1306.51 s. is wrong when using -j',
+DESCRIPTION => '',
 
 LONG_DESCRIPTION => <<'EOD',
+
+options are named and presented in a manner that groups functionality
+
+pbs displays the group names
+
+pbs display a specific group
+
+pbs can display extra documentation with each option
+
+a UI to do fuzzy search can be done with:  pbs --no_colorization -h | fzf -m
 
 EOD
 

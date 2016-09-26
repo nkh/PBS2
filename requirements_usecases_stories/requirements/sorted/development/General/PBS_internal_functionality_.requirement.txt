@@ -10,90 +10,81 @@ DESCRIPTION => 'PBS internal functionality:',
 
 LONG_DESCRIPTION => <<'EOD',
 	
-	Shall we keep rule and config namespaces in PBS2, anytime we override a rule we must know where it resides.
-	we should show the rule namespace when showing the rule.
-	
-	wrote tests creator module
-	
-	remove "builder override" if possible and return dependencies as a list from dependers.
+Shall we keep rule and config namespaces in PBS2, anytime we override a rule we must know where it resides.
+we should show the rule namespace when showing the rule.
 
-	intel compiled Perl and http://www.ccl4.org/~nick/P/Fast_Enough/
-	
-	check all the subs and try to minimize the amount of information passed. have subs that can be called when needed instead.
-	
-	when an error occures, pbs should stop instead for exiting,; let the user fix the problem and continue from that point if possible.
-	Running a bunch of small pbses (microwarp?) this could be a solution
-	
-	We need a way to start parallel processes and demonize them.
+wrote tests creator module
 
-	is it possible to make CheckDependencyTree faster? parallel? integrate it with the depend phase?
+remove "builder override" if possible and return dependencies as a list from dependers.
 
-	with multi core machines and machines building in parralelwith a single core, it makes sense to work on sharing the graph dependencies
-	between processes.
-	
-	Pbsfiles are normal dependencies to all the nodes inserted under the pbsfile run. it also has dependencies and sub dependencies
-	fro pbsuse calls. the Pbsfile dependency should be used through a rule element. note that it is possible to start a subpbs by setting
-	the Pbsfile rule element. this means that the rule element has two funcitons: setting a dependency and setting the right pbsfile to use.
-	
-	it should be possible to add dependencies after something is build, IE object files. 
-	
-	Inotify blows for very large projects
+intel compiled Perl and http://www.ccl4.org/~nick/P/Fast_Enough/
 
-	OS file caching doesn\\\\\\\'t kick in before third run, can we influence that?
-	
-	Given a node, Get a list of all its dependencies.
-	
-	Can the depend and the check phase be integrated and what do we we win?
-	
-	pre pbsfile loading (once again) or a pre/post hook system
-	
-	should pbs add nodes in the graph and the node list or should the nodes add themselves? related to \\\\\\\'Node insertion not done by PBS\\\\\\\'
-	
-	It should be possible to load plugins in a pbsfile. ex: load a special plugin that handles cli evaluation. this means that the plugins
-	are part of the current config. 
-	
-	use PAR to package the build system, the source file, PBS
-	
-	$inserted nodes could be a hash where the value is the index in an array. This would let us keep the array in a db instead for
-	memory. We also don\\\'t need insertion time since the array is ordered.
-	
-	clearely mark dry and live nodes instead for guesing with __INSERTED_AT or at least do it through a sub
+check all the subs and try to minimize the amount of information passed. have subs that can be called when needed instead.
 
-	try to not pass $inserte_nodes to subpbs and see if merge time is acceptable. also define the merge rules before
-	diog this test.is it OK when merging a node to not merge nodes below it if a simmilar node already exists in the graph?
-	
-	Remove IGNORE_LOCAL_RULES and the other special case
-	
-	LINKED should keep the names of the node linking to it instead for a count, see if we can remove the DEPENDENCY_TO field
-	
-	Do we keep NO_EXTERNAL_LINK
-	
-	Replace LOCAL_NODES with a better though mechanism
-	
-	display the time spend running the pbsfiles (beside Processed xx Pbsfile,min max average). is that Total dependency time or part of it
-	
-	keep stats about what time is spend in pbsfiles (per pbsfil) as well as stats about what rules are run, how many times, how many
-	trigger, how long they take to run. that statistic is of the highest interrest when we start using scoped rules
-	
-	Also keep statistic for C dependency loading and merging. is it what takes most time
-	
-	generating big \\\\\\\'.objects\\\\\\\' files takes too long time : 1.objects for a 30_000 nodes is 40_000 lines long, 1.8 MB and takes .9 second to generate
-	
-	Give PBS the ownership of all the generated files so we do not verify their md5 but only their existance. if the user needs to modify generated files
-	(which is rather bad), have an OWNERSHIP rule element set that. to verify if a node is generated or not, we need to verify the output directory but in
-	warp mode we could add a GENERATED attribute so we skip the test. preliminary tests indicate a 20% faster check.
-	
-	#display amount of checked node every 100 check
-		=> saved 5 seconds in generated2
-	
-	what\\\\\\\'s the price of FirstAndOnlyOne check when we know we just have C files?
-	
-	warp 1.7 rebuild when Check.pm is modified, why?
-	
-	checking digests can take quite a long time, can we speed that up?
-		most of the time, digests and c dependency digest. Can we have a single comparison instead for
-		one per entry in the digest? we need a composit value to compare. a concatenation of all the entries could be enough
-	
+when an error occurs, pbs should stop instead for exiting,; let the user fix the problem and continue from that point if possible. Running a bunch of small pbses (microwarp?) this could be a solution
+
+We need a way to start parallel processes and demonize them.
+
+is it possible to make CheckDependencyTree faster? parallel? integrate it with the depend phase?
+
+with multi core machines and machines building in parralel with a single core, it makes sense to work on sharing the graph dependenciesi between processes.
+
+Pbsfiles are normal dependencies to all the nodes inserted under the pbsfile run. it also has dependencies and sub dependencies from pbsuse calls. the Pbsfile dependency should be used through a rule element. note that it is possible to start a subpbs by setting the Pbsfile rule element. this means that the rule element has two functions: setting a dependency and setting the right pbsfile to use.
+
+it is possible to add dependencies after something is build, IE object files get header dependencies we get as a side effect of compiling the C file. 
+
+Inotify blows for very large projects
+
+OS file caching doesn't kick in before third run, can we influence that?
+
+Given a node, Get a list of all its dependencies.
+
+Can the depend and the check phase be integrated and what do we we win?
+
+pre pbsfile loading (sde config once again) or a pre/post hook system
+
+should pbs add nodes in the graph and the node list or should the nodes add themselves? related to 'Node insertion not done by PBS'
+
+It should be possible to load plugins in a pbsfile. ex: load a special plugin that handles cli evaluation. this means that the plugins
+are part of the current config. 
+
+use PAR to package the build system, the source file, PBS
+
+$inserted nodes could be a hash where the value is the index in an array. This would let us keep the array in a db instead for memory. We also don't need insertion time since the array is ordered.
+
+clearly mark dry and live nodes instead for guessing with __INSERTED_AT or at least do it through a sub
+
+try to not pass $inserted_nodes to subpbs and see if merge time is acceptable. also define the merge rules before doing this test.is it OK when merging a node to not merge nodes below it if a similar node already exists in the graph?
+
+Remove IGNORE_LOCAL_RULES and the other special case
+
+LINKED should keep the names of the node linking to it instead for a count, see if we can remove the DEPENDENCY_TO field
+
+Do we keep NO_EXTERNAL_LINK
+
+Replace LOCAL_NODES with a better thought mechanism
+
+display the time spend running the pbsfiles (beside Processed xx Pbsfile,min max average). is that Total dependency time or part of it
+
+keep stats about what time is spend in pbsfiles (per pbsfile) as well as stats about what rules are run, how many times, how many trigger, how long they take to run. that statistic is of the highest interest when we start using scoped rules
+
+Also keep statistic for C dependency loading and merging. is it what takes most time
+
+generating big '.objects' files takes too long time : 1.objects for a 30_000 nodes is 40_000 lines long, 1.8 MB and takes .9 second to generate
+
+Give PBS the ownership of all the generated files so we do not verify their md5 but only their existence. if the user needs to modify generated files (which is rather bad), have an OWNERSHIP rule element set that. to verify if a node is generated or not, we need to verify the output directory but in warp mode we could add a GENERATED attribute so we skip the test. preliminary tests indicate a 20% faster check.
+
+display amount of checked node every 100 check
+	=> saved 5 seconds in generated2
+
+what's the price of FirstAndOnlyOne check when we know we just have C files?
+
+warp 1.7 rebuild when Check.pm is modified, why?
+
+checking digests can take quite a long time, can we speed that up?
+	most of the time, digests and c dependency digest. Can we have a single comparison instead for
+	one per entry in the digest? we need a composite value to compare. a concatenation of all the entries could be enough
+
 EOD
 
 RATIONALE => <<'EOD',

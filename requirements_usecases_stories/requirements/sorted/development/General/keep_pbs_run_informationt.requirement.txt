@@ -4,9 +4,9 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'Make global $PBS::pbs_run_information part of a run object',
+NAME => 'keep pbs_run informationt',
 
-DESCRIPTION => 'Make global $PBS::pbs_run_information part of a run object',
+DESCRIPTION => 'keep  global $PBS::pbs_run_information in an object',
 
 LONG_DESCRIPTION => <<'EOD',
 	=> which should also contain the global caches we use
@@ -25,9 +25,9 @@ LONG_DESCRIPTION => <<'EOD',
 			number of rules ran
 			nodes scheduled for build
 			md5 cache
-			later, distributioninformation
+			later, distribution information
 			...
-	=> where do we keep the stats, how do we differenciate them (name them)
+	=> where do we keep the stats, how do we differentiate them (name them)
 
 EOD
 

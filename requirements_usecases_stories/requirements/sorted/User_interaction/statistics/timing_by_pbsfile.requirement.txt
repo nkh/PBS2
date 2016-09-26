@@ -4,19 +4,11 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'process_visiualization',
+NAME => 'timing by pbsfile',
 
-DESCRIPTION => 'The build system shall document the process for nodes',
+DESCRIPTION => 'timing by pbsfile (keep stats, depth, time, parent, node to depend)',
 
 LONG_DESCRIPTION => <<'EOD',
-Given one or more nodes, PBS shall generate documentation or meta data from 
-which the documentation can be generated.
-
-To make the documentation complete, the rules can be further documented.
-
-AddRule
-	Name =>
-	Process => "transform the glubi in bulga using a casimir" ;
 
 EOD
 

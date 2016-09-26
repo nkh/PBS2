@@ -4,11 +4,15 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'set node{BUILD_DONE} = "message" and display is when building the node',
+NAME => 'mode BUILD_DONE is associated with a message which is display when processing the node',
 
-DESCRIPTION => 'set node{BUILD_DONE} = "message" and display is when building the node',
+DESCRIPTION => '',
 
 LONG_DESCRIPTION => <<'EOD',
+when settin node{BUILD_DONE}, a message is associated with the state
+	set node{BUILD_DONE} = "message"
+
+At build time, the message is displayed
 
 EOD
 

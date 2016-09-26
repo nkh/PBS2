@@ -4,13 +4,18 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'keep (or generate) build statistics',
+NAME => 'time builders statistics',
 
-DESCRIPTION => 'keep (or generate) build statistics',
+DESCRIPTION => '',
 
 LONG_DESCRIPTION => <<'EOD',
-	node, build time, percentage, pbs overhead, shell, distribution data
-	
+
+statistics about the build time is kept
+	per sub module, e.g. library takex this much time, spend in these categories
+	per node type, e.g. how long to build all the c++ nodes
+	per specific rule, e.g. how long to link all libraries
+
+	a plugin has access to the builder and the user cna decide what to keep and how to display it
 EOD
 
 RATIONALE => <<'EOD',

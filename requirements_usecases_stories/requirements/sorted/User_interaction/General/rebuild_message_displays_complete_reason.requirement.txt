@@ -4,11 +4,17 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'time/profile all major steps',
+NAME => 'rebuild message displays complete reason',
 
-DESCRIPTION => 'time/profile all major steps',
+DESCRIPTION => '',
 
 LONG_DESCRIPTION => <<'EOD',
+
+message
+	triggered by sub dependency 
+	rebuild because
+
+display why the triggering and rebuild happened, sub dependency or self is not clear enough
 
 EOD
 
