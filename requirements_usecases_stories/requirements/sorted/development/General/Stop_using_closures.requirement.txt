@@ -4,14 +4,14 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'Split $inserted_nodes in parts (dry nodes and live nodes)',
+NAME => 'Stop using closures',
 
-DESCRIPTION => 'Split $inserted_nodes in parts (dry nodes and live nodes)',
+DESCRIPTION => 'Stop using closures',
 
 LONG_DESCRIPTION => <<'EOD',
-	=> there is no reason to go through all the nodes to find out which ones are live (warp 1.8)
-	=> can be done by an object (same interface as hash + query members) or two variables
-	
+	# have minimized some of them in the builders section
+	=> generate builder when they are needed only!
+
 EOD
 
 RATIONALE => <<'EOD',

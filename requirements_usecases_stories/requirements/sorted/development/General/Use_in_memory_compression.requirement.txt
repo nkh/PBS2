@@ -4,16 +4,16 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => '_ redirect stdout/err to file even when not using -j',
+NAME => 'Use in memory compression',
 
-DESCRIPTION => '_ redirect stdout/err to file even when not using -j',
+DESCRIPTION => 'Use in memory compression (try to have a global dictionary to get real effective compression)',
 
 LONG_DESCRIPTION => <<'EOD',
 
 EOD
 
 RATIONALE => <<'EOD',
-
+reduce memory footprint
 EOD
 
 FIT_CRITERIA => <<'EOD',
@@ -24,7 +24,7 @@ SATISFACTION => undef,
 
 DISSATISFACTION => undef,
 
-RELATED_REQUIREMENTS => [],
+RELATED_REQUIREMENTS => ['distribute build when resources become scarce'],
 
 DOCUMENTATION_LINKS => [],
 

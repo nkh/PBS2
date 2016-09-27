@@ -4,13 +4,17 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'Remove emil\'s way of defining builders as they make more perl builders and we want more shell command builders as they are',
+NAME => 'base build directory name on warp signature?',
 
-DESCRIPTION => 'Remove emil\'s way of defining builders as they make more perl builders and we want more shell command builders as they are',
+DESCRIPTION => '',
 
 LONG_DESCRIPTION => <<'EOD',
-	already possible to distribute.
-	
+Should the build directory be based on a warp signature?
+	on hold till we decide how to differentiate them for the user
+		md5 is not user friendly
+	what if we want to reuse most of what is in the out directory even
+		if the config is slightly different
+
 EOD
 
 RATIONALE => <<'EOD',

@@ -1,0 +1,42 @@
+{
+TYPE => "requirement",
+UUID => undef,
+CREATORS => [],
+ORIGINS => [],
+CATEGORIES => [],
+NAME => 'redirect stdout and stderr to file even when not using -j',
+
+DESCRIPTION => 'redirect stdout and err to file even when not using -j',
+
+LONG_DESCRIPTION => <<'EOD',
+
+-j builders have their own build buffer, non -j also has a build buffer
+
+redirecting std out/err for the depend and check is useful, a tty record is better as we use ^r
+extensively.  Also note that when depend and check are distributed we will need to cath them per
+worker
+
+EOD
+
+RATIONALE => <<'EOD',
+
+EOD
+
+FIT_CRITERIA => <<'EOD',
+
+EOD
+
+SATISFACTION => undef,
+
+DISSATISFACTION => undef,
+
+RELATED_REQUIREMENTS => [],
+
+DOCUMENTATION_LINKS => [],
+
+REVIEWED => 0,
+
+SUB_REQUIREMENTS => [],
+IMPLEMENTATION_PRIORITY => undef,
+IMPLEMENTATION_STATE => undef,
+}
