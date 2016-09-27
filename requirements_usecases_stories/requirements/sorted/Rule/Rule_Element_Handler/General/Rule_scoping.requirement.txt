@@ -45,6 +45,18 @@ LONG_DESCRIPTION => <<'EOD',
 
 	Should the rule scoping also determine the order in which the rules are run? if so, a warning should be displayed if the rule order is changed.
 	
+
+Depender runs as:
+	input: name or node
+	
+	run all REH registred as "pre insertion" (ex if)
+	create node
+	run all REH registred as "post insertion" (ex rule scoping)
+	scope = get rule scope
+	run rule grep{scope} rules
+	
+does rule scoping evoluate under the rule run? IE is it only the first rule scoping that is applied 
+or do we modify the rule scoping on the run
 EOD
 
 RATIONALE => <<'EOD',
