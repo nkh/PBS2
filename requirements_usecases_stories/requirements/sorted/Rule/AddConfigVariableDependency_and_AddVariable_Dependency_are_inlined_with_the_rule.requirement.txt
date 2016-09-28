@@ -4,12 +4,12 @@ UUID => undef,
 CREATORS => [],
 ORIGINS => [],
 CATEGORIES => [],
-NAME => 'add auto install and test for windows (no user (nadim) interaction',
+NAME => 'AddConfigVariableDependency and AddVariable Dependency are inlined with the rule',
 
-DESCRIPTION => 'add auto install and test for windows (no user (nadim) interaction',
+DESCRIPTION => 'AddConfigVariableDependency and AddVariable Dependency are inlined with the rule',
 
 LONG_DESCRIPTION => <<'EOD',
-
+	=> AR [dependent => 'file', ..., VariableDependency()] ;
 EOD
 
 RATIONALE => <<'EOD',
@@ -20,17 +20,13 @@ FIT_CRITERIA => <<'EOD',
 
 EOD
 
-SATISFACTION => undef,
-
-DISSATISFACTION => undef,
-
 RELATED_REQUIREMENTS => [],
-
 DOCUMENTATION_LINKS => [],
-
-REVIEWED => 0,
-
 SUB_REQUIREMENTS => [],
+
+SATISFACTION => undef,
+DISSATISFACTION => undef,
+REVIEWED => 0,
 IMPLEMENTATION_PRIORITY => undef,
 IMPLEMENTATION_STATE => undef,
 }
