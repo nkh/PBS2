@@ -33,6 +33,9 @@ The files system may get saved and be an artifacts
 do the nodes in the VFS have digest, trigger dependents, ...
 
 
+NOTE: this is not an installation system we can have a specific REH for that but it must be run after
+a successful build only.
+
 ',
 
 'LONG_DESCRIPTION' => '' ,

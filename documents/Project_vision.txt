@@ -1,0 +1,9 @@
+PROJECT VISION
+
+- Reliable and fast automation
+- Scalable automation through distribution
+- Platform independent system
+- Advanced visualization and reporting
+- Support continuous integration 
+	(multi staged development, packaging, CPO department process)
+- Quality aware development

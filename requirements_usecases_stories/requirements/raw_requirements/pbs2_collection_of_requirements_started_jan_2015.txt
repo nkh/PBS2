@@ -369,6 +369,13 @@ NAME => 'insertion breakpoint test',
 Pbs creators generate mini build systems
 	mechanism used to generate and check the creator digest
 	pbs command line switches (-bni, -conf, ...) are also used
+
+	Aug 2018:
+		it is  possible to use the current build system, what needs to be done is
+			create rules to add node or add nodes directly
+			build the top node, created by creator, and all other top nodes
+			build PBS top node
+
 	
 node "matchers"
 	rather than use regex use a file type (which still can be implemented as a regex for simple cases)
@@ -457,10 +464,10 @@ Warp (1.8) optimization
 				
 		checking pbsfiles remove even more files
 		
-		checking nodes with most dependents first can also remove lot or unnecesssary checking
+		checking nodes with most dependents first can also remove lot or unnecessary checking
 		
 		
-	when building an no wap file exists, warp file generation is done bfore building and after building
+	when building an no warp file exists, warp file generation is done before building and after building
 		is the cache used?
 		MD5 requests: 52791(cached requests: 14397, non cached requests: 38394), cache hits: 36188 (68%)
 				
@@ -518,7 +525,7 @@ Merge STE PBS
 Create template/example for STE like data driven pbsfile (neo)
 
 option to filter out/in nodes when displaying tree
-	generate list of files that are displayed qnd not displayed, their amount, ...
+	generate list of files that are displayed and not displayed, their amount, ...
 	
 
 possibility to generate multiple trees with different roots
@@ -581,7 +588,7 @@ possibility to display the tree in warp mode
 	filters should still apply
 	
 File not found for MD5 computation
-	most probably a node that is not declared as virtual (altthoughwe have defined somewhere that virtual nodes should have a digest)
+	most probably a node that is not declared as virtual (although we have defined somewhere that virtual nodes should have a digest)
 	builder failed
 	=> display as much information as possible
 		mioni build system for just that error

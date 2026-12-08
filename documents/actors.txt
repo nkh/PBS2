@@ -1,0 +1,5 @@
+[
+'All build system users',
+'System Integration',
+'Build system administrator',
+],

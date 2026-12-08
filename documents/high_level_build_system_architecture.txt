@@ -1,0 +1,159 @@
+
+
+Introduction
+------------
+
+The build system takes a user description of  a system to build and automatically process the description to generate the artefacts needed in thesystem.
+
+The high level block diagram below shows the flow through the different componenets of the build system as well as the dependency between the blocks. Some blocks are an inherent part of all the components in the build system, IE: 'Access control', 'Fault tolerance handling', ...
+
+
+****************************
+* High level block diagram *
+****************************
+
+		    * Build Flow *
+			   |
+			   v
+             .---------------------------.
+             | Eclipse integration layer |
+             '---------------------------'
+                           |
+                           v
+                 .-------------------.      .----------------.
+                 | Build tool server |      | Access control |
+                 '-------------------'      '----------------'
+                           |                .--------------------------.
+                           v                | Fault tolerance handling |
+                     .----------.           '--------------------------'
+                     | Open API |           .-----------------.
+                     '----------'           | Debugging hooks |
+                           |                '-----------------'
+                           v
+ depends on  .---------------------------.  depends on
+        .----| System description parser |------------.
+        v    '---------------------------'            |
+.---------------.          |                          v
+| Configuration |          |                  .-----------------.
+| engine        |          v                  | Extra libraries |
+'---------------'   .-------------.           '-----------------'
+                    | Rule engine |           .-------------------.
+                    '-------------'           | Internal commands |
+                           |                  '-------------------'
+                           v                  .-------------------------.
+                 .------------------.         | Version handling system |
+                 | Dependency graph |         '-------------------------'
+                 | generation       |
+                 '------------------'          depends on  
+                           |                   .----------------.
+                           v             .---->| Caching system |
+                .---------------------.  |     '----------------'
+                | System verification |--.     depends on   
+                '---------------------'  |     .-----------------------.
+                           |             '---->| SCM verification hook |
+                           v                   '-----------------------'
+                .--------------------.
+                | Artefact generator |---------------------. depends on
+                '--------------------'                     |
+                           |                               v
+                           v             .-----------------------------------.
+                  .-----------------.    | Acceleration technology interface |
+                  | Patch generator |    '-----------------------------------'
+                  '-----------------'    .-----------------.
+                           |             | Patching system |
+                           v             '-----------------'
+                 .------------------.
+                 | Packaging system |
+                 '------------------'
+
+
+
+              Optional                            In case of error
+
+   .-----------------------------.          .---------------------------.
+   | Post mortem analysis system |          | Error reporting mechanism |
+   '-----------------------------'          '---------------------------'
+   .----------------.
+   | Log generation |
+   '----------------'
+   .---------------.
+   | Visualization |
+   '---------------'
+
+
+Block descriptions
+------------------
+
+Eclipse integration layer:
+	A java library allowing a tight control of the build system and the system configuration from the Eclipse IDE
+	
+Build tool server:
+	The instance of the build system that communicates with the Eclipse integration layer. The build system server is started at the same time as Eclipse and closed down when Eclipse is closed. 
+
+Access control:
+	Mechanism verifying the access control the current user has. This mechanism forbbids the usage of reserved rules, artifacts, resources, ...
+	
+Open API:
+	A rich API that allows front ends to connect to the build system's core functioonality
+	
+Version handling system:
+	A system that provides the proper version of the build system based on the version of the system description. The system also handles versioning of the dependencies of the build system.
+	
+Fault tolerance handling:
+	The build system is fault tolerant to its environment. Checks are continuously made and the system tries to handle Environment errors without the user input.
+	
+External libraries:
+	Set of, user defined, functionality that are not part of the core build system functionality.
+
+Internal commands:
+	Core build system functionality that can be used by the user to describe the expected system and to build its components.
+	
+System description parser:
+	A parser that takes as input a system description and generated an internal data structure suitable for further processing by the build system.
+	
+Configuration engine:
+	A mechanism that handles the configuration used in the build system. It guaranties that configuration variables are properly manipulated and by the authorized entities only.
+
+Rule engine and Dependency graph generation:
+	A mechanism that uses the rules defined in the system description to generate a dependency graph of the system to build and to set specific attributes (eg: builder) for each node in the dependency graph.
+	
+System verification:
+	Once the dependency graph is generated, its is checked with the current state of the artefacts found in the file system. Artefacts needing to be rebuilt are tagged accordingly.
+	
+Caching system:
+	Mechanism to speedup the system verification.
+	
+SCM verification hook:
+	An optional communication link between the system verification mechanism and the SCM. This mechanism allows a speedup of the system verification.
+	
+Patching system:
+	a system that allows the dynamic patching of the artifacts present in the filesystem. This allows patches delivered by other builds to be applied with no or little user interraction.
+
+Artefact generator:
+	The mechanism that rebuild artefact that were tagged during the system verification. The mechanism will create the new artefact, update meta data and log the build result.
+	
+Acceleration technology interface:
+	The artefact generator can use the 'Acceleration technology interface' to rebuild many artifacts in parrallel.
+	
+Debugging hooks:
+	User defined function that are run at specified build events. The debugging hooks allow an effective debugging of the build system. They can also be used as a mechanism to better understand the current build.
+	
+Error reporting mechanism:
+	When an error occures, the reporting mechanism automatizes the steps needed to report the error
+	
+Patch generator:
+	To reduce the amount of artefacts needing to be distributed after a rebuild, the patch generator creates a patch containing only rebuild artefacts.
+	
+Packaging system:
+	A mechanism to pack the current build artefacts for distribution, The mechanism also applies rules to verify which artefacts should be delivered. Different rules are used for different artefact recipients.
+	
+Visualization Engine:
+	A set of funtionality that generate visual representation of the build or part of it. The main usage of the visual representation is for system comprehension and fixing errors.
+	
+Post mortem analysis system:
+	A mechanism that allows user defined analysis tools to be run after a build is completed. This mechanism can be used to audit the build or provide help if the build fails.
+	
+Log generation:
+	A mechanism that writes information pertinent to the build in a log. The log can be a local file or a user terminal or both.
+
+

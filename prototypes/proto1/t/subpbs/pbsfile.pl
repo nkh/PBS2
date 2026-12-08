@@ -1,4 +1,4 @@
-#!/usr/bin/perl
+#!/usr/bin/env perl
 
 use lib qw(../../lib) ;
 use autorun ;
@@ -45,7 +45,7 @@ AddRule
 AddRule
 	COMMENT => 'if activated, "subpbs" would have a matching rule and a matching subpbs.',
 	ACTIVE => 0,
-	NAME => 'motha',
+	NAME => 'subpbs3',
 	REGEX => qr/^subpbs$/,
 	dependencies => 'xx' ;
 

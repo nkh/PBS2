@@ -9,7 +9,7 @@ DESCRIPTION => "",
 
 LONG_DESCRIPTION => <<"EOD",
 in a parallel build, if an error occures, finding the information related to
-the failure can be difficult due to the amount of dat on the display and its
+the failure can be difficult due to the amount of data on the display and its
 non informative nature (noisy). The system keep a log of the builds successes
 and failure that are possible to query. The query can report the name of the
 build buffer too.

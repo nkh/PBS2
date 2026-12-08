@@ -1,5 +1,4 @@
 
-check ubuntu ensemble
 
 pbs build can be fully or partially distributed to a cloud solution
 	- some or all of the pbs components are running in a virtual machine
@@ -28,9 +27,14 @@ test avoidance
 		- now 'test' is always run even if 'a' hasn't changed
 
 	One design error is to not generate a 'test' artifact, like a report. But we wanted it to be virtual!
+		maybe the digest itself is enough as an artifact, that laves the node virtual, ie no artefact
 
 	The other error is not remember the dependencies digest at 'test' time, IE not have a digest 
 	for virtual node 'test'
+
+	what we need is a builder for virtual nodes that says "OK, no need to run test, dependencies not changes"
+
+	how do we detect a node declared virtual but that writes to disk?
 
 Build directory sub directory
 	- sometimes we want nodes to be generated in a specific directory but still under the build directory
@@ -70,6 +74,9 @@ Rule registration checking
 	- can be done by a PRE_/POST_RULE_REGISTRATION REH with the right REH level
 
 delayed builds
+	An artefact that is not needed immediately and that is build after pbs returns the prompt to the user
+		but continues to build in the background
+
 	- it is simple to find out which nodes have been delay built
 	- it is simple to find what nodes are being delay built and to which build they belong
 	- it is simple to stop some or all delayed build nodes build
@@ -79,9 +86,12 @@ delayed builds
 			- stop the delayed nodes build and enqueue new ones
 			- let old ones be build and enqueue new ones
 			
-build system allows different part of the build to be done by different versions of the build system
+!build system allows different part of the build to be done by different versions of the build system
 	- build system can update it self
 	- build system can load old versions of the build system
+
+	=> version control is better left to git and co
+
 
 making a diff between the system before the pbs run and after
 	- we need a snapshot before and after the build
@@ -89,8 +99,9 @@ making a diff between the system before the pbs run and after
 		- only digests are saved in git, no binaries as they can be reconstructed
 			- digests shall not contain timestamps if we want to use diff
 
-A global persistent db containing build times is kept to allow auditing of the build system
+!A global persistent db containing build times is kept to allow auditing of the build system
 	and the built system evolution
+	=> not pbs job, but pbs has post build that can be used to populate any DB
 
 pbs pipe
 	- the different steps are implemented as separated commands
@@ -138,6 +149,7 @@ Development environment setup via build system
 			- is checkedout / copied ...
 			- is virtually present, see "virtual code"
 
+	=> build system should be used to verify the build environment, version control is left to better tools
 
 locators can checkout 
 	- files for vcs
@@ -224,7 +236,7 @@ watch server is used even if not using warp (unlike pbs1)
 
 use case remote debugging help
 	- owner of a system can see the remote users build system and act on it 
-		- what's the difference with an ss session?
+		- what's the difference with an ssh session?
 
 build nodes
 	- instantaneous install
@@ -242,7 +254,7 @@ it is possible to query a build
 	- to know if a tool would be run with a specific conf
 	- all tools run with a specific config
 		- possible to diff the lists to know what the different configs have for impact on the tools run
-	- a configuration ws set
+	- a configuration was set
 
 Name builders
 	- allows to query the system for places where a builder is used
@@ -262,9 +274,9 @@ distributed build supports this case
 			
 	- #1 the system doesn't work anymore and it is necessary to know where in the original system the error comes from
 	- #2 a fix is created
-	- getting both ends to work is andled at the tool level, little user interaction is needed
+	- getting both ends to work is handled at the tool level, little user interaction is needed
 
-Setting up a build and source for soöething build by PBS should be ery easy
+Setting up a build and source for something build by PBS should be very easy
 	- pack everything together
 	- unpacking is handled by the tool without user interaction 
 
@@ -323,19 +335,48 @@ Display dependency depth even within the same pbsfile
 
 	- the dependency path is passed to the subpbs for display
 
-	- current pbs version
+	- current pbs version display
 		** Depending [PBS/0] **  
 		=> Creating dependency tree for ... [PBS/0]
 		   [0] './all' [ __VIRTUAL ] has dependencies [./1 ./2 ./3], rule 1:all:
 		   [0] './1' has dependencies [./A.project], rule 2:patch_project:            
  
 	- PBS2 display
-		** Depending [PBS/0] **  
-		=> Creating dependency tree for ... [PBS/0]
-		   [0] './all' [ __VIRTUAL ] has dependencies [./1 ./2 ./3], rule 1:all:
-		   	[0] './1' has dependencies [./A.project], rule 2:patch_project:            
+		Depending using 'pbsfile.pl' [name:PBS, level:0]  
+		   [0] all:V => [1 2 3], rule: all
+		   [0]     1 => [A.project], rule: patch_project            
 
- 
+more compact display
+	old:
+	#---------------------------------
+	Node './pbsfile_2/pbsfile_4/24.o':
+	#---------------------------------
+	gcc -Wall -Wshadow -Wpointer-arith -Wcast-qual -Wcast-align -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wredundant-decls -Wnested-externs -Winline -g -ffunction-sections -fPIC -O2 -DNDEBUG  -I "/test/test2/pbsfile_2/pbsfile_4" -o /test/test2/out_nadim/pbsfile_2/pbsfile_4/24.o -c /test/test2/pbsfile_2/pbsfile_4/24.c
+	Synchronized C cache file for './pbsfile_2/pbsfile_4/24.c'
+
+	#-----------------------------
+	Node './pbsfile_3/13.objects':
+	#-----------------------------
+
+	#---------------------------------------
+	Node './pbsfile_2/pbsfile_4/19.objects':
+	#---------------------------------------
+
+
+	** Terminating Builders **
+	Build Done.
+
+	new:
+	[ pbsfile_2/pbsfile_4/24.o ]
+	
+	gcc -Wall -Wshadow -Wpointer-arith -Wcast-qual -Wcast-align -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wredundant-decls -Wnested-externs -Winline -g -ffunction-sections -fPIC -O2 -DNDEBUG  -I "/test/test2/pbsfile_2/pbsfile_4" -o /test/test2/out_nadim/pbsfile_2/pbsfile_4/24.o -c /test/test2/pbsfile_2/pbsfile_4/24.c
+
+	Synchronized C cache file for './pbsfile_2/pbsfile_4/24.c'
+
+	[ pbsfile_3/13.objects ]
+	[ pbsfile_2/pbsfile_4/19.objects]
+
+
 All software, including "build servers" can be installed locally to allow debugging or to 
 	run jobs without network
 
@@ -1124,6 +1165,19 @@ Guaranty files from previous build are gone from the output directory
 
 	- use a specialized file system for the output directory (way too
 	  overkill and non portable)
+
+Pbs data files in the output directory are autonomous entities
+	data is in perl format and blessed in a class that provides a query interface
+
+	if the data is loaded as part of a pbs run, only the perl data is used
+		although we could load objects if they are not too slow to load
+
+	if the data is executed on the command line, the user can make queries
+		or all the data is dumped
+
+	links to other data files, eg: build buffers, can be loaded on demand by the objects
+
+
 
 Fail if dependency listed in a rule is not defined
 	- the order of definition is probably wrong

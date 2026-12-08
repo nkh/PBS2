@@ -44,13 +44,13 @@ RegisterRuleElement
 				
 			print "\n>> Starting subpbs '$rule_element_handler_argument' for node '" . $node->GetName() . "'.\n" ;
 			
-			$run_time_arguments{PBS}->Depend	
-										(
-										ROOT_NODE => $node->GetName(),
-										PBSFILE => $rule_element_handler_argument,
-										PACKAGE => 'P2', 
-										) ;
-										
+			$run_time_arguments{PBS}->Depend
+							(
+							ROOT_NODE => $node->GetName(),
+							PBSFILE => $rule_element_handler_argument,
+							PACKAGE => 'P2', 
+							) ;
+							
 			#~ print ">> ending subpbs '$rule_element_handler_argument'.\n\n" ;
 			print "<<\n\n" ;
 			
@@ -117,7 +117,7 @@ RegisterRuleElement
 	(
 	NAME => 'COMMENT',
 	TYPE => 'IGNORE',
-	HELP => q{this elementis ignored.},
+	HELP => q{this element is ignored.},
 	SUB => sub{},
 	) ;
 
@@ -261,7 +261,7 @@ RegisterRuleElement
 				) ;
 				
 			$node->MarkAsDepended($run_time_arguments{PACKAGE}) ;
-				
+			
 			return(1) ;
 			},
 	) ;

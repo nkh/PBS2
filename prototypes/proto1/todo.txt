@@ -1,3 +1,24 @@
+
+decide when a node is depended
+	we do not re-depend nodes
+
+	today REH_DEPENDENCIES and REH_NAMED_DEPENDENCIES mark the node as depended
+		but we may have node that match rules but not those REH
+
+	PBSFILE/SUBPBS hare normal REH who call depend on the node unless already depended
+
+	nodes that are linked get re-depended if they did not match DEPENDENCIES REHs (and got marked as depended)
+
+	if we mark as depended in PBS2::Depend, when the SUBPBS REH is run, it fails as the node is already depended
+
+
+node dependencies are kept by name not by reference
+	common nodes are not common since it's just names (if we don't take the strong refs)
+
+
+can a REH belong to multiple types?
+
+
 #make the pbsfile autonomously runnable
 	filter could be an easy solution
 	

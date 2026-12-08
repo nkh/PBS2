@@ -16,7 +16,7 @@ AddRule
 	is source
 	trigger control (did this node trigger)
 	argument naming
-	shell evaluation
+	shell evaluation, EVAL_SHELL_COMMAND which is better implemented with EVAL_CONFIG
 	if
 	rule scoping
 	type

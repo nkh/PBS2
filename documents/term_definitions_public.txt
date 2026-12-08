@@ -1,0 +1,254 @@
+Business Process
+	A work process fulfilling (part of) a business goal. What is done, by whom, and when it is done.
+  
+Business Rules
+	The specification of a 'Business Process' including operations, definitions and constraints that apply in order to achieve its goals.
+	The rules can be further formalized and used as input to a computer system to automate the process.
+
+Build Management
+	The act of handling, administering and controlling the 'Build Process', build environment and the build system, and its relation to the configuration management strategy.
+
+Build Process
+	The process of taking inputs and transforming them into artifacts of business value.
+
+	The build process can be broken down into the following functions, which is neither a complete nor prescriptive list:
+		- Version Control (SCM)
+		- Static Analysis
+		- Compilation
+		- Unit Testing
+		- Data Processing
+		- Document generation
+		- Packaging
+		- Link Testing
+		- Code Coverage
+		- Deployment
+		- Analysis of current release situation
+
+	The process can be formalized in order to be automated with the help of a 'Build System Application'
+	
+	Build process types:
+		- Official Build
+			A build performed on a isolated and tightly controlled environment
+
+		- User Build
+			A build performed in a build user environment. The environment is controlled by the user, not by a formal description of the environment
+		
+		- Private Build
+			see User Build
+	 
+		- Integration Build
+			A build that is carried out by an assigned integrator or central function. This type of build can be carried out manually by a lead developer or a member of the build team, or alternately via an automatically scheduled program or service. This build is created to assess the effect of integrating a set of changes across a development team.
+			The integrator has control over the environment.
+
+		- Release Build
+			A build that is carried out by a central function, usually a member of the build team. This build is created with the express intention of being delivered to a customer - either internal or external. A Release Build is also usually created in an isolated and controlled environment.
+			
+		- Remote Build
+			A build not performed on the user's own computer.
+ 
+		- Regression Build
+			A build to uncover errors related to the build definition. Tests are normally executed after this type of build.
+
+	Entities interacting with the build system:
+		- Build system user
+			Person starting 'A Build' system run. 
+
+		-	Build system maintainer
+			Person modifying the system description files.
+
+		-	Build tool developer
+			Persons involved in the creation of the build system and build engine applications.
+	
+-----------------------------------------------------------------------------------------------------
+
+System Description
+	A formal expression of the expected system. It can consists of a single physical document or a related hierarchy of 'System Description Component'
+
+	The 'System Description' format varies from implementation to implementation it often comprises a formal description of:
+		- The configuration constants 
+		- The rules used to create the expected system model
+		- The build environment
+		- SCM configuration data
+
+System Description Component
+	A collection of formally described rules, configurations, functions, and actions.
+	
+	The collection is packaged as files that can be used in a hierarchy of system description files.
+ 
+System Description Component Action
+	Code that is run when the 'System Description Component' are loaded by the build system.
+
+Build Library
+	See 'System Description Component'.
+
+Product Description
+	Deprecated, use 'System Description'.
+
+Hierarchical System Description
+	A system composed of a hierarchy of 'Sub-systems' each described by a separate 'System Description'. Each sub-system can be build separately or as part of the hierarchy.
+	A system can only affect one of its 'Sub-systems'. Unrelated 'Sub-systems' can not affect each other.
+
+Sub-system
+	A self-contained component of a hierarchical system.
+	
+Module
+	see 'Sub-system'
+	
+Rule Based System Description
+	A system where the description is formally described by rules that are applied to generate an Expected system model.
+	
+	The system description contains multiple rules that may or may not be used depending on which variant of the system is to be build. See Triggered rule
+	see rule_based_build_system.txt
+
+Triggered rule
+	A rule that has been used by the build system to create an 'Expected System' model.
+
+-----------------------------------------------------------------------------------------------------
+
+Build System Run
+	The process starting from when the user invokes 'A Build' to when the build has finished and the control is returned to the user.
+	Performed by running the 'Build System Application'.
+
+A build
+	A 'Build System Run'; intended to brings the 'Current System' state to the 'Expected System' state. Artifacts not described in the 'System Description' may be created as a side effect of the build.
+	
+	Example side effect artifacts could be: 'Build log', status output on the user terminal, ...
+
+Build Log
+	A file containing information about 'A Build' run. The information can be used to analyze the build post mortem.
+	
+Build System Application
+	The software system that automates a build process.
+	The build system comprises the 'Build Engine', plug-ins, external commands (e.g. compilers, mail programs, etc.), supporting environment and tools (e.g. build server, build clusters, etc.), and the currently available description files.
+
+Build Engine
+	An application that is capable of understanding the formalization of the build process and bring the 'Current System' to a state described by a 'System Description'.
+	The Build Engine takes formalized process description, artifact description, build environment description, and build configuration as input and typically produces artifacts using external commands.
+
+	The artifacts are often object code and executables, but it can be any artifact, such as documents, test reports (after running automated tests), images, e-mail, etc.
+	
+	The Build Engine strives to only generate the artifacts needed to match the 'Expected System' with the 'Current System' as input.
+
+Build Tool
+	See 'Build Engine'
+	
+Build Engine Plug-in
+	A functional extension to the 'Build Engine'. Plug-ins can be required or optional. Plug-ins may be created by an end-user.
+
+External Command
+	Functionality that is not directly implemented in the 'Build Engine'.
+	
+	External Commands are invoked by the 'Build Engine' to produce an output. The output may be a file, an email, screen output, sound, etc...
+
+	External Commands are typically invoked through a call to the underlying operating system and fit in the following categories:
+		- Compilers-decompilers
+		- Language translators
+		- Source to source translators
+		- Visualizers
+		- E-mail programs
+		- Any other application callable through the operating system
+		
+Internal Commands
+	Functionality that is directly implemented in the 'Build Engine' or the 'Build System'. Internal Commands can be defined in 'Build Engine Plug-ins'.
+	
+Build Rule
+	A machine-readable formal expression that specifies how to generate an output based on a start node and configuration. 
+	The 'Build Process' is specified by the sum of all the 'Build Rules' that trigger. 
+
+Current System
+	State of the file-system that will be compared with an 'Expected System' and brought up-to-date with the 'Expected System' by a 'Build System Run' and the current build environment.
+	
+	The current system state can be one of:
+		- Artifacts generated by a 'Build System Run'. May or may not be up to date
+		- Nothing
+		- Random artifacts that have not been verified against an 'Expected System'
+	
+Build Environment Description
+	A description of the needed environment, including but not limited to:
+		- The operating system and the configuration stored within.
+		- The tools used to implement the 'Build Process' and their configuration.
+	
+Expected System
+	A theoretical model showing the dependence between nodes, constructed by applying all the rules defining a system starting from a specified configuration and a target that can influence the rules application.
+	The rules are defined in a document titled 'System Description'.
+	
+	The Expected System is described by a dependency graph and other related information.
+	
+	Note: After a successful build, the 'Current System' corresponds to the 'Expected System'.
+	
+Variant (of an 'Expected System')
+	A variant is an 'Expected System' instance created by applying a 'System Description' and a specific set of configuration variable(s).
+
+		Variant = System Description * Configuration
+		
+Dependency Graph
+	A directed, acyclic, graph showing the dependence between all the nodes describing an 'Expected System'
+
+To Depend
+	The process of building the 'Dependency Graph'.
+
+Dependence
+	The relationship between two nodes, the 'Dependent' and its 'Dependency'.
+
+Dependent/Dependant
+	A node in a 'Dependency Graph' that, in order for the system to be built, requires another node.
+ 
+Dependency
+	A node that a 'Dependent' node needs in order to be created.
+
+Node
+	A Node, in the 'Dependency Graph', is a representation of an artifact to be built. The artifact, after a build run, can be physical (files) or virtual.
+
+Virtual Node
+	A 'Node' with an attribute that specifies that no physical artifact is going to be generated when the 'Node' is built.
+
+Physical Node
+	A 'Node' that represents, after a build run, a file in a file system. 
+
+Configuration
+	Constants values and variables that are used during a build. 
+	
+		The constants/variables typically declare the build environment, such as which complers to use, etc. 
+		Constants and/or variables are declared in specific configuration files, or as part of a 'System Description' file. The configuration is a part of the 'System description'.
+		Several configuration files can be used in 'A Build', it is possible to override inherited configuration variables in consecutive configuration files. 
+		Configuration constants and variables are almost always placed so that they are loaded before any rules are parsed.
+
+Hierarchical Configuration
+	Configuration used in hierarchical 'System Description'. Sub-systems inherit the 'Configuration' of their parent system.
+	
+Build Server 
+	A service that can schedule builds in a controlled environment. Builds can be performed on a local computer or on a 'Build cluster'. 
+	The service can be interfaced through (not limited to):
+		- A command line 
+		- A web interface
+		- An IDE
+		
+Build Cluster
+	Group of dedicated computer which can perform builds. 
+	
+-----------------------------------------------------------------------------------------------------
+ 
+Target Platform
+	Hardware and operating system the expected system will run on
+
+SCM Tool
+	Software Configuration Management (SCM) tools are the means by which the evolution of the software can be tracked and managed.
+
+ 
+-----------------------------------------------------------------------------------------------------
+
+Perl Build System (PBS) specific definitions
+--------------------------------------------
+
+PBS
+	A build system construction kit in which the expected system is described by a series of rules.
+	
+A PBS Rule
+	A PBS rule has the following components: Type, Rule name, target,  Dependencies, Builder, `Arguments'. (See: virtual rule). 
+ 
+PBS rule target
+	Symbolic name that is used to match the regexp triggering a rule run.
+
+PBS Rule Builder
+	Specification of how to build an artifact.
+	The builder can be a one, or multiple, function or external programs.

@@ -13,19 +13,19 @@
 
 	use case: 
 		- We build a system with multiple modules
-		- each module build incures
+		- each module build incurs
 			- a compilation
 			- an installation
 			- a document generation procedure
-		- The mudules are themselves a dependency to a higher level node
+		- The modules are themselves a dependency to a higher level node
 
 		- In the best of worlds all works fine, everything must build OK to have a global OK
 		but the documentation generating system is broken for some types of nodes
 
-		- the user does not want the whole build to fail because a single document couldn not be generated
+		- the user does not want the whole build to fail because a single document could not be generated
 			- specially if that document is not dependency to anything else
 
-	- the failable nodes are handled as any other dependencies exceptthe their failure to build is not terminal
+	- the failing nodes are handled as any other dependencies except their failure to build is not terminal
 	
 	- The failure cascades up the dependency graph and parent nodes can either
 		- fail themselves and continue up the dependency graph
@@ -43,6 +43,8 @@
 		- a global switch allowing the fail-but-pass controls this mechanism
 			- warn about the mechanism usage even if it is not allowed
 		
+	- Even if the failure to build is accepted and the build succeeds, PBS exits with an error
+
 	possible syntax 
 		AR
 			REGEX => qr/./,
@@ -59,7 +61,7 @@
 				dependency_name_2 => ALLOW_FAILURE,
 				}
 
-	ON_DEPENDENCY_BUILD_FAILURE type is a "pre_ build REH"
+	ON_DEPENDENCY_BUILD_FAILURE type is a "pre build REH"
 
 
 ',

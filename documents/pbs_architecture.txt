@@ -1,0 +1,170 @@
+PBS architecture
+================
+
+This document gives an overview of PBS architecture. What input PBS takes and how PBS run.
+
+PBS is an automation framework. The framework allows the user to describe a system. with the description, PBS insures
+that any part of the system that needs to be build is built.
+
+Overview of a PBS run. 
+ 
+ .-Evaluate--------------------.
+ | load files containing the   |
+ | description of the expected |
+ | system                      |
+ '-----------------------------'
+                |
+                v
+   .-------------------------.
+   | generate rules database |
+   '-------------------------'
+                |
+                v
+ .-Depend---------------------.    .----------------.
+ | create a theoretical model |    | current system |<-------------------.
+ | of the expected system     |    '----------------'                    |
+ '----------------------------'               |                          |
+                |                             |                          |
+                v                             v                          |
+ .-Check/Build------------------------------------------------------.    |
+ | compare model with current system and run the actions needed to  |    |
+ | transform the current system so it matches the theoretical model |----'
+ '------------------------------------------------------------------'
+
+The theoretical model is an acyclic directed graph which is created in-memory by PBS.
+
+The execution of PBS start on the command line where a minimum of two arguments are given.
+
+The first required element is the 'target'. The 'target' is the name of the first node in the 
+dependency graph that represents the system to be build.
+
+The second argument is the name of a pbsfile, a file containing a system description.
+
+More arguments can be given on the command line to influence the run of the pbs framework. Most of those
+arguments are for debugging of the system description and system to be build (not pbs itself but the system to build).
+
+
+
+                                 .---------------------.
+                                 | Pbsfile loaded      |
+                                 | in own namespace    |       _.-----._  
+                                 '---------------------'     .-         -.
+                                 |        code         |     |-_       _-|
+                                 |                     |---->|  ~-----~  |
+                                 |       config        |     |  config   |
+                                 |                     |--.  `._    _.-----._  
+                                 |        rules        |  |     "-.-         -.
+                                 |---------------------|  |       |-_       _-|
+                                 |                     |  |       |  ~-----~  |
+                                 |     ..........      |  '-----> |  rules    |
+                               .-------. target .      |          `._       _.'
+                               | |     ..........      |             "-----"   
+                               | |          |          |
+                               | |          v          |
+                               | |   ..............    |
+                               | |   . dependency .    |
+                               | |   ..............    |
+   .---------------------.     | .---------------------.
+   | Pbsfile loaded      |     | | depend              |
+   | in own namespace    |     | .---------------------.
+   '---------------------'     | | check               |
+   |        code         |     | .---------------------.
+   |                     |     | | build               |
+   |       config        |     | '---------------------'
+   |                     |     |
+   |        rules        |     |
+   |---------------------|     |
+   |                     |     |
+   |   ..............    |     |
+   |   . dependency .<---------'
+   |   ..............    |
+   |          |          |
+   |          v          |
+   |   ..............    |
+   |   . dependency .    |
+   |   ..............    |
+   .---------------------.
+   | depend              |
+   '---------------------'
+
+
+System description evaluation
+-----------------------------
+the pbsfile is loaded in memory and executed. During the execution, the code present in the pbsfile is
+parsed, compiled and executed. PBS, behind the scenes, provides a namespace and utilities to the pbsfile
+being executed, Among the utilities, two important PBS primitives are provided to the automation system  user;
+the possibility to register rules and the possibility to set configuration (and to read configuration too).
+
+The language used to describe the system to build is Perl. The two primitives are AddRule and AddConfig. Those
+two primitives are provided by the PBS framework. The PBS framework evaluates the pbsfiles with the help
+of the perl interpreter which is under the control of the PBS framework.
+
+The evaluation is equivalent to the evaluation of any Perl application. If calls to AddRule and AddConfig are 
+present in the pbsfiles, the PBS framework will be called and a rule database as well as a configuration database
+are created.
+
+Depend 
+------
+During this stage, PBS builds a complete dependency graph of the entire system. Nodes are inserted into the 
+dependency graph by running the rules until no new dependencies are generated. Nodes are just named dependencies
+of other nodes, and don't necessarily correspond to physical files.
+
+Remember that we gave a target to the PBS run. For that target a node is inserted in the dependency graph.
+PBS runs every registred rule on the target node. If a rule matches te target, the rule "depender" component
+is run and the dependencies returned by the depender are added to the dependency graph. PBS will run
+the registred rules on those dependencies till no more rules match and no dependencies are added to the
+dependency graph.
+
+                                                           _.-----._  
+                            Match node 'target' to       .-  rule   -.
+                            the rules in the DB          |-_  DB   _-|
+                     ...................................>|  ~-----~  |
+                     .                                   |           |
+                .--------.                               `._       _.'
+         .------| target |------.                           "-----"   
+         |      '--------'      |                              .
+         |                      v                              .
+         |               .------------.                        .
+         |               | dependency |<........................
+         |               '------------'                        .
+         |                                                     .
+         |  ...................................................'
+         |  .               matching rules add dependencies
+         v  v               (node in graph)                
+  .------------.
+  | dependency |---------------.
+  '------------'               |
+         |                     |
+         |                     |
+         v                     v
+.----------------.    .----------------.
+| sub dependency |    | sub dependency |
+'----------------'    '----------------'
+
+
+Athough it is possible to describe a full system in a single pbsfile, the size of that pbsfile would soon
+become unmanageable. PBS allow for a specific node to be depended with rules listed in another pbsfile.
+
+This allows hierarchical system to have a description pbsfile for each level in the hierarchy or even multiple
+pbsfiles for sub levels. Running the dependency step for a node with another pbsfile is called "running a subpbs".
+
+It is not in the scope of this document to describe the subpbs runs nor the advantages it brings, above the 
+maintainability, suffise to say that running all the pbsfiles creates a dependency graph which represents the 
+system to build.
+
+While adding nodes and completing the dependency graph, extra information about how the nodes in the graph are to be
+match with artefacts on the file system and how to create those artefact, if they need to be created, are added
+to the graph.
+
+Check 
+------
+Once the dependency graph is build, PBS figures out what physical files the nodes in the dependency graph correspond to,
+and verifies whether they are up to date or not.
+
+As a side effect of the Check pass, PBS generates a 'build sequence'; a build-ordered list of which nodes need to be re-build.
+
+Build
+-----
+The execution of the build commands corresponding to the nodes in the build sequence. 
+The process of rebuilding and computing a new digest for any nodes that were for some reason deemed out of date during the Check stage.
+

@@ -95,7 +95,7 @@ else
 	print "node '$self->{NAME}': Adding dependency '$dependency'$at_location.\n" if $display_dependencies;
 	
 	$self->{DEPENDENCIES_BY_NAME}{$dependency}++ ;
-	push @{$self->{DEPENDENCIES}}, $dependency ;	
+	push @{$self->{DEPENDENCIES}}, $dependency ;
 	}
 }
 
